@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Ma io perché venirvi? o chi 'l concede?",
+        "Io non Enea, io non Paulo sono;",
+        "me degno a ciò, né io né altri 'l crede...\""
+      ],
+      "testo": "\"...Ma io perché venirvi? o chi 'l concede?\nIo non Enea, io non Paulo sono;\nme degno a ciò, né io né altri 'l crede...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 32,
+          "tipo": "replace",
+          "epigrafe": "sono;",
+          "testo_verso": "sono:"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "ciò,",
+          "testo_verso": "ciò"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "'l crede...\"",
+          "testo_verso": "’l crede."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Io era tra color che son sospesi",
+        "e donna mi chiamò, beata e bella,",
+        "tal che di comandare io la richiesi...\""
+      ],
+      "testo": "\"...Io era tra color che son sospesi\ne donna mi chiamò, beata e bella,\ntal che di comandare io la richiesi...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 52,
+        "a": 54
+      },
+      "terzina": 18,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "\"...Io",
+          "testo_verso": "Io"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "sospesi",
+          "testo_verso": "sospesi,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 53,
+          "tipo": "replace",
+          "epigrafe": "chiamò,",
+          "testo_verso": "chiamò"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "richiesi...\"",
+          "testo_verso": "richiesi."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Oh pietosa colei che mi soccorse!",
+        "E tu cortese, ch'ubidisti tosto",
+        "alle vere parole che ti porse!"
+      ],
+      "testo": "Oh pietosa colei che mi soccorse!\nE tu cortese, ch'ubidisti tosto\nalle vere parole che ti porse!",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 133,
+        "a": 135
+      },
+      "terzina": 45,
+      "verifica": {
+        "similarita": 0.98,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 133,
+          "tipo": "replace",
+          "epigrafe": "Oh",
+          "testo_verso": "«Oh"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 134,
+          "tipo": "replace",
+          "epigrafe": "E tu cortese, ch'ubidisti",
+          "testo_verso": "e te cortese ch’ubidisti"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 135,
+          "tipo": "replace",
+          "epigrafe": "alle",
+          "testo_verso": "a le"
+        }
+      ]
+    }
+  ]
+}

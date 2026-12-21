@@ -1,0 +1,169 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 76,
+      "colonna": 22,
+      "sezione": "Note e passi controversi",
+      "categoria": "sospetto_refuso",
+      "originale": "volgere",
+      "contesto": "Al v. 116 volse (da «volgere») è in rima equivoca con vols",
+      "correzione_suggerita": "volere",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 2,
+      "riga_fonte": 346,
+      "colonna": 82,
+      "sezione": "Parafrasi",
+      "categoria": "parola_ripetuta",
+      "originale": "che che",
+      "contesto": "desiderio di venire, al punto che che sono tornato al primo proposi",
+      "correzione_suggerita": "che",
+      "nota": "stessa parola due volte di seguito",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 268,
+      "dettaglio": "verso 141 (fine terzina 47) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 385,
+      "dettaglio": "'I' -> Purgatorio I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 387,
+      "dettaglio": "'I' -> Paradiso I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 390,
+      "dettaglio": "'XV' -> Paradiso XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 391,
+      "dettaglio": "'XXVI' -> Paradiso XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 392,
+      "dettaglio": "'XXVIII' -> Paradiso XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 394,
+      "dettaglio": "'Canto XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 395,
+      "dettaglio": "'Canto XXVI' -> Inferno XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 396,
+      "dettaglio": "'XXX' -> Purgatorio XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 398,
+      "dettaglio": "'Canto I' -> Inferno I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 399,
+      "dettaglio": "'XXIII' -> Paradiso XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 400,
+      "dettaglio": "'XXXIII' -> Paradiso XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 405,
+      "dettaglio": "'XXXI' -> Paradiso XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 406,
+      "dettaglio": "'XXXII' -> Paradiso XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '\"...Ma' contro Testo (v. 31) 'Ma'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 31) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'sono;' contro Testo (v. 32) 'sono:'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'ciò,' contro Testo (v. 33) 'ciò'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe ''l crede...\"' contro Testo (v. 33) '’l crede.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"...Io' contro Testo (v. 52) 'Io'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe 'sospesi' contro Testo (v. 52) 'sospesi,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'chiamò,' contro Testo (v. 53) 'chiamò'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'richiesi...\"' contro Testo (v. 54) 'richiesi.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'Oh' contro Testo (v. 133) '«Oh'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'E tu cortese, ch'ubidisti' contro Testo (v. 134) 'e te cortese ch’ubidisti'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'alle' contro Testo (v. 135) 'a le'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

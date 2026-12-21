@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      359,
+      364
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304905.jpg?234",
+      "didascalia": "D.G. Rossetti, Beata Beatrix",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto II",
+      "og_image": {
+        "n": 1,
+        "marcatore": "og:image n.1 (COPERTINA CANDIDATA PRINCIPALE)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        359,
+        360
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_rossetti-beata-beatrix.jpg",
+        "width": 232,
+        "height": 298,
+        "size_bytes": 15304,
+        "sha256": "9e760ca5c7005ebe7c66205d8775664446ff388bcdf94b24ab99d8448b219cb3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304356315.jpg",
+      "didascalia": "A. Rublev, icona di San Paolo",
+      "alt": "Picture",
+      "sezione": "Dubbi di Dante (10-42)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        361,
+        362
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Dubbi di Dante"
+      },
+      "sezione_pagina": "Dubbi di Dante",
+      "aggiunti": {
+        "file": "02_rublev-icona-di-san-paolo.jpg",
+        "width": 194,
+        "height": 197,
+        "size_bytes": 28159,
+        "sha256": "65c06249e6685fd8a975f9c0e0bdf54a27ca796ce1f9560b82e1754ad0a44878",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309445992.jpg",
+      "didascalia": "G. Doré, Virgilio e Beatrice",
+      "alt": "Picture",
+      "sezione": "L'esortazione di Virgilio (121-142)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        363,
+        364
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 5,
+        "titolo": "L'esortazione di Virgilio"
+      },
+      "sezione_pagina": "L'esortazione di Virgilio",
+      "aggiunti": {
+        "file": "03_dore-virgilio-beatrice.jpg",
+        "width": 171,
+        "height": 208,
+        "size_bytes": 17028,
+        "sha256": "f6d9dc112a8748e3c984c5f1e001ae643a431305b2fddd0a55e93f18f1c572ff",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

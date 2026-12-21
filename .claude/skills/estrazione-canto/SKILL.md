@@ -20,9 +20,9 @@ Parte dal `content.txt` di un canto (fonte grezza, scrape della pagina https://d
 1. **Individua il canto** (cartella `<Cantica>/<N>° Canto/`). Verifica che esista `content.txt`. Se manca e l'utente ha dato l'URL della pagina, usa `--url <URL>` (ricostruzione best effort: avvisa l'utente di rileggere il file creato). Se manca tutto, chiedi.
 2. **Se `estrazione/` esiste già, chiedi conferma prima di sovrascrivere** (può contenere lavoro rifinito a mano, `refusi_noti.json`, `parafrasi_mappa.json`, immagini). Senza conferma non usare `--sovrascrivi`; lo script comunque rifiuta (codice 3).
 3. **Esegui** dalla radice del repo:
-   `python -I .claude/skills/estrazione-canto/scripts/estrai_canto.py "<Cantica>/<N>° Canto" [--scarica-immagini] [--oembed] [--sovrascrivi]`
-   - `--scarica-immagini`: scarica in `estrazione/illustrazioni/` come `NN_slug.ext` (User-Agent + Referer). Senza, solo `immagini.json`. Usalo quando l'utente vuole le foto.
-   - `--oembed`: autore/titolo dei video (rete). Senza, `aggiunti` = null.
+   `python -I .claude/skills/estrazione-canto/scripts/estrai_canto.py "<Cantica>/<N>° Canto" --scarica-immagini --oembed [--sovrascrivi]`
+   - `--scarica-immagini`: **USALO SEMPRE di default** (l'utente vuole le foto scaricate in ogni estrazione): scarica in `estrazione/illustrazioni/` come `NN_slug.ext` (User-Agent + Referer). Omettilo solo se l'utente lo chiede esplicitamente. Non costa crediti (è rete, non modello). Dopo l'esecuzione verifica che `illustrazioni/` contenga i file e non solo `immagini.json`.
+   - `--oembed`: **usalo sempre di default**: autore/titolo dei video (rete). Senza, `aggiunti` = null.
    - Altre opzioni: `--out`, `--refusi FILE`, `--mappa FILE`, `--no-euristica-refusi`.
 4. **Leggi `estrazione/_report.json`** (`esito`, `controlli` con `gravita` grave/avviso, `avvisi_estrazione`, `formato_rilevato`) e `refusi.json` (anomalie formali, osservazioni).
 5. **Segnala le anomalie, non correggerle.** Codici di uscita: 0 ok (anche con avvisi), 1 controlli gravi falliti, 2 fonte non analizzabile, 3 estrazione già presente.

@@ -1,0 +1,102 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=MFKQnGzMaDU",
+        "embed_url": "https://www.youtube.com/embed/MFKQnGzMaDU",
+        "titolo_youtube": "Costantinopoli, la seconda Roma",
+        "sezione": "Terremoto e svenimento di Dante (130-136)",
+        "righe_fonte": [
+          377,
+          378
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Se siete interessati a brevi video",
+            "educativi su argomenti di Geostoria,",
+            "vi consigliamo questo canale YouTube:",
+            "@AtlantediGeostoria"
+          ],
+          "righe_fonte": [
+            51,
+            54
+          ],
+          "testo_in_risorse": "Se siete interessati a brevi video educativi su argomenti di Geostoria, vi consigliamo questo canale YouTube: @AtlantediGeostoria",
+          "riga_testo_in_risorse": 382,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "@AtlantediGeostoria",
+          "url": "https://www.youtube.com/@AtlantediGeostoria",
+          "riga_fonte": 413
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Terremoto e svenimento di Dante",
+        "da": 130,
+        "a": 136,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "MFKQnGzMaDU"
+      },
+      "aggiunti": null
+    },
+    {
+      "n": 2,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=-asU0JI0cxg",
+        "embed_url": "https://www.youtube.com/embed/-asU0JI0cxg",
+        "titolo_youtube": "La Divina Commedia in HD - INFERNO, canto III [3]",
+        "sezione": "Terremoto e svenimento di Dante (130-136)",
+        "righe_fonte": [
+          379,
+          380
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video",
+            "con il riassunto del Canto,",
+            "tratto dal canale YouTube",
+            "\"La Divina Commedia in HD\""
+          ],
+          "righe_fonte": [
+            56,
+            59
+          ],
+          "testo_in_risorse": "Qui è possibile vedere un breve video con il riassunto del Canto, tratto dal canale YouTube \"La Divina Commedia in HD\"",
+          "riga_testo_in_risorse": 383,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA",
+          "riga_fonte": 414
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Terremoto e svenimento di Dante",
+        "da": 130,
+        "a": 136,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "-asU0JI0cxg"
+      },
+      "aggiunti": null
+    }
+  ],
+  "descrizioni_non_associate": []
+}
