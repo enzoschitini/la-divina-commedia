@@ -1,83 +1,145 @@
-# Inferno, Canto VI
+# Inferno, Canto VI — Il fango dei golosi: Ciacco e il destino di Firenze
 
-## 1. Il risveglio nel fango del terzo cerchio
+## 1. Il risveglio sotto la pioggia eterna
 
-Il buio, e poi lentamente la coscienza che ritorna. Dante riapre gli occhi. Un attimo prima — alla fine del canto precedente — aveva ascoltato la storia straziante di Paolo e Francesca, i due cognati travolti dalla passione e uccisi, condannati a essere trascinati per sempre dal vento nel cerchio dei lussuriosi. La pietà per loro era stata così forte da fargli perdere i sensi: era caduto a terra «come corpo morto cade». Ora la mente gli si riapre, ancora confusa e piena di tristezza per quei due parenti, come chi si sveglia da un incubo senza essersi ancora scrollato di dosso l'angoscia. Siamo nella notte tra il venerdì 8 aprile del 1300, l'anno del Giubileo (per alcuni commentatori la data è invece il 25 marzo).
+È la notte di venerdì 8 aprile del 1300 — o, secondo un'altra datazione, il 25 marzo. Dante riapre gli occhi dopo lo svenimento che lo aveva travolto alla fine del canto precedente, quando aveva ascoltato il racconto di Paolo e Francesca, i due cognati incontrati tra i lussuriosi. La pietà per loro lo aveva sopraffatto al punto da farlo cadere a terra «come corpo morto cade», e la mente, richiudendosi davanti a quell'angoscia, lo aveva lasciato pieno di tristezza. Come chi si sveglia da un incubo senza aver ancora scrollato di dosso l'angoscia, Dante recupera i sensi, ma il mondo intorno è cambiato. Siamo nell'anno del Giubileo:
 
-Mentre gli occhi mettono a fuoco, Dante si accorge che tutto intorno a lui è cambiato: in qualunque direzione guardi, si muova o volga lo sguardo, vede soltanto nuovi tormenti e nuovi dannati. È il terzo cerchio dell'Inferno.
+> «novi tormenti e novi tormentati mi veggio intorno, come ch'io mi mova e ch'io mi volga, e come che io guati.»
 
-La prima cosa che lo colpisce è la pioggia. Una pioggia eterna, maledetta, fredda e pesante, che non muta mai né di ritmo né di natura: dall'aria buia e tenebrosa vengono giù goccioni sporchi d'acqua torbida, grandine grossa come sassi e neve, in un diluvio ininterrotto. Bisogna immaginarlo come un temporale senza cielo né orizzonte, che non finisce mai. Quell'acqua sudicia impregna il terreno e lo trasforma in una melma fetida: la terra puzza in modo insopportabile sotto quel bombardamento incessante.
+Dovunque si muova e dovunque guardi, Dante vede nuovi supplizi e nuovi dannati. È il **terzo Cerchio**, dove una nuova schiera di anime è tormentata da una pioggia eterna, maledetta, fredda e greve, che non cambia mai né ritmo né qualità. Dall'aria tenebrosa si riversano grandine grossa, acqua sporca e neve, e il terreno che riceve quel diluvio si trasforma in una fanghiglia disgustosa, da cui si leva un puzzo insopportabile.
 
-E nel fango ci sono loro, i dannati: distesi a terra, sepolti nella melma, urlano di dolore sotto la pioggia come cani bastonati. Si rigirano di continuo, cercando di ripararsi mettendo un fianco al posto dell'altro, in un tentativo patetico e inutile di sfuggire al freddo e al fetore. Sono i golosi, i peccatori di gola: chi in vita visse soltanto per il piacere del cibo e del bere, abbrutendosi, ora giace nella sporcizia come una bestia. È il primo esempio nitido di quello che Dante chiama *contrappasso*, cioè la pena che rispecchia la colpa: chi si è comportato da porco ora si rotola nel fango.
+Nel fango, distesi e sommersi, ci sono i dannati. La pioggia li fa urlare come cani; si voltano di continuo da un lato all'altro e con un fianco cercano di fare schermo all'altro, nel vano tentativo di ripararsi: il testo li chiama «miseri profani», espressione che probabilmente vuol dire «miseri moralmente e materialmente» (altri la intendono semplicemente come «dannati»). Sono i **golosi**, e il loro supplizio è il contrappasso evidente della colpa: chi in vita si rese schiavo dei piaceri del cibo, circondati da prelibatezze e profumi, ora giace in un fango maleodorante, come una bestia nella propria sporcizia. È il primo esempio nitido di quello che la tradizione chiama *contrappasso*: chi si è comportato da porco ora si rotola nel fango.
 
-## 2. Cerbero, il mostro della gola
+---
 
-Dal frastuono della pioggia emerge un altro suono: un ringhio triplice, mostruoso. È Cerbero.
+## 2. Cerbero e la manciata di terra
 
-È una creatura enorme e crudele, presa in prestito dalla mitologia classica — nell'*Eneide* di Virgilio custodiva già l'oltretomba pagano — e qui trasformata da Dante in un demonio infernale, proprio come era già accaduto con Caronte e Minosse nei canti precedenti. Ha tre teste e tre gole che latrano come cani sopra la massa dei sommersi nel fango. Gli occhi sono rossi come brace, la barba nera, unta e sporca, il ventre enormemente gonfio, e al posto delle zampe ha mani armate di artigli. Con quegli artigli graffia le anime, le scuoia, le squarta e le fa a pezzi, come un macellaio farebbe con la carne — un'immagine che allude proprio al fatto che i golosi, in vita ghiotti di cibi raffinati, ora sono trattati essi stessi come pietanze da straziare. E la pioggia sopra di loro le fa ululare. Cerbero è, allo stesso tempo, il custode di questo cerchio e il simbolo stesso della gola: la voracità cieca e insaziabile, la fame che divora senza fine.
+Sopra quella massa di sommersi qualcosa latra:
 
-Appena vede i due viandanti — Dante e la sua guida — la bestia si scatena: spalanca le tre bocche mostrando le zanne, freme di rabbia bramosa, non c'è un solo muscolo del suo corpo che resti fermo. È un pericolo reale, un ostacolo — quello che gli studiosi chiamano un «impedimento morale» — posto sul cammino, proprio come era stato Caronte al fiume Acheronte.
+> «Cerbero, fiera crudele e diversa, con tre gole caninamente latra sovra la gente che quivi è sommersa.»
 
-È qui che entra in azione il compagno di Dante. Bisogna ricordare chi è: Virgilio, il grande poeta latino, autore dell'*Eneide*, morto più di milletrecento anni prima. Non è lì per caso: è stato mandato a guidare Dante attraverso l'Inferno per salvarlo, e rappresenta la ragione umana, la saggezza che accompagna l'uomo attraverso il male. Con calma allarga le mani, si china, raccoglie due pugni di terra fangosa e li scaglia dentro le tre gole spalancate della bestia. È un gesto che richiama da vicino l'*Eneide*, quando la Sibilla Cumana placava lo stesso Cerbero lanciandogli una focaccia soporifera nelle fauci — solo che qui, al posto del cibo, c'è semplicemente terra, e questo rafforza l'idea che Cerbero sia una parodia grottesca e bestiale della gola. L'effetto è immediato: il mostro, come un cane rabbioso che si azzittisce di colpo appena ha qualcosa da mordere, si placa, tutto concentrato a ingozzarsi. Il significato è profondo: la ragione (Virgilio) doma facilmente la voracità (Cerbero), e c'è chi legge quella terra gettata in bocca come l'immagine di ciò che il goloso desidera davvero — non nutrimento, ma pura materia vile, fango.
+È **Cerbero**, il cane a tre teste tratto dalla mitologia classica. Come Caronte e Minosse, già incontrati, è una divinità infernale pagana trasformata dal pensiero cristiano in un demonio. Ha gli occhi rossi, la barba unta e nera, il ventre largo e le mani armate di unghioni: con quegli artigli «graffia li spirti, ed iscoia ed isquatra», cioè li graffia, li scuoia e li squarta, come se fossero cibi da cucinare: i golosi, in vita ghiotti di cibi raffinati, sono ora trattati come pietanze da straziare. Il suo latrato rintrona le anime a tal punto che esse vorrebbero essere sorde. Il verso 14 spezza perfino l'avverbio in due («canina- / -mente»), una cesura in tmesi che accentua il suono del latrato.
 
-## 3. L'incontro con Ciacco
+Quando il mostro, che Dante chiama «il gran vermo», scorge i due viandanti, spalanca le bocche e mostra le zanne: non ha parte del corpo che stia ferma. Rappresenta, come i custodi precedenti, un ostacolo morale posto sulla discesa di Dante, ed è insieme il custode del cerchio e il simbolo stesso della gola: la voracità cieca e insaziabile, la fame che divora senza fine.
 
-Approfittando della tregua, i due si mettono in cammino. Ma il terreno è fatto di corpi: camminano sopra le ombre abbattute dalla pioggia pesante, poggiando i piedi su figure che sembrano persone ma sono pura apparenza, vuote. I dannati hanno l'aspetto di corpi, eppure Dante e Virgilio ci passano sopra come se non ci fosse nulla: le anime dei morti non hanno più consistenza fisica. È un dettaglio inquietante — calpestare volti e schiene di uomini che sembrano veri e non lo sono più — e un principio che Dante userà lungo il poema in modo non sempre coerente, ma che qui sottolinea chiaramente.
+A neutralizzarlo ci pensa **Virgilio**, il poeta latino dell'*Eneide* morto più di milletrecento anni prima, mandato a guidare Dante e figura della ragione umana che lo accompagna attraverso il male. Distende le mani, prende la terra e, con i pugni pieni, la getta nelle gole bramose del mostro:
 
-Sono tutti stesi a terra. Tutti tranne uno. Mentre i due gli passano davanti, all'improvviso una di quelle ombre si tira su a sedere di scatto, fissa Dante e gli parla: «O tu che sei condotto attraverso questo inferno, riconoscimi, se ci riesci: tu sei nato prima che io morissi».
+> «E 'l duca mio distese le sue spanne, prese la terra, e con piene le pugna la gittò dentro a le bramose canne.»
 
-Dante lo guarda, ma non lo riconosce: il dolore e la sofferenza hanno stravolto quel volto al punto da renderlo irriconoscibile. Così risponde con delicatezza: «L'angoscia che provi forse ti cancella dalla mia memoria, tanto che mi sembra di non averti mai visto. Ma dimmi chi sei, tu che stai in un luogo così doloroso e con una pena così ripugnante» — e aggiunge un pensiero sincero: quella pena, in cui i dannati giacciono nel fango sotto la pioggia gelida, gli appare come la più sgradevole di tutto l'Inferno, se non forse la più grave in assoluto.
+Il gesto ricorda la Sibilla nel libro VI dell'*Eneide*, che placava Cerbero con una focaccia intrisa di erbe soporifere; qui, invece, il cibo è semplice terra, e il mostro si rivela una raffigurazione grottesca della ghiottoneria stessa, con le tre gole, la barba unta, il ventre gonfio e una fame rabbiosa che si placa mangiando fango (c'è chi legge in quella terra l'immagine di ciò che il goloso desidera davvero: non nutrimento, ma pura materia vile). Il significato è che la ragione doma facilmente la voracità. Dante lo paragona a un cane che abbaia affamato e si acquieta appena addenta il boccone, tutto intento a divorarlo: così si quietano quelle facce lorde del demonio. La tradizione critica ha visto in Cerbero un'anticipazione di **Lucifero**, che avrà anch'egli tre facce e sarà come il cane trifauce una bizzarra parodia della Trinità.
 
-E l'ombra si presenta, parlando della loro città comune con amarezza: «La tua città, così piena d'invidia che ormai il sacco trabocca, mi ebbe tra i suoi vivi, nella vita serena. Voi cittadini mi chiamavate Ciacco». Poi rivela la propria colpa: «Per la dannosa colpa della gola, come vedi, giaccio fiaccato sotto la pioggia. E non sono l'unico: tutte queste anime scontano la stessa pena per la stessa colpa». Detto questo, tace.
+---
 
-Chi era Ciacco? Le fonti storiche su di lui sono scarse. Sappiamo che fu un fiorentino vissuto nel Duecento, contemporaneo di Dante, noto proprio per la sua ingordigia. Ne parla anche Giovanni Boccaccio in una novella del *Decameron* (la nona della giornata IX), dove compare pure un altro personaggio, Filippo Argenti, che Dante incontrerà più avanti, due canti dopo, tra gli iracondi. Il nome stesso resta incerto: secondo la tradizione — a partire dai commenti antichi, come quello di Boccaccio — potrebbe essere un soprannome, forse col senso di «porco», forse la forma abbreviata di un nome proprio. Quello che conta è che Ciacco incarna il peccatore di gola.
+## 3. Ciacco si alza dal fango
 
-## 4. Le profezie su Firenze
+Calmata la belva, i due poeti avanzano sopra le ombre abbattute dalla pioggia. Le anime sono corpi inconsistenti: Dante e Virgilio vi poggiano le piante dei piedi come se non esistessero, camminando su ciò che «par persona» ma è solo apparenza. Dante non è sempre coerente nel poema con questo principio: altrove descrive le anime come corpi solidi, per esigenze poetiche di maggior realismo.
 
-Dante è colpito e prova per lui una pietà sincera: «Ciacco, la tua sofferenza mi pesa tanto da farmi venire le lacrime agli occhi». Ma insieme alla compassione c'è anche la curiosità dell'esule che pensa alla propria città. Sapendo che le anime dannate possono in qualche modo prevedere il futuro (un potere che verrà spiegato meglio più avanti da un altro personaggio, Farinata), Dante coglie l'occasione e pone a Ciacco tre domande precise su Firenze, dilaniata dalle lotte politiche interne: quale sarà l'esito di queste discordie? Ci sono ancora cittadini giusti in città? Quali sono le cause di tanta divisione?
+È un dettaglio inquietante, quello di calpestare volti e schiene che sembrano uomini veri e non lo sono più.
 
-Qui bisogna aprire una parentesi, perché è il cuore politico del canto. Firenze all'epoca era spaccata in due fazioni in lotta, i Guelfi Bianchi e i Guelfi Neri; Dante stesso apparteneva ai Bianchi. E c'è un gioco temporale fondamentale da capire: il viaggio immaginario è ambientato nella primavera del 1300, quando Dante aveva trentacinque anni, ma il poema viene *scritto* anni dopo, quando quei fatti erano già accaduti. Perciò Dante può mettere in bocca a Ciacco una «profezia» che è in realtà storia già avvenuta: un espediente potentissimo, perché Ciacco predice con precisione ciò che il Dante-personaggio ancora non sa, ma che il Dante-autore ha già vissuto sulla propria pelle.
+Giacciono tutte a terra, tranne una, che si leva a sedere appena li vede passare:
 
-Alla prima domanda Ciacco risponde con una profezia cupa e volutamente oscura. Dopo una lunga tensione, dice, le due fazioni verranno finalmente al sangue — un riferimento alla cosiddetta zuffa di Calendimaggio, avvenuta il primo maggio del 1300 tra i sostenitori dei Cerchi e dei Donati, in cui fu coinvolto anche Guido Cavalcanti, grande amico di Dante, che venne poi esiliato con un provvedimento firmato dallo stesso Dante quando ricopriva la carica di priore. In quello scontro la «parte selvaggia» — i Bianchi, chiamati così perché le famiglie che li guidavano venivano dal contado — caccerà l'altra, i Neri, con grande violenza. Ma la vittoria non durerà: entro tre anni i Neri risorgeranno e prenderanno il sopravvento, grazie all'aiuto di un uomo che al momento finge di stare in equilibrio, «tenendo il piede in due staffe» — un riferimento quasi certo a papa Bonifacio VIII, che fingeva di fare da paciere mentre in segreto favoriva i Neri (alcuni commentatori pensano invece a Carlo di Valois). Una volta al potere, i Neri lo manterranno a lungo, opprimendo gli avversari con condanne durissime e con l'esilio. E proprio questa sarà, storicamente, la sorte dello stesso Dante, cacciato da Firenze tra il 1301 e il 1302: è la prima di una lunga serie di profezie che, senza dirlo apertamente, riguardano il suo stesso destino.
+> «O tu che se' per questo 'nferno tratto», mi disse, «riconoscimi, se sai: tu fosti, prima ch'io disfatto, fatto.»
 
-Alla seconda domanda, sui cittadini giusti, Ciacco risponde con amarezza: «Ci sono due giusti, ma nessuno li ascolta». Chi siano questi «due giusti» è discusso da secoli: c'è chi pensa a Dante stesso insieme a Dino Compagni, chi a Dante e Guido Cavalcanti, ma probabilmente il senso è più generico — i cittadini davvero giusti a Firenze sono pochissimi, quasi introvabili.
+Gli dice insomma che Dante nacque prima che lui morisse (nel bisticcio verbale *disfatto / fatto* si coglie un gusto tipicamente guittoniano). Dante, però, non lo riconosce: l'angoscia che lo tormenta ha stravolto i suoi lineamenti, come accadrà ad altri dannati e penitenti. Gentile, gli chiede chi sia, lui che si trova in un luogo così doloroso e subisce una pena tale che, forse, altre saranno più gravi, ma nessuna è altrettanto spiacevole.
 
-Alla terza domanda, sulle cause della discordia, Ciacco individua tre vizi precisi, tre «scintille» che hanno incendiato i cuori dei fiorentini: superbia, invidia e avarizia. Non è un dettaglio casuale: questi stessi tre vizi erano già stati simboleggiati nel primo canto dalle tre fiere che avevano sbarrato la strada a Dante — la lonza (lussuria, o forse proprio superbia secondo alcune letture), il leone (superbia) e la lupa (avarizia, associata anche all'invidia che, secondo la dottrina cristiana, fu il peccato che spinse Lucifero a ribellarsi a Dio).
+L'ombra risponde parlando della città che hanno in comune:
 
-## 5. Il commiato di Ciacco, il Giudizio e la nuova soglia
+> «La tua città, ch'è piena d'invidia sì che già trabocca il sacco, seco mi tenne in la vita serena. Voi cittadini mi chiamaste Ciacco: per la dannosa colpa de la gola, come tu vedi, a la pioggia mi fiacco.»
 
-Dante non è ancora soddisfatto. Chiede notizie del destino ultraterreno di alcuni fiorentini illustri del passato, uomini che si erano impegnati per il bene comune: Farinata degli Uberti, Tegghiaio Aldobrandi, Iacopo Rusticucci, un certo Arrigo (personaggio di identità sconosciuta, che non ricomparirà più nel poema) e Mosca dei Lamberti. Ha un gran desiderio di sapere se il cielo li rende dolci col Paradiso o se l'Inferno li avvelena con la dannazione.
+È **Ciacco**, fiorentino vissuto nel Duecento, di cui si sa poco oltre ciò che ne dicono Dante e Boccaccio in una novella del *Decameron* (IX, 8), dove compare anche Filippo Argenti, che Dante incontrerà due canti più avanti tra gli iracondi. Aggiunge di non essere solo: tutte le anime intorno scontano la stessa pena per la stessa colpa. Poi tace. Il nome resta incerto: secondo la tradizione, a partire dai commenti antichi, potrebbe essere un soprannome (forse col senso di «porco») o la forma abbreviata di un nome proprio; l'essenziale è che Ciacco incarna il peccatore di gola.
 
-La risposta di Ciacco è netta e cupa: «Sono tra le anime più nere. Colpe diverse li trascinano giù, verso il fondo. Se scenderai abbastanza in basso, potrai vederli con i tuoi occhi». E in effetti Dante li ritroverà: Farinata tra gli eresiarchi nel sesto cerchio, Tegghiaio e Rusticucci tra i sodomiti nel settimo, Mosca tra i seminatori di discordie nell'ottavo.
+---
 
-Poi Ciacco fa la sua ultima, toccante richiesta: «Ma quando tornerai nel dolce mondo dei vivi, ti prego, fammi tornare nella memoria degli altri». È il desiderio disperato di ogni dannato, quello di non essere dimenticato. E chiude: «Non ti dico altro e non ti rispondo più». Allora i suoi occhi, fino a quel momento dritti su Dante, si stravolgono, lo guardano ancora un istante di traverso, poi la testa si china e l'anima ricade all'indietro, sprofondando nel fango, tornando cieca e muta come tutte le altre. Quel «cieca» ha un doppio senso: immersa nel buio, ma anche cieca in vita, incapace di vedere il bene.
+## 4. Le tre domande su Firenze e la profezia
 
-Virgilio, che ha osservato tutto in silenzio, spiega a Dante che Ciacco non si risolleverà mai più da quel fango, non prima che risuoni la tromba dell'angelo, quando verrà «la nimica podestà» — cioè Cristo giudicante, nemico dei dannati, nel giorno del Giudizio Universale. In quel momento, dice, ogni anima rivedrà la propria triste tomba, si rivestirà nuovamente della carne e della forma che ebbe in vita, e ascolterà la sentenza che risuonerà per l'eternità — un riferimento alla credenza cristiana secondo cui, nella valle di Giosafat, i corpi risorgeranno per riunirsi alle anime.
+Dante è commosso e prova una pietà sincera («la tua sofferenza mi pesa tanto da farmi venire le lacrime agli occhi»): l'affanno di Ciacco lo invita a lacrimare. Ma subito pensa alla propria città e, approfittando del fatto che i dannati possono antivedere il futuro (con i limiti che spiegherà in seguito Farinata), gli rivolge tre domande sulla «città partita», cioè divisa in fazioni: a che cosa arriveranno i suoi cittadini, se ve ne sia qualcuno giusto, e per quale ragione sia stata assalita da tanta discordia.
 
-Mentre attraversano quella sozza mescolanza di ombre e pioggia, camminando a passi lenti e parlando della vita futura, Dante pone a Virgilio una domanda che nasce naturalmente da quelle parole: «Maestro, questi tormenti, dopo la grande sentenza del Giudizio, cresceranno, diminuiranno, o resteranno brucianti come adesso?».
+C'è qui un gioco temporale fondamentale. Il viaggio è ambientato nella primavera del 1300, quando Dante aveva trentacinque anni, ma il poema è *scritto* anni dopo: la «profezia» di Ciacco è dunque storia già avvenuta, che il Dante autore ha vissuto sulla propria pelle (egli stesso apparteneva ai Bianchi), mentre il Dante personaggio ancora la ignora. Firenze era spaccata tra Guelfi Bianchi e Guelfi Neri.
 
-Virgilio risponde da filosofo, richiamando la dottrina di Aristotele, che Dante conosceva bene attraverso il commento di san Tommaso d'Aquino: «Torna alla tua scienza, che vuole che quanto più una cosa è perfetta, tanto più sente il bene, e allo stesso modo il dolore». I dannati, spiega, non raggiungeranno mai una perfezione piena; tuttavia, dopo il Giudizio, riavendo il proprio corpo, il loro essere sarà più completo di quanto non sia ora, da anime separate dalla carne. E poiché la creatura più completa sente tutto in modo più intenso — i beati la gioia, i dannati il dolore — questo lascia intendere che le loro pene, dopo il Giudizio, aumenteranno.
+La risposta alla prima domanda è una profezia volutamente oscura:
 
-I due poeti continuano a girare intorno al cerchio, discutendo di altri argomenti che Dante sceglie di non riferirci, finché non raggiungono il punto in cui il terreno scende dal terzo al quarto cerchio. E lì, ad attenderli, c'è un nuovo, minaccioso nemico: Pluto, «il gran nemico», il mostro che custodisce il cerchio successivo — ma questa è già la scena che si aprirà nel canto seguente.
+> «Dopo lunga tencione verranno al sangue, e la parte selvaggia caccerà l'altra con molta offensione.»
+
+La «parte selvaggia» sono i **Guelfi Bianchi**, detti così perché i Cerchi che li guidavano venivano dal contado; il fatto di sangue è la cosiddetta zuffa di Calendimaggio (1° maggio 1300) tra sostenitori dei Cerchi e dei Donati, in cui fu coinvolto anche Guido Cavalcanti, amico di Dante, che fu poi esiliato con un provvedimento firmato dal poeta quando ricopriva la carica di priore. Ma i Bianchi cadranno entro tre anni, e i Neri prenderanno il sopravvento con la forza di un uomo che ora «piaggia», cioè si tiene in bilico tra le due fazioni, «tenendo il piede in due staffe»: è certamente **Bonifacio VIII**, che nel 1301-1302 fingeva di fare da paciere mentre parteggiava segretamente per i Neri (alcuni hanno pensato a Carlo di Valois, le cui armi rovesciarono i Bianchi nel 1301). I Neri terranno a lungo alte le fronti, opprimendo gli avversari con gravi pesi — condanne ed esilio — nonostante il loro pianto e la loro vergogna. Il Dante autore scrive quando questi fatti sono già accaduti; è la prima di una lunga serie di profezie sul suo esilio.
+
+Alla seconda domanda Ciacco risponde:
+
+> «Giusti son due, e non vi sono intesi.»
+
+Cioè i giusti, a Firenze, sono pochissimi e nessuno li ascolta. I commentatori hanno proposto identificazioni più precise (Dante e Dino Compagni, Dante e Guido Cavalcanti), oppure hanno inteso «giusto» come «diritto», cioè il diritto naturale e quello codificato dalla legge, ipotesi poco probabile.
+
+Alla terza risponde con tre peccati:
+
+> «superbia, invidia e avarizia sono le tre faville c'hanno i cuori accesi.»
+
+Sono le disposizioni peccaminose all'origine del disordine morale dell'Italia del tempo: l'avarizia era già simboleggiata dalla lupa, la superbia dal leone, e l'invidia è il peccato che spinse Lucifero a ribellarsi a Dio e che aveva fatto uscire la lupa dall'Inferno, come detto nel primo canto. Qui Ciacco finisce di parlare «con lagrimabil suono».
+
+---
+
+## 5. I fiorentini illustri e il commiato di Ciacco
+
+Dante non ha finito: vuole che l'anima gli insegni ancora qualcosa. Gli chiede dove si trovino Farinata, il Tegghiaio, Iacopo Rusticucci, Arrigo e il Mosca, e gli altri «ch'a ben far puoser li 'ngegni», uomini che si adoperarono per il bene. Il Tegghiaio è **Tegghiaio Aldobrandi degli Adimari** (il nome è bisillabo per il trittongo *-aio*), il Mosca è Mosca dei Lamberti; l'Arrigo è un personaggio la cui identità non conosciamo e che non ricomparirà tra i dannati. Vissuti nella prima metà del XIII secolo, appartengono a una Firenze ideale, quella che vagheggerà l'avo Cacciaguida nel Paradiso. Dante ha un gran desiderio di sapere se il cielo li addolcisce o l'Inferno li «attosca», cioè li avvelena (dal *tosco*, «veleno»).
+
+La risposta è cupa:
+
+> «Ei son tra l'anime più nere: diverse colpe giù li grava al fondo: se tanto scendi, là i potrai vedere.»
+
+Se ebbero meriti politici, non altrettanto può dirsi di quelli morali. Dante li ritroverà infatti: Farinata tra gli eresiarchi del VI Cerchio, Tegghiaio e Rusticucci tra i sodomiti del VII, Mosca tra i seminatori di discordie della IX Bolgia dell'VIII Cerchio.
+
+Ciacco gli rivolge allora un'ultima preghiera:
+
+> «Ma quando tu sarai nel dolce mondo, priegoti ch'a la mente altrui mi rechi: più non ti dico e più non ti rispondo.»
+
+Quella di Ciacco è la richiesta disperata di ogni dannato: non essere dimenticato. Poi torce gli occhi diritti in biechi, guarda Dante un poco e china la testa, ricadendo con essa «a par de li altri ciechi», cioè nel fango insieme agli altri dannati. Quel «ciechi» ha un doppio senso: immersi nel buio, ma anche ciechi in vita, incapaci di vedere il bene.
+
+---
+
+## 6. Il Giudizio Universale e l'arrivo di Pluto
+
+Virgilio spiega che Ciacco non si rialzerà più fino al suono dell'angelica tromba, quando verrà «la nimica podesta», cioè **Cristo giudicante**, così chiamato perché nemico dei dannati. Allora ciascuno rivedrà la propria triste tomba, riprenderà la carne e la figura che ebbe, e udirà la sentenza che rimbomba in eterno. Il passo allude alla credenza cristiana per cui, nel giorno del Giudizio, le anime risorte andranno nella valle di Giosafat a riappropriarsi dei corpi mortali (la stessa che Dante toccherà ancora altrove, nel Paradiso, e che aveva già evocato nel Canto XIII).
+
+I due poeti attraversano a passi lenti la «sozza mistura» di ombre e pioggia, parlando un poco della vita futura. Dante pone una domanda che nasce da quelle parole: dopo la grande sentenza, i tormenti cresceranno, diminuiranno o resteranno così cocenti?
+
+Virgilio risponde da filosofo:
+
+> «Ritorna a tua scienza, che vuol, quanto la cosa è più perfetta, più senta il bene, e così la doglienza.»
+
+È la Fisica aristotelica, alla quale la spiegazione di Virgilio si rifà strettamente attraverso il commento di san Tommaso d'Aquino al *De anima*: «quanto l'anima è più perfetta, tanto più numerose e perfette e diverse sono le operazioni che esercita». I dannati non raggiungeranno mai la vera perfezione, ma dopo il Giudizio, riappropriandosi del corpo, il loro essere sarà più completo, quindi sentiranno più acutamente (come i beati la gioia, così i dannati il dolore): implicitamente, le loro pene aumenteranno.
+
+I due poeti aggirano a tondo la strada, parlando di molte altre cose che Dante non riferisce, e giungono al punto in cui si scende dal terzo al quarto Cerchio. Lì trovano «Pluto, il gran nemico», il demonio che compare alla fine del canto e che si ricollega in parte a Cerbero, definito anch'egli «demonio» e «gran vermo», lo stesso attributo che spetta a Lucifero.
+
+---
+
+## Il senso del canto
+
+Il Canto VI di ciascuna cantica è di argomento politico, secondo un climax ascendente: dalla città di Firenze (qui), all'Italia (Purgatorio, VI), all'Impero (Paradiso, VI). In questo canto il discorso politico è dedicato alla città di Dante, di cui vengono analizzate le lotte interne e le discordie attraverso il personaggio di Ciacco, uno dei golosi che scontano la pena nel terzo Cerchio.
+
+Il contrappasso è evidente: il fango maleodorante e la pioggia incessante contrastano con la prelibatezza e i profumi dei cibi di cui i golosi furono ghiotti in vita, e Cerbero accresce il supplizio rintronandoli col latrato e graffiandoli come cibi da cucinare. Il mostro è anche una raffigurazione grottesca della ghiottoneria, e al pari di Caronte e Minosse rappresenta una divinità infera demonizzata dal pensiero cristiano, con la funzione allegorica di ostacolo morale alla discesa di Dante. Il gesto di Virgilio rimanda alla Sibilla dell'*Eneide* e alla natura demoniaca del mostro, che è stato considerato un'anticipazione di Lucifero.
+
+Il canto è il primo, nitido esempio di contrappasso: chi visse da bestia ghiotta giace nel fango come una bestia, mentre Cerbero (voracità cieca) è domato da Virgilio (ragione). Il personaggio di Ciacco apre una serie di profezie sull'esilio di Dante: i dannati possono antivedere il futuro, e la profezia dell'esito della lotta tra Bianchi e Neri nel 1301-1302 anticipa la sorte del poeta. Superbia, invidia e avarizia sono le cause del disordine morale dell'Italia del tempo. L'avarizia dei fiorentini sarà criticata duramente anche altrove (nel discorso di Folchetto di Marsiglia, in Paradiso IX, la città sarà definita prodotto di Lucifero), mentre l'invidia di cui Firenze è piena è anche quella provata dai concittadini verso Dante per la sua condotta politica; un discorso simile verrà fatto da Brunetto Latini nel Canto XV. La domanda sui fiorentini illustri è coerente con questa lettura: furono uomini di merito politico ma non morale.
+
+L'ultima parte del canto riguarda il destino dei dannati dopo il Giudizio, spiegato da Virgilio in base alla Fisica di Aristotele. L'accenno al Giudizio finale rimanda allo scontro tra Cristo e l'Anticristo, che dirimerà ogni divisione terrena e ristabilirà la giustizia in eterno: il primo è definito qui «nimica podesta», il secondo è implicitamente evocato da Pluto, il «gran nemico» che appare alla fine del canto.
 
 ## Riassunto
 
 ---
 
-Siamo ancora nella notte del venerdì 8 aprile (25 marzo) dell’anno 1300. Dante si è appena risvegliato nel fango del terzo cerchio dopo lo svenimento accaduto nel canto precedente, dove il poeta si era commosso delle storia dei due cognati Paolo e Francesca. 
+Siamo nella notte di venerdì 8 aprile (o 25 marzo) del 1300. Il canto prosegue direttamente il precedente: Dante, svenuto per la pietà di Paolo e Francesca, si risveglia nel terzo Cerchio, dove sono puniti i golosi, sdraiati nel fango sotto una pioggia eterna di grandine, acqua sporca e neve e tormentati da Cerbero.
 
-In questo cerchio sono puniti i golosi, i peccatori di gola, chi in vita visse soltanto per il piacere del cibo e del bere. Ora questi dannati si ritrovano affannati nel fango, distesi a terra, sepolti nella melma, urlano di dolore sotto una pioggia incessante, come cani bastonati.
+1. **Il risveglio sotto la pioggia eterna**
+Dante si riprende e si accorge di essere nel terzo Cerchio, dove una nuova schiera di dannati è colpita da una pioggia fredda e incessante che trasforma il terreno in una fanghiglia maleodorante. I golosi urlano come cani e si voltano continuamente, cercando invano di ripararsi gli uni con gli altri.
+2. **Cerbero e la manciata di terra**
+Il **Cerbero** classico, demonizzato dal pensiero cristiano, latra con le sue tre gole sopra i dannati, li graffia e li squarta, e si avventa mostrando i denti contro i due poeti. Virgilio lo placa gettandogli terra nelle gole, come si dà un boccone a un cane affamato.
+3. **Ciacco si alza dal fango**
+Camminando sulle ombre inconsistenti, i poeti sono interpellati da un dannato che si siede e chiede a Dante di riconoscerlo. Dante non ci riesce, ma l'anima si presenta: è **Ciacco**, fiorentino punito per la gola.
+4. **Le tre domande su Firenze e la profezia**
+Dante chiede a Ciacco come andrà a finire a Firenze, se vi siano cittadini giusti e quale sia la causa della discordia. Ciacco risponde:
+- i Bianchi caccerebbero i Neri dopo uno scontro violento, ma entro tre anni i Neri prevarranno con l'aiuto di chi ora «piaggia» (Bonifacio VIII);
+- i giusti sono solo due e nessuno li ascolta;
+- le tre scintille sono superbia, invidia e avarizia.
+5. **I fiorentini illustri e il commiato di Ciacco**
+Dante domanda dove siano Farinata, Tegghiaio, Rusticucci, Arrigo e Mosca: Ciacco risponde che sono tra le anime più nere, giù nel fondo dell'Inferno. Chiede quindi di essere ricordato nel mondo dei vivi e ricade nel fango tra gli altri ciechi.
+6. **Il Giudizio Universale e l'arrivo di Pluto**
+Virgilio spiega che Ciacco non si rialzerà fino alla tromba angelica e al ritorno di Cristo giudicante. Alla domanda di Dante sulle pene dopo il Giudizio, risponde con la Fisica aristotelica: più una creatura è perfetta, più sente bene e dolore, dunque i dannati, ripreso il corpo, soffriranno di più. Giunti al punto in cui si scende al quarto Cerchio, trovano Pluto, il gran nemico.
 
-Poi appare Cerbero, il mostro a tre teste, custode del cerchio e simbolo stesso della gola, si scaglia ringhiando contro i due viandanti. Virgilio lo placa gettandogli manciate di terra nelle tre gole, calmandolo come un cane che smette di abbaiare quando ha qualcosa da mordere: la ragione doma la voracità.
-
-Tra le ombre distese nel fango, una sola si tira su a sedere: è Ciacco, fiorentino noto per la gola, che riconosce Dante. Dopo essersi presentato e aver spiegato la propria colpa, Ciacco:
-
-- profetizza le sanguinose lotte tra Guelfi Bianchi e Neri, la vittoria temporanea dei Bianchi e il successivo ritorno al potere dei Neri (con allusione all'esilio dello stesso Dante);
-- afferma che a Firenze ci sono solo «due giusti» inascoltati;
-- indica superbia, invidia e avarizia come cause della discordia cittadina;
-- rivela che altri fiorentini illustri (Farinata, Tegghiaio, Rusticucci, Mosca) sono dannati più in basso;
-- chiede a Dante di essere ricordato nel mondo dei vivi, poi ricade cieco nel fango.
-
-Camminando sui corpi inconsistenti delle ombre, Dante chiede a Virgilio se le pene infernali cambieranno dopo il Giudizio Universale. Virgilio, richiamando la dottrina aristotelico-tomista, spiega che dopo la resurrezione della carne i dannati saranno più "perfetti" e quindi soffriranno ancora di più.
-
-Il canto si chiude mentre i due poeti scendono verso il cerchio successivo, dove li attende un nuovo mostro: Pluto.
+Il canto si chiude con l'apparizione di Pluto, che introduce il cerchio successivo.
