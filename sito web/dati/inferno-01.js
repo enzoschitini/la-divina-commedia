@@ -3,7 +3,9 @@ window.CANTI = window.CANTI || {};
 window.CANTI["inferno-1"] = {
  "cantica": "inferno",
  "canto": 1,
+ "romano": "I",
  "titolo": "Inferno, Canto I",
+ "titolo_canto": "La selva oscura",
  "sorgente": "https://divinacommedia.weebly.com/inferno-canto-i.html",
  "parole_chiave": [
   "parafrasi",
@@ -25,6 +27,7 @@ window.CANTI["inferno-1"] = {
   "data_viaggio": "È la notte tra giovedì 7 aprile (o 24 marzo) e venerdì 8 aprile (o 25 marzo) del 1300."
  },
  "eta": 35,
+ "copertina": 2,
  "episodi": [
   {
    "n": 1,
@@ -1558,7 +1561,13 @@ window.CANTI["inferno-1"] = {
  "approfondimenti": [
   {
    "titolo": "La profezia del veltro",
-   "testo": "È una delle più note e oscure della Commedia, evocata da Virgilio che preannuncia la venuta di questo misterioso personaggio destinato a cacciare e uccidere la lupa-avarizia dall’Italia e dal mondo (il veltro era propriamente un cane usato durante le battute di caccia, dunque perfettamente in grado di mettersi sulle tracce di un animale selvaggio: cfr. Inf., XIII, 126, come veltri ch'uscisser di catena). Su di lui sono state avanzate le più disparate ipotesi, che però, tralasciando le più fantasiose, si riducono a un papa (forse un francescano: il feltro potrebbe alludere al panno del suo saio), a un imperatore (Arrigo VII di Lussemburgo?), a un signore italiano (Cangrande della Scala?). La questione è complicata anche dall'incerta cronologia della composizione di questo Canto, per cui si obietta che se Dante scrisse questi versi intorno al 1307 (è questa l'ipotesi più accreditata, mentre altri pensano addirittura che abbia iniziato la Commedia prima dell'esilio) era in effetti troppo presto perché potesse pensare ad Arrigo VII, che scese in Italia solo nel 1310-1313, ma anche a Cangrande, che all'epoca aveva appena sedici anni e che il poeta incontrò molto più tardi. Del resto è innegabile che l'elogio a Cangrande messo in bocca all'avo Cacciaguida in Par., XVII, 76 ss. presenti molti punti di contatto con questa profezia e fa propendere per tale identificazione, ma occorrerebbe pensare che Dante abbia rimaneggiato il Canto in un secondo momento e di questo non c'è alcuna conferma diretta nella tradizione manoscritta. Non è poi da escludere che il veltro non fosse da identificare con un personaggio in particolare e che la profezia sia volutamente ambigua proprio per essere indeterminata, caso non certo unico nel poema dantesco; chiunque fosse il veltro, Dante si aspettava da lui un profondo rinnovamento sociale e politico in grado di riportare la giustizia troppo spesso calpestata dagli ecclesiastici corrotti e dagli uomini politici, che è poi la situazione di degrado morale e disonestà che il poeta denuncia a più riprese nella Commedia, sempre con parole di ferma condanna. Tale profezia si ricollega forse a quella del «DXV» contenuta nel Canto XXXIII del Purgatorio, dove si dice che un «messo di Dio» ucciderà la prostituta che simboleggia la Chiesa compromessa con la monarchia di Francia: molti interpreti hanno sostenuto l'identificazione di questo «DXV» con Arrigo VII e con lo stesso veltro, per quanto di ciò non vi sia alcuna prova certa, ma è evidente che entrambe le profezie hanno in comune il carattere oscuro ed enigmatico e preannunciano quella palingenesi della società che Dante si attendeva, e nella quale manifesta una fede incrollabile in più di un passo del poema."
+   "testo": "È una delle più note e oscure della Commedia, evocata da Virgilio che preannuncia la venuta di questo misterioso personaggio destinato a cacciare e uccidere la lupa-avarizia dall’Italia e dal mondo (il veltro era propriamente un cane usato durante le battute di caccia, dunque perfettamente in grado di mettersi sulle tracce di un animale selvaggio: cfr. Inf., XIII, 126, come veltri ch'uscisser di catena). Su di lui sono state avanzate le più disparate ipotesi, che però, tralasciando le più fantasiose, si riducono a un papa (forse un francescano: il feltro potrebbe alludere al panno del suo saio), a un imperatore (Arrigo VII di Lussemburgo?), a un signore italiano (Cangrande della Scala?). La questione è complicata anche dall'incerta cronologia della composizione di questo Canto, per cui si obietta che se Dante scrisse questi versi intorno al 1307 (è questa l'ipotesi più accreditata, mentre altri pensano addirittura che abbia iniziato la Commedia prima dell'esilio) era in effetti troppo presto perché potesse pensare ad Arrigo VII, che scese in Italia solo nel 1310-1313, ma anche a Cangrande, che all'epoca aveva appena sedici anni e che il poeta incontrò molto più tardi. Del resto è innegabile che l'elogio a Cangrande messo in bocca all'avo Cacciaguida in Par., XVII, 76 ss. presenti molti punti di contatto con questa profezia e fa propendere per tale identificazione, ma occorrerebbe pensare che Dante abbia rimaneggiato il Canto in un secondo momento e di questo non c'è alcuna conferma diretta nella tradizione manoscritta. Non è poi da escludere che il veltro non fosse da identificare con un personaggio in particolare e che la profezia sia volutamente ambigua proprio per essere indeterminata, caso non certo unico nel poema dantesco; chiunque fosse il veltro, Dante si aspettava da lui un profondo rinnovamento sociale e politico in grado di riportare la giustizia troppo spesso calpestata dagli ecclesiastici corrotti e dagli uomini politici, che è poi la situazione di degrado morale e disonestà che il poeta denuncia a più riprese nella Commedia, sempre con parole di ferma condanna. Tale profezia si ricollega forse a quella del «DXV» contenuta nel Canto XXXIII del Purgatorio, dove si dice che un «messo di Dio» ucciderà la prostituta che simboleggia la Chiesa compromessa con la monarchia di Francia: molti interpreti hanno sostenuto l'identificazione di questo «DXV» con Arrigo VII e con lo stesso veltro, per quanto di ciò non vi sia alcuna prova certa, ma è evidente che entrambe le profezie hanno in comune il carattere oscuro ed enigmatico e preannunciano quella palingenesi della società che Dante si attendeva, e nella quale manifesta una fede incrollabile in più di un passo del poema.",
+   "parola": "veltro",
+   "verso": 91,
+   "rimandi": [
+    "paradiso-17",
+    "purgatorio-33"
+   ]
   }
  ],
  "voci": [
@@ -1569,6 +1578,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/selva-oscura.html",
    "cat": "simboli",
    "pat": "selva",
+   "cs": false,
    "versi": [
     2,
     5,
@@ -1589,6 +1599,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/lonza.html",
    "cat": "simboli",
    "pat": "lonza",
+   "cs": false,
    "versi": [
     32
    ],
@@ -1604,6 +1615,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/leone.html",
    "cat": "simboli",
    "pat": "leone",
+   "cs": false,
    "versi": [
     45
    ],
@@ -1619,6 +1631,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/lupa.html",
    "cat": "simboli",
    "pat": "lupa",
+   "cs": false,
    "versi": [
     49
    ],
@@ -1636,6 +1649,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/virgilio.html",
    "cat": "persone",
    "pat": "Virgilio",
+   "cs": false,
    "versi": [
     79
    ],
@@ -1653,6 +1667,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/beatrice.html",
    "cat": "persone",
    "pat": "Beatrice",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": [
@@ -1666,6 +1681,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/cangrande.html",
    "cat": "simboli",
    "pat": "veltro|Cangrande",
+   "cs": false,
    "versi": [
     101
    ],
@@ -1684,6 +1700,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/mantova.html",
    "cat": "luoghi",
    "pat": "Mantova|mantoan\\w*",
+   "cs": false,
    "versi": [
     69
    ],
@@ -1699,6 +1716,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/cesare.html",
    "cat": "persone",
    "pat": "Cesare|Iulio",
+   "cs": false,
    "versi": [
     70
    ],
@@ -1714,6 +1732,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/augusto.html",
    "cat": "persone",
    "pat": "Augusto",
+   "cs": false,
    "versi": [
     71
    ],
@@ -1729,6 +1748,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/enea.html",
    "cat": "persone",
    "pat": "Enea",
+   "cs": false,
    "versi": [],
    "parafrasi": [
     18
@@ -1742,6 +1762,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/eurialo-e-niso.html",
    "cat": "persone",
    "pat": "Eurialo|Niso",
+   "cs": false,
    "versi": [
     108
    ],
@@ -1757,6 +1778,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/camilla.html",
    "cat": "persone",
    "pat": "Cammilla|Camilla",
+   "cs": false,
    "versi": [
     107
    ],
@@ -1772,6 +1794,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/turno.html",
    "cat": "persone",
    "pat": "Turno",
+   "cs": false,
    "versi": [
     108
    ],
@@ -1787,6 +1810,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/san-pietro.html",
    "cat": "luoghi",
    "pat": "san Pietro|Pietro",
+   "cs": false,
    "versi": [
     134
    ],
@@ -1802,6 +1826,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/gerusalemme.html",
    "cat": "luoghi",
    "pat": "Gerusalemme",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": []
@@ -1813,6 +1838,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/roma.html",
    "cat": "luoghi",
    "pat": "Roma",
+   "cs": false,
    "versi": [
     71
    ],
@@ -1828,6 +1854,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/limbo.html",
    "cat": "luoghi",
    "pat": "Limbo",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": [
@@ -1841,6 +1868,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/catone.html",
    "cat": "persone",
    "pat": "Catone",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": [
@@ -1854,6 +1882,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/stazio.html",
    "cat": "persone",
    "pat": "Stazio",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": [
@@ -1867,6 +1896,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/arrigo-vii.html",
    "cat": "persone",
    "pat": "Arrigo",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": [
@@ -1880,6 +1910,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/cacciaguida.html",
    "cat": "persone",
    "pat": "Cacciaguida",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": [
@@ -1893,6 +1924,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/anchise.html",
    "cat": "persone",
    "pat": "Anchise",
+   "cs": false,
    "versi": [
     74
    ],
@@ -1908,6 +1940,7 @@ window.CANTI["inferno-1"] = {
    "url": "https://divinacommedia.weebly.com/x-cielo-empireo.html",
    "cat": "luoghi",
    "pat": "Empireo",
+   "cs": false,
    "versi": [],
    "parafrasi": [],
    "rimandi": []
@@ -1967,35 +2000,39 @@ window.CANTI["inferno-1"] = {
  "immagini": [
   {
    "n": 1,
-   "file": "img/01_dante-e-le-tre-fiere-stradano-1587.jpg",
+   "file": "img/inferno-01/01_dante-e-le-tre-fiere-stradano-1587.jpg",
    "didascalia": "Dante e le tre fiere (G. Stradano, 1587)",
    "w": 250,
    "h": 315,
-   "episodio": null
+   "episodio": null,
+   "sezione": null
   },
   {
    "n": 2,
-   "file": "img/02_dante-nella-selva-blake.jpg",
+   "file": "img/inferno-01/02_dante-nella-selva-blake.jpg",
    "didascalia": "W. Blake, Dante nella selva",
    "w": 303,
    "h": 217,
-   "episodio": 2
+   "episodio": 2,
+   "sezione": null
   },
   {
    "n": 3,
-   "file": "img/03_dante-e-la-lonza-dore.jpg",
+   "file": "img/inferno-01/03_dante-e-la-lonza-dore.jpg",
    "didascalia": "G. Doré, Dante e la lonza",
    "w": 208,
    "h": 170,
-   "episodio": 4
+   "episodio": 4,
+   "sezione": null
   },
   {
    "n": 4,
-   "file": "img/04_dante-e-virgilio-della-quercia.jpg",
+   "file": "img/inferno-01/04_dante-e-virgilio-della-quercia.jpg",
    "didascalia": "P. Della Quercia, Dante e Virgilio",
    "w": 231,
    "h": 240,
-   "episodio": 5
+   "episodio": 5,
+   "sezione": null
   }
  ],
  "video": [
@@ -2142,5 +2179,8 @@ window.CANTI["inferno-1"] = {
    "riga_fonte": 415
   }
  ],
- "n_versi": 136
+ "n_versi": 136,
+ "versi_senza_numero_in_fonte": [
+  135
+ ]
 };

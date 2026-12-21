@@ -140,7 +140,14 @@ kbd { font-family: var(--sans); font-size: .72rem; padding: .08rem .38rem; borde
 
 /* ---------- Hero ---------- */
 .hero { position: relative; min-height: calc(100svh - var(--head-h) - var(--tool-h)); display: grid; align-items: end; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line); }
-.hero svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.hero svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+/* tema chiaro: tronchi attenuati e velo chiaro dietro la colonna del testo, per un buon contrasto */
+html[data-theme="light"] .hero .layer { opacity: .5; }
+html[data-theme="light"] .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--bg) 96%, transparent) 0%, color-mix(in srgb, var(--bg) 92%, transparent) 46%, color-mix(in srgb, var(--bg) 60%, transparent) 66%, transparent 88%),
+              linear-gradient(0deg, color-mix(in srgb, var(--bg) 90%, transparent) 0%, color-mix(in srgb, var(--bg) 60%, transparent) 55%, transparent 100%); }
+html[data-theme="light"] .hero .hero-quotes .lbl, html[data-theme="light"] .hero .qchip small { color: var(--ink2); }
+html[data-theme="light"] .hero .qchip { background: color-mix(in srgb, var(--panel) 94%, transparent); }
 .hero .layer { transition: transform .5s var(--ease); will-change: transform; }
 .hero-in { padding: clamp(1.5rem, 5vh, 4rem) clamp(1.2rem, 6vw, 5rem) clamp(1.5rem, 4vh, 3rem); max-width: 62rem; }
 .hero h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(2rem, min(6.4vw, 8vh), 5rem); line-height: 1.04; letter-spacing: -.01em; text-wrap: balance; }
@@ -665,6 +672,9 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   .where { display: none; }
   .brand span { display: none; }
 }
+@media (max-width: 900px) {
+  html[data-theme="light"] .hero::before { background: linear-gradient(0deg, color-mix(in srgb, var(--bg) 96%, transparent) 0%, color-mix(in srgb, var(--bg) 90%, transparent) 70%, color-mix(in srgb, var(--bg) 55%, transparent) 100%); }
+}
 @media (max-width: 560px) {
   :root { --tool-h: 48px; }
   .terz { grid-template-columns: 2rem minmax(0, 1fr); }
@@ -685,6 +695,51 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   .hero .layer { transition: none; }
 }
 @media print { .top, .tool, .rail, .drawer, .hero svg { display: none !important; } }
+
+/* ---------- Canti multipli, segnalibri, ripresa della lettura ---------- */
+.cat-none { --cc: var(--accent2); }
+.track.two { display: grid; grid-auto-flow: column dense; grid-template-rows: auto auto; grid-auto-columns: max-content; align-items: start; gap: 1.25rem .8rem; }
+.pz .pb { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; height: 5px; background: rgba(255,255,255,.28); }
+.pz .pb i { display: block; height: 100%; background: var(--accent2); border-radius: 0 3px 3px 0; box-shadow: 0 0 8px var(--accent2); }
+.pz .rdk { position: absolute; z-index: 3; top: .5rem; right: .5rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent2); color: #1a1208; display: grid; place-items: center; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+.pz .rdk svg { width: .95rem; height: .95rem; stroke-width: 2.6; }
+.pz.read .art { filter: saturate(.85); }
+.terz .tc { display: grid; align-content: start; justify-items: start; gap: .3rem; }
+.terz .bm { width: 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 50%; color: var(--mute); opacity: 0; transition: opacity .2s, color .2s, background .2s, transform .15s; }
+.terz .bm svg { width: 1rem; height: 1rem; }
+.terz:hover .bm, .terz .bm:focus-visible, .terz.sel .bm, .terz.marked .bm, .terz.xmark .bm { opacity: 1; }
+@media (hover: none) { .terz .bm { opacity: .55; } }
+.terz .bm:hover { color: var(--accent2); background: color-mix(in srgb, var(--accent2) 16%, transparent); }
+.terz .bm:active { transform: scale(.88); }
+.terz.marked .bm { color: var(--accent2); } .terz.marked .bm svg, .terz.xmark .bm svg { fill: currentColor; }
+.terz.xmark:not(.marked) .bm { color: var(--ink2); }
+.terz.marked .vs { border-color: var(--accent2); border-left-width: 3px; }
+.terz.marked .vs::before, .terz.xmark .vs::before { content: ""; position: absolute; right: .5rem; top: -.75rem; width: .85rem; height: 1.35rem; background: var(--accent2); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); z-index: 2; pointer-events: none; }
+.terz.xmark:not(.marked) .vs::before { width: .65rem; height: 1rem; background: var(--ink2); opacity: .7; }
+.terz.marked { background: color-mix(in srgb, var(--accent2) 8%, transparent); }
+.stop .sm { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem; margin-top: .2rem; font-family: var(--sans); font-size: .76rem; font-weight: 600; color: var(--accent2); }
+.stop .sm svg { width: .95em; height: .95em; fill: currentColor; }
+.stop.has-mark .dot { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent2) 45%, transparent); }
+.rail-more .rd-t[aria-pressed="true"], .btn.rd-t[aria-pressed="true"] { color: var(--accent2); border-color: var(--accent2); }
+.row .p .cont { font-style: italic; color: var(--mute); font-size: .9rem; }
+.hero-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; z-index: -3; opacity: .55; }
+.hero.art::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--bg) 94%, transparent) 0%, color-mix(in srgb, var(--bg) 86%, transparent) 42%, color-mix(in srgb, var(--bg) 40%, transparent) 70%, transparent 92%),
+              linear-gradient(0deg, color-mix(in srgb, var(--bg) 90%, transparent) 0%, color-mix(in srgb, var(--bg) 40%, transparent) 50%, transparent 100%); }
+.resume { position: fixed; z-index: 55; left: 50%; bottom: 1rem; width: min(38rem, calc(100% - 1.5rem)); transform: translate(-50%, 30px); opacity: 0; transition: opacity .35s, transform .35s var(--ease);
+  display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; justify-content: space-between; padding: .75rem .9rem .75rem 1.1rem; border-radius: 18px; background: var(--panel); border: 1px solid var(--accent2);
+  box-shadow: 0 18px 50px rgba(0,0,0,.45); font-family: var(--sans); }
+.resume.on { opacity: 1; transform: translate(-50%, 0); }
+.resume .rz-t { display: grid; gap: .1rem; min-width: 0; } .resume .rz-t b { font-size: .98rem; } .resume .rz-t span { font-size: .84rem; color: var(--ink2); }
+.resume .rz-b { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; } .resume .btn { padding: .5rem 1rem; font-size: .88rem; }
+.set { padding: 0 0 .6rem; } .set .tm-top { padding: 1.2rem 1.3rem 0; }
+.set-row { display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: .95rem 1.3rem; border-top: 1px solid var(--line); margin-top: .9rem; }
+.set-row b { display: block; font-family: var(--sans); } .set-row small { display: block; color: var(--mute); font-size: .82rem; max-width: 27rem; margin-top: .15rem; font-family: var(--sans); }
+.set-sec { padding: .9rem 1.3rem .3rem; border-top: 1px solid var(--line); } .set-sec h3 { font-family: var(--sans); font-size: .86rem; color: var(--mute); margin-bottom: .5rem; }
+.set-list { display: grid; gap: .2rem; } .set-list button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; padding: .55rem .7rem; border-radius: 9px; font-family: var(--sans); font-size: .92rem; text-align: left; } .set-list button:hover { background: var(--panel2); } .set-list span { color: var(--ink2); }
+.set-none { color: var(--mute); font-size: .92rem; font-family: var(--sans); }
+@media (max-width: 700px) { .resume { bottom: .6rem; } .set-row { flex-wrap: wrap; } }
+@media (max-width: 480px) { .top > [data-act="time"] { display: none; } .top { gap: .15rem; } .top .ib { min-width: 34px; padding: 0 .3rem; } .canto-pick { padding: .38rem .6rem; gap: .35rem; min-width: 0; flex: 0 1 auto; } .canto-pick b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 8.4rem; } }   /* su telefono la cronologia resta raggiungibile dal sentiero e dalla home */
 </style>
 </head>
 <body>
@@ -707,6 +762,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
     <span class="sp"></span>
     <button class="ib" data-act="time" aria-label="Il viaggio nel tempo" title="Il viaggio nel tempo ( v )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></button>
     <button class="ib" data-act="search" aria-label="Cerca" title="Cerca ( / )"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>/</kbd></button>
+    <button class="ib" data-act="settings" aria-label="Impostazioni e progressi" title="Impostazioni e progressi"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
     <button class="ib" data-act="theme" aria-label="Cambia tema chiaro/scuro" title="Tema ( t )" id="themeBtn"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
     <button class="ib" data-act="help" aria-label="Scorciatoie da tastiera" title="Scorciatoie ( ? )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></button>
   </header>
@@ -774,6 +830,8 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
     <span><kbd>v</kbd></span><span>Il viaggio nel tempo</span>
     <span><kbd>+</kbd> <kbd>-</kbd></span><span>Dimensione del testo</span>
     <span><kbd>n</kbd></span><span>Evidenzia i nomi</span>
+    <span><kbd>b</kbd></span><span>Segnalibro «qui mi sono fermato» sulla terzina scelta o in lettura</span>
+    <span><kbd>Maiusc</kbd>+<kbd>b</kbd></span><span>Segnalibro extra</span>
     <span><kbd>t</kbd></span><span>Tema chiaro o scuro</span>
     <span><kbd>Esc</kbd></span><span>Chiudi pannello o finestra</span>
     <span><kbd>?</kbd></span><span>Questa guida</span>
@@ -786,11 +844,20 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   <button class="nav next" data-act="lbstep" data-arg="1" aria-label="Immagine successiva"><svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
   <div class="stage" id="lbStage"></div>
 </div>
+<div class="modal" id="mSet" role="dialog" aria-modal="true" aria-label="Impostazioni">
+  <div class="scrim on" data-act="closemodal"></div>
+  <div class="box"><div id="setBox"></div></div>
+</div>
+<div class="resume" id="resume" role="region" aria-label="Riprendi la lettura" hidden></div>
 <div class="tip" id="tip" role="tooltip"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:2rem">Questa pagina richiede JavaScript per mostrare il canto.</p></noscript>
 
-<script src="dati-canto1.js"></script>
+<script src="dati/elenco.js"></script>
+<script>
+/* Carica i file dati dei canti elencati in dati/elenco.js (funziona anche da file://, senza fetch). */
+(function () { (window.ELENCO_CANTI || []).forEach(function (c) { document.write('<script src="' + c.file + '"><\/script>'); }); })();
+</script>
 <script src="cronologia.js"></script>
 <script>
 (function () {
@@ -826,7 +893,10 @@ const ICON = {
   left: '<svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>',
   right: '<svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>',
   clock: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
-  note: '<svg class="i" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 13h8M8 17h5"/></svg>'
+  note: '<svg class="i" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 13h8M8 17h5"/></svg>',
+  mark: '<svg class="i" viewBox="0 0 24 24"><path d="M6.5 3h11v18l-5.5-4.2L6.5 21z"/></svg>',
+  check: '<svg class="i" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  gear: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>'
 };
 
 /* ============================================================
@@ -838,39 +908,54 @@ const CANTICHE = {
   paradiso: { nome: 'Paradiso', canti: 33, tag: 'I cieli, la luce, la parola che si fa musica.' }
 };
 const ORDER = []; Object.keys(CANTICHE).forEach(k => { for (let i = 1; i <= CANTICHE[k].canti; i++) ORDER.push(k + '-' + i); });
-const D = window.CANTI['inferno-1'];
-const T = D.terzine, P = D.paragrafi, E = D.episodi, N = D.note;
-const VERSO = {}; T.forEach(t => t.versi.forEach(v => { VERSO[v[0]] = { t: t, txt: v[1] }; }));
-const terzOf = v => VERSO[v] && VERSO[v].t;
-const epOfVerse = v => E.find(e => v >= e.da && v <= e.a);
-const parOfTerz = t => P[t.p];
+/* Canti con dati reali (elenco.js + dati/*.js) e contesto del canto corrente (D, T, P, E, N, voci...). */
+const LIVE = {}; (window.ELENCO_CANTI || []).forEach(c => { if (window.CANTI && window.CANTI[c.key]) LIVE[c.key] = c; });
+const LIVE_KEYS = Object.keys(LIVE).sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
+const isLiveKey = k => !!LIVE[k];
+const FIRST_LIVE = LIVE_KEYS[0] || 'inferno-1';
+let D, T, P, E, N, VERSO, NOTE_AT, EPIG_OF, VOCI, VOCE, decoCache = new Map();
+const CTX = {};
 function parseRif(rif) {
   const s = new Set(); rif.replace(/vv?\.\s*/g, '').split(',').forEach(part => {
     const m = part.trim().match(/^(\d+)\s*[-–]\s*(\d+)$/);
     if (m) { for (let i = +m[1]; i <= +m[2]; i++) s.add(i); } else { const n = parseInt(part, 10); if (!isNaN(n)) s.add(n); }
   }); return Array.from(s).sort((a, b) => a - b);
 }
-N.forEach(n => { n.vs = parseRif(n.rif); n.first = n.vs[0]; });
-const notesOfTerz = t => N.filter(n => n.vs.some(v => v >= t.da && v <= t.a));
-const NOTE_AT = {}; N.forEach(n => { (NOTE_AT[n.first] = NOTE_AT[n.first] || []).push(n); });
-const EPIG_OF = {}; D.epigrafi.forEach(e => { for (let tn = terzOf(e.da).n; tn <= terzOf(e.a).n; tn++) EPIG_OF[tn] = e; });
-const VOCI = D.voci;
-const CATLAB = { persone: 'Personaggio', simboli: 'Simbolo del canto', luoghi: 'Luogo' };
-VOCI.forEach(v => { v.rx = new RegExp('(?<![\\p{L}\\p{N}])(?:' + v.pat + ')(?![\\p{L}\\p{N}])', 'iu'); v.rxg = new RegExp(v.rx.source, 'giu'); });
-const VOCE = {}; VOCI.forEach(v => { VOCE[v.slug] = v; });
 const sentences = t => t.split(/(?<=[.!?»])\s+(?=[A-ZÈÉÀÒÙ«])/);
-VOCI.forEach(v => {
-  v.eps = E.filter(e => v.rx.test(e.testo));
-  v.notes = N.filter(n => v.rx.test(n.testo));
-  v.apps = D.approfondimenti.map((a, i) => ({ a: a, i: i })).filter(x => v.rx.test(x.a.testo));
-  v.snips = []; v.eps.forEach(e => sentences(e.testo).forEach(s => { if (v.rx.test(s)) v.snips.push({ s: s, ep: e }); }));
-  v.count = v.versi.length + v.notes.length + v.eps.length + v.apps.length + v.parafrasi.length;
-});
+function buildCtx(k) {
+  const d = window.CANTI[k], c = { key: k, D: d, T: d.terzine, P: d.paragrafi, E: d.episodi, N: d.note, deco: new Map() };
+  c.VERSO = {}; c.T.forEach(t => t.versi.forEach(v => { c.VERSO[v[0]] = { t: t, txt: v[1] }; }));
+  c.N.forEach(n => { n.vs = parseRif(n.rif); n.first = n.vs[0]; });
+  c.NOTE_AT = {}; c.N.forEach(n => { (c.NOTE_AT[n.first] = c.NOTE_AT[n.first] || []).push(n); });
+  c.EPIG_OF = {}; d.epigrafi.forEach(e => { const a = c.VERSO[e.da], b = c.VERSO[e.a]; if (a && b) for (let tn = a.t.n; tn <= b.t.n; tn++) c.EPIG_OF[tn] = e; });
+  c.VOCI = d.voci; c.VOCE = {};
+  c.VOCI.forEach(v => { const f = v.cs ? 'u' : 'iu'; v.rx = new RegExp('(?<![\\p{L}\\p{N}])(?:' + v.pat + ')(?![\\p{L}\\p{N}])', f); v.rxg = new RegExp(v.rx.source, 'g' + f); c.VOCE[v.slug] = v; });
+  c.VOCI.forEach(v => {
+    v.eps = c.E.filter(e => v.rx.test(e.testo));
+    v.notes = c.N.filter(n => v.rx.test(n.testo));
+    v.apps = d.approfondimenti.map((a, i) => ({ a: a, i: i })).filter(x => v.rx.test(x.a.testo));
+    v.snips = []; v.eps.forEach(e => sentences(e.testo).forEach(s => { if (v.rx.test(s)) v.snips.push({ s: s, ep: e }); }));
+    v.count = v.versi.length + v.notes.length + v.eps.length + v.apps.length + v.parafrasi.length;
+  });
+  return c;
+}
+const ctxOf = k => CTX[k] || (CTX[k] = buildCtx(k));
+function useCanto(k) {
+  const c = ctxOf(k); D = c.D; T = c.T; P = c.P; E = c.E; N = c.N; VERSO = c.VERSO; NOTE_AT = c.NOTE_AT; EPIG_OF = c.EPIG_OF; VOCI = c.VOCI; VOCE = c.VOCE; decoCache = c.deco;
+}
+const terzOf = v => VERSO[v] && VERSO[v].t;
+const epOfVerse = v => E.find(e => v >= e.da && v <= e.a);
+const epOfTerz = t => { let r = E[0]; E.forEach(e => { if (t.da >= e.da) r = e; }); return r; };
+const parOfTerz = t => P[t.p];
+const notesOfTerz = t => N.filter(n => n.vs.some(v => v >= t.da && v <= t.a));
+const CATLAB = { persone: 'Personaggio', simboli: 'Simbolo del canto', luoghi: 'Luogo' };
+const catLab = v => v.cat ? CATLAB[v.cat] : '';
+const catCls = v => 'cat-' + (v.cat || 'none');
+const nomeCanto = k => { const m = k.match(/^(\w+)-(\d+)$/); return CANTICHE[m[1]].nome + ' ' + ROMAN(+m[2]); };
 function namesIn(text) {
   const out = []; VOCI.forEach(v => { if (v.rx.test(text)) out.push(v); }); return out;
 }
 /* Evidenzia i nomi nel testo senza alterarlo (solo avvolgendo le occorrenze). */
-const decoCache = new Map();
 function deco(text) {
   if (decoCache.has(text)) return decoCache.get(text);
   const hits = [];
@@ -920,11 +1005,38 @@ function whenProg(c, btn) {
 /* ============================================================
    Stato e preferenze
    ============================================================ */
-const DEF = { theme: document.documentElement.dataset.theme || 'dark', size: 20, view: 'testo', names: true };
+const DEF = { theme: document.documentElement.dataset.theme || 'dark', size: 20, view: 'testo', names: true, autoresume: false };
 let prefs = Object.assign({}, DEF);
 try { prefs = Object.assign(prefs, JSON.parse(localStorage.getItem('dc-prefs') || '{}')); } catch (e) {}
 const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(prefs)); } catch (e) {} };
-let cur = { cantica: 'inferno', canto: 1 };
+
+/* ============================================================
+   Progressi di lettura (solo localStorage, struttura versionata)
+   dc-progress = { v: 1, cantos: { "inferno-1": { t, v, p, max, view, at, done, mark, extra } } }
+     t/v  ultima terzina/verso letti (salvataggio automatico)   p/max  percentuale attuale / massima raggiunta
+     mark { t, v, view, at }  il segnalibro "qui mi sono fermato" (uno per canto)   extra [{ t, v, at }]  segnalibri facoltativi
+     done true = segnato come letto (oppure max >= 95)
+   ============================================================ */
+const PKEY = 'dc-progress';
+function loadProg() { try { const o = JSON.parse(localStorage.getItem(PKEY) || 'null'); if (o && o.v === 1 && o.cantos && typeof o.cantos === 'object') return o; } catch (e) {} return { v: 1, cantos: {} }; }
+let PROG = loadProg(), progTimer = null;
+function saveProg(now) { clearTimeout(progTimer); const f = () => { try { localStorage.setItem(PKEY, JSON.stringify(PROG)); } catch (e) {} }; if (now) f(); else progTimer = setTimeout(f, 350); }
+window.addEventListener('pagehide', () => saveProg(true));
+document.addEventListener('visibilitychange', () => { if (document.hidden) saveProg(true); });
+const pe = k => PROG.cantos[k] || null;
+const pget = k => PROG.cantos[k] || (PROG.cantos[k] = { t: 0, v: 0, p: 0, max: 0, view: 'testo', at: Date.now(), done: null, mark: null, extra: [] });
+const isDone = e => !!e && (e.done === true || (e.max || 0) >= 95);
+const started = e => !!e && ((e.t || 0) > 1 || !!e.mark || e.done === true);
+const pctOf = e => e ? (e.done === true ? 100 : clamp(e.p || 0, 0, 100)) : 0;
+const resumeVerse = e => e ? (e.mark ? e.mark.v : (e.t > 1 ? e.v : 0)) : 0;
+function recordPos(k, t) {
+  const c = ctxOf(k), tz = c.T[t - 1]; if (!tz) return;
+  if (resumeHold && k === key()) { if (t < resumeHold.t) return; resumeHold = null; }
+  const e = pget(k), pc = Math.round(100 * tz.a / c.D.n_versi);
+  e.t = t; e.v = tz.da; e.p = pc; e.max = Math.max(e.max || 0, pc); e.view = prefs.view; e.at = Date.now(); saveProg();
+}
+
+let cur = { cantica: FIRST_LIVE.split('-')[0], canto: +FIRST_LIVE.split('-')[1] };
 let isHome = true;        // true: si vede la home (catalogo), cur resta l'ultimo canto aperto
 let homeY = 0;            // posizione di scorrimento della home, per il tasto indietro
 let sel = null;          // numero terzina selezionata
@@ -954,43 +1066,50 @@ function applyPrefs() {
    ============================================================ */
 function verseHTML(v, n, focusV) {
   const marks = (NOTE_AT[n] || []).map(nt => '<button class="nmk" data-act="nota" data-arg="' + nt.n + '" aria-label="Nota ' + nt.n + ' (' + esc(nt.rif) + ')" title="Nota: ' + esc(nt.rif) + '">' + nt.n + '</button>').join('');
-  return '<div class="v' + (n % 5 === 0 ? ' m5' : '') + '" data-v="' + n + '"><span class="vn">' + n + '</span><span class="vt">' + deco(v) + marks + '</span></div>';
+  return '<div class="v' + (n % 5 === 0 ? ' m5' : '') + '" data-v="' + n + '"><span class="vn">' + (n === NONUM ? '' : n) + '</span><span class="vt">' + deco(v) + marks + '</span></div>';
 }
+let NONUM = -1;   /* verso senza numero nella fonte: non si stampa un numero che la fonte non ha */
 function terzHTML(t) {
   const q = EPIG_OF[t.n] ? '<span class="eq" title="Questa terzina è citata come epigrafe nella pagina d\'origine">' + ICON.quote + '</span>' : '';
-  return '<div class="terz" data-t="' + t.n + '"><button class="tn" data-act="terz" data-arg="' + t.n + '" aria-label="Terzina ' + t.n + ', ' + rng(t.da, t.a) + ': apri i dettagli">' + t.n + '</button>' +
+  const prog = pe(key()), mk = prog && prog.mark && prog.mark.t === t.n, ex = prog && (prog.extra || []).some(x => x.t === t.n);
+  return '<div class="terz' + (mk ? ' marked' : '') + (ex ? ' xmark' : '') + '" data-t="' + t.n + '"><div class="tc"><button class="tn" data-act="terz" data-arg="' + t.n + '" aria-label="Terzina ' + t.n + ', ' + rng(t.da, t.a) + ': apri i dettagli">' + t.n + '</button>' +
+    '<button class="bm" data-act="mark" data-arg="' + t.n + '" aria-pressed="' + !!mk + '" aria-label="Segna qui: ho smesso di leggere a questa terzina" title="Segna qui ( b )">' + ICON.mark + '</button></div>' +
     '<div class="vs">' + t.versi.map(v => verseHTML(v[1], v[0])).join('') + q + '</div></div>';
 }
+const wordN = n => ['zero', 'una', 'due', 'tre', 'quattro', 'cinque', 'sei', 'sette', 'otto', 'nove', 'dieci'][n] || String(n);
 function renderCanto() {
-  const meta = CANTICHE.inferno;
+  const k = key(), c0 = CRON_OF[k];
+  NONUM = (D.versi_senza_numero_in_fonte || [])[0] || -1;
   const v1 = T[0].versi.map(v => v[1]);
   const quotes = D.epigrafi.map(e => '<button class="qchip" data-act="goverse" data-arg="' + e.da + '">' + e.righe.map(esc).join('<br>') + '<small>' + rng(e.da, e.a) + '</small></button>').join('');
+  const forest = k === 'inferno-1', cover = D.immagini[0];
   let h = '';
-  h += '<section class="hero" id="hero" aria-labelledby="h1">' +
+  h += '<section class="hero' + (forest ? '' : ' art') + '" id="hero" aria-labelledby="h1">' +
+    (!forest && cover ? '<img class="hero-art" src="' + cover.file + '" alt="" decoding="async">' : '') +
     '<svg class="scene" id="scene" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>' +
     '<div class="hero-in"><h1 id="h1">' + v1.map(s => '<span>' + esc(s) + '</span>').join('') + '</h1>' +
-    '<div class="hero-rest"><p class="hero-sub"><b>Inferno, Canto I</b> — ' + D.n_versi + ' versi in ' + T.length + ' terzine, cinque tappe, ' + VOCI.length + ' voci da esplorare.</p>' +
-    '<p class="hero-arg">' + deco(D.argomento.sintesi) + '</p>' +
-    '<p class="hero-date">' + esc(D.argomento.data_viaggio) + '</p>' +
+    '<div class="hero-rest"><p class="hero-sub"><b>' + esc(D.titolo) + '</b>' + (D.titolo_canto ? ' \u2014 ' + esc(D.titolo_canto) : '') + '. ' + D.n_versi + ' versi in ' + T.length + ' terzine, ' + wordN(E.length) + ' tappe' + (VOCI.length ? ', ' + VOCI.length + ' voci da esplorare' : '') + '.</p>' +
+    (D.argomento.sintesi ? '<p class="hero-arg">' + deco(D.argomento.sintesi) + '</p>' : '') +
+    (D.argomento.data_viaggio ? '<p class="hero-date">' + esc(D.argomento.data_viaggio) + '</p>' : '') +
     '<div class="hero-cta"><button class="btn pri" data-act="start">Comincia a leggere ' + ICON.down + '</button><button class="btn" data-act="map">Scegli un altro canto</button><button class="btn" data-act="search">Cerca ' + '<kbd>/</kbd></button></div>' +
-    '<div class="hero-quotes"><span class="lbl">Tre versi da portare con sé</span>' + quotes + '</div></div></div>' +
+    (D.epigrafi.length ? '<div class="hero-quotes"><span class="lbl">' + (D.epigrafi.length === 1 ? 'Un verso da portare con sé' : D.epigrafi.length === 3 ? 'Tre versi da portare con sé' : 'Versi da portare con sé') + '</span>' + quotes + '</div>' : '') + '</div></div>' +
     '<div class="scroll-hint" aria-hidden="true">scorri<i></i></div></section>';
 
   /* percorso */
-  const stops = E.map((e, i) => '<li class="stop" data-s="' + i + '"><i class="dot"></i><button data-act="ep" data-arg="' + e.n + '"><span class="st">' + esc(e.titolo) + '</span><span class="sr">' + rng(e.da, e.a) + '</span></button></li>').join('') +
+  const stops = E.map((e, i) => '<li class="stop" data-s="' + i + '" data-e="' + e.n + '"><i class="dot"></i><button data-act="ep" data-arg="' + e.n + '"><span class="st">' + esc(e.titolo) + '</span><span class="sr">' + rng(e.da, e.a) + '</span></button><span class="sm" hidden></span></li>').join('') +
     '<li class="stop" data-s="' + E.length + '"><i class="dot"></i><button data-act="endcanto"><span class="st">Fine del canto</span><span class="sr">v. ' + D.n_versi + '</span></button></li>';
-  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button><button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button><button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button><button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button><button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button><button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button></div>';
+  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button>' + (VOCI.length ? '<button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button>' : '') + (D.immagini.length ? '<button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button>' : '') + (D.video.length ? '<button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button>' : '') + (D.interpretazione.length ? '<button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button>' : '') + '<button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button><button data-act="readtoggle" data-arg="' + k + '" class="rd-t">' + ICON.check + '<span>Segna come letto</span></button></div>';
   const railHTML = '<h2>Il sentiero</h2><ol class="path" id="path"><span class="fill" id="pFill"></span><span class="walker" id="walker"></span>' + stops + '</ol>' + more;
 
-  h += '<section class="when" aria-label="Dove e quando siamo"><div class="when-in">' + whenCard(CRON_OF['inferno-1']) + whenProg(CRON_OF['inferno-1'], true) + '</div></section>';
+  if (c0) h += '<section class="when" aria-label="Dove e quando siamo"><div class="when-in">' + whenCard(c0) + whenProg(c0, true) + '</div></section>';
   const R = D.riassunto;
   const rsT = t => { const e = E[t.episodio - 1]; return '<article class="rs-t" id="riass-' + t.n + '"><span class="rs-n" aria-hidden="true">' + t.n + '</span><div><h3>' + esc(t.titolo) + '</h3>' +
     t.blocchi.map(b => b.tipo === 'p' ? '<p class="rs-b">' + inl(b.testo, deco) + '</p>' : '<ul>' + b.voci.map(v => '<li>' + inl(v, deco) + '</li>').join('') + '</ul>').join('') +
     '<div class="rs-go"><button class="chip" data-act="rsgo" data-arg="' + e.n + '">' + ICON.jump + 'Leggi i versi ' + e.da + '\u2013' + e.a + '</button></div></div></article>'; };
   h += '<div class="shell"><nav class="rail" id="rail" aria-label="Percorso del canto">' + railHTML + '</nav><main class="read" id="main"><div class="col" id="col"><div class="rs-intro">' + R.intro.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</div>';
+  const shown = new Set();
   E.forEach(e => {
-    const ts = T.filter(t => t.da >= e.da && t.a <= e.a);
-    const ps = P.filter(p => p.da >= e.da && p.a <= e.a);
+    const ts = T.filter(t => epOfTerz(t) === e);
     const imgs = e.immagini.map(n => D.immagini[n - 1]);
     const vids = e.video.map(n => D.video[n - 1]);
     h += '<section class="ep" id="ep-' + e.n + '" data-ep="' + e.n + '"><header class="ep-head"><h2 class="ep-title">' + esc(e.titolo) + '</h2>' +
@@ -1001,47 +1120,55 @@ function renderCanto() {
       '<div class="ep-sum" id="sum-' + e.n + '"><div><p>' + deco(e.testo) + '</p></div></div>' +
       (imgs.length ? '<div class="thumbs">' + imgs.map(im => '<button data-act="img" data-arg="' + im.n + '" aria-label="Apri l\'immagine: ' + esc(im.didascalia) + '" title="' + esc(im.didascalia) + '"><img src="' + im.file + '" alt="" loading="lazy"></button>').join('') + '</div>' : '') +
       '</header><div class="rs-ep">' + R.tappe.filter(t => t.episodio === e.n).map(rsT).join('') + '</div>';
-    ps.forEach(p => {
-      const tz = ts.filter(t => t.p === p.n - 1);
-      h += '<div class="row" data-p="' + p.n + '" id="row-' + p.n + '"><div class="t">' + tz.map(terzHTML).join('') + '</div>' +
-        '<div class="p"><button class="pbar" data-act="terz" data-arg="' + tz[0].n + '" title="Apri i dettagli di questo passo">' + rng(p.da, p.a) + '</button><p>' + deco(p.testo) + '</p></div></div>';
+    /* righe testo/parafrasi: terzine consecutive con lo stesso paragrafo di parafrasi; un paragrafo che prosegue nella tappa dopo non si ripete */
+    const rows = []; ts.forEach(t => { const l = rows[rows.length - 1]; if (l && l.p === t.p) l.tz.push(t); else rows.push({ p: t.p, tz: [t] }); });
+    rows.forEach(r => {
+      const p = P[r.p], first = !shown.has(r.p); shown.add(r.p);
+      h += '<div class="row" data-p="' + p.n + '"' + (first ? ' id="row-' + p.n + '"' : '') + '><div class="t">' + r.tz.map(terzHTML).join('') + '</div>' +
+        '<div class="p"><button class="pbar" data-act="terz" data-arg="' + r.tz[0].n + '" title="Apri i dettagli di questo passo">' + rng(p.da, p.a) + '</button>' +
+        (first ? '<p>' + deco(p.testo) + '</p>' : '<p class="cont">Il paragrafo di parafrasi prosegue dal passo precedente (' + rng(p.da, p.a) + ').</p>') + '</div></div>';
     });
     h += '</section>';
   });
+  const ni = ORDER.indexOf(k) + 1, nx = ORDER[ni], nm = nx && nx.match(/^(\w+)-(\d+)$/);
   h += '<div class="rs-end">' + R.chiusa.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</div>' +
-    '<section class="rs-senso" id="riass-senso"><h2>Il senso del canto</h2>' + D.senso.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</section>';
-  h += '<div class="end-card" id="endcanto"><p class="v1">' + esc(T[T.length - 1].versi[0][1]) + '</p><p style="margin-top:.5rem;color:var(--ink2);font-family:var(--sans);font-size:.92rem">Fine del Canto I. Il cammino continua.</p>' +
-    '<div class="nav"><button class="btn pri" data-act="nextcanto">Canto II ' + ICON.right + '</button><button class="btn" data-act="goto" data-arg="sec-voci">Esplora personaggi e luoghi</button></div></div>';
+    (D.senso.length ? '<section class="rs-senso" id="riass-senso"><h2>Il senso del canto</h2>' + D.senso.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</section>' : '');
+  h += '<div class="end-card" id="endcanto"><p class="v1">' + esc(T[T.length - 1].versi[0][1]) + '</p><p style="margin-top:.5rem;color:var(--ink2);font-family:var(--sans);font-size:.92rem">Fine del Canto ' + ROMAN(cur.canto) + '. Il cammino continua.</p>' +
+    '<div class="nav">' + (nm ? '<button class="btn pri" data-act="nextcanto">' + (nm[1] === cur.cantica ? 'Canto ' + ROMAN(+nm[2]) : CANTICHE[nm[1]].nome + ' ' + ROMAN(+nm[2])) + ' ' + ICON.right + '</button>' : '') + '<button class="btn rd-t" data-act="readtoggle" data-arg="' + k + '">' + ICON.check + '<span>Segna come letto</span></button>' + (VOCI.length ? '<button class="btn" data-act="goto" data-arg="sec-voci">Esplora personaggi e luoghi</button>' : '') + '</div></div>';
   h += '</div></main></div>';
 
   /* sezioni dopo il canto */
-  const cards = VOCI.map(v => '<button class="pcard cat-' + v.cat + '" data-cat="' + v.cat + '" data-act="persona" data-arg="' + v.slug + '"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span><h3>' + esc(v.nome) + '</h3><small>' + CATLAB[v.cat] + ' &middot; ' + (v.versi.length ? v.versi.length + (v.versi.length === 1 ? ' verso' : ' versi') : (v.count + (v.count === 1 ? ' citazione' : ' citazioni'))) + '</small></button>').join('');
+  const hasCat = VOCI.some(v => v.cat);
+  const cards = VOCI.map(v => '<button class="pcard ' + catCls(v) + '" data-cat="' + (v.cat || '') + '" data-act="persona" data-arg="' + v.slug + '"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span><h3>' + esc(v.nome) + '</h3><small>' + (catLab(v) ? catLab(v) + ' &middot; ' : '') + (v.versi.length ? v.versi.length + (v.versi.length === 1 ? ' verso' : ' versi') : (v.count + (v.count === 1 ? ' citazione' : ' citazioni'))) + '</small></button>').join('');
   const gal = D.immagini.map(im => '<figure><button class="im" data-act="img" data-arg="' + im.n + '" aria-label="Apri: ' + esc(im.didascalia) + '"><img src="' + im.file + '" alt="' + esc(im.didascalia) + '" loading="lazy"></button><figcaption>' + esc(im.didascalia) + (im.episodio ? '<br><button data-act="ep" data-arg="' + im.episodio + '">Vai ai versi ' + (E[im.episodio - 1].da) + '–' + E[im.episodio - 1].a + '</button>' : '') + '</figcaption></figure>').join('');
   const vids = D.video.map(v => videoHTML(v)).join('');
   const interp = D.interpretazione.map(p => '<p>' + deco(p) + '</p>').join('');
   const app0 = D.approfondimenti[0];
+  const cats = hasCat;
   h += '<div class="after">' +
-    '<section id="sec-voci"><div class="sec-h"><h2>Personaggi e luoghi</h2><p>Chi incontra Dante, che cosa rappresentano le fiere, dove si svolge il cammino. Tocca una scheda per vedere dove compare e saltare ad altro.</p></div>' +
-    '<div class="filters" role="group" aria-label="Filtra"><button class="chip" data-act="filter" data-arg="all" aria-pressed="true">Tutti</button><button class="chip" data-act="filter" data-arg="persone" aria-pressed="false">Personaggi</button><button class="chip" data-act="filter" data-arg="simboli" aria-pressed="false">Simboli</button><button class="chip" data-act="filter" data-arg="luoghi" aria-pressed="false">Luoghi</button></div><div class="cards" id="cards">' + cards + '</div></section>' +
-    '<section id="sec-img"><div class="sec-h"><h2>Immagini</h2><p>Quattro illustrazioni legate agli episodi del canto.</p></div><div class="gal">' + gal + '</div></section>' +
-    '<section id="sec-video"><div class="sec-h"><h2>Video</h2><p>Per ripassare con la voce e le immagini.</p></div><div class="vids">' + vids + '</div></section>' +
-    '<section id="sec-interp"><div class="sec-h"><h2>Interpretazione</h2><p>L\'interpretazione complessiva, nelle parole della fonte.</p></div><div class="prose"><div class="clamp" id="clamp">' + interp + '</div><button class="btn more-btn" data-act="more" id="moreBtn">Continua a leggere</button></div>' +
-    '<div class="approf"><h3>' + esc(app0.titolo) + '</h3><p style="color:var(--ink2);font-size:.98rem">' + deco(app0.testo.slice(0, 330).replace(/\s+\S*$/, '')) + '…</p><div class="d-actions"><button class="btn" data-act="approf" data-arg="0">Leggi l\'approfondimento</button></div></div></section>' +
-    '<div class="foot">Prototipo dell\'interfaccia. Solo il Canto I dell\'Inferno contiene dati reali di testo, estratti dalla pagina d\'origine (' + esc(D.sorgente) + '); gli altri canti sono segnaposto. L\'abbinamento tra parafrasi e versi è stimato dall\'archivio, non indicato dalla fonte. Le categorie dei personaggi e i rimandi ad altri canti sono aggiunte editoriali di prova. Il Riassunto e «Il senso del canto» sono tratti dal commento scritto a mano per questo canto. La cronologia del viaggio (luoghi, giorni e orari di tutti i cento canti) viene dalla tabella di lavoro: gli orari segnati «ipotetico» sono ipotesi di lettura, e i giorni da 1 a 7 sono un conteggio editoriale.</div></div>';
+    (VOCI.length ? '<section id="sec-voci"><div class="sec-h"><h2>Personaggi e luoghi</h2><p>Le voci che la pagina d\'origine collega a questo canto. Tocca una scheda per vedere dove compare e saltare ad altro.</p></div>' +
+      (cats ? '<div class="filters" role="group" aria-label="Filtra"><button class="chip" data-act="filter" data-arg="all" aria-pressed="true">Tutti</button><button class="chip" data-act="filter" data-arg="persone" aria-pressed="false">Personaggi</button><button class="chip" data-act="filter" data-arg="simboli" aria-pressed="false">Simboli</button><button class="chip" data-act="filter" data-arg="luoghi" aria-pressed="false">Luoghi</button></div>' : '') +
+      '<div class="cards" id="cards">' + cards + '</div></section>' : '') +
+    (D.immagini.length ? '<section id="sec-img"><div class="sec-h"><h2>Immagini</h2><p>' + (D.immagini.length === 1 ? 'Un\'illustrazione' : D.immagini.length + ' illustrazioni') + ' del canto, dalla pagina d\'origine.</p></div><div class="gal">' + gal + '</div></section>' : '') +
+    (D.video.length ? '<section id="sec-video"><div class="sec-h"><h2>Video</h2><p>Per ripassare con la voce e le immagini.</p></div><div class="vids">' + vids + '</div></section>' : '') +
+    (D.interpretazione.length ? '<section id="sec-interp"><div class="sec-h"><h2>Interpretazione</h2><p>L\'interpretazione complessiva, nelle parole della fonte.</p></div><div class="prose"><div class="clamp" id="clamp">' + interp + '</div><button class="btn more-btn" data-act="more" id="moreBtn">Continua a leggere</button></div>' +
+      (app0 ? '<div class="approf"><h3>' + esc(app0.titolo) + '</h3><p style="color:var(--ink2);font-size:.98rem">' + deco(app0.testo.slice(0, 330).replace(/\s+\S*$/, '')) + '…</p><div class="d-actions"><button class="btn" data-act="approf" data-arg="0">Leggi l\'approfondimento</button></div></div>' : '') + '</section>' : '') +
+    '<div class="foot">Prototipo dell\'interfaccia. I testi di questo canto sono estratti dalla pagina d\'origine (' + esc(D.sorgente) + '). L\'abbinamento tra parafrasi e versi è stimato dall\'archivio, non indicato dalla fonte' + ((D.versi_senza_numero_in_fonte || []).length ? '; il verso ' + D.versi_senza_numero_in_fonte.join(', ') + ' non ha il numero nella fonte e qui non ne ha uno' : '') + '. ' + (cats ? 'Le categorie dei personaggi e i rimandi ad altri canti sono aggiunte editoriali di prova. ' : '') + 'Il Riassunto e «Il senso del canto» sono tratti dal commento scritto a mano per questo canto. La cronologia del viaggio (luoghi, giorni e orari di tutti i cento canti) viene dalla tabella di lavoro: gli orari segnati «ipotetico» sono ipotesi di lettura, e i giorni da 1 a 7 sono un conteggio editoriale.</div></div>';
   return h;
 }
+const vTitle = v => v.titolo || ('Video della tappa «' + (E[v.episodio - 1] ? E[v.episodio - 1].titolo : 'canto') + '»');
 function videoHTML(v) {
-  return '<article class="vid" id="vid-' + v.n + '"><div id="vbox-' + v.n + '"><button class="poster" data-act="play" data-arg="' + v.n + '" style="background-image:url(https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg)" aria-label="Riproduci: ' + esc(v.titolo) + '"><span class="play">' + ICON.play + '</span><span class="ttl">' + esc(v.titolo) + '</span></button></div>' +
-    '<div class="vm"><h3>' + esc(v.titolo) + '</h3><p>' + esc(v.descrizione) + '</p><a href="' + v.watch + '" target="_blank" rel="noopener">Se non parte, aprilo su YouTube</a>' +
+  return '<article class="vid" id="vid-' + v.n + '"><div id="vbox-' + v.n + '"><button class="poster" data-act="play" data-arg="' + v.n + '" style="background-image:url(https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg)" aria-label="Riproduci: ' + esc(vTitle(v)) + '"><span class="play">' + ICON.play + '</span><span class="ttl">' + esc(vTitle(v)) + '</span></button></div>' +
+    '<div class="vm"><h3>' + esc(vTitle(v)) + '</h3>' + (v.descrizione ? '<p>' + esc(v.descrizione) + '</p>' : '') + '<a href="' + v.watch + '" target="_blank" rel="noopener">Se non parte, aprilo su YouTube</a>' +
     '<div class="chips"><button class="chip" data-act="ep" data-arg="' + v.episodio + '">Tappa: ' + esc(E[v.episodio - 1].titolo) + '</button></div></div></article>';
 }
 function renderSoon(cantica, canto) {
-  const c = CANTICHE[cantica];
+  const c = CANTICHE[cantica], cr = CRON_OF[cantica + '-' + canto];
   return '<section class="soon"><div><div class="rom" aria-hidden="true">' + ROMAN(canto) + '</div><h1>' + c.nome + ', Canto ' + ROMAN(canto) + '</h1>' +
-    '<p>Questo canto è ancora in cammino. Quando sarà pronto troverai qui testo, parafrasi, tappe, personaggi, immagini e video, con lo stesso percorso del Canto I.</p>' +
-    '<div class="when-soon">' + whenCard(CRON_OF[cantica + '-' + canto]) + whenProg(CRON_OF[cantica + '-' + canto], true) + '</div>' +
+    '<p>Questo canto è ancora in cammino. Quando sarà pronto troverai qui testo, parafrasi, tappe, personaggi, immagini e video, con lo stesso percorso dei canti già disponibili.</p>' +
+    (cr ? '<div class="when-soon">' + whenCard(cr) + whenProg(cr, true) + '</div>' : '') +
     '<div class="ghost" aria-hidden="true"><i style="width:92%"></i><i style="width:70%"></i><i style="width:84%"></i><i style="width:56%"></i></div>' +
-    '<div class="nav"><button class="btn pri" data-act="canto" data-arg="inferno-1">Torna al Canto I dell\'Inferno</button><button class="btn" data-act="map">Scegli un canto</button><button class="btn" data-act="home">Torna alla home</button></div>' +
+    '<div class="nav"><button class="btn pri" data-act="canto" data-arg="' + FIRST_LIVE + '">Torna a ' + nomeCanto(FIRST_LIVE) + '</button><button class="btn" data-act="map">Scegli un canto</button><button class="btn" data-act="home">Torna alla home</button></div>' +
     '<div class="nav" style="margin-top:.8rem"><button class="btn" data-act="prevcanto">' + ICON.left + ' Precedente</button><button class="btn" data-act="nextcanto">Successivo ' + ICON.right + '</button></div></div></section>';
 }
 
@@ -1049,16 +1176,10 @@ function renderSoon(cantica, canto) {
    Home: il catalogo dei canti (stile "locandine")
    ============================================================ */
 let homeIO = null;
-const LASTK = 'dc-last';
-let lastSavedT = -1;
-function loadLast() { try { const o = JSON.parse(localStorage.getItem(LASTK) || 'null'); return o && o.k === 'inferno-1' && o.t > 1 && o.t <= T.length ? o : null; } catch (e) { return null; } }
-function saveLast(t) { if (t === lastSavedT) return; lastSavedT = t; try { localStorage.setItem(LASTK, JSON.stringify({ k: 'inferno-1', t: t })); } catch (e) {} }
-
-const TITLE_I = 'La selva oscura';   /* titolo noto del Canto I; per gli altri canti il segnaposto viene dal luogo in cronologia.js */
 const cap1 = s => s.charAt(0).toUpperCase() + s.slice(1);
 const cutAt = s => s.split(/[,;:]/)[0].trim();
 function placeTitle(c) {
-  if (c.key === 'inferno-1') return { t: TITLE_I, sub: '' };
+  if (isLiveKey(c.key)) return { t: LIVE[c.key].titolo, sub: '' };
   const raw = c.luogo.split(';')[0].trim();
   const par = (raw.match(/\(([^)]*)\)/) || [])[1] || '';
   const bare = raw.replace(/\s*\([^)]*\)/g, '').trim();
@@ -1134,27 +1255,37 @@ function artSVG(k, i, n) {
   return s;
 }
 function cantoDesc(c) {
-  if (c.key === 'inferno-1') { const ss = sentences(D.argomento.sintesi); return ss.slice(0, 2).join(' '); }
+  if (isLiveKey(c.key)) { const ss = sentences(window.CANTI[c.key].argomento.sintesi || ''); return ss.slice(0, 2).join(' '); }
   return c.luogo;
 }
-function posterHTML(o, tab) {
-  return '<li><button class="pz ' + (o.live ? 'live' : 'arr') + '" style="--h:' + o.h + '" data-act="canto" data-arg="' + o.key + '" data-l="' + Math.min(o.num.length, 6) + '" tabindex="' + (tab ? 0 : -1) + '" aria-label="' + esc(o.label) + '">' +
+/* o: key, num, live, h, title, kicker, desc, meta, art, img, label, pct (avanzamento 0-100), done, act (default 'canto'), go (testo del pulsante) */
+function posterHTML(o, tab, row) {
+  return '<li' + (row ? ' style="grid-row:' + row + '"' : '') + '><button class="pz ' + (o.live ? 'live' : 'arr') + (o.done ? ' read' : '') + '" style="--h:' + o.h + '" data-act="' + (o.act || 'canto') + '" data-arg="' + o.key + '" data-l="' + Math.min(o.num.length, 6) + '" tabindex="' + (tab ? 0 : -1) + '" aria-label="' + esc(o.label) + '">' +
     (o.img ? '<img class="art" src="' + o.img + '" alt="" loading="lazy" decoding="async">' : '<svg class="art" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + o.art + '</svg>') +
-    '<span class="bd">' + (o.live ? 'Disponibile' : 'In arrivo') + '</span><span class="num" aria-hidden="true">' + o.num + '</span>' +
+    '<span class="bd">' + (o.live ? (o.done ? 'Letto' : 'Disponibile') : 'In arrivo') + '</span>' + (o.done ? '<span class="rdk" aria-hidden="true">' + ICON.check + '</span>' : '') + '<span class="num" aria-hidden="true">' + o.num + '</span>' +
     '<span class="cap"><span class="tt">' + esc(o.title) + '</span>' + (o.kicker ? '<span class="kk">' + esc(o.kicker) + '</span>' : '') +
-    '<span class="more"><span><span class="ds">' + esc(o.desc) + '</span><span class="mt">' + esc(o.meta) + '</span><span class="go">Apri</span></span></span></span></button></li>';
+    '<span class="more"><span><span class="ds">' + esc(o.desc) + '</span><span class="mt">' + esc(o.meta) + '</span><span class="go">' + (o.go || 'Apri') + '</span></span></span></span>' +
+    (o.pct ? '<span class="pb" aria-hidden="true"><i style="width:' + Math.max(3, Math.min(100, o.pct)) + '%"></i></span>' : '') + '</button></li>';
 }
-function cantoPoster(c, tab) {
-  const live = c.key === 'inferno-1', pt = placeTitle(c);
+function cantoPoster(c, tab, row, opt) {
+  opt = opt || {};
+  const live = isLiveKey(c.key), pt = placeTitle(c), d = live ? window.CANTI[c.key] : null, pr = live ? pe(c.key) : null, dn = live && isDone(pr), pc = live ? pctOf(pr) : 0;
+  const img = d && d.immagini.length ? d.immagini[clamp((d.copertina || 1) - 1, 0, d.immagini.length - 1)].file : '';
   return posterHTML({
     key: c.key, num: c.romano, live: live, h: hueOf(c), title: pt.t, kicker: cercLabel(c) || (live ? '' : CANTICHE[c.k].nome),
-    desc: cantoDesc(c), meta: c.giorno + ', ' + c.data, art: artSVG(c.k, cercNums(c)[0] || 0, c.n), img: live ? D.immagini[1].file : '',
-    label: CANTICHE[c.k].nome + ', Canto ' + c.romano + ': ' + pt.t + (live ? '. Disponibile.' : '. In arrivo.')
-  }, tab);
+    desc: cantoDesc(c), meta: opt.meta || (c.giorno + ', ' + c.data), art: artSVG(c.k, cercNums(c)[0] || 0, c.n), img: img, pct: dn ? 0 : pc, done: dn, act: opt.act, go: opt.go,
+    label: CANTICHE[c.k].nome + ', Canto ' + c.romano + ': ' + pt.t + (live ? (dn ? '. Letto.' : pc ? '. Letto al ' + pc + ' per cento.' : '. Disponibile.') : '. In arrivo.')
+  }, tab, row);
 }
 function carousel(label, items, attrs) {
   return '<div class="car"' + (attrs || '') + '><button class="car-btn prev" data-act="carousel" data-arg="-1" aria-label="Scorri indietro: ' + esc(label) + '" disabled>' + ICON.left + '</button>' +
     '<ul class="track" role="list" aria-label="' + esc(label) + '">' + items + '</ul>' +
+    '<button class="car-btn next" data-act="carousel" data-arg="1" aria-label="Scorri avanti: ' + esc(label) + '">' + ICON.right + '</button></div>';
+}
+/* due file di locandine che dividono i canti a meta' e scorrono insieme (un solo contenitore scorrevole) */
+function carouselTwo(label, lis) {
+  return '<div class="car two">' + '<button class="car-btn prev" data-act="carousel" data-arg="-1" aria-label="Scorri indietro: ' + esc(label) + '" disabled>' + ICON.left + '</button>' +
+    '<ul class="track two" role="list" aria-label="' + esc(label) + '" data-half="' + Math.ceil(lis.length / 2) + '">' + lis.join('') + '</ul>' +
     '<button class="car-btn next" data-act="carousel" data-arg="1" aria-label="Scorri avanti: ' + esc(label) + '">' + ICON.right + '</button></div>';
 }
 const secHead = (id, title, count, sub, extra) => '<header class="h-sh"><h2 id="' + id + '">' + title + '</h2>' + (count ? '<span class="ct">' + count + '</span>' : '') + (extra || '') + (sub ? '<p>' + sub + '</p>' : '') + '</header>';
@@ -1176,35 +1307,47 @@ function luogoPoster(k, d, tab) {
   const i = d[0], its = luogoItems(k, i), first = its[0];
   const rom = its.length > 1 ? 'Canti ' + its[0].romano + '\u2013' + its[its.length - 1].romano : 'Canto ' + first.romano;
   const kk = k === 'inferno' ? (i ? 'Cerchio ' + ROMAN(i) : 'Soglia') : k === 'purgatorio' ? (i && i < 8 ? 'Cornice ' + ROMAN(i) : 'Soglia') : 'Cielo ' + ROMAN(i);
-  const live = its.some(c => c.key === 'inferno-1');
+  const live = its.some(c => isLiveKey(c.key));
   const hh = hueOf({ k: k, n: first.n, cerchio: i === 8 && k === 'purgatorio' ? '\u2014' : i === 0 ? '\u2014' : String(i) });
-  return posterHTML({ key: first.key, num: i > 0 && !(k === 'purgatorio' && i === 8) ? ROMAN(i) : '\u00b7', live: live, h: hh, title: d[1], kicker: kk, desc: d[2], meta: rom,
+  return posterHTML({ key: (its.find(c => isLiveKey(c.key)) || first).key, num: i > 0 && !(k === 'purgatorio' && i === 8) ? ROMAN(i) : '\u00b7', live: live, h: hh, title: d[1], kicker: kk, desc: d[2], meta: rom,
     art: artSVG(k, k === 'purgatorio' && i === 8 ? 0 : i, k === 'purgatorio' && i === 8 ? 28 : first.n), label: d[1] + ', ' + kk + ': ' + rom + '. ' + d[2] }, tab);
 }
 
+function continueList() { return LIVE_KEYS.filter(k => { const e = pe(k); return started(e) && !isDone(e); }).sort((a, b) => pe(b).at - pe(a).at); }
+const shortK = k => { const m = k.match(/^(\w+)-(\d+)$/); return SHORT[m[1]] + ' ' + ROMAN(+m[2]); };
+function personaMap() {
+  const pm = {}; LIVE_KEYS.forEach(k => ctxOf(k).VOCI.forEach(v => { (pm[v.slug] = pm[v.slug] || { v: v, ks: [] }).ks.push(k); }));
+  return Object.keys(pm).map(s => pm[s]).sort((a, b) => b.ks.length - a.ks.length || a.v.nome.localeCompare(b.v.nome, 'it'));
+}
 function renderHome() {
-  const last = loadLast(), c1 = CRON_OF['inferno-1'], im = D.immagini[0], v1 = T[0].versi.map(v => v[1]);
+  const cont = continueList(), hk = cont[0] || FIRST_LIVE, hc = ctxOf(hk), hd = hc.D, hp = pe(hk), c1 = CRON_OF[hk];
+  const him = hd.immagini[0], hv1 = hc.T[0].versi.map(v => v[1]), hrv = cont[0] ? resumeVerse(hp) : 0;
+  const PLAY = ICON.play.replace('<svg ', '<svg width="16" height="16" fill="currentColor" ');
   let h = '<div class="home" id="home">';
-  /* copertina */
-  h += '<section class="h-hero" id="hHero" data-k="inferno" aria-labelledby="hh1"><div class="h-art" aria-hidden="true"><img src="' + im.file + '" alt="" fetchpriority="high"></div><div class="h-in">' +
-    '<div class="h-pills"><span class="chip acc"><i class="dot" style="width:8px;height:8px;border-radius:50%;background:var(--accent)"></i>Inferno, Canto I</span>' + (last ? '<span class="chip">Riprendi da dove eri</span>' : '<span class="chip">Da qui si comincia</span>') + '</div>' +
-    '<h1 id="hh1">' + TITLE_I + '</h1><p class="h-v">' + v1.map(s => '<span>' + esc(s) + '</span>').join('') + '</p>' +
-    '<p class="h-meta"><b>Giorno 1</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' + D.n_versi + ' versi, ' + E.length + ' tappe.</p>' +
-    '<div class="hero-cta">' + (last ? '<button class="btn pri" data-act="resume" data-arg="' + last.t + '">' + ICON.play.replace('<svg ', '<svg width="16" height="16" fill="currentColor" ') + 'Riprendi dal verso ' + T[last.t - 1].da + '</button><button class="btn" data-act="canto" data-arg="inferno-1">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-arg="inferno-1">' + ICON.play.replace('<svg ', '<svg width="16" height="16" fill="currentColor" ') + 'Leggi il canto</button>') +
-    '<button class="btn" data-act="rsopen">' + ICON.note + 'Riassunto</button></div></div><p class="h-credit">' + esc(im.didascalia) + '</p></section>';
+  /* copertina: il canto in lettura (o il primo) */
+  h += '<section class="h-hero" id="hHero" data-k="' + hd.cantica + '" aria-labelledby="hh1">' + (him ? '<div class="h-art" aria-hidden="true"><img src="' + him.file + '" alt="" fetchpriority="high"></div>' : '') + '<div class="h-in">' +
+    '<div class="h-pills"><span class="chip acc"><i class="dot" style="width:8px;height:8px;border-radius:50%;background:var(--accent)"></i>' + esc(hd.titolo) + '</span>' + (cont[0] ? '<span class="chip">Riprendi da dove eri</span>' : '<span class="chip">Da qui si comincia</span>') + '</div>' +
+    '<h1 id="hh1">' + esc(hd.titolo_canto) + '</h1><p class="h-v">' + hv1.map(s => '<span>' + esc(s) + '</span>').join('') + '</p>' +
+    '<p class="h-meta">' + (c1 ? '<b>Giorno ' + c1.giorno_viaggio + '</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' : '') + hd.n_versi + ' versi, ' + hd.episodi.length + ' tappe.' + (cont[0] && hp ? ' Letto al ' + pctOf(hp) + ' per cento.' : '') + '</p>' +
+    '<div class="hero-cta">' + (cont[0] ? '<button class="btn pri" data-act="resume" data-arg="' + hk + '">' + PLAY + 'Riprendi dal verso ' + hrv + '</button><button class="btn" data-act="canto" data-arg="' + hk + '">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-arg="' + hk + '">' + PLAY + 'Leggi il canto</button>') +
+    '<button class="btn" data-act="rsopen" data-arg="' + hk + '">' + ICON.note + 'Riassunto</button></div></div>' + (him ? '<p class="h-credit">' + esc(him.didascalia) + '</p>' : '') + '</section>';
   /* ricerca */
+  const sugg = personaMap().slice(0, 6).map(x => x.v.nome);
   h += '<button class="h-search" data-act="search" aria-label="Cerca nel sito">' + '<svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Cerca un verso, un personaggio, un luogo\u2026</span><kbd>/</kbd></button>' +
-    '<div class="h-sugg">' + ['Virgilio', 'lupa', 'veltro', 'selva', 'Beatrice', 'Mantova'].map(s => '<button class="chip" data-act="hsq" data-arg="' + s + '">' + s + '</button>').join('') + '</div>';
-  /* le tre cantiche */
+    '<div class="h-sugg">' + sugg.map(s => '<button class="chip" data-act="hsq" data-arg="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</div>';
+  /* continua a leggere */
+  if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), 'Riprendi da dove ti sei fermato: la barra sotto la locandina mostra quanto hai letto.') +
+    carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: 'Riprendi', meta: 'v. ' + resumeVerse(e) + ' \u00b7 ' + pctOf(e) + '%' }); }).join('')) + '</section>';
+  /* le tre cantiche: due file di locandine che scorrono insieme */
   Object.keys(CANTICHE).forEach(k => {
-    const cs = CRON.filter(c => c.k === k);
+    const cs = CRON.filter(c => c.k === k), half = Math.ceil(cs.length / 2);
     h += '<section class="h-sec cat k-' + k + '" data-k="' + k + '" aria-labelledby="cat-' + k + '">' + secHead('cat-' + k, CANTICHE[k].nome, CANTICHE[k].canti + ' canti', CANTICHE[k].tag) +
-      carousel(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0)).join('')) + '</section>';
+      carouselTwo(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0, i < half ? 1 : 2))) + '</section>';
   });
   /* personaggi */
-  const pers = VOCI.filter(v => v.cat !== 'luoghi');
-  h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le guide, gli incontri e le tre fiere del Canto I. Tocca un volto per vedere dove compare.') +
-    carousel('Personaggi', pers.map(v => '<li><button class="pr cat-' + v.cat + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + (v.cat === 'persone' ? 'Personaggio' : 'Simbolo') + '</small></button></li>').join('')) + '</section>';
+  const pers = personaMap();
+  h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le voci che la pagina d\'origine collega ai canti disponibili. Tocca un volto per vedere dove compare.') +
+    carousel('Personaggi', pers.map(x => { const v = x.v; return '<li><button class="pr ' + catCls(v) + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + x.ks[0] + ':' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + x.ks.map(shortK).join(', ') + '</small></button></li>'; }).join('')) + '</section>';
   /* viaggio */
   h += '<section class="h-sec" aria-labelledby="h-via">' + secHead('h-via', 'Il viaggio giorno per giorno', '7 giorni', 'Dalla notte nella selva del 7 aprile al 14 aprile 1300, in cento canti.', '<button class="chip" data-act="time">' + ICON.clock + 'Apri la cronologia</button>') +
     carousel('I sette giorni del viaggio', DAYS.map(d => {
@@ -1212,19 +1355,22 @@ function renderHome() {
       return '<li><button class="dy" style="--h1:' + hueOf(a) + ';--h2:' + hueOf(b) + '" data-act="daygo" data-arg="' + d.n + '"><span class="dn" aria-hidden="true">' + d.n + '</span><small>Giorno ' + d.n + '</small><b>' + esc(d.nome) + '</b><small>' + esc(d.data) + '</small><span class="rg">' + SHORT[a.k] + ' ' + a.romano + ' \u2013 ' + (a.k === b.k ? '' : SHORT[b.k] + ' ') + b.romano + ', ' + d.items.length + ' canti</span></button></li>';
     }).join('')) + '</section>';
   /* riassunti */
-  const R = D.riassunto, first = plain(R.intro[0]);
-  const ghosts = CRON.slice(1, 9).map(c => '<li><div class="rc ghost" role="group" aria-label="Riassunto di ' + CANTICHE[c.k].nome + ' ' + c.romano + ': in arrivo"><span class="rn">' + CANTICHE[c.k].nome + ' ' + c.romano + '</span><i style="width:94%"></i><i style="width:72%"></i><i style="width:84%"></i><span class="chip">In arrivo</span></div></li>').join('');
-  h += '<section class="h-sec" aria-labelledby="h-ris">' + secHead('h-ris', 'Riassunti', '1 su 100', 'Il racconto di ogni canto, tappa per tappa, e il senso del canto.') +
-    carousel('Riassunti dei canti', '<li><button class="rc" data-act="rsopen"><span class="rn">Inferno I</span><p>' + esc(first) + '</p><span class="chip acc">' + ICON.note + 'Leggi il riassunto</span></button></li>' + ghosts) + '</section>';
-  /* immagini e video */
-  const med = D.immagini.map(m => '<li><button class="md" data-act="img" data-arg="' + m.n + '" aria-label="Apri l\'immagine: ' + esc(m.didascalia) + '"><img src="' + m.file + '" alt="" loading="lazy" decoding="async"><span class="k">Immagine</span><span class="c">' + esc(m.didascalia) + '</span></button></li>').join('') +
-    D.video.map(v => '<li><button class="md" data-act="video" data-arg="' + v.n + '" aria-label="Guarda il video: ' + esc(v.titolo) + '"><img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="k">Video</span><span class="pl">' + ICON.play + '</span><span class="c">' + esc(v.titolo) + '</span></button></li>').join('');
-  h += '<section class="h-sec" aria-labelledby="h-med">' + secHead('h-med', 'Immagini e video', D.immagini.length + ' immagini, ' + D.video.length + ' video', 'Illustrazioni e lezioni legate al Canto I.') + carousel('Immagini e video', med) + '</section>';
+  const ghosts = CRON.filter(c => !isLiveKey(c.key)).slice(0, 8).map(c => '<li><div class="rc ghost" role="group" aria-label="Riassunto di ' + CANTICHE[c.k].nome + ' ' + c.romano + ': in arrivo"><span class="rn">' + CANTICHE[c.k].nome + ' ' + c.romano + '</span><i style="width:94%"></i><i style="width:72%"></i><i style="width:84%"></i><span class="chip">In arrivo</span></div></li>').join('');
+  const rcs = LIVE_KEYS.map(k => { const d = window.CANTI[k]; return '<li><button class="rc" data-act="rsopen" data-arg="' + k + '"><span class="rn">' + nomeCanto(k) + '</span><p>' + esc(plain(d.riassunto.intro[0])) + '</p><span class="chip acc">' + ICON.note + 'Leggi il riassunto</span></button></li>'; }).join('');
+  h += '<section class="h-sec" aria-labelledby="h-ris">' + secHead('h-ris', 'Riassunti', LIVE_KEYS.length + ' su 100', 'Il racconto di ogni canto, tappa per tappa, e il senso del canto.') + carousel('Riassunti dei canti', rcs + ghosts) + '</section>';
   /* luoghi */
   h += '<section class="h-sec" aria-labelledby="h-lg">' + secHead('h-lg', 'Luoghi dell\'oltretomba', '', 'I cerchi dell\'Inferno, le cornici del Purgatorio, i cieli del Paradiso.') +
     '<div class="h-tabs" id="lgTabs" role="group" aria-label="Scegli il regno">' + Object.keys(CANTICHE).map(k => '<button class="chip" data-act="lgtab" data-arg="' + k + '" aria-pressed="' + (k === 'inferno') + '">' + CANTICHE[k].nome + '</button>').join('') + '</div>' +
     '<div id="lgWrap">' + Object.keys(LUOGHI).map(k => carousel('Luoghi: ' + CANTICHE[k].nome, LUOGHI[k].map((d, i) => luogoPoster(k, d, i === 0)).join(''), ' data-k="' + k + '"' + (k === 'inferno' ? '' : ' hidden'))).join('') + '</div></section>';
-  h += '<p class="h-foot">Prototipo dell\'interfaccia. Solo il Canto I dell\'Inferno contiene testo, parafrasi e riassunto reali: gli altri novantanove canti sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova.</p></div>';
+  /* immagini e video dei canti disponibili */
+  let imgs = '', nimg = 0, vds = '', nvid = 0;
+  LIVE_KEYS.forEach(k => { const d = window.CANTI[k];
+    d.immagini.forEach(m => { nimg++; imgs += '<li><button class="md" data-act="img" data-arg="' + k + ':' + m.n + '" aria-label="Apri l\'immagine: ' + esc(m.didascalia) + '"><img src="' + m.file + '" alt="" loading="lazy" decoding="async"><span class="k">' + shortK(k) + ' \u00b7 Immagine</span><span class="c">' + esc(m.didascalia) + '</span></button></li>'; });
+    d.video.forEach(v => { nvid++; const tt = v.titolo || ('Video della tappa «' + d.episodi[v.episodio - 1].titolo + '»'); vds += '<li><button class="md" data-act="video" data-arg="' + k + ':' + v.n + '" aria-label="Guarda il video: ' + esc(tt) + '"><img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="k">' + shortK(k) + ' \u00b7 Video</span><span class="pl">' + ICON.play + '</span><span class="c">' + esc(tt) + '</span></button></li>'; });
+  });
+  h += '<section class="h-sec" aria-labelledby="h-img">' + secHead('h-img', 'Immagini', nimg + ' illustrazioni', 'Le illustrazioni dei canti disponibili. Tocca un\'immagine per ingrandirla.') + carousel('Immagini', imgs) + '</section>';
+  h += '<section class="h-sec" aria-labelledby="h-vid">' + secHead('h-vid', 'Video', nvid + ' video', 'Lezioni e letture per ripassare con la voce e le immagini.') + carousel('Video', vds) + '</section>';
+  h += '<p class="h-foot">Prototipo dell\'interfaccia. Testo, parafrasi e riassunto reali sono disponibili per ' + LIVE_KEYS.length + ' canti (' + LIVE_KEYS.map(nomeCanto).join(', ') + '): gli altri ' + (100 - LIVE_KEYS.length) + ' sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova. I tuoi progressi di lettura restano solo in questo browser.</p></div>';
   return h;
 }
 function carState(car) {
@@ -1240,13 +1386,14 @@ function initHome() {
   }
 }
 window.addEventListener('resize', () => $$('#home .car:not([hidden])').forEach(carState));
-document.addEventListener('focusin', e => { const b = e.target.closest && e.target.closest('.pz'); if (!b) return; $$('.pz', b.closest('.track')).forEach(x => { x.tabIndex = x === b ? 0 : -1; }); });
+document.addEventListener('focusin', e => { const b = e.target.closest && e.target.closest('.pz'); if (!b) return; $$('.pz', b.closest('.track, .pgrid')).forEach(x => { x.tabIndex = x === b ? 0 : -1; }); });
 
 /* ============================================================
    Montaggio / routing
    ============================================================ */
 function key() { return cur.cantica + '-' + cur.canto; }
-function isLive() { return !isHome && key() === 'inferno-1'; }
+function isLive() { return !isHome && isLiveKey(key()); }
+let noResumeOnce = false;
 function go(k, opt) {
   const m = k.match(/^(inferno|purgatorio|paradiso)-(\d+)$/); if (!m) return;
   const n = +m[2]; if (n < 1 || n > CANTICHE[m[1]].canti) return;
@@ -1264,36 +1411,43 @@ function goHome(opt) {
   if (!(opt && opt.keepHash)) { try { history.pushState(null, '', '#/'); } catch (e) {} }
   window.scrollTo({ top: opt && opt.restore ? homeY : 0, behavior: 'instant' });
 }
+let roObs = null;
 function mount() {
-  const root = document.documentElement;
+  const root = document.documentElement, skipResume = noResumeOnce; noResumeOnce = false;
   root.dataset.page = isHome ? 'home' : 'canto';
   const hb = $('#homeBtn'); if (isHome) hb.setAttribute('aria-current', 'page'); else hb.removeAttribute('aria-current');
   if (homeIO) { homeIO.disconnect(); homeIO = null; }
+  if (roObs) { roObs.disconnect(); roObs = null; }
+  hideResume();
   if (isHome) {
-    root.dataset.cantica = 'inferno';
+    const hk = continueList()[0] || FIRST_LIVE;
+    root.dataset.cantica = window.CANTI[hk] ? window.CANTI[hk].cantica : 'inferno';
     $('#pickLabel').textContent = 'Scegli un canto';
     document.title = 'La Divina Commedia \u2014 Il viaggio, canto per canto';
     $('#tool').style.display = 'none'; $('.sheet-rail') && $('.sheet-rail').remove();
     LAY = { terz: [], eps: [], dots: [], area: [0, 1] }; lastCurT = -1; lastEp = -2;
     $('#where').innerHTML = ''; $('#progress').style.transform = 'scaleX(0)';
     $('#app').innerHTML = renderHome(); $('#app').removeAttribute('data-view');
-    setAmbient(-1); initHome(); applyPrefs();
+    ambKey = null; setAmbient(-1); initHome(); applyPrefs();
     return;
   }
   root.dataset.cantica = cur.cantica;
   $('#pickLabel').textContent = CANTICHE[cur.cantica].nome + ', Canto ' + ROMAN(cur.canto);
   document.title = CANTICHE[cur.cantica].nome + ', Canto ' + ROMAN(cur.canto) + ' — La Divina Commedia';
   const live = isLive();
+  if (live) useCanto(key());
   $('#tool').style.display = live ? '' : 'none';
   $('#app').innerHTML = live ? renderCanto() : renderSoon(cur.cantica, cur.canto);
   $('#app').dataset.view = prefs.view; root.dataset.view = prefs.view;
   const i = ORDER.indexOf(key());
   $('#prevCanto').disabled = i <= 0; $('#nextCanto').disabled = i >= ORDER.length - 1;
   $('.sheet-rail') && $('.sheet-rail').remove();
+  lastCurT = -1; lastEp = -2; ambKey = null; sel = null;
   if (live) {
     const sr = document.createElement('div'); sr.className = 'sheet-rail'; sr.innerHTML = $('#rail').innerHTML.replace('id="path"', '').replace('id="pFill"', '').replace('id="walker"', ''); document.body.appendChild(sr);
     buildForest(); startHero(); layout(); onScroll(); setAmbient(0);
-    new ResizeObserver(() => { layout(); onScroll(); }).observe($('#main'));
+    roObs = new ResizeObserver(() => { layout(); onScroll(); }); roObs.observe($('#main'));
+    refreshProgressUI(); offerResume(skipResume);
   } else { $('#progress').style.transform = 'scaleX(0)'; setAmbient(-1); }
   applyPrefs();
 }
@@ -1301,7 +1455,7 @@ function route() {
   const m = location.hash.match(/^#\/(inferno|purgatorio|paradiso)\/(\d+)(?:\/t(\d+))?/);
   if (m) {
     const k = m[1] + '-' + m[2];
-    if (isHome || k !== key() || !$('#app').children.length) { if (isHome) homeY = scrollY; isHome = false; cur = { cantica: m[1], canto: +m[2] }; if (+m[2] < 1 || +m[2] > CANTICHE[m[1]].canti) cur = { cantica: 'inferno', canto: 1 }; mount(); }
+    if (isHome || k !== key() || !$('#app').children.length) { if (isHome) homeY = scrollY; isHome = false; cur = { cantica: m[1], canto: +m[2] }; if (+m[2] < 1 || +m[2] > CANTICHE[m[1]].canti) cur = { cantica: FIRST_LIVE.split('-')[0], canto: +FIRST_LIVE.split('-')[1] }; if (m[3]) noResumeOnce = true; mount(); }
     if (m[3] && isLive()) setTimeout(() => selectTerz(+m[3], { scroll: true, open: false }), 60);
   } else if (!isHome || !$('#app').children.length) { closeDrawer(true); sel = null; stack = []; isHome = true; mount(); window.scrollTo({ top: homeY, behavior: 'instant' }); }
 }
@@ -1311,6 +1465,10 @@ function route() {
    ============================================================ */
 function buildForest() {
   const svg = $('#scene'); if (!svg) return;
+  if (key() !== 'inferno-1') {   /* gli altri canti: alone di luce e nebbia sopra la copertina del canto */
+    svg.innerHTML = '<defs><radialGradient id="sun" cx="78%" cy="86%" r="62%"><stop offset="0" stop-color="var(--glow)" stop-opacity=".55"/><stop offset=".4" stop-color="var(--glow)" stop-opacity=".16"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient><linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bg)" stop-opacity="0"/><stop offset="1" stop-color="var(--bg)" stop-opacity=".9"/></linearGradient></defs><rect width="1200" height="800" fill="url(#sun)"/><rect y="520" width="1200" height="280" fill="url(#fog)"/>';
+    return;
+  }
   let seed = 7; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   let s = '<defs><radialGradient id="sun" cx="78%" cy="86%" r="62%"><stop offset="0" stop-color="var(--glow)" stop-opacity=".85"/><stop offset=".35" stop-color="var(--glow)" stop-opacity=".25"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>' +
     '<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bg)" stop-opacity="0"/><stop offset="1" stop-color="var(--bg)" stop-opacity=".9"/></linearGradient></defs>';
@@ -1351,11 +1509,18 @@ const AMB = { // rgba per tappa (Inferno, canto I). 0 = hero
   4: ['rgba(214,52,40,.26)', 'rgba(90,20,60,.22)'],
   5: ['rgba(255,150,60,.26)', 'rgba(255,210,120,.14)']
 };
+/* atmosfera degli altri canti: una sequenza per cantica che cambia di tappa in tappa */
+const AMBX = {
+  inferno: [['rgba(238,90,46,.22)', 'rgba(120,40,20,.20)'], ['rgba(214,52,40,.24)', 'rgba(90,20,60,.22)'], ['rgba(227,168,71,.20)', 'rgba(150,60,20,.18)'], ['rgba(190,70,40,.24)', 'rgba(60,30,90,.20)'], ['rgba(255,150,60,.24)', 'rgba(255,210,120,.12)'], ['rgba(214,52,40,.26)', 'rgba(90,20,60,.22)']],
+  purgatorio: [['rgba(120,196,165,.20)', 'rgba(235,164,143,.14)'], ['rgba(110,170,220,.20)', 'rgba(120,196,165,.14)'], ['rgba(235,164,143,.22)', 'rgba(255,220,160,.12)'], ['rgba(150,200,140,.22)', 'rgba(110,170,220,.14)'], ['rgba(235,190,150,.22)', 'rgba(120,196,165,.14)'], ['rgba(255,220,160,.24)', 'rgba(235,164,143,.16)']],
+  paradiso: [['rgba(150,171,255,.22)', 'rgba(241,203,110,.14)'], ['rgba(241,203,110,.22)', 'rgba(150,171,255,.14)'], ['rgba(190,150,255,.22)', 'rgba(241,203,110,.12)'], ['rgba(120,200,255,.22)', 'rgba(241,203,110,.12)'], ['rgba(255,236,170,.24)', 'rgba(150,171,255,.16)'], ['rgba(241,203,110,.26)', 'rgba(190,150,255,.14)']]
+};
+const ambFor = i => key() === 'inferno-1' ? AMB[i] : (AMBX[cur.cantica] || [])[i];
 let ambKey = null;
 function setAmbient(i) {
-  if (ambKey === i) return; ambKey = i; const el = $('#ambient');
-  if (i < 0 || !AMB[i]) { el.style.removeProperty('--a1'); el.style.removeProperty('--a2'); return; }
-  el.style.setProperty('--a1', AMB[i][0]); el.style.setProperty('--a2', AMB[i][1]);
+  if (ambKey === i) return; ambKey = i; const el = $('#ambient'); const a = i >= 0 && !isHome ? ambFor(i) : null;
+  if (!a) { el.style.removeProperty('--a1'); el.style.removeProperty('--a2'); return; }
+  el.style.setProperty('--a1', a[0]); el.style.setProperty('--a2', a[1]);
 }
 
 /* ============================================================
@@ -1387,7 +1552,8 @@ function update() {
   if (riass) { w.innerHTML = ei >= 0 && !inHero ? '<b>Tappa ' + (ei + 1) + '</b> di ' + E.length + ' &nbsp;' + Math.round(prog * 100) + '%' : ''; }
   else if (ct && !inHero) { const t = T[ct.n - 1]; w.innerHTML = '<b>v. ' + t.da + '</b> di ' + D.n_versi + ' &nbsp;' + Math.round(prog * 100) + '%'; } else { w.innerHTML = ''; }
   if (!riass && ct && ct.n !== lastCurT) { lastCurT = ct.n; $$('.terz.cur').forEach(e => e.classList.remove('cur')); ct.el.classList.add('cur'); }
-  if (!riass && ct && !inHero) saveLast(ct.n);
+  if (!riass && ct && !inHero) recordPos(key(), ct.n);
+  else if (riass && ei >= 0 && !inHero) { const t0 = T.find(t => epOfTerz(t) === E[ei]), e0 = pe(key()); if (t0 && (!e0 || t0.n > (e0.t || 0))) recordPos(key(), t0.n); }
   const epKey = inHero ? 0 : ei + 1;
   if (epKey !== lastEp) { lastEp = epKey; setAmbient(epKey); }
   /* sentiero */
@@ -1422,7 +1588,7 @@ function selectTerz(n, opt) {
   $$('.row.sel').forEach(r => r.classList.remove('sel')); const rw = el.closest('.row'); rw && rw.classList.add('sel');
   if (opt.verse) { const ve = $('.v[data-v="' + opt.verse + '"]'); if (ve) { ve.classList.add('focus'); if (opt.flash) { ve.classList.remove('flash'); void ve.offsetWidth; ve.classList.add('flash'); } } }
   if (opt.scroll) scrollToEl(el);
-  try { history.replaceState(null, '', '#/inferno/1/t' + n); } catch (e) {}
+  try { history.replaceState(null, '', '#/' + cur.cantica + '/' + cur.canto + '/t' + n); } catch (e) {}
   if (opt.open) openDrawer({ type: 'terz', n: n, v: opt.verse }, { reset: opt.reset !== false });
   else if (document.body.classList.contains('drawer-open') && opt.follow) openDrawer({ type: 'terz', n: n, v: opt.verse }, { reset: true });
 }
@@ -1478,14 +1644,14 @@ function back() { if (stack.length > 1) { stack.pop(); const t = stack[stack.len
 
 const chipP = v => '<button class="chip" data-act="persona" data-arg="' + v.slug + '">' + esc(v.nome) + '</button>';
 const chipV = (a, b) => '<button class="chip" data-act="goverse-push" data-arg="' + a + '">' + (b && b !== a ? rng(a, b) : 'v. ' + a) + '</button>';
-const chipCanto = k => { const m = k.match(/^(\w+)-(\d+)$/); return '<button class="chip" data-act="canto" data-arg="' + k + '" title="Canto in arrivo">' + CANTICHE[m[1]].nome + ' ' + ROMAN(+m[2]) + '</button>'; };
+const chipCanto = k => { const m = k.match(/^(\w+)-(\d+)$/); return '<button class="chip" data-act="canto" data-arg="' + k + '" title="' + (isLiveKey(k) ? 'Apri il canto' : 'Canto in arrivo') + '">' + CANTICHE[m[1]].nome + ' ' + ROMAN(+m[2]) + '</button>'; };
 function dSec(title, html, badge) { return html ? '<section class="d-sec"><h3>' + title + (badge ? ' <span class="badge">' + badge + '</span>' : '') + '</h3>' + html + '</section>' : ''; }
 
 function renderDrawer(animate) {
   const e = stack[stack.length - 1]; if (!e) return;
   let title = '', body = '', nav = '';
   if (e.type === 'terz') {
-    const t = T[e.n - 1], p = parOfTerz(t), ep = epOfVerse(t.da), notes = notesOfTerz(t);
+    const t = T[e.n - 1], p = parOfTerz(t), ep = epOfTerz(t), notes = notesOfTerz(t);
     title = 'Terzina ' + t.n;
     nav = '<button class="ib" data-act="terz-step" data-arg="-1" aria-label="Terzina precedente"' + (t.n <= 1 ? ' disabled' : '') + '>' + ICON.up + '</button><button class="ib" data-act="terz-step" data-arg="1" aria-label="Terzina successiva"' + (t.n >= T.length ? ' disabled' : '') + '>' + ICON.down + '</button>';
     body += '<p style="font-size:.86rem;color:var(--mute)">' + rng(t.da, t.a) + ' &middot; tappa: <button class="nm-link" data-act="epinfo" data-arg="' + ep.n + '" style="font-family:inherit">' + esc(ep.titolo) + '</button></p>';
@@ -1498,17 +1664,17 @@ function renderDrawer(animate) {
     const inV = namesIn(t.versi.map(v => v[1]).join(' \n ')), inP = namesIn(pc.testo).filter(x => !inV.includes(x));
     body += dSec('Nomi in questo passo', (inV.length || inP.length) ? '<div class="chips">' + inV.map(chipP).join('') + inP.map(chipP).join('') + '</div>' : '');
     const links = [];
-    const aw = D.approfondimenti.findIndex(a => a.testo && /veltro/i.test(a.testo));
-    if (t.versi.some(v => /veltro/i.test(v[1])) && aw >= 0) links.push('<button class="chip acc" data-act="approf" data-arg="' + aw + '">' + ICON.star + esc(D.approfondimenti[aw].titolo) + '</button>');
+    D.approfondimenti.forEach((a, aw) => { if (a.parola && t.versi.some(v => new RegExp(a.parola, 'i').test(v[1]))) links.push('<button class="chip acc" data-act="approf" data-arg="' + aw + '">' + ICON.star + esc(a.titolo) + '</button>'); });
     ep.immagini.forEach(n => links.push('<button class="chip" data-act="img" data-arg="' + n + '">' + ICON.img + esc(D.immagini[n - 1].didascalia) + '</button>'));
-    ep.video.forEach(n => links.push('<button class="chip" data-act="video" data-arg="' + n + '">' + ICON.vid + 'Video: ' + esc(D.video[n - 1].titolo) + '</button>'));
+    ep.video.forEach(n => links.push('<button class="chip" data-act="video" data-arg="' + n + '">' + ICON.vid + 'Video: ' + esc(vTitle(D.video[n - 1])) + '</button>'));
     links.push('<button class="chip" data-act="epinfo" data-arg="' + ep.n + '">' + ICON.book + 'Riassunto della tappa</button>');
     body += dSec('Per andare oltre', '<div class="chips">' + links.join('') + '</div>');
-    body += '<div class="d-actions"><button class="btn" data-act="copy" data-arg="' + t.n + '">' + ICON.copy + 'Copia la terzina</button></div>';
+    const pg = pe(key()), isMk = pg && pg.mark && pg.mark.t === t.n, isEx = pg && (pg.extra || []).some(x => x.t === t.n);
+    body += '<div class="d-actions"><button class="btn' + (isMk ? ' pri' : '') + '" data-act="mark" data-arg="' + t.n + '">' + ICON.mark + (isMk ? 'Togli il segnalibro' : 'Segna qui: mi sono fermato') + '</button><button class="btn" data-act="markx" data-arg="' + t.n + '">' + ICON.star + (isEx ? 'Togli dai preferiti' : 'Segnalibro extra') + '</button><button class="btn" data-act="copy" data-arg="' + t.n + '">' + ICON.copy + 'Copia la terzina</button></div>';
   } else if (e.type === 'persona') {
     const v = VOCE[e.slug]; title = v.nome;
-    const cc = 'cat-' + v.cat;
-    body += '<div class="d-hero ' + cc + '"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span><div><small>' + CATLAB[v.cat] + '</small><p style="font-size:.9rem;color:var(--ink2)">' + v.count + (v.count === 1 ? ' punto' : ' punti') + ' del canto lo citano.</p></div></div>';
+    const cc = catCls(v);
+    body += '<div class="d-hero ' + cc + '"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span><div><small>' + (catLab(v) || 'Voce del canto') + '</small><p style="font-size:.9rem;color:var(--ink2)">' + v.count + (v.count === 1 ? ' punto' : ' punti') + ' del canto lo citano.</p></div></div>';
     if (v.versi.length) body += dSec('Nei versi', '<div class="chips">' + v.versi.map(n => chipV(n)).join('') + '</div>');
     const pOnly = v.parafrasi.map(n => P[n - 1]).filter(p => !v.versi.some(n => n >= p.da && n <= p.a));
     if (pOnly.length) body += dSec('Nella parafrasi', '<div class="chips">' + pOnly.map(p => chipV(p.da, p.a)).join('') + '</div>', 'stimato');
@@ -1518,10 +1684,11 @@ function renderDrawer(animate) {
     const eps = v.eps.map(x => x.n);
     const imgs = [], vds = []; v.eps.forEach(x => { x.immagini.forEach(n => imgs.indexOf(n) < 0 && imgs.push(n)); x.video.forEach(n => vds.indexOf(n) < 0 && vds.push(n)); });
     if (imgs.length) body += dSec('Immagini collegate', '<div class="d-thumbs">' + imgs.map(n => '<button data-act="img" data-arg="' + n + '" title="' + esc(D.immagini[n - 1].didascalia) + '"><img src="' + D.immagini[n - 1].file + '" alt="' + esc(D.immagini[n - 1].didascalia) + '"></button>').join('') + '</div>');
-    if (vds.length) body += dSec('Video collegati', '<div class="chips">' + vds.map(n => '<button class="chip" data-act="video" data-arg="' + n + '">' + ICON.vid + esc(D.video[n - 1].titolo) + '</button>').join('') + '</div>');
+    if (vds.length) body += dSec('Video collegati', '<div class="chips">' + vds.map(n => '<button class="chip" data-act="video" data-arg="' + n + '">' + ICON.vid + esc(vTitle(D.video[n - 1])) + '</button>').join('') + '</div>');
     const rel = VOCI.filter(o => o !== v && o.eps.some(x => eps.indexOf(x.n) >= 0)).slice(0, 10);
     if (rel.length) body += dSec('Compare nelle stesse tappe', '<div class="chips">' + rel.map(chipP).join('') + '</div>');
     if (v.rimandi.length) body += dSec('Rimandi ad altri canti', '<div class="chips">' + v.rimandi.map(chipCanto).join('') + '</div>', 'segnaposto');
+    const otri = LIVE_KEYS.filter(k => k !== key() && ctxOf(k).VOCE[v.slug]); if (otri.length) body += dSec('Compare anche in', '<div class="chips">' + otri.map(chipCanto).join('') + '</div>');
     body += '<div class="d-actions"><a class="btn" href="' + v.url + '" target="_blank" rel="noopener">' + ICON.ext + 'Scheda sul sito d\'origine</a></div>';
   } else if (e.type === 'ep') {
     const x = E[e.n - 1]; title = x.titolo;
@@ -1530,16 +1697,15 @@ function renderDrawer(animate) {
     body += '<div class="d-text" style="margin-top:.8rem"><p>' + deco(x.testo) + '</p></div>';
     body += '<div class="d-actions"><button class="btn pri" data-act="ep" data-arg="' + x.n + '">' + ICON.jump + 'Leggi questi versi</button></div>';
     if (x.immagini.length) body += dSec('Immagini', '<div class="d-thumbs">' + x.immagini.map(n => '<button data-act="img" data-arg="' + n + '"><img src="' + D.immagini[n - 1].file + '" alt="' + esc(D.immagini[n - 1].didascalia) + '"></button>').join('') + '</div>');
-    if (x.video.length) body += dSec('Video', '<div class="chips">' + x.video.map(n => '<button class="chip" data-act="video" data-arg="' + n + '">' + ICON.vid + esc(D.video[n - 1].titolo) + '</button>').join('') + '</div>');
+    if (x.video.length) body += dSec('Video', '<div class="chips">' + x.video.map(n => '<button class="chip" data-act="video" data-arg="' + n + '">' + ICON.vid + esc(vTitle(D.video[n - 1])) + '</button>').join('') + '</div>');
     const ns = VOCI.filter(v => v.rx.test(x.testo)); body += dSec('Nomi in questa tappa', '<div class="chips">' + ns.map(chipP).join('') + '</div>');
     const nn = N.filter(n => n.vs.some(vv => vv >= x.da && vv <= x.a)); body += dSec('Note della tappa', '<div class="chips">' + nn.map(n => '<button class="chip" data-act="goverse-push" data-arg="' + n.first + '">Nota ' + n.n + ' &middot; ' + esc(n.rif) + '</button>').join('') + '</div>');
   } else if (e.type === 'approf') {
     const a = D.approfondimenti[e.i]; title = a.titolo;
     body += '<div class="d-text"><p>' + deco(a.testo) + '</p></div>';
     const ns = VOCI.filter(v => v.rx.test(a.testo)); body += dSec('Nomi citati', '<div class="chips">' + ns.map(chipP).join('') + '</div>');
-    const rs = D.rimandi_canti.filter(r => a.testo.indexOf(r.romano) >= 0 || /Par\.|Purg\./.test(a.testo)); const ks = ['paradiso-17', 'purgatorio-33'];
-    body += dSec('Rimandi ad altri canti', '<div class="chips">' + ks.map(chipCanto).join('') + '</div>', 'segnaposto');
-    body += '<div class="d-actions"><button class="btn" data-act="goverse-push" data-arg="91">' + ICON.jump + 'Vai ai versi della profezia</button></div>';
+    if (a.rimandi && a.rimandi.length) body += dSec('Rimandi ad altri canti', '<div class="chips">' + a.rimandi.map(chipCanto).join('') + '</div>', 'segnaposto');
+    if (a.verso) body += '<div class="d-actions"><button class="btn" data-act="goverse-push" data-arg="' + a.verso + '">' + ICON.jump + 'Vai ai versi collegati (v. ' + a.verso + ')</button></div>';
   } else if (e.type === 'video') {
     const v = D.video[e.n - 1]; title = 'Video';
     body += '<div class="vid" style="border:0">' + videoHTML(v).replace(/id="(vid|vbox)-/g, 'id="d$1-') + '</div>';
@@ -1560,13 +1726,13 @@ dBody.addEventListener('mouseleave', () => $$('.v.hl').forEach(v => v.classList.
 function playVideo(n, root) {
   const v = D.video[n - 1];
   $$('#vbox-' + n + ', #dvbox-' + n).forEach(box => {
-    box.innerHTML = '<iframe src="' + v.embed + '?autoplay=1&rel=0&modestbranding=1" title="' + esc(v.titolo) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+    box.innerHTML = '<iframe src="' + v.embed + '?autoplay=1&rel=0&modestbranding=1" title="' + esc(vTitle(v)) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
   });
 }
 function openLb(n) {
   lbIdx = n - 1; const im = D.immagini[lbIdx], ep = im.episodio ? E[im.episodio - 1] : null;
   const chips = []; if (ep) { chips.push('<button class="chip" data-act="lbgo" data-arg="' + ep.n + '">' + ICON.jump + 'Leggi i versi ' + ep.da + '–' + ep.a + '</button>'); const ns = VOCI.filter(v => v.rx.test(ep.testo)).slice(0, 4); ns.forEach(v => chips.push('<button class="chip" data-act="lbpersona" data-arg="' + v.slug + '">' + esc(v.nome) + '</button>')); }
-  $('#lbStage').innerHTML = '<img src="' + im.file + '" alt="' + esc(im.didascalia) + '" width="' + im.w + '" height="' + im.h + '" style="width:min(92vw,' + Math.round(im.w * 2.4) + 'px)"><div class="cap"><h3>' + esc(im.didascalia) + '</h3><p>Immagine ' + im.n + ' di ' + D.immagini.length + (ep ? ' &middot; tappa: ' + esc(ep.titolo) : ' &middot; illustrazione di copertina') + '</p><div class="chips">' + chips.join('') + '</div></div>';
+  $('#lbStage').innerHTML = '<img src="' + im.file + '" alt="' + esc(im.didascalia) + '" width="' + im.w + '" height="' + im.h + '" style="width:min(92vw,' + Math.round(im.w * 2.4) + 'px)"><div class="cap"><h3>' + esc(im.didascalia) + '</h3><p>Immagine ' + im.n + ' di ' + D.immagini.length + (ep ? ' &middot; tappa: ' + esc(ep.titolo) : (im.n === 1 || im.sezione === 'testata' ? ' &middot; illustrazione di copertina' : (im.sezione ? ' &middot; sezione: ' + esc(im.sezione) : ''))) + '</p><div class="chips">' + chips.join('') + '</div></div>';
   showModal('mLb');
 }
 let openModalId = null;
@@ -1577,7 +1743,7 @@ const tip = $('#tip');
 function showTip(el) {
   const v = VOCE[el.dataset.arg]; if (!v) return;
   const s = v.snips[0] ? v.snips[0].s : '';
-  tip.innerHTML = '<b>' + esc(v.nome) + '</b><small>' + CATLAB[v.cat] + '</small>' + (s ? '<div style="margin-top:.3rem;opacity:.9">' + esc(s.length > 130 ? s.slice(0, 127).replace(/\s+\S*$/, '') + '…' : s) + '</div>' : '') + '<small style="display:block;margin-top:.3rem">Tocca per aprire la scheda</small>';
+  tip.innerHTML = '<b>' + esc(v.nome) + '</b><small>' + esc(catLab(v) || 'Voce del canto') + '</small>' + (s ? '<div style="margin-top:.3rem;opacity:.9">' + esc(s.length > 130 ? s.slice(0, 127).replace(/\s+\S*$/, '') + '…' : s) + '</div>' : '') + '<small style="display:block;margin-top:.3rem">Tocca per aprire la scheda</small>';
   const b = el.getBoundingClientRect(); tip.classList.add('on');
   const w = tip.offsetWidth, h = tip.offsetHeight; let x = clamp(b.left + b.width / 2 - w / 2, 8, innerWidth - w - 8), y = b.top - h - 10; if (y < 70) y = b.bottom + 10;
   tip.style.left = x + 'px'; tip.style.top = y + 'px';
@@ -1599,10 +1765,10 @@ function renderMap() {
   let h = '<div class="map-tabs" role="tablist">' + Object.keys(CANTICHE).map(k => '<button role="tab" data-act="maptab" data-arg="' + k + '" aria-selected="' + (k === mapTab) + '">' + CANTICHE[k].nome + ' <span style="opacity:.7;font-weight:400">' + CANTICHE[k].canti + '</span></button>').join('') + '</div>';
   h += '<p class="map-tag">' + c.tag + '</p><div class="map-grid">';
   CRON.filter(x => x.k === mapTab).forEach(x => {
-    const live = x.key === 'inferno-1', cl = cercLabel(x), isCur = !isHome && x.key === key();
-    h += '<button class="mp k-' + x.k + (live ? ' live' : '') + (isCur ? ' cur' : '') + '" style="--h:' + hueOf(x) + '" data-l="' + Math.min(x.romano.length, 6) + '" data-act="canto" data-arg="' + x.key + '" aria-label="' + c.nome + ', canto ' + x.n + (live ? ' (disponibile)' : ' (in arrivo)') + (cl ? ', ' + cl : '') + '"' + (isCur ? ' aria-current="true"' : '') + '><span class="n">' + x.romano + '</span><small>' + esc(cl || (live ? 'Disponibile' : 'In arrivo')) + '</small></button>';
+    const live = isLiveKey(x.key), cl = cercLabel(x), isCur = !isHome && x.key === key(), pgx = live ? pe(x.key) : null, dnx = live && isDone(pgx);
+    h += '<button class="mp k-' + x.k + (live ? ' live' : '') + (isCur ? ' cur' : '') + '" style="--h:' + hueOf(x) + '" data-l="' + Math.min(x.romano.length, 6) + '" data-act="canto" data-arg="' + x.key + '" aria-label="' + c.nome + ', canto ' + x.n + (live ? (dnx ? ' (disponibile, letto)' : ' (disponibile)') : ' (in arrivo)') + (cl ? ', ' + cl : '') + '"' + (isCur ? ' aria-current="true"' : '') + '><span class="n">' + x.romano + '</span><small>' + esc(dnx ? 'Letto' : (live && pgx && pctOf(pgx) ? pctOf(pgx) + '% letto' : (cl || (live ? 'Disponibile' : 'In arrivo')))) + '</small></button>';
   });
-  h += '</div><p class="map-note">Per ora è disponibile il Canto I dell\'Inferno (bordo dorato). Gli altri canti mostrano una pagina segnaposto, ma la navigazione, il cambio di atmosfera e la ricerca funzionano già.</p>' +
+  h += '</div><p class="map-note">Disponibili per ora (bordo dorato): ' + LIVE_KEYS.map(nomeCanto).join(', ') + '. Gli altri canti mostrano una pagina segnaposto, ma la navigazione e il cambio di atmosfera funzionano già.</p>' +
     '<div class="map-foot"><button class="btn" data-act="home">' + ICON.left + 'Torna alla home</button></div>';
   $('#mapBox').innerHTML = h;
   document.documentElement.dataset.peek = mapTab;
@@ -1634,7 +1800,7 @@ function openTime() {
   if (!$('#timeBox').children.length) renderTime();
   const c = CRON_OF[key()];
   $('#tmBar').innerHTML = jbar(c.i, true);
-  $$('#timeBox .tr').forEach(b => { const k = b.dataset.arg, cur = k === key(); b.classList.toggle('cur', cur); const t = $('.tr-tag', b); t.className = 'tr-tag' + (cur ? ' on' : ''); t.textContent = cur ? 'sei qui' : (k === 'inferno-1' ? 'disponibile' : 'in arrivo'); if (cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  $$('#timeBox .tr').forEach(b => { const k = b.dataset.arg, cur = k === key(); b.classList.toggle('cur', cur); const t = $('.tr-tag', b); t.className = 'tr-tag' + (cur ? ' on' : ''); t.textContent = cur ? 'sei qui' : (isLiveKey(k) ? 'disponibile' : 'in arrivo'); if (cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
   showModal('mTime');
   setTimeout(() => { const el = $('#timeBox .tr.cur'), b = $('#timeBox'); if (el) b.scrollTop = Math.max(0, el.offsetTop - 170); }, 50);
 }
@@ -1645,18 +1811,22 @@ function openTime() {
 let IDX = null;
 function buildIndex() {
   IDX = [];
-  T.forEach(t => t.versi.forEach(v => IDX.push({ k: 'Versi', l: 'v. ' + v[0], x: v[1], act: 'goverse', arg: v[0], w: 3 })));
-  P.forEach(p => IDX.push({ k: 'Parafrasi', l: rng(p.da, p.a), x: p.testo, act: 'goverse', arg: p.da, w: 2 }));
-  N.forEach(n => IDX.push({ k: 'Note', l: 'Nota ' + n.n, x: n.rif + ' — ' + n.testo, act: 'goverse-open', arg: n.first, w: 2 }));
-  VOCI.forEach(v => IDX.push({ k: 'Personaggi e luoghi', l: CATLAB[v.cat].split(' ')[0], x: v.nome, act: 'persona', arg: v.slug, w: 5 }));
-  E.forEach(e => IDX.push({ k: 'Tappe', l: 'vv. ' + e.da + '–' + e.a, x: e.titolo + ' — ' + e.testo, act: 'ep', arg: e.n, w: 4 }));
-  D.approfondimenti.forEach((a, i) => IDX.push({ k: 'Approfondimenti', l: 'Approfondim.', x: a.titolo + ' — ' + a.testo, act: 'approf', arg: i, w: 2 }));
-  D.interpretazione.forEach(p => IDX.push({ k: 'Interpretazione', l: 'Interpret.', x: p, act: 'goto', arg: 'sec-interp', w: 1 }));
-  const R = D.riassunto;
-  IDX.push({ k: 'Riassunto', l: 'Riassunto', x: plain(R.intro.join(' ')), act: 'riass', arg: '0', w: 2 });
-  R.tappe.forEach(t => IDX.push({ k: 'Riassunto', l: 'Riass. ' + t.n, x: t.titolo + ' \u2014 ' + plain(t.blocchi.map(b => b.tipo === 'p' ? b.testo : b.voci.join(' ')).join(' ')), act: 'riass', arg: String(t.n), w: 3 }));
-  IDX.push({ k: 'Riassunto', l: 'Riassunto', x: plain(R.chiusa.join(' ')), act: 'riass', arg: 'fine', w: 2 });
-  D.senso.forEach(p => IDX.push({ k: 'Il senso del canto', l: 'Senso', x: plain(p), act: 'riass', arg: 'senso', w: 1 }));
+  LIVE_KEYS.forEach(k => {
+    const c = ctxOf(k), d = c.D, tag = shortK(k) + ' \u00b7 ';
+    const add = o => { o.c = k; o.l = tag + o.l; IDX.push(o); };
+    c.T.forEach(t => t.versi.forEach(v => add({ k: 'Versi', l: 'v. ' + v[0], x: v[1], act: 'goverse', arg: v[0], w: 3 })));
+    c.P.forEach(p => add({ k: 'Parafrasi', l: rng(p.da, p.a), x: p.testo, act: 'goverse', arg: p.da, w: 2 }));
+    c.N.forEach(n => add({ k: 'Note', l: 'Nota ' + n.n, x: n.rif + ' — ' + n.testo, act: 'goverse-open', arg: n.first, w: 2 }));
+    c.VOCI.forEach(v => add({ k: 'Personaggi e luoghi', l: (v.cat ? CATLAB[v.cat].split(' ')[0] : 'Voce'), x: v.nome, act: 'persona', arg: v.slug, w: 5 }));
+    c.E.forEach(e => add({ k: 'Tappe', l: 'vv. ' + e.da + '–' + e.a, x: e.titolo + ' — ' + e.testo, act: 'ep', arg: e.n, w: 4 }));
+    d.approfondimenti.forEach((a, i) => add({ k: 'Approfondimenti', l: 'Approfondim.', x: a.titolo + ' — ' + a.testo, act: 'approf', arg: i, w: 2 }));
+    d.interpretazione.forEach(p => add({ k: 'Interpretazione', l: 'Interpret.', x: p, act: 'goto', arg: 'sec-interp', w: 1 }));
+    const R = d.riassunto;
+    add({ k: 'Riassunto', l: 'Riassunto', x: plain(R.intro.join(' ')), act: 'riass', arg: '0', w: 2 });
+    R.tappe.forEach(t => add({ k: 'Riassunto', l: 'Riass. ' + t.n, x: t.titolo + ' \u2014 ' + plain(t.blocchi.map(b => b.tipo === 'p' ? b.testo : b.voci.join(' ')).join(' ')), act: 'riass', arg: String(t.n), w: 3 }));
+    if (R.chiusa.length) add({ k: 'Riassunto', l: 'Riassunto', x: plain(R.chiusa.join(' ')), act: 'riass', arg: 'fine', w: 2 });
+    d.senso.forEach(p => add({ k: 'Il senso del canto', l: 'Senso', x: plain(p), act: 'riass', arg: 'senso', w: 1 }));
+  });
   CRON.forEach(c => IDX.push({ k: 'Viaggio nel tempo', l: SHORT[c.k] + ' ' + c.romano, x: c.luogo + ' \u2014 ' + c.giorno + ', ' + plain(c.momento) + ' \u2014 ' + c.data, act: 'canto', arg: c.key, w: 2 }));
   IDX.forEach(i => { i.n = nrm(i.x); });
 }
@@ -1664,19 +1834,20 @@ let sList = [], sSel = 0;
 function search(q) {
   if (!IDX) buildIndex();
   const box = $('#sRes'); q = q.trim();
-  if (!q) { box.innerHTML = '<div class="s-empty">Prova con un nome o una parola: <span class="chips" style="margin-top:.6rem">' + ['lupa', 'Virgilio', 'veltro', 'selva', 'Beatrice', 'Mantova'].map(s => '<button class="chip" data-act="sq" data-arg="' + s + '">' + s + '</button>').join('') + '</span><p style="margin-top:.8rem;color:var(--mute);font-size:.84rem">Oppure scrivi un numero (da 1 a ' + D.n_versi + ') per andare a quel verso.</p></div>'; sList = []; return; }
+  if (!q) { box.innerHTML = '<div class="s-empty">Prova con un nome o una parola: <span class="chips" style="margin-top:.6rem">' + personaMap().slice(0, 6).map(x => x.v.nome).map(s => '<button class="chip" data-act="sq" data-arg="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</span>' + (isLive() ? '<p style="margin-top:.8rem;color:var(--mute);font-size:.84rem">Oppure scrivi un numero (da 1 a ' + D.n_versi + ') per andare a quel verso di ' + esc(nomeCanto(key())) + '.</p>' : '') + '<p style="margin-top:.6rem;color:var(--mute);font-size:.84rem">La ricerca copre i ' + LIVE_KEYS.length + ' canti disponibili.</p></div>'; sList = []; return; }
   const out = []; const num = /^\d+$/.test(q) ? +q : null;
-  if (num && VERSO[num]) out.push({ k: 'Vai a', l: 'v. ' + num, x: VERSO[num].txt, act: 'goverse', arg: num, hl: false });
+  if (num && isLive() && VERSO[num]) out.push({ k: 'Vai a', l: 'v. ' + num, x: VERSO[num].txt, act: 'goverse', arg: num, hl: false, c: key() });
   const nq = nrm(q).split(/\s+/).filter(Boolean);
   const res = [];
-  IDX.forEach(it => { let sc = 0; for (const tk of nq) { const p = it.n.indexOf(tk); if (p < 0) return; sc += (p === 0 ? 3 : 1) + it.w; } res.push({ it: it, sc: sc }); });
+  IDX.forEach(it => { let sc = 0; for (const tk of nq) { const p = it.n.indexOf(tk); if (p < 0) return; sc += (p === 0 ? 3 : 1) + it.w; } if (it.c && it.c === key() && !isHome) sc += 2; res.push({ it: it, sc: sc }); });
   res.sort((a, b) => b.sc - a.sc);
-  const per = {}; res.forEach(r => { const k = r.it.k; per[k] = (per[k] || 0) + 1; if (per[k] <= 6) out.push(Object.assign({ hl: true }, r.it)); });
+  const per = {}; res.forEach(r => { const k = r.it.k; per[k] = (per[k] || 0) + 1; if (per[k] <= 8) out.push(Object.assign({ hl: true }, r.it)); });
+  const gi = {}; out.forEach(it => { if (!(it.k in gi)) gi[it.k] = Object.keys(gi).length; }); out.sort((a, b) => gi[a.k] - gi[b.k]);   /* un solo titolo per gruppo */
   sList = out;
   if (!out.length) { box.innerHTML = '<div class="s-empty">Nessun risultato per «' + esc(q) + '». Prova con una sola parola o senza accenti.</div>'; return; }
   let h = '', lastK = '';
   out.forEach((it, i) => {
-    if (it.k !== lastK) { h += '<div class="s-group" role="presentation">' + it.k + (per[it.k] > 6 ? ' (' + per[it.k] + ')' : '') + '</div>'; lastK = it.k; }
+    if (it.k !== lastK) { h += '<div class="s-group" role="presentation">' + it.k + (per[it.k] > 8 ? ' (' + per[it.k] + ')' : '') + '</div>'; lastK = it.k; }
     h += '<button class="s-item" role="option" id="so' + i + '" data-i="' + i + '" aria-selected="' + (i === 0) + '"><span class="l">' + esc(it.l) + '</span><span class="x">' + snippet(it.x, nq, it.hl) + '</span></button>';
   });
   box.innerHTML = h; sSel = 0;
@@ -1692,7 +1863,7 @@ function snippet(txt, tokens, hl) {
 }
 function moveSel(d) { if (!sList.length) return; sSel = (sSel + d + sList.length) % sList.length; $$('#sRes .s-item').forEach(el => el.setAttribute('aria-selected', +el.dataset.i === sSel)); const el = $('#so' + sSel); el && el.scrollIntoView({ block: 'nearest' }); $('#sInput').setAttribute('aria-activedescendant', 'so' + sSel); }
 function chooseResult(i) {
-  const it = sList[i]; if (!it) return; hideModal(); setTimeout(() => runAct(it.act, String(it.arg)), 40);
+  const it = sList[i]; if (!it) return; hideModal(); if (it.c && (isHome || key() !== it.c)) { noResumeOnce = true; go(it.c); } setTimeout(() => runAct(it.act, String(it.arg)), 40);
 }
 $('#sInput').addEventListener('input', e => search(e.target.value));
 $('#sInput').addEventListener('keydown', e => {
@@ -1700,22 +1871,109 @@ $('#sInput').addEventListener('keydown', e => {
 });
 
 /* ============================================================
+   Segnalibri, ripresa e stato "letto"
+   ============================================================ */
+let resumeHold = null;   /* posizione salvata che il banner sta offrendo: finché non scegli, non viene sovrascritta da una posizione precedente */
+const curTerz = () => sel || (anchorTerz() ? anchorTerz().n : 0);
+function toggleMark(t, extra) {
+  if (!isLive() || !t || !T[t - 1]) return;
+  const k = key(), e = pget(k), tz = T[t - 1];
+  if (extra) {
+    const i = e.extra.findIndex(x => x.t === t);
+    if (i >= 0) { e.extra.splice(i, 1); toast('Segnalibro extra tolto'); } else { e.extra.push({ t: t, v: tz.da, at: Date.now() }); toast('Segnalibro extra al verso ' + tz.da); }
+  } else if (e.mark && e.mark.t === t) { e.mark = null; toast('Segnalibro tolto'); }
+  else { e.mark = { t: t, v: tz.da, view: prefs.view, at: Date.now() }; recordPos(k, t); resumeHold = null; hideResume(); toast('Segnato: ti sei fermato al verso ' + tz.da); }
+  if (!e.mark && !e.extra.length && !(e.t > 1) && e.done == null) delete PROG.cantos[k];
+  saveProg(true); refreshProgressUI();
+  if (document.body.classList.contains('drawer-open')) { const top = stack[stack.length - 1]; if (top && top.type === 'terz') renderDrawer(false); }
+}
+function toggleRead(k) {
+  const e = pe(k);
+  if (isDone(e)) { delete PROG.cantos[k]; toast('Segnato come da leggere: i progressi di questo canto sono azzerati'); }
+  else { const x = pget(k); x.done = true; x.p = 100; x.max = 100; x.at = Date.now(); toast('Segnato come letto'); }
+  if (k === key()) resumeHold = null;
+  saveProg(true); refreshProgressUI(); if (k === key()) hideResume();
+}
+function refreshProgressUI() {
+  if (!isLive()) return;
+  const k = key(), e = pe(k), mkT = e && e.mark ? e.mark.t : 0;
+  $$('.terz').forEach(el => {
+    const n = +el.dataset.t, ex = e && (e.extra || []).some(x => x.t === n);
+    el.classList.toggle('marked', n === mkT); el.classList.toggle('xmark', !!ex && n !== mkT);
+    const b = $('.bm', el); if (b) b.setAttribute('aria-pressed', n === mkT);
+  });
+  $$('.rail .stop, .sheet-rail .stop').forEach(li => {
+    const sm = $('.sm', li); if (!sm) return;
+    const ep = E[+li.dataset.e - 1], inEp = t => t && T[t - 1] && epOfTerz(T[t - 1]) === ep;
+    const hasM = e && e.mark && inEp(e.mark.t), nx = e ? (e.extra || []).filter(x => inEp(x.t)).length : 0;
+    li.classList.toggle('has-mark', !!hasM);
+    sm.hidden = !(hasM || nx);
+    sm.innerHTML = (hasM ? ICON.mark + 'Segnalibro: v. ' + e.mark.v : '') + (nx ? (hasM ? ' \u00b7 ' : ICON.mark) + nx + (nx === 1 ? ' extra' : ' extra') : '');
+  });
+  const dn = isDone(e);
+  $$('.rd-t').forEach(b => { b.setAttribute('aria-pressed', dn); const sp = $('span', b); if (sp) sp.textContent = dn ? 'Segna da leggere' : 'Segna come letto'; });
+}
+function showResume(k) {
+  const e = pe(k), v = resumeVerse(e), mk = !!e.mark, pc = pctOf(e), box = $('#resume');
+  resumeHold = { t: mk ? e.mark.t : e.t, v: v };
+  box.innerHTML = '<div class="rz-t"><b>Riprendi da dove eri</b><span>' + (mk ? 'Segnalibro al verso ' + v : 'Verso ' + v + (pc ? ', ' + pc + '% del canto' : '')) + '</span></div>' +
+    '<div class="rz-b"><button class="btn pri" data-act="resumehere">Riprendi</button><button class="btn" data-act="fromstart">Dall\'inizio</button><button class="ib" data-act="resumeclose" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>';
+  box.hidden = false; requestAnimationFrame(() => box.classList.add('on'));
+}
+function hideResume() { resumeHold = null; const b = $('#resume'); if (b) { b.classList.remove('on'); b.hidden = true; } }
+function offerResume(skip) {
+  const k = key(), e = pe(k);
+  if (skip || !e || !resumeVerse(e) || (isDone(e) && !e.mark)) return;
+  if (prefs.autoresume) { requestAnimationFrame(() => requestAnimationFrame(() => { resumeAt(); toast('Ripreso dal verso ' + resumeVerse(pe(k))); })); return; }
+  setTimeout(() => { if (isLive() && key() === k && window.scrollY < innerHeight * 1.2) showResume(k); }, 350);
+}
+function resumeAt() {
+  if (!isLive()) return;
+  const v = resumeHold ? resumeHold.v : resumeVerse(pe(key())); resumeHold = null; hideResume();
+  if (!v) { toast('Nessuna posizione salvata per questo canto'); return; }
+  if (prefs.view === 'riass') showView('testo');
+  layout(); gotoVerse(v);
+  setTimeout(() => { const el = $('.terz.sel'); if (el) { const r = hostOf(el).getBoundingClientRect(); if (r.top < 80 || r.top > innerHeight - 80) scrollToEl(el); } }, 800);
+}
+/* Impostazioni: ripresa automatica e azzeramento dei progressi */
+function renderSettings() {
+  const ks = Object.keys(PROG.cantos).filter(k => isLiveKey(k) && (started(pe(k)) || (pe(k).extra || []).length));
+  let h = '<div class="set"><div class="tm-top"><div><h2>Impostazioni</h2><p>La lettura viene ricordata solo in questo browser: nessun account, nessun server.</p></div><button class="ib" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
+    '<div class="set-row"><div><b>Riprendi automaticamente</b><small>Aprendo un canto ti porta subito al segnalibro o all\'ultimo verso letto, senza chiedere.</small></div><button class="chip" role="switch" aria-checked="' + prefs.autoresume + '" aria-pressed="' + prefs.autoresume + '" data-act="autoresume">' + (prefs.autoresume ? 'Attiva' : 'Disattiva') + '</button></div>' +
+    '<div class="set-sec"><h3>I tuoi progressi</h3>' + (ks.length ? '<ul class="set-list">' + ks.map(k => { const e = pe(k); return '<li><button data-act="resume" data-arg="' + k + '"><b>' + esc(nomeCanto(k)) + '</b><span>' + (isDone(e) ? 'Letto' : pctOf(e) + '% \u00b7 verso ' + resumeVerse(e)) + (e.mark ? ' \u00b7 con segnalibro' : '') + '</span></button></li>'; }).join('') + '</ul>' : '<p class="set-none">Ancora nessun canto iniziato.</p>') + '</div>' +
+    '<div class="set-row"><div><b>Azzera progressi</b><small>Cancella posizioni, percentuali, segnalibri e canti letti. Non si può annullare.</small></div><button class="btn" data-act="resetprog">Azzera progressi</button></div></div>';
+  $('#setBox').innerHTML = h;
+}
+
+/* ============================================================
    Azioni (delegazione)
    ============================================================ */
-function toLive(fn) { if (!isLive()) { go('inferno-1'); setTimeout(fn, 80); } else fn(); }
+function toLive(fn) { if (!isLive()) { noResumeOnce = true; go(isLiveKey(key()) ? key() : FIRST_LIVE); setTimeout(fn, 80); } else fn(); }
+/* azioni che nominano un canto ("inferno-2:3"): porta prima la pagina su quel canto */
+function ensure(k) { if (isLiveKey(k) && (isHome || key() !== k)) { hideModal(); noResumeOnce = true; go(k); } }
+const splitArg = a => { const i = String(a).indexOf(':'); return i < 0 ? [null, a] : [a.slice(0, i), a.slice(i + 1)]; };
 function runAct(act, arg, el) {
   switch (act) {
     case 'home': hideModal(); goHome(); break;
     case 'carousel': { const car = el.closest('.car'), tr = $('.track', car); tr.scrollBy({ left: +arg * tr.clientWidth * .85, behavior: behavior() }); break; }
     case 'hsq': runAct('search'); $('#sInput').value = arg; search(arg); break;
-    case 'resume': { const n = +arg; go('inferno-1'); if (n > 1) setTimeout(() => selectTerz(n, { scroll: true }), 150); break; }
-    case 'rsopen': { hideModal(); go('inferno-1'); runAct('riass', '0'); break; }
+    case 'resume': { hideModal(); noResumeOnce = true; go(arg); requestAnimationFrame(() => requestAnimationFrame(() => resumeAt())); break; }
+    case 'resumehere': resumeAt(); break;
+    case 'fromstart': hideResume(); runAct('start'); break;
+    case 'resumeclose': hideResume(); break;
+    case 'rsopen': { hideModal(); if (arg && isLiveKey(arg)) { noResumeOnce = true; go(arg); } else if (!isLive()) { noResumeOnce = true; go(FIRST_LIVE); } runAct('riass', '0'); break; }
+    case 'mark': toggleMark(+arg || curTerz(), false); break;
+    case 'markx': toggleMark(+arg || curTerz(), true); break;
+    case 'readtoggle': toggleRead(arg || key()); break;
+    case 'settings': renderSettings(); showModal('mSet'); break;
+    case 'autoresume': prefs.autoresume = !prefs.autoresume; applyPrefs(); renderSettings(); break;
+    case 'resetprog': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } PROG = { v: 1, cantos: {} }; saveProg(true); hideResume(); renderSettings(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); } toast('Progressi azzerati'); break;
     case 'daygo': { openTime(); setTimeout(() => runAct('timeday', arg), 120); break; }
     case 'lgtab': { $$('#lgWrap .car').forEach(c => { c.hidden = c.dataset.k !== arg; if (!c.hidden) carState(c); }); $$('#lgTabs .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.arg === arg)); break; }
-    case 'start': { const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
+    case 'start': { if (!isLive()) break; const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
     case 'map': openMap(); break;
     case 'maptab': mapTab = arg; renderMap(); break;
-    case 'canto': hideModal(); go(arg); break;
+    case 'canto': hideModal(); noResumeOnce = false; go(arg); break;
     case 'prevcanto': case 'nextcanto': { if (isHome) break; const i = ORDER.indexOf(key()) + (act === 'nextcanto' ? 1 : -1); if (ORDER[i]) go(ORDER[i]); break; }
     case 'search': showModal('mSearch'); $('#sInput').value = ''; search(''); break;
     case 'sq': $('#sInput').value = arg; search(arg); $('#sInput').focus(); break;
@@ -1732,20 +1990,20 @@ function runAct(act, arg, el) {
     case 'goverse-open': toLive(() => { const t = terzOf(+arg); gotoVerse(+arg, { open: true }); }); break;
     case 'goverse-push': toLive(() => { gotoVerse(+arg); const t = terzOf(+arg); openDrawer({ type: 'terz', n: t.n, v: +arg }, {}); }); break;
     case 'nota': { const n = N[+arg - 1]; const t = terzOf(n.first); selectTerz(t.n, { open: true, verse: n.first }); break; }
-    case 'persona': hideModal(); openDrawer({ type: 'persona', slug: arg }, {}); break;
+    case 'persona': { hideModal(); const pa = splitArg(arg); if (pa[0]) ensure(pa[0]); if (!isLive()) break; openDrawer({ type: 'persona', slug: pa[1] }, {}); break; }
     case 'ep': { hideModal(); toLive(() => { const e = $('#ep-' + arg); if (e) { const t = T.find(x => x.da >= E[arg - 1].da); window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 110, behavior: behavior() }); if (document.body.classList.contains('sheet-open')) runAct('sheet'); } }); break; }
     case 'epinfo': { const n = clamp(+arg, 1, E.length); openDrawer({ type: 'ep', n: n }, { reset: false }); break; }
     case 'sum': { const box = $('#sum-' + arg); const o = box.classList.toggle('open'); el.setAttribute('aria-expanded', o); setTimeout(() => { layout(); onScroll(); }, 450); break; }
     case 'approf': hideModal(); openDrawer({ type: 'approf', i: +arg }, {}); break;
-    case 'video': hideModal(); openDrawer({ type: 'video', n: +arg }, {}); break;
+    case 'video': { hideModal(); const va = splitArg(arg); if (va[0]) ensure(va[0]); if (!isLive()) break; openDrawer({ type: 'video', n: +va[1] }, {}); break; }
     case 'play': playVideo(+arg); break;
-    case 'img': hideModal(); openLb(+arg); break;
+    case 'img': { hideModal(); const ia = splitArg(arg); if (ia[0]) ensure(ia[0]); if (!isLive()) break; openLb(+ia[1]); break; }
     case 'lbstep': { lbIdx = (lbIdx + +arg + D.immagini.length) % D.immagini.length; const a = openModalId; openLb(lbIdx + 1); break; }
     case 'lbgo': hideModal(); runAct('ep', arg); break;
     case 'lbpersona': hideModal(); openDrawer({ type: 'persona', slug: arg }, {}); break;
     case 'back': back(); break;
     case 'close': closeDrawer(); break;
-    case 'copy': { const t = T[+arg - 1]; copyText(t.versi.map(v => v[1]).join('\n') + '\n— Inferno I, ' + rng(t.da, t.a).replace('vv. ', 'vv. ')); toast('Terzina copiata'); break; }
+    case 'copy': { const t = T[+arg - 1]; copyText(t.versi.map(v => v[1]).join('\n') + '\n— ' + nomeCanto(key()) + ', ' + rng(t.da, t.a)); toast('Terzina copiata'); break; }
     case 'goto': { hideModal(); if (document.body.classList.contains('sheet-open')) runAct('sheet'); toLive(() => { const s = document.getElementById(arg); s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); }); break; }
     case 'riass': { hideModal(); if (document.body.classList.contains('sheet-open')) runAct('sheet'); toLive(() => {
       if (prefs.view !== 'riass') showView('riass');
@@ -1783,9 +2041,17 @@ document.addEventListener('keydown', e => {
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); runAct('search'); return; }
   if (openModalId === 'mLb') { if (e.key === 'ArrowLeft') runAct('lbstep', '-1'); if (e.key === 'ArrowRight') runAct('lbstep', '1'); return; }
+  if (!openModalId && /^Arrow(Up|Down)$/.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey && !e.shiftKey) {
+    const cb = e.target.closest && e.target.closest('.track.two > li > button'), gr = cb && cb.closest('.track.two');
+    if (gr) {   /* due file: su/giu passa alla locandina nella stessa colonna dell'altra fila */
+      const its = $$(':scope > li', gr), i = its.indexOf(cb.parentElement), half = +gr.dataset.half, dir = e.key === 'ArrowDown' ? 1 : -1;
+      const j = dir > 0 ? (i < half ? Math.min(i + half, its.length - 1) : -1) : (i >= half ? i - half : -1);
+      if (j >= 0 && j !== i) { e.preventDefault(); its[j].firstElementChild.focus(); return; }
+    }
+  }
   if (!openModalId && /^(ArrowLeft|ArrowRight|Home|End)$/.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey) {
-    const tr = e.target.closest && e.target.closest('.track'), cb = e.target.closest && e.target.closest('button');
-    if (tr && cb) { const its = $$(':scope > li > button', tr), i = its.indexOf(cb); if (i >= 0) { e.preventDefault(); const j = e.key === 'Home' ? 0 : e.key === 'End' ? its.length - 1 : clamp(i + (e.key === 'ArrowRight' ? 1 : -1), 0, its.length - 1); its[j].focus(); return; } }
+    const tr = e.target.closest && e.target.closest('.track, .pgrid'), cb = e.target.closest && e.target.closest('button');
+    if (tr && cb) { let its = $$(':scope > li > button', tr); const i0 = its.indexOf(cb); if (tr.classList.contains('two')) { const hf = +tr.dataset.half; its = i0 < hf ? its.slice(0, hf) : its.slice(hf); } const i = its.indexOf(cb); if (i >= 0) { e.preventDefault(); const j = e.key === 'Home' ? 0 : e.key === 'End' ? its.length - 1 : clamp(i + (e.key === 'ArrowRight' ? 1 : -1), 0, its.length - 1); its[j].focus(); return; } }
   }
   if (typing || e.ctrlKey || e.metaKey || e.altKey || openModalId) return;
   const live = isLive();
@@ -1797,6 +2063,8 @@ document.addEventListener('keydown', e => {
     case 'v': runAct('time'); break;
     case 't': runAct('theme'); break;
     case 'n': if (live) runAct('names'); break;
+    case 'b': if (live) toggleMark(curTerz(), false); break;
+    case 'B': if (live) toggleMark(curTerz(), true); break;
     case '1': if (live) setView('testo'); break;
     case '2': if (live) setView('para'); break;
     case '3': if (live) setView('riass'); break;

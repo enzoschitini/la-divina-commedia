@@ -1,144 +1,235 @@
 # -*- coding: utf-8 -*-
-"""Genera dati-canto1.js dai JSON di Inferno/1° Canto/estrazione/.
-Uso:  python genera-dati.py   (dalla cartella 'sito web')
-I testi (versi, parafrasi, note, riassunti...) sono copiati verbatim dalla fonte.
-Le uniche aggiunte editoriali sono: categorie delle voci, pattern di riconoscimento dei nomi, rimandi."""
-import json, re, os, sys
+"""Genera i dati del sito per uno o piu' canti, leggendo <Cantica>/<N>° Canto/estrazione/*.json
+e il commento <Cantica>, Canto <Romano>.md (riassunto e "senso del canto").
+
+Uso (dalla cartella 'sito web'):
+    python genera-dati.py                       rigenera TUTTI i canti elencati in canti.json
+    python genera-dati.py inferno 4             genera un solo canto (lo aggiunge a canti.json se manca)
+    python genera-dati.py purgatorio 2 --titolo "Il titolo"
+
+Scrive dati/<cantica>-<NN>.js (window.CANTI["<cantica>-<N>"]), copia le illustrazioni in img/<cantica>-<NN>/
+e riscrive dati/elenco.js (la lista dei canti disponibili, letta da index.html).
+I testi (versi, parafrasi, note, riassunti...) sono copiati verbatim dalla fonte. Le uniche aggiunte editoriali
+stanno in canti.json (titolo, abbinamento riassunto/episodi) e nel dizionario EDIT qui sotto (solo Canto I dell'Inferno)."""
+import json, re, os, sys, shutil
+
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, '..', 'Inferno', '1° Canto', 'estrazione')
-def J(n, sub=''):
-    with open(os.path.join(SRC, sub, n), encoding='utf8') as f: return json.load(f)
+ROOT = os.path.join(HERE, '..')
+ROMANI = [(10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')]
+CANTICHE = {'inferno': 'Inferno', 'purgatorio': 'Purgatorio', 'paradiso': 'Paradiso'}
 
-testo = J('testo.json'); para = J('parafrasi.json'); epi = J('episodi.json')
-note = J('note.json'); appr = J('approfondimenti.json'); epig = J('epigrafi.json')
-pers = J('personaggi.json'); vid = J('video.json'); lnk = J('link.json')
-imm = J('immagini.json', 'illustrazioni'); arg = J('argomento.json'); meta = J('metadati.json')
-with open(os.path.join(SRC, 'interpretazione.md'), encoding='utf8') as f: interp_raw = f.read()
+def romano(n):
+    r = ''
+    for v, s in ROMANI:
+        while n >= v: r += s; n -= v
+    return r
+# 30 e 40 per i canti alti
+def romano_full(n):
+    r = ''
+    for v, s in [(50, 'L'), (40, 'XL'), (10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')]:
+        while n >= v: r += s; n -= v
+    return r
 
-# --- commento scritto a mano (formato canto-md): "Il senso del canto" e "Riassunto", copiati verbatim
-MD = os.path.join(HERE, '..', 'Inferno', '1° Canto', 'Inferno, Canto I.md')
-with open(MD, encoding='utf8') as f: md_raw = f.read()
-def sezione(titolo):
-    m = re.search(r'^## ' + re.escape(titolo) + r'\s*$', md_raw, re.M); assert m, titolo
-    rest = md_raw[m.end():]; n = re.search(r'^## ', rest, re.M)
-    return rest[:n.start()] if n else rest
-senso = [b.strip() for b in re.split(r'\n\s*\n', sezione('Il senso del canto')) if b.strip()]
+# --- aggiunte editoriali del solo Canto I dell'Inferno (categorie, pattern dei nomi, rimandi): erano le "schede di prova".
+EDIT = {'inferno-1': {
+    'cat': {'selva-oscura': 'simboli', 'lonza': 'simboli', 'leone': 'simboli', 'lupa': 'simboli', 'cangrande': 'simboli',
+            'virgilio': 'persone', 'beatrice': 'persone', 'cesare': 'persone', 'augusto': 'persone', 'enea': 'persone',
+            'eurialo-e-niso': 'persone', 'camilla': 'persone', 'turno': 'persone', 'catone': 'persone', 'stazio': 'persone',
+            'arrigo-vii': 'persone', 'cacciaguida': 'persone', 'anchise': 'persone',
+            'mantova': 'luoghi', 'san-pietro': 'luoghi', 'gerusalemme': 'luoghi', 'roma': 'luoghi', 'limbo': 'luoghi', 'x-cielo-empireo': 'luoghi'},
+    'pat': {'selva-oscura': 'selva', 'lonza': 'lonza', 'leone': 'leone', 'lupa': 'lupa', 'cangrande': 'veltro|Cangrande',
+            'virgilio': 'Virgilio', 'beatrice': 'Beatrice', 'cesare': 'Cesare|Iulio', 'augusto': 'Augusto', 'enea': 'Enea',
+            'eurialo-e-niso': 'Eurialo|Niso', 'camilla': 'Cammilla|Camilla', 'turno': 'Turno', 'catone': 'Catone',
+            'stazio': 'Stazio', 'arrigo-vii': 'Arrigo', 'cacciaguida': 'Cacciaguida', 'anchise': 'Anchise',
+            'mantova': 'Mantova|mantoan\\w*', 'san-pietro': 'san Pietro|Pietro', 'gerusalemme': 'Gerusalemme',
+            'roma': 'Roma', 'limbo': 'Limbo', 'x-cielo-empireo': 'Empireo'},
+    'nomi': {'x-cielo-empireo': 'Empireo', 'san-pietro': 'San Pietro', 'catone': 'Catone Uticense', 'arrigo-vii': 'Arrigo VII'},
+    'rimandi': {'virgilio': ['inferno-2'], 'beatrice': ['inferno-2'], 'cangrande': ['paradiso-17', 'purgatorio-33'],
+                'arrigo-vii': ['purgatorio-33'], 'cacciaguida': ['paradiso-17'], 'stazio': ['purgatorio-22'],
+                'selva-oscura': ['inferno-13'], 'limbo': ['inferno-4'], 'catone': ['purgatorio-1'], 'lupa': ['inferno-7']},
+    'approfondimenti': {'La profezia del veltro': {'parola': 'veltro', 'verso': 91, 'rimandi': ['paradiso-17', 'purgatorio-33']}},
+}}
+
+def leggi_json(path):
+    with open(path, encoding='utf8') as f: return json.load(f)
+
+def carica_elenco():
+    p = os.path.join(HERE, 'canti.json')
+    return leggi_json(p) if os.path.exists(p) else []
+
+def salva_elenco(el):
+    el.sort(key=lambda c: (list(CANTICHE).index(c['cantica']), c['numero']))
+    with open(os.path.join(HERE, 'canti.json'), 'w', encoding='utf8') as f:
+        json.dump(el, f, ensure_ascii=False, indent=1); f.write('\n')
+
 def parse_riassunto(txt):
     righe = [r.rstrip() for r in txt.split('\n')]
-    intro, chiusa, tappe, cur_t, blocchi_ul = [], [], [], None, None
-    fase = 'intro'; vuota = False; para = []
-    def flush_p():
-        nonlocal para
-        if para:
-            testo = ' '.join(x.strip() for x in para)
-            if fase == 'intro': intro.append(testo)
-            elif fase == 'chiusa': chiusa.append(testo)
-            else: cur_t['blocchi'].append({'tipo': 'p', 'testo': testo})
-            para = []
+    st = {'intro': [], 'chiusa': [], 'tappe': [], 'cur': None, 'ul': None, 'fase': 'intro', 'vuota': False, 'para': []}
+    def flush():
+        if st['para']:
+            t = ' '.join(x.strip() for x in st['para'])
+            if st['fase'] == 'intro': st['intro'].append(t)
+            elif st['fase'] == 'chiusa': st['chiusa'].append(t)
+            else: st['cur']['blocchi'].append({'tipo': 'p', 'testo': t})
+            st['para'] = []
     for r in righe:
         if r.strip() == '---': continue
         mt = re.match(r'^(\d+)\. \*\*(.+)\*\*\s*$', r)
         if mt:
-            flush_p(); fase = 'tappa'; blocchi_ul = None
-            cur_t = {'n': int(mt.group(1)), 'titolo': mt.group(2), 'blocchi': []}; tappe.append(cur_t); continue
+            flush(); st['fase'] = 'tappa'; st['ul'] = None
+            st['cur'] = {'n': int(mt.group(1)), 'titolo': mt.group(2), 'blocchi': []}; st['tappe'].append(st['cur']); continue
         if not r.strip():
-            flush_p(); blocchi_ul = None; vuota = True; continue
+            flush(); st['ul'] = None; st['vuota'] = True; continue
         mb = re.match(r'^\s+- (.+)$', r)
-        if mb and fase == 'tappa':
-            flush_p()
-            if not blocchi_ul: blocchi_ul = {'tipo': 'ul', 'voci': []}; cur_t['blocchi'].append(blocchi_ul)
-            blocchi_ul['voci'].append(mb.group(1).strip()); continue
-        # riga di testo: nella fase "tappa" una riga NON indentata dopo una riga vuota chiude l'elenco e apre la chiusa
-        if fase == 'tappa' and not r.startswith(' ') and cur_t['blocchi'] and vuota:
-            fase = 'chiusa'
-        vuota = False
-        para.append(r)
-    flush_p()
-    return {'intro': intro, 'tappe': tappe, 'chiusa': chiusa}
-riassunto = parse_riassunto(sezione('Riassunto'))
-assert len(riassunto['tappe']) == 6 and riassunto['intro'] and riassunto['chiusa']
-# la tappa N del riassunto e' collegata a una tappa (episodio) del sito: aggiunta editoriale
-RIASS_EP = {1: 1, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5}
-for t in riassunto['tappe']: t['episodio'] = RIASS_EP[t['n']]
-def _norm(x): return re.sub(r'\s+', ' ', x)
-_all = _norm(md_raw)
-for b in senso + riassunto['intro'] + riassunto['chiusa']: assert _norm(b) in _all, b[:60]
-for t in riassunto['tappe']:
-    assert _norm(t['titolo']) in _all
-    for b in t['blocchi']:
-        for x in ([b['testo']] if b['tipo'] == 'p' else b['voci']): assert _norm(x) in _all, x[:60]
+        if mb and st['fase'] == 'tappa':
+            flush()
+            if not st['ul']: st['ul'] = {'tipo': 'ul', 'voci': []}; st['cur']['blocchi'].append(st['ul'])
+            st['ul']['voci'].append(mb.group(1).strip()); continue
+        # una riga NON indentata dopo una riga vuota, quando la tappa ha gia' un blocco, apre la chiusa
+        if st['fase'] == 'tappa' and not r.startswith(' ') and st['cur']['blocchi'] and st['vuota']:
+            st['fase'] = 'chiusa'
+        st['vuota'] = False
+        st['para'].append(r)
+    flush()
+    return {'intro': st['intro'], 'tappe': st['tappe'], 'chiusa': st['chiusa']}
 
-terzine = []
-for t in testo['terzine']:
-    terzine.append({'n': t['n'], 'da': t['da'], 'a': t['a'],
-                    'versi': [[v['n'], v['testo']] for v in t['versi']]})
-t2p = {i + 1: p - 1 for i, p in enumerate(para['terzina_to_paragrafo'])}
-for t in terzine: t['p'] = t2p[t['n']]
-paragrafi = [{'n': p['n'], 'testo': p['testo'], 'da': p['versi']['da'], 'a': p['versi']['a'],
-              'tda': p['terzine']['da'], 'ta': p['terzine']['a'], 'conf': p['confidenza']} for p in para['paragrafi']]
+def genera(cfg, elenco_tutti):
+    cantica, num = cfg['cantica'], cfg['numero']
+    key = cantica + '-' + str(num)
+    nome = CANTICHE[cantica]; rom = romano_full(num)
+    base = os.path.join(ROOT, nome, str(num) + '° Canto')
+    SRC = os.path.join(base, 'estrazione')
+    J = lambda n, sub='': leggi_json(os.path.join(SRC, sub, n))
+    edit = EDIT.get(key, {})
 
-episodi = []
-for e in epi:
-    episodi.append({'n': e['n'], 'titolo': e['titolo'], 'da': e['da'], 'a': e['a'], 'testo': e['testo'],
-                    'immagini': e['immagini'], 'video': [v['n'] for v in e['video']]})
-# controllo: nessun paragrafo attraversa due episodi
-for p in paragrafi:
-    es = {e['n'] for e in episodi if e['da'] <= p['da'] <= e['a']} | {e['n'] for e in episodi if e['da'] <= p['a'] <= e['a']}
-    assert len(es) == 1, ('paragrafo a cavallo', p['n'])
+    testo = J('testo.json'); para = J('parafrasi.json'); epi = J('episodi.json')
+    note = J('note.json'); appr = J('approfondimenti.json'); epig = J('epigrafi.json')
+    pers = J('personaggi.json'); vid = J('video.json'); lnk = J('link.json')
+    imm = J('immagini.json', 'illustrazioni'); arg = J('argomento.json'); meta = J('metadati.json')
+    with open(os.path.join(SRC, 'interpretazione.md'), encoding='utf8') as f: interp_raw = f.read()
 
-immagini = [{'n': i['n'], 'file': 'img/' + i['aggiunti']['file'], 'didascalia': i['didascalia'],
-             'w': i['aggiunti']['width'], 'h': i['aggiunti']['height'],
-             'episodio': (i['episodio'] or {}).get('indice')} for i in imm['immagini']]
-video = [{'n': v['n'], 'id': v['derivati']['id_youtube'], 'watch': v['pagina']['watch_url'],
-          'embed': v['pagina']['embed_url'], 'titolo': v['pagina']['titolo_youtube'],
-          'descrizione': v['pagina']['descrizione']['testo_in_risorse'],
-          'canale': v['aggiunti']['author_name'], 'canale_url': v['pagina']['canale_nella_pagina']['url'],
-          'episodio': v['episodio']['indice']} for v in vid['video']]
+    # --- commento scritto a mano (formato canto-md): "Il senso del canto" e "Riassunto", copiati verbatim
+    md_path = os.path.join(base, nome + ', Canto ' + rom + '.md')
+    with open(md_path, encoding='utf8') as f: md_raw = f.read()
+    def sezione(titolo):
+        m = re.search(r'^## ' + re.escape(titolo) + r'\s*$', md_raw, re.M); assert m, titolo
+        rest = md_raw[m.end():]; n = re.search(r'^## ', rest, re.M)
+        return rest[:n.start()] if n else rest
+    senso = [b.strip() for b in re.split(r'\n\s*\n', sezione('Il senso del canto')) if b.strip()]
+    riassunto = parse_riassunto(sezione('Riassunto'))
+    ne = len(epi)
+    mappa = cfg.get('riassunto_episodi') or (list(range(1, ne + 1)) if len(riassunto['tappe']) == ne else None)
+    assert mappa and len(mappa) == len(riassunto['tappe']), (key, 'serve "riassunto_episodi" in canti.json: una voce per tappa del riassunto (%d tappe, %d episodi)' % (len(riassunto['tappe']), ne))
+    assert riassunto['intro'], (key, 'riassunto senza introduzione')
+    if not riassunto['chiusa']: print('nota', key, ': riassunto senza paragrafo di chiusura', file=sys.stderr)
+    for t in riassunto['tappe']: t['episodio'] = mappa[t['n'] - 1]
+    _norm = lambda x: re.sub(r'\s+', ' ', x)
+    _all = _norm(md_raw)
+    for b in senso + riassunto['intro'] + riassunto['chiusa']: assert _norm(b) in _all, b[:60]
+    for t in riassunto['tappe']:
+        assert _norm(t['titolo']) in _all
+        for b in t['blocchi']:
+            for x in ([b['testo']] if b['tipo'] == 'p' else b['voci']): assert _norm(x) in _all, x[:60]
 
-epigrafi = [{'n': e['n'], 'righe': e['righe'], 'da': e['versi_riferimento']['da'],
-             'a': e['versi_riferimento']['a'], 'terzina': e['terzina']} for e in epig['epigrafi']]
-note_o = [{'n': n['n'], 'rif': n['riferimento_nel_testo'], 'testo': n['testo'], 'versi': n['versi']} for n in note['note']]
+    terzine = [{'n': t['n'], 'da': t['da'], 'a': t['a'], 'versi': [[v['n'], v['testo']] for v in t['versi']]} for t in testo['terzine']]
+    t2p = {i + 1: p - 1 for i, p in enumerate(para['terzina_to_paragrafo'])}
+    for t in terzine: t['p'] = t2p[t['n']]
+    paragrafi = [{'n': p['n'], 'testo': p['testo'], 'da': p['versi']['da'], 'a': p['versi']['a'],
+                  'tda': p['terzine']['da'], 'ta': p['terzine']['a'], 'conf': p['confidenza']} for p in para['paragrafi']]
+    episodi = [{'n': e['n'], 'titolo': e['titolo'], 'da': e['da'], 'a': e['a'], 'testo': e['testo'],
+                'immagini': e['immagini'], 'video': [v['n'] for v in e['video']]} for e in epi]
+    for p in paragrafi:
+        es = {e['n'] for e in episodi if e['da'] <= p['da'] <= e['a']} | {e['n'] for e in episodi if e['da'] <= p['a'] <= e['a']}
+        if len(es) != 1: print('AVVISO', key, 'paragrafo di parafrasi', p['n'], '(vv.', p['da'], '-', p['a'], ') a cavallo di due episodi: l\'interfaccia lo mostra nell\'episodio in cui comincia', file=sys.stderr)
 
-# --- voci: categorie, pattern di riconoscimento e rimandi (aggiunte editoriali, non presenti in fonte)
-CAT = {'selva-oscura': 'simboli', 'lonza': 'simboli', 'leone': 'simboli', 'lupa': 'simboli', 'cangrande': 'simboli',
-       'virgilio': 'persone', 'beatrice': 'persone', 'cesare': 'persone', 'augusto': 'persone', 'enea': 'persone',
-       'eurialo-e-niso': 'persone', 'camilla': 'persone', 'turno': 'persone', 'catone': 'persone', 'stazio': 'persone',
-       'arrigo-vii': 'persone', 'cacciaguida': 'persone', 'anchise': 'persone',
-       'mantova': 'luoghi', 'san-pietro': 'luoghi', 'gerusalemme': 'luoghi', 'roma': 'luoghi', 'limbo': 'luoghi', 'x-cielo-empireo': 'luoghi'}
-PAT = {'selva-oscura': 'selva', 'lonza': 'lonza', 'leone': 'leone', 'lupa': 'lupa', 'cangrande': 'veltro|Cangrande',
-       'virgilio': 'Virgilio', 'beatrice': 'Beatrice', 'cesare': 'Cesare|Iulio', 'augusto': 'Augusto', 'enea': 'Enea',
-       'eurialo-e-niso': 'Eurialo|Niso', 'camilla': 'Cammilla|Camilla', 'turno': 'Turno', 'catone': 'Catone',
-       'stazio': 'Stazio', 'arrigo-vii': 'Arrigo', 'cacciaguida': 'Cacciaguida', 'anchise': 'Anchise',
-       'mantova': 'Mantova|mantoan\\w*', 'san-pietro': 'san Pietro|Pietro', 'gerusalemme': 'Gerusalemme',
-       'roma': 'Roma', 'limbo': 'Limbo', 'x-cielo-empireo': 'Empireo'}
-NOMI = {'x-cielo-empireo': 'Empireo', 'san-pietro': 'San Pietro',
-        'catone': 'Catone Uticense', 'arrigo-vii': 'Arrigo VII'}
-RIMANDI = {'virgilio': ['inferno-2'], 'beatrice': ['inferno-2'], 'cangrande': ['paradiso-17', 'purgatorio-33'],
-           'arrigo-vii': ['purgatorio-33'], 'cacciaguida': ['paradiso-17'], 'stazio': ['purgatorio-22'],
-           'selva-oscura': ['inferno-13'], 'limbo': ['inferno-4'], 'catone': ['purgatorio-1'], 'lupa': ['inferno-7']}
-voci = []
-for v in pers['voci']:
-    s = v['slug']; rx = re.compile(PAT[s], re.I)
-    vt = [vv[0] for t in terzine for vv in t['versi'] if rx.search(vv[1])]
-    pp = [p['n'] for p in paragrafi if rx.search(p['testo'])]
-    voci.append({'slug': s, 'nome': NOMI.get(s, v['testo']), 'testo_fonte': v['testo'], 'url': v['url'],
-                 'cat': CAT[s], 'pat': PAT[s], 'versi': vt, 'parafrasi': pp, 'rimandi': RIMANDI.get(s, [])})
-for v in voci: print(v['slug'], v['versi'], v['parafrasi'], file=sys.stderr)
+    # immagini: copia in img/<cantica>-<NN>/
+    cartella = '%s-%02d' % (cantica, num)
+    dest = os.path.join(HERE, 'img', cartella); os.makedirs(dest, exist_ok=True)
+    immagini = []
+    for i in imm['immagini']:
+        fn = i['aggiunti']['file']
+        src = os.path.join(SRC, 'illustrazioni', fn)
+        assert os.path.exists(src), src
+        shutil.copyfile(src, os.path.join(dest, fn))
+        immagini.append({'n': i['n'], 'file': 'img/' + cartella + '/' + fn, 'didascalia': i['didascalia'],
+                         'w': i['aggiunti']['width'], 'h': i['aggiunti']['height'],
+                         'episodio': (i['episodio'] or {}).get('indice'), 'sezione': i.get('sezione_pagina')})
+    video = []
+    for v in vid['video']:
+        ag = v.get('aggiunti') or {}; pg = v['pagina']; d = pg.get('descrizione') or {}
+        desc = d.get('testo_in_risorse') or ' '.join(d.get('righe') or [])
+        can = pg.get('canale_nella_pagina') or {}
+        video.append({'n': v['n'], 'id': v['derivati']['id_youtube'], 'watch': pg['watch_url'], 'embed': pg['embed_url'],
+                      'titolo': pg.get('titolo_youtube') or ag.get('title') or '', 'descrizione': desc,
+                      'canale': ag.get('author_name') or can.get('testo') or '', 'canale_url': can.get('url') or '',
+                      'episodio': v['episodio']['indice']})
+    epigrafi = [{'n': e['n'], 'righe': e['righe'], 'da': e['versi_riferimento']['da'], 'a': e['versi_riferimento']['a'],
+                 'terzina': e['terzina']} for e in epig['epigrafi']]
+    note_o = [{'n': n['n'], 'rif': n['riferimento_nel_testo'], 'testo': n['testo'], 'versi': n['versi']} for n in note['note']]
 
-rimandi_canti = [{'testo': r['testo'], 'url': r['url'], 'cantica': r['cantica'], 'canto': r['canto_numero'], 'romano': r['canto_romano']}
-                 for r in pers['rimandi_a_canti']]
-interp = [b.strip() for b in re.split(r'\n\s*\n', interp_raw) if b.strip() and not b.lstrip().startswith('#')]
+    # --- voci (schede): dati reali di personaggi.json; le categorie esistono solo dove le ha messe EDIT (Canto I)
+    cat = edit.get('cat', {}); pat_ed = edit.get('pat', {}); nomi = edit.get('nomi', {}); rim = edit.get('rimandi', {})
+    voci, visti = [], {}
+    for v in pers['voci']:
+        s = v['slug']
+        if s in visti: continue        # alcune fonti ripetono la stessa voce
+        visti[s] = True
+        if s in pat_ed: pat, cs = pat_ed[s], False
+        else: pat, cs = '|'.join(re.sub(r'([.*+?^${}()|\[\]\\/])', r'\\\1', t) for t in v['termini_cercati']), True
+        rx = re.compile(pat, 0 if cs else re.I)
+        vt = [vv[0] for t in terzine for vv in t['versi'] if rx.search(vv[1])]
+        pp = [p['n'] for p in paragrafi if rx.search(p['testo'])]
+        voci.append({'slug': s, 'nome': nomi.get(s, v['testo']), 'testo_fonte': v['testo'], 'url': v['url'],
+                     'cat': cat.get(s), 'pat': pat, 'cs': cs, 'versi': vt, 'parafrasi': pp, 'rimandi': rim.get(s, [])})
+    rimandi_canti = [{'testo': r['testo'], 'url': r['url'], 'cantica': r['cantica'], 'canto': r['canto_numero'], 'romano': r['canto_romano']}
+                     for r in pers['rimandi_a_canti']]
+    interp = [b.strip() for b in re.split(r'\n\s*\n', interp_raw) if b.strip() and not b.lstrip().startswith('#')]
+    appr_ed = edit.get('approfondimenti', {})
+    approfondimenti = [dict({'titolo': k, 'testo': v}, **appr_ed.get(k, {})) for k, v in appr.items()]
+    eta = (meta.get('eta_dante') or {}).get('valore')
 
-dati = {'cantica': 'inferno', 'canto': 1, 'titolo': meta['titolo_h1'], 'sorgente': meta['URL sorgente'],
-        'parole_chiave': meta['parole_chiave_lista'], 'argomento': arg, 'eta': meta['eta_dante']['valore'],
-        'episodi': episodi, 'terzine': terzine, 'paragrafi': paragrafi, 'note': note_o, 'epigrafi': epigrafi,
-        'approfondimenti': [{'titolo': k, 'testo': v} for k, v in appr.items()],
-        'voci': voci, 'rimandi_canti': rimandi_canti, 'immagini': immagini, 'video': video,
-        'interpretazione': interp, 'senso': senso, 'riassunto': riassunto, 'link_esterni': lnk['esterni'], 'n_versi': testo['n_versi']}
-out = os.path.join(HERE, 'dati-canto1.js')
-with open(out, 'w', encoding='utf8') as f:
-    f.write('/* Generato da genera-dati.py da Inferno/1° Canto/estrazione/ — non modificare a mano. */\n')
-    f.write('window.CANTI = window.CANTI || {};\nwindow.CANTI["inferno-1"] = ')
-    json.dump(dati, f, ensure_ascii=False, indent=1)
-    f.write(';\n')
-print('scritto', out, os.path.getsize(out), file=sys.stderr)
+    dati = {'cantica': cantica, 'canto': num, 'romano': rom, 'titolo': meta['titolo_h1'], 'titolo_canto': cfg['titolo'],
+            'sorgente': meta['URL sorgente'], 'parole_chiave': meta.get('parole_chiave_lista', []), 'argomento': arg,
+            'eta': eta, 'copertina': cfg.get('copertina', 1), 'episodi': episodi, 'terzine': terzine, 'paragrafi': paragrafi,
+            'note': note_o, 'epigrafi': epigrafi, 'approfondimenti': approfondimenti, 'voci': voci,
+            'rimandi_canti': rimandi_canti, 'immagini': immagini, 'video': video, 'interpretazione': interp, 'senso': senso,
+            'riassunto': riassunto, 'link_esterni': lnk['esterni'], 'n_versi': testo['n_versi'],
+            'versi_senza_numero_in_fonte': [a['verso'] for a in testo.get('anomalie', []) if a.get('tipo') == 'numero_di_verso_mancante_nella_fonte']}
+    os.makedirs(os.path.join(HERE, 'dati'), exist_ok=True)
+    out = os.path.join(HERE, 'dati', cartella + '.js')
+    with open(out, 'w', encoding='utf8') as f:
+        f.write('/* Generato da genera-dati.py da %s/%d° Canto/estrazione/ \u2014 non modificare a mano. */\n' % (nome, num))
+        f.write('window.CANTI = window.CANTI || {};\nwindow.CANTI["%s"] = ' % key)
+        json.dump(dati, f, ensure_ascii=False, indent=1); f.write(';\n')
+    print('scritto', os.path.relpath(out, HERE), os.path.getsize(out), 'byte;', len(voci), 'voci;', len(immagini), 'immagini;', len(video), 'video', file=sys.stderr)
+
+def scrivi_elenco(el):
+    voci = []
+    for c in el:
+        fn = '%s-%02d' % (c['cantica'], c['numero'])
+        if os.path.exists(os.path.join(HERE, 'dati', fn + '.js')):
+            voci.append({'key': c['cantica'] + '-' + str(c['numero']), 'file': 'dati/' + fn + '.js', 'titolo': c['titolo']})
+    with open(os.path.join(HERE, 'dati', 'elenco.js'), 'w', encoding='utf8') as f:
+        f.write('/* Generato da genera-dati.py: i canti con dati reali. index.html carica i file elencati qui. */\n')
+        f.write('window.ELENCO_CANTI = ' + json.dumps(voci, ensure_ascii=False, indent=1) + ';\n')
+
+def main(argv):
+    el = carica_elenco()
+    if len(argv) >= 2 and argv[0] in CANTICHE:
+        cantica, num = argv[0], int(argv[1])
+        c = next((x for x in el if x['cantica'] == cantica and x['numero'] == num), None)
+        if not c:
+            titolo = argv[argv.index('--titolo') + 1] if '--titolo' in argv else None
+            if not titolo:
+                base = os.path.join(ROOT, CANTICHE[cantica], str(num) + '° Canto', CANTICHE[cantica] + ', Canto ' + romano_full(num) + '.md')
+                with open(base, encoding='utf8') as f: h1 = f.readline().strip()
+                titolo = h1.split('\u2014', 1)[-1].split(':')[0].strip() if '\u2014' in h1 else h1.lstrip('# ')
+            c = {'cantica': cantica, 'numero': num, 'titolo': titolo}; el.append(c)
+            print('aggiunto a canti.json con titolo "%s" (modificalo a mano se serve)' % titolo, file=sys.stderr)
+        todo = [c]
+    else: todo = el
+    for c in todo: genera(c, el)
+    salva_elenco(el); scrivi_elenco(el)
+
+if __name__ == '__main__':
+    main(sys.argv[1:])

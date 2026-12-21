@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      364,
+      383
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309451555.jpg",
+      "didascalia": "G. Doré, Dante e Catone",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        364,
+        368
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-dante-catone.jpg",
+        "width": 241,
+        "height": 336,
+        "size_bytes": 52809,
+        "sha256": "26bae273450d6b6f34bc66c4dabfd31fcc42f5f2578bbf78bf5612e280af8905",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1864917.jpg",
+      "didascalia": "G. Doré, La spiaggia del Purgatorio",
+      "alt": "Picture",
+      "sezione": "Dante osserva le quattro stelle. Catone (13-39)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        369,
+        373
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Dante osserva le quattro stelle. Catone"
+      },
+      "sezione_pagina": "Dante osserva le quattro stelle. Catone",
+      "aggiunti": {
+        "file": "02_dore-la-spiaggia-del-purgatorio.jpg",
+        "width": 250,
+        "height": 276,
+        "size_bytes": 35642,
+        "sha256": "86b6fc18ed6f207fa41ddb6cf1f7ff02a9195f96ec1033b75d16ea95bbb831fd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9686647.jpg?257",
+      "didascalia": "G.B. Langetti, suicidio di Catone",
+      "alt": "Picture",
+      "sezione": "Rimprovero di Catone e risposta di Virgilio (40-84)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        374,
+        378
+      ],
+      "riga_didascalia_nel_testo": 35,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Rimprovero di Catone e risposta di Virgilio"
+      },
+      "sezione_pagina": "Rimprovero di Catone e risposta di Virgilio",
+      "aggiunti": {
+        "file": "03_langetti-suicidio-di-catone.jpg",
+        "width": 257,
+        "height": 191,
+        "size_bytes": 16971,
+        "sha256": "a2139b46c6ba9bb8c69697f9dc7779e28852a17c306d00ddb9b01d54d9309204",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1948531.jpg?272",
+      "didascalia": "S. Botticelli, La spiaggia del Purgatorio",
+      "alt": "Picture",
+      "sezione": "Virgilio lava il viso di Dante e lo cinge con un giunco (112-136)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        379,
+        383
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Virgilio lava il viso di Dante e lo cinge con un giunco"
+      },
+      "sezione_pagina": "Virgilio lava il viso di Dante e lo cinge con un giunco",
+      "aggiunti": {
+        "file": "04_botticelli-la-spiaggia-del-purgatorio.jpg",
+        "width": 271,
+        "height": 181,
+        "size_bytes": 6654,
+        "sha256": "060d868209b9891d41533dbd21e0d06c900a36d701a026632d1c0e2119afd714",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
