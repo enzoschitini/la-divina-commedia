@@ -2025,6 +2025,111 @@ window.CANTI["inferno-1"] = {
  "interpretazione": [
   "Il canto I dell’Inferno è di introduzione all’intero poema, presenta quindi la situazione iniziale e spiega le ragioni del viaggio allegorico: Dante vi compare nella duplice veste di personaggio reale, che in un determinato momento storico si smarrisce in una selva (a metà della sua vita, quindi nell'anno 1300 quando stava per compiere 35 anni), e in quella di ogni uomo che in questa vita è chiamato a compiere un percorso di redenzione e purificazione morale per liberarsi dal peccato e guadagnare la beatitudine. Sul piano allegorico, dunque, la selva rappresenta proprio il peccato (essa è infatti descritta come selvaggia e aspra e forte, spaventosa al solo ricordo e poco meno amara della morte stessa), mentre su quello letterale è un luogo in cui chi compie un viaggio rischia realisticamente di smarrirsi per essere uscito dalla diritta via, per cui i lettori del tempo di Dante potevano trovare familiare un paesaggio simile (all'epoca le zone boscose erano assai estese e selvatiche, come per esempio in Maremma: cfr. Inf., XIII, 7-9). Altrettanto realistici gli altri elementi del paesaggio simbolico, a cominciare dal colle che allegoricamente raffigura la via alla felicità terrena, cioè al possesso delle virtù cardinali (fortezza, temperanza, prudenza e giustizia) per le quali la ragione umana è sufficiente, e che Dante tenta inutilmente di scalare vedendo sorgere il sole dietro la sua vetta (esso rappresenta la via verso la salvezza, oltre all'ovvia considerazione che il nuovo giorno dissipa le paure della notte e ridona al poeta nuova speranza). Le tre fiere che sbarrano il passo al poeta e lo ricacciano verso la selva sono invece le tre principali disposizioni peccaminose: la lonza è la lussuria, il leone è la superbia, la lupa è l’avarizia-cupidigia, secondo una tradizione già attestata dai commentatori medievali, e anch'esse ovviamente rappresentano tre animali selvaggi che non erano certo impossibili da incontrare in un effettivo viaggio attraverso una foresta (tranne naturalmente il leone, ma nulla conferma che il viaggio dantesco avvenga in Italia e d'altronde vari interpreti hanno ipotizzato che questi luoghi si trovino in realtà nei pressi di Gerusalemme, sotto la quale si spalanca la voragine infernale). Più pericolosa è la lupa-avarizia, radice di tutti i mali e per Dante causa prima del disordine politico e morale che regnava in Italia all’inizio del Trecento, di cui è simbolo del resto anche la selva, mentre va ricordato che in molti passi del poema egli si scaglia con forza contro la corruzione del mondo politico ed ecclesiastico del suo tempo, causata principalmente proprio dall'avidità di denaro. La lupa si rivela un ostacolo insuperabile e Dante lentamente scivola nuovamente verso la selva, cioè il peccato.\nLa seconda parte del Canto vede come protagonista Virgilio, che sarà la prima guida di Dante nel viaggio ultraterreno e che è allegoria della ragione umana dei filosofi antichi, guida sufficiente a condurre l’uomo al pieno possesso delle virtù cardinali: egli giunge in soccorso del poeta in modo inaspettato, come un'apparizione spettrale, tanto che Dante gli chiede timoroso se sia ombra od omo certo. La risposta del poeta latino è una vera e propria prosopopea, un'elegante auto-presentazione in cui Virgilio non fa direttamente il proprio nome (sarà Dante a citarlo al termine delle sue parole) e si manifesta come l'autore dell'Eneide, il poema che era considerato il capolavoro della letteratura latina e il cui protagonista, Enea, è centrale nella tradizione classico-cristiana, in quanto fondatore della stirpe romana e, indirettamente, di quella Roma che sarà centro dell'Impero e della Chiesa. Virgilio rimprovera Dante del fatto che non sale il dilettoso monte che è principio di ogni felicità e il poeta fiorentino risponde indicando Virgilio come il suo maestro, colui da cui ha tratto l'alto stile tragico che gli ha dato la fama, invocando poi il suo aiuto contro la lupa-avarizia che lo riempie di terrore e costituisce uno sbarramento insuperabile: la successiva risposta di Virgilio si divide in due parti, la prima delle quali dedicata alla profezia del «veltro» che ricaccerà la lupa nell'Inferno da dove è uscita (per le molte interpretazioni di questo personaggio si veda oltre), la seconda al viaggio nell'Oltretomba che Dante dovrà affrontare se vuole scampare da questo loco selvaggio, e in cui sotto la sua guida visiterà Inferno e Purgatorio, mentre se vorrà visitare anche il Paradiso dovrà attendere la guida di Beatrice, in quanto Virgilio è pagano e non è quindi ammesso nel regno di quel Dio che non ha conosciuto. Allegoricamente Beatrice raffigura la grazia santificante e la teologia rivelata, che sola può portare l'uomo alla salvezza, mentre è affermata fin dall'inizio l'insufficienza della ragione naturale, che è in grado di condurre l'uomo al possesso delle virtù cardinali e a una condotta onesta, ma non di arrivare alla beatitudine eterna: è questa l'ossatura allegorica dell'intero poema e la cosa diverrà chiara già dal Canto II, in cui Virgilio rievocherà l'incontro con Beatrice nel Limbo e spiegherà che il viaggio di Dante è voluto da Dio, dunque non è folle in quanto non affrontato col solo ausilio della ragione dei filosofi che Virgilio rappresenta. La scelta di questo personaggio come guida nella prima parte del viaggio è stata molto discussa, in quanto Dante avrebbe potuto scegliere un filosofo come Aristotele o un personaggio storico come Catone Uticense, ma Virgilio nel Medioevo era ritenuto un pensatore al pari degli altri grandi filosofi antichi, inoltre si riteneva che avesse intravisto alcune verità del Cristianesimo e le avesse preannunciate nelle sue opere (specie nella famosa Egloga IV: cfr. Purg., XXII, in cui Stazio dichiara di essere diventato cristiano grazie alla lettura di quei versi); egli era anche il principale scrittore dell'età di Augusto, sotto il cui Impero il mondo aveva conosciuto pace e giustizia, indispensabili secondo il pensiero medievale affinché potesse diffondersi il Cristianesimo, per cui l'autore dell'Eneide era in realtà una scelta quasi obbligata come maestro e guida di Dante nel viaggio attraverso i primi due regni ultraterreni. È interessante inoltre osservare che dopo questo primo incontro fra discepolo e maestro si creerà un rapporto di reciproco intenso affetto, per cui Virgilio accudirà Dante come un figlio e questi ricambierà le cure con profondo rispetto e deferenza, fino al momento della separazione in cui Dante si abbandonerà a un pianto disperato (Purg., XXX, 40 ss.). Il Canto si chiude con Dante che, pieno di speranza e di buoni propositi, si accinge a seguire la sua guida per giungere nei luoghi che gli ha preannunciato, salvo poi (all'inizio del Canto seguente) venire assalito da dubbi e timori, che Virgilio fugherà raccontando del suo incontro con Beatrice."
  ],
+ "senso": [
+  "Il Canto I è di introduzione all'intero poema: presenta la situazione iniziale e spiega le ragioni del viaggio allegorico. Dante vi compare nella duplice veste di personaggio reale, che in un determinato momento storico si smarrisce in una selva (a metà della sua vita, nel 1300, quando stava per compiere trentacinque anni), e di ogni uomo che in questa vita è chiamato a compiere un percorso di redenzione e purificazione morale per liberarsi dal peccato e guadagnare la beatitudine. Sul piano allegorico la selva rappresenta il peccato (è descritta come selvaggia, aspra e forte, spaventosa al solo ricordo e poco meno amara della morte), mentre su quello letterale è un luogo in cui chi viaggia rischia di smarrirsi. Altrettanto realistici gli altri elementi del paesaggio simbolico: il colle, via alla felicità terrena e al possesso delle virtù cardinali, che Dante tenta inutilmente di scalare vedendo il sole sorgere dietro la sua vetta; e le tre fiere, lonza (lussuria), leone (superbia) e lupa (avarizia-cupidigia), che lo ricacciano verso la selva, con la lupa come ostacolo insuperabile.",
+  "La seconda parte ha come protagonista Virgilio, prima guida del viaggio ultraterreno e allegoria della ragione umana. Egli giunge in soccorso del poeta in modo inaspettato, come un'apparizione spettrale, tanto che Dante gli chiede timoroso se sia ombra od omo certo. La risposta è una vera prosopopea, un'elegante auto-presentazione in cui non fa il proprio nome ma si manifesta come l'autore dell'*Eneide*; il poeta fiorentino risponde indicandolo come suo maestro, colui da cui ha tratto l'alto stile tragico che gli ha dato la fama, e invoca il suo aiuto contro la lupa-avarizia. La risposta di Virgilio si divide in due parti: la profezia del veltro, che ricaccerà la lupa nell'Inferno, e il viaggio nell'Oltretomba, in cui sotto la sua guida visiteranno Inferno e Purgatorio, mentre per il Paradiso servirà la guida di Beatrice, perché Virgilio è pagano. La scelta di questo personaggio è stata molto discussa, perché Dante avrebbe potuto scegliere un filosofo come Aristotele o un personaggio storico come Catone Uticense. Ma nel Medioevo Virgilio era ritenuto un pensatore al pari degli altri grandi filosofi antichi, si riteneva che avesse intravisto alcune verità del Cristianesimo e le avesse preannunciate nelle sue opere (specie nella famosa Egloga IV: in *Purg.* XXII Stazio dichiara di essere diventato cristiano grazie alla lettura di quei versi), ed era il principale scrittore dell'età di Augusto, sotto il cui Impero il mondo aveva conosciuto pace e giustizia, indispensabili secondo il pensiero medievale affinché potesse diffondersi il Cristianesimo: una scelta quasi obbligata come maestro e guida nei primi due regni.",
+  "Dopo questo primo incontro tra discepolo e maestro si creerà un rapporto di reciproco intenso affetto: Virgilio accudirà Dante come un figlio, e questi ricambierà con profondo rispetto e deferenza, fino al momento della separazione in cui Dante si abbandonerà a un pianto disperato (*Purg.* XXX, 40 ss.). Il canto si chiude con Dante pieno di speranza e di buoni propositi, pronto a seguire la sua guida; all'inizio del canto seguente sarà assalito da dubbi e timori, che Virgilio fugherà raccontando del suo incontro con Beatrice."
+ ],
+ "riassunto": {
+  "intro": [
+   "Siamo nella notte tra giovedì 7 e venerdì 8 aprile del 1300 (secondo un'altra datazione, tra il 24 e il 25 marzo), e il viaggio non è ancora iniziato: **Dante**, a trentacinque anni, si trova smarrito in una selva oscura, prima ancora di entrare nell'Inferno. Il canto fa da introduzione all'intero poema: all'alba l'incontro con le tre fiere lo ricaccia verso la selva, finché compare Virgilio, che gli annuncia il viaggio attraverso l'Inferno e il Purgatorio."
+  ],
+  "tappe": [
+   {
+    "n": 1,
+    "titolo": "Smarrito nella selva",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "A metà del cammino della vita, Dante si ritrova in una selva oscura e intricata, selvaggia e aspra, che al solo ricordo rinnova la paura ed è poco meno amara della morte. Non sa spiegare come ci sia entrato: era pieno di sonno, cioè di quel torpore della ragione che, secondo le Scritture, conduce al peccato. Sul piano allegorico la selva è il peccato."
+     }
+    ],
+    "episodio": 1
+   },
+   {
+    "n": 2,
+    "titolo": "L'alba e il colle",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "Ai piedi di un colle, Dante vede la vetta già illuminata dai raggi del sole e la paura si placa un poco. Come un naufrago che si volta a guardare le acque pericolose da cui è scampato, si gira a rimirare il passo che non lasciò mai persona viva, poi inizia la salita con passo incerto. Il colle rappresenta la via alla felicità terrena, cioè il possesso delle virtù cardinali."
+     }
+    ],
+    "episodio": 1
+   },
+   {
+    "n": 3,
+    "titolo": "Le tre fiere",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "All'inizio dell'erta, tre animali gli sbarrano il cammino:"
+     },
+     {
+      "tipo": "ul",
+      "voci": [
+       "La **lonza**, agile e dal pelo maculato, lo costringe più volte a pensare di tornare indietro; rappresenta la lussuria.",
+       "Il **leone**, che avanza con la testa alta e fame rabbiosa tanto da far tremare l'aria; rappresenta la superbia.",
+       "La **lupa**, magrissima ma carica di ogni bramosia, che ha già reso miserabili molte genti; rappresenta l'avarizia-cupidigia, per Dante radice del disordine politico e morale dell'Italia."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Alla vista della lupa Dante perde la speranza di raggiungere la vetta e viene ricacciato poco a poco «là dove 'l sol tace»."
+     }
+    ],
+    "episodio": 2
+   },
+   {
+    "n": 4,
+    "titolo": "Virgilio",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "Mentre rovina verso il basso, appare una figura indistinta, dalla voce «fioca». Dante la implora di avere pietà, chiunque sia, ombra o uomo vero; la figura risponde di non essere più un uomo, di essere nata sotto Giulio Cesare da genitori mantovani, di aver vissuto a Roma sotto Augusto e di aver cantato le imprese di Enea. Rimprovera Dante di tornare verso il male invece di salire il monte, e Dante, vergognoso, riconosce **Virgilio**: lo chiama suo maestro e autore, fonte del «bello stilo» che gli ha dato fama, e gli chiede aiuto contro la lupa."
+     }
+    ],
+    "episodio": 3
+   },
+   {
+    "n": 5,
+    "titolo": "La profezia del veltro",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "Virgilio risponde che per salvarsi Dante dovrà fare un altro viaggio, perché la lupa non lascia passare nessuno, è insaziabile e uccide chi le sbarra la strada. Profetizza allora l'arrivo del **veltro**, un cane da caccia che la farà morire con dolore e la ricaccerà nell'Inferno, da dove l'invidia la fece uscire. Il veltro non si nutrirà di ricchezze ma di sapienza, amore e virtù, nascerà «tra feltro e feltro» e sarà la salvezza dell'Italia, per la quale morirono personaggi dell'*Eneide*:"
+     },
+     {
+      "tipo": "ul",
+      "voci": [
+       "**Camilla**, regina dei Volsci;",
+       "**Eurialo** e **Niso**, giovani guerrieri troiani;",
+       "**Turno**, re dei Rutuli e nemico di Enea."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "L'identità del veltro resta incerta: un papa, forse francescano, l'imperatore Arrigo VII, o Cangrande della Scala."
+     }
+    ],
+    "episodio": 4
+   },
+   {
+    "n": 6,
+    "titolo": "Il viaggio nei tre regni",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "Virgilio si offre come guida attraverso un luogo eterno: prima l'Inferno, dove Dante sentirà le grida disperate dei dannati che invocano la seconda morte, poi il Purgatorio, con le anime contente di espiare perché sperano di raggiungere i beati. Per il Paradiso servirà un'anima più degna, Beatrice, perché Virgilio, pagano, fu ribelle alla legge di quell'imperatore che lassù regna e non può entrare nella sua città. Dante lo prega in nome del Dio che Virgilio non ha conosciuto di condurlo a vedere la porta di san Pietro e i dannati; Virgilio si mette in cammino e Dante lo segue."
+     }
+    ],
+    "episodio": 5
+   }
+  ],
+  "chiusa": [
+   "Il Canto I fa da soglia all'intero poema, intrecciando il piano reale — un uomo smarrito nella primavera del 1300 — con quello allegorico del cammino che ogni uomo deve compiere per liberarsi dal peccato. Sul piano allegorico Virgilio incarna la ragione umana, capace di condurre alla virtù ma non alla salvezza, per la quale servirà la grazia divina rappresentata da Beatrice; con questo incontro nasce inoltre il legame quasi paterno tra maestro e discepolo che si approfondirà nei canti successivi."
+  ]
+ },
  "link_esterni": [
   {
    "testo": "Video Letteratura",

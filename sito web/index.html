@@ -131,7 +131,7 @@ kbd { font-family: var(--sans); font-size: .72rem; padding: .08rem .38rem; borde
 .seg { position: relative; display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 3px; border-radius: 11px; background: var(--panel); border: 1px solid var(--line); --i: 0; }
 .seg button { position: relative; z-index: 1; padding: .38rem .85rem; border-radius: 8px; color: var(--ink2); font-weight: 550; transition: color var(--dur); white-space: nowrap; }
 .seg button[aria-checked="true"] { color: var(--on-accent); }
-.seg .ind { position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 3); border-radius: 8px; background: var(--accent); transform: translateX(calc(var(--i) * 100%)); transition: transform .38s var(--ease); box-shadow: 0 2px 14px color-mix(in srgb, var(--accent) 45%, transparent); }
+.seg .ind { position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 4); border-radius: 8px; background: var(--accent); transform: translateX(calc(var(--i) * 100%)); transition: transform .38s var(--ease); box-shadow: 0 2px 14px color-mix(in srgb, var(--accent) 45%, transparent); }
 .stima { display: none; font-size: .78rem; color: var(--mute); align-items: center; gap: .3rem; cursor: help; }
 [data-view="para"] .stima, [data-view="both"] .stima { display: inline-flex; }
 .where { margin-left: auto; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -384,11 +384,16 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 .map-tabs button { padding: .5rem 1rem; border-radius: 99px; border: 1px solid var(--line); font-weight: 600; transition: all .25s; }
 .map-tabs button[aria-selected="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
 .map-tag { font-family: var(--serif-display); font-style: italic; font-size: 1.3rem; margin-bottom: .9rem; }
-.map-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); gap: .45rem; }
-.map-grid button { aspect-ratio: 1; border-radius: 12px; border: 1px dashed var(--line); font-family: var(--serif-display); font-size: 1.15rem; color: var(--mute); transition: all .25s var(--ease); position: relative; }
-.map-grid button:hover { border-style: solid; border-color: var(--accent); color: var(--ink); transform: translateY(-2px); }
-.map-grid button.live { border-style: solid; border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--ink); }
-.map-grid button.cur::after { content: ""; position: absolute; bottom: 5px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: var(--accent); }
+.map-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.9rem, 1fr)); gap: .55rem; }
+.mp { position: relative; container-type: inline-size; min-width: 0; aspect-ratio: 4 / 5; border-radius: 11px; overflow: hidden; display: grid; place-content: center; justify-items: center; gap: .2rem; padding: .3rem .2rem; color: #fff; border: 1px solid rgba(255,255,255,.16); background: linear-gradient(165deg, hsl(var(--h) 46% 27%), hsl(calc(var(--h) + 22) 44% 10%)); transition: transform .25s var(--ease), border-color .25s, filter .25s; }
+.mp .n { font-family: var(--serif-display); font-style: italic; line-height: 1; white-space: nowrap; font-size: 34cqi; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+.mp[data-l="3"] .n { font-size: 29cqi; } .mp[data-l="4"] .n { font-size: 25cqi; } .mp[data-l="5"] .n { font-size: 21cqi; } .mp[data-l="6"] .n { font-size: 18cqi; }
+.mp small { max-width: 100%; padding: 0 .15rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--sans); font-size: .58rem; opacity: .8; }
+.mp:not(.live) { filter: saturate(.7) brightness(.92); }
+.mp:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.55); filter: none; }
+.mp.live { border-color: var(--accent2); box-shadow: 0 0 0 1px var(--accent2) inset, 0 6px 22px color-mix(in srgb, var(--accent2) 35%, transparent); }
+.mp.cur::after { content: ""; position: absolute; top: 6px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 8px #fff; }
+.map-foot { margin-top: 1rem; display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
 .map-note { margin-top: 1rem; font-size: .84rem; color: var(--mute); }
 .help-grid { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1rem; padding: 1.2rem 1.4rem 1.5rem; font-size: .92rem; overflow-y: auto; align-items: center; }
 .help-grid h3 { grid-column: 1 / -1; font-family: var(--serif-display); font-weight: 400; font-size: 1.5rem; margin-bottom: .2rem; }
@@ -421,7 +426,229 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 @keyframes shimmer { to { background-position: -200% 0; } }
 .soon .nav { margin-top: 2rem; display: flex; justify-content: center; gap: .7rem; flex-wrap: wrap; }
 
+/* ---------- Vista Riassunto (interruttore: Testo | Parafrasi | Riassunto | Affiancati) ---------- */
+.rs-ep, .rs-intro, .rs-end, .rs-senso { display: none; }
+[data-view="riass"] .rs-ep, [data-view="riass"] .rs-intro, [data-view="riass"] .rs-end, [data-view="riass"] .rs-senso { display: block; }
+[data-view="riass"] .row, [data-view="riass"] .end-card { display: none; }
+.rs-intro { margin-bottom: 2.6rem; padding: 1.2rem 1.3rem; border-radius: var(--radius); background: var(--panel); border-left: 3px solid var(--accent); }
+.rs-intro p { font-size: 1.08rem; line-height: 1.75; }
+.rs-intro p + p { margin-top: 1rem; }
+.rs-ep { margin-top: 1.2rem; }
+.rs-t { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 0 1.1rem; padding-bottom: 1.8rem; scroll-margin-top: calc(var(--head-h) + var(--tool-h) + 20px); }
+.rs-t:last-child { padding-bottom: .4rem; }
+.rs-n { width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--serif-display); font-style: italic; font-size: 1.35rem; color: var(--accent); border: 1.5px solid var(--accent); }
+.rs-t h3 { font-family: var(--serif-display); font-weight: 400; font-size: 1.45rem; line-height: 1.2; padding-top: .35rem; }
+.rs-t .rs-b { margin-top: .55rem; font-size: 1.03rem; line-height: 1.7; color: var(--ink2); }
+.rs-t ul + .rs-b, .rs-t .rs-b + .rs-b { margin-top: .8rem; }
+.rs-t strong { color: var(--ink); font-weight: 650; }
+.rs-t ul { margin-top: .65rem; display: grid; gap: .55rem; padding-left: 1rem; border-left: 2px solid color-mix(in srgb, var(--accent2) 55%, transparent); font-size: .98rem; line-height: 1.6; color: var(--ink2); }
+.rs-go { margin-top: .8rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.rs-end { margin: .6rem 0 0; padding: 1.2rem 1.3rem; border-radius: var(--radius); background: var(--panel); border-left: 3px solid var(--accent2); font-size: 1.02rem; line-height: 1.7; color: var(--ink2); }
+.rs-senso { margin-top: 3rem; padding-top: 1.6rem; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--head-h) + var(--tool-h) + 16px); }
+.rs-senso h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.1; margin-bottom: 1rem; }
+.rs-senso p { font-size: 1.04rem; line-height: 1.75; }
+.rs-senso p + p { margin-top: 1.1rem; }
+.rs-intro strong, .rs-end strong, .rs-senso strong { font-weight: 650; color: var(--ink); }
+
+/* ---------- Dove e quando siamo + viaggio nel tempo ---------- */
+.k-inferno { --kc: #ee5a2e; } .k-purgatorio { --kc: #78c4a5; } .k-paradiso { --kc: #96abff; }
+html[data-theme="light"] .k-inferno { --kc: #b0231a; }
+html[data-theme="light"] .k-purgatorio { --kc: #2b6b55; }
+html[data-theme="light"] .k-paradiso { --kc: #3a4fb0; }
+.when { border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--panel) 60%, transparent); }
+.when-in { max-width: 74rem; margin: 0 auto; padding: 1.7rem clamp(.9rem, 3vw, 2.5rem) 1.6rem; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.6rem clamp(1.5rem, 5vw, 4rem); align-items: end; }
+.when-card h2 { font-family: var(--serif-display); font-style: italic; font-weight: 400; font-size: 1.5rem; line-height: 1.1; margin-bottom: .9rem; }
+.w-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1.6rem; margin: 0; }
+.w-facts > div { padding-left: .85rem; border-left: 2px solid color-mix(in srgb, var(--kc, var(--accent)) 65%, transparent); min-width: 0; }
+.w-facts .wide { grid-column: 1 / -1; }
+.w-facts dt { font-family: var(--sans); font-size: .78rem; color: var(--mute); }
+.w-facts dd { margin: .1rem 0 0; font-size: 1.02rem; line-height: 1.4; }
+.w-facts .wide:first-child dd { font-family: var(--serif-display); font-size: 1.4rem; line-height: 1.2; }
+.w-facts dd small { display: block; font-family: var(--sans); font-size: .8rem; color: var(--mute); margin-top: .15rem; }
+.ipo-b { display: inline-block; font-family: var(--sans); font-size: .7rem; line-height: 1.5; padding: 0 .5rem; margin-left: .45rem; border: 1px dashed var(--mute); border-radius: 99px; color: var(--ink2); white-space: nowrap; vertical-align: .08em; }
+.when-card strong, .tr-when strong, .tm-legend strong { font-weight: 650; background: color-mix(in srgb, var(--accent2) 26%, transparent); border-radius: 3px; padding: 0 .22em; }
+.w-prog { font-family: var(--sans); }
+.w-prog .t { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; flex-wrap: wrap; font-size: .9rem; color: var(--ink2); margin-bottom: .7rem; }
+.w-prog .t b { color: var(--ink); font-weight: 600; }
+.w-prog .btn { margin-top: .9rem; }
+.jbar { display: flex; gap: 3px; }
+.jb { position: relative; min-width: 0; padding: 0 0 1.4rem; text-align: left; display: block; }
+.jb i { display: block; height: 9px; border-radius: 5px; background: var(--panel2); position: relative; overflow: hidden; }
+.jb i::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--accent2), var(--accent)); transform-origin: 0 50%; transform: scaleX(var(--f, 0)); }
+.jb span { position: absolute; left: 0; bottom: 0; font-size: .72rem; color: var(--mute); white-space: nowrap; }
+.jb .sh { display: none; }
+.jb b { font-weight: inherit; }
+.map-box { position: relative; }
+.jb.on span { color: var(--ink); font-weight: 650; }
+button.jb:hover i { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 55%, transparent); }
+#mTime { padding-top: 6vh; }
+#mTime .box { width: min(62rem, 100%); max-height: 88vh; }
+.tm-top { display: flex; align-items: flex-start; gap: 1rem; }
+.tm-top h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.05; }
+.tm-top p { color: var(--ink2); font-size: .95rem; margin-top: .4rem; max-width: 40rem; }
+.tm-top .ib { margin-left: auto; flex: none; }
+.tm-bar { margin-top: 1.2rem; }
+.tm-legend { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-size: .82rem; color: var(--mute); align-items: center; }
+.tm-legend .sw { display: inline-block; width: 1.4rem; height: 0; border-top: 3px solid var(--accent); margin-right: .4rem; vertical-align: middle; }
+.tm-legend .sw.d { border-top-style: dashed; border-top-color: var(--mute); }
+.td { margin-top: 1.8rem; scroll-margin-top: .5rem; }
+.td-h { display: flex; align-items: baseline; gap: .3rem 1rem; flex-wrap: wrap; padding: .4rem 0 .55rem; border-bottom: 1px solid var(--line); margin-bottom: .4rem; position: sticky; top: -1.2rem; z-index: 2; background: var(--panel); }
+.td-h .dn { font-family: var(--serif-display); font-style: italic; font-size: 1.1rem; color: var(--accent); }
+.td-h h3 { font-family: var(--serif-display); font-weight: 400; font-size: 1.45rem; line-height: 1.1; }
+.td-h small { color: var(--mute); font-size: .8rem; }
+.tr { display: grid; grid-template-columns: 5.4rem minmax(0, 1.5fr) minmax(0, 1fr) 5.6rem; gap: .15rem 1rem; align-items: baseline; width: 100%; text-align: left; padding: .55rem .6rem .55rem .8rem; border-left: 3px solid var(--kc); border-radius: 0 10px 10px 0; transition: background .2s; }
+.tr.ipo { border-left-style: dashed; border-left-color: color-mix(in srgb, var(--kc) 70%, transparent); }
+.tr:hover { background: color-mix(in srgb, var(--kc) 12%, transparent); }
+.tr.cur { background: color-mix(in srgb, var(--kc) 17%, transparent); }
+.tr-id { font-family: var(--serif-display); font-style: italic; font-size: 1.08rem; color: var(--kc); white-space: nowrap; }
+.tr-where { font-size: .96rem; line-height: 1.35; overflow-wrap: anywhere; }
+.tr-where small, .tr-when small { display: block; font-size: .78rem; color: var(--mute); margin-top: .1rem; }
+.tr-when { font-size: .86rem; line-height: 1.4; color: var(--ink2); }
+.tr.ipo .tr-when > span { font-style: italic; }
+.tr-tag { justify-self: end; font-size: .72rem; color: var(--mute); white-space: nowrap; }
+.tr-tag.on { color: var(--kc); font-weight: 650; }
+.tm-note { margin-top: 2rem; font-size: .84rem; color: var(--mute); line-height: 1.55; max-width: 44rem; }
+.when-soon { max-width: 38rem; margin: 2rem auto 0; text-align: left; padding: 1.2rem 1.3rem; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+.when-soon .jbar { margin-top: 1rem; }
+
+/* ---------- Home: il catalogo ---------- */
+html[data-page="home"] { --tool-h: 0px; }
+html[data-page="home"] #prevCanto, html[data-page="home"] #nextCanto { display: none; }
+.home-btn[aria-current="page"] { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.home { --gut: clamp(1rem, 4vw, 3.5rem); --pw: clamp(8.6rem, 15vw, 11.6rem); padding-bottom: 2rem; overflow-x: clip; }
+.h-hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(29rem, 80svh, 46rem); overflow: hidden; border-bottom: 1px solid var(--line); }
+.h-art { position: absolute; inset: 0; z-index: -2; }
+.h-art img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 28%; display: block; }
+.h-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--bg) 4%, color-mix(in srgb, var(--bg) 78%, transparent) 36%, color-mix(in srgb, var(--bg) 18%, transparent) 72%, transparent), linear-gradient(0deg, var(--bg) 1%, transparent 48%); }
+.h-in { padding: clamp(2rem, 6vh, 4rem) var(--gut) clamp(2.2rem, 6vh, 3.6rem); max-width: 50rem; }
+.h-pills { display: flex; flex-wrap: wrap; gap: .5rem; font-family: var(--sans); }
+.h-in h1 { margin-top: 1rem; font-family: var(--serif-display); font-weight: 400; font-size: clamp(2.7rem, min(9vw, 13vh), 6.2rem); line-height: .98; letter-spacing: -.012em; text-wrap: balance; }
+.h-v { margin-top: 1.1rem; font-style: italic; font-size: clamp(1.05rem, 2.2vw, 1.3rem); line-height: 1.5; color: var(--ink); max-width: 30rem; }
+.h-v span { display: block; }
+.h-v span:nth-child(2) { padding-left: 1.1em; } .h-v span:nth-child(3) { padding-left: 2.2em; color: var(--ink2); }
+.h-meta { margin-top: .9rem; font-family: var(--sans); font-size: .9rem; color: var(--ink2); }
+.h-meta b { color: var(--ink); font-weight: 600; }
+.h-hero .hero-cta { margin-top: 1.4rem; }
+.h-credit { position: absolute; right: var(--gut); bottom: .9rem; font-family: var(--sans); font-size: .72rem; color: var(--ink2); opacity: .8; max-width: 40%; text-align: right; }
+.h-hero.go .h-in > * { animation: rise .9s var(--ease) both; }
+.h-hero.go .h-in > :nth-child(2) { animation-delay: .1s; } .h-hero.go .h-in > :nth-child(3) { animation-delay: .22s; } .h-hero.go .h-in > :nth-child(4) { animation-delay: .34s; } .h-hero.go .h-in > :nth-child(5) { animation-delay: .46s; }
+.h-search { position: relative; z-index: 2; display: flex; align-items: center; gap: .8rem; width: min(46rem, calc(100% - 2 * var(--gut))); margin: -1.7rem auto 0; padding: .95rem 1.2rem; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); box-shadow: 0 14px 44px rgba(0,0,0,.28); font-family: var(--sans); font-size: 1.02rem; color: var(--mute); text-align: left; transition: border-color .25s, transform .25s var(--ease); }
+.h-search:hover { border-color: var(--accent); transform: translateY(-2px); }
+.h-search span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.h-sugg { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; width: min(46rem, calc(100% - 2 * var(--gut))); margin: .9rem auto 0; }
+.h-sec { margin-top: clamp(1.8rem, 4vw, 3rem); }
+.h-sh { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem 1rem; padding: 0 var(--gut); }
+.h-sh h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.1; }
+.h-sh .ct { font-family: var(--sans); font-size: .88rem; color: var(--kc, var(--accent2)); font-weight: 600; }
+.h-sh p { flex-basis: 100%; color: var(--ink2); font-size: .95rem; max-width: 40rem; margin-top: .2rem; }
+.h-sh .chip { margin-left: auto; }
+.cat::before { content: ""; display: block; height: 1px; margin: 0 var(--gut) 1.4rem; background: linear-gradient(90deg, var(--kc), transparent 70%); opacity: .55; }
+.car { position: relative; }
+.track { display: flex; align-items: flex-start; gap: .8rem; overflow-x: auto; padding: 1.2rem var(--gut) 1.7rem; scroll-snap-type: x proximity; scroll-padding-inline: var(--gut); scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+.track::-webkit-scrollbar { display: none; }
+.track > li { flex: none; position: relative; scroll-snap-align: start; }
+.track > li:hover, .track > li:focus-within { z-index: 3; }
+.car-btn { position: absolute; z-index: 6; top: 1.2rem; bottom: 1.7rem; width: clamp(2.6rem, 5vw, 3.6rem); display: none; place-items: center; color: var(--ink); opacity: 0; transition: opacity .25s; }
+.car-btn svg { width: 2rem; height: 2rem; padding: .3rem; border-radius: 50%; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 4px 18px rgba(0,0,0,.35); }
+.car-btn.prev { left: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--bg) 92%, transparent), transparent); }
+.car-btn.next { right: 0; background: linear-gradient(270deg, color-mix(in srgb, var(--bg) 92%, transparent), transparent); }
+.car-btn[disabled] { opacity: 0 !important; pointer-events: none; }
+@media (hover: hover) and (min-width: 701px) {
+  .car-btn { display: grid; }
+  .car:hover .car-btn, .car:focus-within .car-btn { opacity: 1; }
+}
+/* locandine */
+.pz { --h: 20; position: relative; display: block; width: var(--pw); height: calc(var(--pw) * 1.5); border-radius: 12px; overflow: hidden; text-align: left; color: #fff; container-type: inline-size; border: 1px solid rgba(255,255,255,.14); background: linear-gradient(165deg, hsl(var(--h) 52% 30%), hsl(calc(var(--h) + 24) 50% 9%)); transition: transform .35s var(--ease), box-shadow .35s, border-color .3s, filter .3s; }
+.pz .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+img.pz-img { opacity: .9; mix-blend-mode: normal; }
+.pz::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, transparent 28%, rgba(0,0,0,.35) 55%, rgba(0,0,0,.9) 100%); pointer-events: none; transition: opacity .3s; }
+.pz.arr { filter: saturate(.78) brightness(.94); }
+.pz.live { border-color: color-mix(in srgb, var(--accent2) 80%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent2) 60%, transparent), 0 10px 30px color-mix(in srgb, var(--accent2) 22%, transparent); }
+.pz .bd { position: absolute; z-index: 2; top: .55rem; left: .55rem; padding: .08rem .5rem; border-radius: 99px; font-family: var(--sans); font-size: .62rem; font-weight: 600; background: rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(4px); }
+.pz.live .bd { background: var(--accent2); color: #1a1208; border-color: transparent; }
+.pz .num { position: absolute; z-index: 2; left: .6rem; top: 1.9rem; font-family: var(--serif-display); font-style: italic; line-height: 1; white-space: nowrap; font-size: 36cqi; text-shadow: 0 3px 18px rgba(0,0,0,.6); }
+.pz[data-l="3"] .num { font-size: 30cqi; } .pz[data-l="4"] .num { font-size: 25cqi; } .pz[data-l="5"] .num { font-size: 21cqi; } .pz[data-l="6"] .num { font-size: 18cqi; }
+.pz .cap { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: .7rem .7rem .75rem; display: grid; gap: .15rem; font-family: var(--sans); }
+.pz .tt { font-family: var(--serif-display); font-size: 1.1rem; line-height: 1.12; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pz .kk { font-size: .72rem; opacity: .78; }
+.pz .more { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s var(--ease); }
+.pz .more > span { overflow: hidden; min-height: 0; display: grid; gap: .3rem; }
+.pz .ds { margin-top: .45rem; font-family: var(--serif); font-size: .74rem; line-height: 1.35; opacity: .92; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.pz .mt { font-size: .68rem; opacity: .72; }
+.pz .go { justify-self: start; margin-top: .25rem; padding: .22rem .85rem; border-radius: 99px; background: #fff; color: #111; font-size: .74rem; font-weight: 700; }
+.pz:focus-visible { outline: 2px solid var(--accent2); outline-offset: 3px; border-radius: 12px; }
+.pz:focus-visible, .pz.pv { transform: translateY(-6px) scale(1.07); box-shadow: 0 20px 44px rgba(0,0,0,.5); filter: none; }
+.pz:focus-visible .more { grid-template-rows: 1fr; }
+@media (hover: hover) {
+  .pz:hover { transform: translateY(-6px) scale(1.07); box-shadow: 0 20px 44px rgba(0,0,0,.5); filter: none; border-color: rgba(255,255,255,.5); }
+  .pz:hover .more { grid-template-rows: 1fr; }
+}
+/* personaggi */
+.pr { width: clamp(6.6rem, 11vw, 8rem); display: grid; justify-items: center; gap: .15rem; text-align: center; font-family: var(--sans); --h: 20; }
+.pr .ring { width: clamp(5.2rem, 9vw, 6.6rem); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 30% 25%, hsl(var(--h) 55% 38%), hsl(calc(var(--h) + 30) 50% 12%)); border: 2px solid color-mix(in srgb, var(--cc, var(--accent)) 70%, transparent); box-shadow: 0 8px 26px rgba(0,0,0,.3); transition: transform .3s var(--ease), box-shadow .3s; position: relative; }
+.pr .ring::after { content: ""; position: absolute; inset: 5px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2); }
+.pr .mono { font-family: var(--serif-display); font-style: italic; font-size: clamp(2.2rem, 4vw, 3rem); color: #fff; line-height: 1; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
+.pr:hover .ring { transform: scale(1.1); box-shadow: 0 0 0 4px color-mix(in srgb, var(--cc, var(--accent)) 35%, transparent), 0 12px 32px rgba(0,0,0,.4); }
+.pr b { margin-top: .5rem; font-size: .88rem; font-weight: 600; line-height: 1.2; }
+.pr small { font-size: .74rem; color: var(--mute); }
+/* viaggio */
+.dy { --h1: 20; --h2: 40; position: relative; width: clamp(13rem, 22vw, 16rem); min-height: 9.4rem; padding: .9rem 1rem 1rem; border-radius: 14px; overflow: hidden; display: grid; align-content: end; gap: .1rem; text-align: left; color: #fff; font-family: var(--sans); background: linear-gradient(135deg, hsl(var(--h1) 50% 28%), hsl(var(--h2) 48% 11%)); border: 1px solid rgba(255,255,255,.14); transition: transform .3s var(--ease), box-shadow .3s; }
+.dy .dn { position: absolute; top: .1rem; right: .7rem; font-family: var(--serif-display); font-style: italic; font-size: 4.6rem; line-height: 1; opacity: .85; text-shadow: 0 3px 16px rgba(0,0,0,.4); }
+.dy b { font-family: var(--serif-display); font-weight: 400; font-size: 1.3rem; line-height: 1.1; }
+.dy small { font-size: .8rem; opacity: .8; }
+.dy .rg { margin-top: .35rem; font-size: .76rem; font-weight: 600; }
+.dy:hover { transform: translateY(-5px); box-shadow: 0 16px 36px rgba(0,0,0,.4); }
+/* riassunti */
+.rc { width: clamp(14rem, 24vw, 17.5rem); min-height: 11.5rem; padding: 1rem 1.05rem; border-radius: 14px; display: grid; align-content: start; gap: .45rem; text-align: left; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent2); transition: transform .3s var(--ease), border-color .3s; }
+.rc .rn { font-family: var(--serif-display); font-style: italic; font-size: 1.5rem; line-height: 1.1; }
+.rc p { font-size: .88rem; line-height: 1.5; color: var(--ink2); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.rc .chip { justify-self: start; margin-top: auto; }
+.rc.ghost { border-left-style: dashed; border-left-color: var(--mute); background: transparent; }
+.rc.ghost i { display: block; height: 9px; border-radius: 6px; background: linear-gradient(90deg, var(--panel2), var(--panel), var(--panel2)); background-size: 200% 100%; animation: shimmer 2.4s linear infinite; }
+a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--accent); }
+.rc.ghost:hover { transform: none; }
+/* immagini e video */
+.md { position: relative; width: clamp(15rem, 26vw, 19rem); aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; display: block; text-align: left; color: #fff; border: 1px solid var(--line); background: linear-gradient(135deg, var(--panel2), var(--bg)); transition: transform .3s var(--ease), box-shadow .3s; }
+.md img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+.md::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgba(0,0,0,.82)); }
+.md span.c { position: absolute; z-index: 1; left: .8rem; right: .8rem; bottom: .65rem; font-family: var(--sans); font-size: .82rem; line-height: 1.3; text-shadow: 0 1px 6px #000; }
+.md span.k { position: absolute; z-index: 1; top: .6rem; left: .6rem; padding: .08rem .55rem; border-radius: 99px; font-family: var(--sans); font-size: .66rem; background: rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.2); }
+.md .pl { position: absolute; z-index: 1; inset: 0; margin: auto; width: 46px; height: 46px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 28%, transparent); }
+.md .pl svg { width: 20px; height: 20px; fill: currentColor; stroke: none; margin-left: 2px; }
+.md:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0,0,0,.4); }
+.md:hover img { transform: scale(1.06); }
+.h-tabs { display: flex; gap: .4rem; flex-wrap: wrap; padding: .9rem var(--gut) 0; }
+.h-tabs .chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+.h-foot { max-width: 46rem; margin: 3rem auto 0; padding: 1.4rem var(--gut) 0; border-top: 1px solid var(--line); font-family: var(--sans); font-size: .82rem; color: var(--mute); line-height: 1.6; }
+@media (max-width: 700px) {
+  .h-hero { min-height: clamp(27rem, 82svh, 40rem); }
+  .h-art img { object-position: 70% 20%; }
+  .h-hero::before { background: linear-gradient(0deg, var(--bg) 6%, color-mix(in srgb, var(--bg) 82%, transparent) 38%, color-mix(in srgb, var(--bg) 22%, transparent) 75%, transparent); }
+  .h-credit { display: none; }
+  .h-search { margin-top: -1.4rem; padding: .8rem 1rem; font-size: .95rem; }
+  .h-search kbd { display: none; }
+  .home-btn .lbl-long { display: none; }
+}
+
 /* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .when-in { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .tr { grid-template-columns: 4.6rem minmax(0, 1fr) auto; }
+  .tr-when { grid-column: 2 / -1; }
+  .tr-tag { grid-row: 1; grid-column: 3; }
+  #mTime { padding: 3vh .5rem .5rem; }
+  #mTime .box { max-height: 94vh; }
+  #mTime .map-box { padding: 1rem .8rem 1.2rem; }
+  .td-h { top: -1rem; }
+}
+@media (max-width: 560px) {
+  .jb .lg { display: none; } .jb .sh { display: inline; }
+  .w-facts { grid-template-columns: minmax(0, 1fr); }
+  .rs-t { grid-template-columns: 2.2rem minmax(0, 1fr); gap: 0 .8rem; }
+  .rs-n { width: 2.2rem; height: 2.2rem; font-size: 1.15rem; }
+}
 @media (max-width: 1099px) {
   .rail-btn { display: inline-grid; }
   .sheet-rail { display: block; position: fixed; z-index: 75; left: 0; right: 0; bottom: 0; max-height: 78vh; overflow-y: auto; padding: 1.2rem 1.4rem 2rem; border-radius: 22px 22px 0 0; background: var(--panel); border-top: 1px solid var(--line); font-family: var(--sans); transform: translateY(105%); visibility: hidden; transition: transform .4s var(--ease), visibility 0s linear .4s; }
@@ -444,6 +671,8 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
   .seg button { padding: .35rem .6rem; }
   .canto-pick .lbl-long { display: none; }
   #prevCanto, #nextCanto, .top [data-act="help"] { display: none; }
+  .top .brand { display: none; }
+  .top .sp { min-width: 0; }
   .canto-pick { white-space: nowrap; font-size: .85rem; padding: .4rem .65rem; }
   .tool { gap: .3rem; }
   .tool .ib { min-width: 34px; padding: 0 .35rem; }
@@ -464,10 +693,11 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 
 <div id="chrome">
   <header class="top">
-    <button class="brand" data-act="home" aria-label="Torna all'inizio del canto">
+    <button class="brand" data-act="home" aria-label="La Commedia: vai alla home">
       <svg class="i mark" viewBox="0 0 24 24"><path d="M12 21V8M12 8c-3-1-5-3.5-5-6.5M12 8c3-1 5-3.5 5-6.5M12 14c-2.5-.5-4.5-2-5.5-4M12 14c2.5-.5 4.5-2 5.5-4M6 21h12"/></svg>
       <span>La Commedia</span>
     </button>
+    <button class="ib home-btn" data-act="home" id="homeBtn" aria-label="Home" title="Home ( h )"><svg class="i" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5M6 10v10h12V10M10 20v-6h4v6"/></svg><span class="lbl-long">Home</span></button>
     <button class="canto-pick" data-act="map" aria-haspopup="dialog" id="cantoPick">
       <i class="dot"></i><b id="pickLabel">Inferno, Canto I</b>
       <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
@@ -475,6 +705,7 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
     <button class="ib" data-act="prevcanto" id="prevCanto" aria-label="Canto precedente" title="Canto precedente ( [ )"><svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="ib" data-act="nextcanto" id="nextCanto" aria-label="Canto successivo" title="Canto successivo ( ] )"><svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
     <span class="sp"></span>
+    <button class="ib" data-act="time" aria-label="Il viaggio nel tempo" title="Il viaggio nel tempo ( v )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></button>
     <button class="ib" data-act="search" aria-label="Cerca" title="Cerca ( / )"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>/</kbd></button>
     <button class="ib" data-act="theme" aria-label="Cambia tema chiaro/scuro" title="Tema ( t )" id="themeBtn"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
     <button class="ib" data-act="help" aria-label="Scorciatoie da tastiera" title="Scorciatoie ( ? )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></button>
@@ -484,6 +715,7 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
       <span class="ind"></span>
       <button role="radio" data-act="view" data-arg="testo" aria-checked="true">Testo</button>
       <button role="radio" data-act="view" data-arg="para" aria-checked="false">Parafrasi</button>
+      <button role="radio" data-act="view" data-arg="riass" aria-checked="false">Riassunto</button>
       <button role="radio" data-act="view" data-arg="both" aria-checked="false">Affiancati</button>
     </div>
     <span class="stima" title="La fonte non dice a quali versi corrisponde ogni paragrafo di parafrasi: l'abbinamento è stimato."><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>abbinamento stimato</span>
@@ -519,20 +751,27 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
     <div class="s-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> per scorrere</span><span><kbd>Invio</kbd> per aprire</span><span><kbd>Esc</kbd> per chiudere</span></div>
   </div>
 </div>
-<div class="modal" id="mMap" role="dialog" aria-modal="true" aria-label="Mappa dei canti">
+<div class="modal" id="mMap" role="dialog" aria-modal="true" aria-label="Scegli un canto">
   <div class="scrim on" data-act="closemodal"></div>
   <div class="box"><div class="map-box" id="mapBox"></div></div>
+</div>
+<div class="modal" id="mTime" role="dialog" aria-modal="true" aria-label="Il viaggio nel tempo">
+  <div class="scrim on" data-act="closemodal"></div>
+  <div class="box"><div class="map-box" id="timeBox"></div></div>
 </div>
 <div class="modal" id="mHelp" role="dialog" aria-modal="true" aria-label="Scorciatoie da tastiera">
   <div class="scrim on" data-act="closemodal"></div>
   <div class="box"><div class="help-grid">
     <h3>Scorciatoie da tastiera</h3>
     <span><kbd>/</kbd> <kbd>Ctrl</kbd>+<kbd>K</kbd></span><span>Cerca</span>
-    <span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span><span>Testo, parafrasi, affiancati</span>
+    <span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></span><span>Testo, parafrasi, riassunto, affiancati</span>
     <span><kbd>j</kbd> <kbd>k</kbd></span><span>Terzina successiva o precedente</span>
     <span><kbd>Invio</kbd></span><span>Apri i dettagli della terzina scelta</span>
     <span><kbd>[</kbd> <kbd>]</kbd></span><span>Canto precedente o successivo</span>
-    <span><kbd>g</kbd></span><span>Mappa dei canti</span>
+    <span><kbd>h</kbd></span><span>Home, il catalogo dei canti</span>
+    <span><kbd>g</kbd></span><span>Scegli un canto</span>
+    <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd></span><span>Nella home: scorri una fila di locandine</span>
+    <span><kbd>v</kbd></span><span>Il viaggio nel tempo</span>
     <span><kbd>+</kbd> <kbd>-</kbd></span><span>Dimensione del testo</span>
     <span><kbd>n</kbd></span><span>Evidenzia i nomi</span>
     <span><kbd>t</kbd></span><span>Tema chiaro o scuro</span>
@@ -552,6 +791,7 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 <noscript><p style="padding:2rem">Questa pagina richiede JavaScript per mostrare il canto.</p></noscript>
 
 <script src="dati-canto1.js"></script>
+<script src="cronologia.js"></script>
 <script>
 (function () {
 'use strict';
@@ -585,6 +825,7 @@ const ICON = {
   down: '<svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>',
   left: '<svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>',
   right: '<svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>',
+  clock: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
   note: '<svg class="i" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 13h8M8 17h5"/></svg>'
 };
 
@@ -641,6 +882,42 @@ function deco(text) {
 }
 
 /* ============================================================
+   Cronologia del viaggio (dati: cronologia.js)
+   ============================================================ */
+const CR = window.CRONOLOGIA;
+const CRON = []; ['inferno', 'purgatorio', 'paradiso'].forEach(k => CR.canti[k].forEach(c => { c.k = k; c.key = k + '-' + c.n; c.i = CRON.length; CRON.push(c); }));
+const CRON_OF = {}; CRON.forEach(c => { CRON_OF[c.key] = c; });
+const DAYS = CR.giorni.map(d => Object.assign({}, d, { items: CRON.filter(c => c.giorno_viaggio === d.n) }));
+const DAYL = ['Ven 8', 'Sab 9', 'Dom 10', 'Lun 11', 'Mar 12', 'Mer 13', 'Gio 14'], DAYS1 = ['V', 'S', 'D', 'L', 'M', 'M', 'G'];
+const SHORT = { inferno: 'Inf.', purgatorio: 'Purg.', paradiso: 'Par.' };
+const CERC = { inferno: 'Cerchio', purgatorio: 'Cornice', paradiso: 'Cielo' };
+const cerc = c => c.cerchio === '\u2014' ? '' : CERC[c.k] + ' ' + c.cerchio;
+/* Grassetto e corsivo della fonte (**x**, *x*) senza altro markdown; `f` tratta il testo semplice. */
+function inl(t, f) { return t.split(/(\*\*[^*]+\*\*|\*[^*\n]+\*)/).map(x => x.startsWith('**') ? '<strong>' + f(x.slice(2, -2)) + '</strong>' : (x.length > 2 && x.charAt(0) === '*' ? '<em>' + f(x.slice(1, -1)) + '</em>' : f(x))).join(''); }
+const plain = t => t.replace(/\*\*?/g, '');
+const IPO = ' <span class="ipo-b" title="Orario ipotetico: ipotesi di lettura, non dichiarata dal testo">ipotetico</span>';
+const momento = c => inl(c.momento.replace(' (ipotetico)', ''), esc) + (c.ipotetico ? IPO : '');
+function jbar(i, click) {
+  const cd = CRON[i].giorno_viaggio;
+  return '<div class="jbar" role="img" aria-label="Giorno ' + cd + ' di 7, canto ' + (i + 1) + ' di 100">' + DAYS.map((d, x) => {
+    const n = d.items.length, f = clamp((i - d.items[0].i + 1) / n, 0, 1);
+    return '<' + (click ? 'button type="button" data-act="timeday" data-arg="' + d.n + '" title="Giorno ' + d.n + ': ' + esc(d.nome) + '"' : 'div') + ' class="jb' + (cd === d.n ? ' on' : '') + '" style="flex:' + n + ' 1 0;--f:' + f.toFixed(3) + '"><i></i><span><b class="lg">' + DAYL[x] + '</b><b class="sh">' + DAYS1[x] + '</b></span></' + (click ? 'button' : 'div') + '>';
+  }).join('') + '</div>';
+}
+function whenCard(c) {
+  const cl = cerc(c);
+  return '<div class="when-card k-' + c.k + '"><h2>Dove e quando siamo</h2><dl class="w-facts">' +
+    '<div class="wide"><dt>Luogo</dt><dd>' + esc(c.luogo) + (cl ? '<small>' + esc(cl) + '</small>' : '') + '</dd></div>' +
+    '<div><dt>Giorno</dt><dd>' + esc(c.giorno) + '</dd></div><div><dt>Data</dt><dd>' + esc(c.data) + '</dd></div>' +
+    '<div class="wide"><dt>Momento della giornata</dt><dd>' + momento(c) + '</dd></div></dl></div>';
+}
+function whenProg(c, btn) {
+  const d = DAYS[c.giorno_viaggio - 1];
+  return '<div class="w-prog"><p class="t"><span><b>Giorno ' + d.n + ' di 7</b>, ' + esc(d.nome) + '</span><span>Canto ' + (c.i + 1) + ' di 100</span></p>' + jbar(c.i, false) +
+    (btn ? '<button class="btn" data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button>' : '') + '</div>';
+}
+
+/* ============================================================
    Stato e preferenze
    ============================================================ */
 const DEF = { theme: document.documentElement.dataset.theme || 'dark', size: 20, view: 'testo', names: true };
@@ -648,6 +925,8 @@ let prefs = Object.assign({}, DEF);
 try { prefs = Object.assign(prefs, JSON.parse(localStorage.getItem('dc-prefs') || '{}')); } catch (e) {}
 const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(prefs)); } catch (e) {} };
 let cur = { cantica: 'inferno', canto: 1 };
+let isHome = true;        // true: si vede la home (catalogo), cur resta l'ultimo canto aperto
+let homeY = 0;            // posizione di scorrimento della home, per il tasto indietro
 let sel = null;          // numero terzina selezionata
 let stack = [];          // pila del drawer
 let lbIdx = 0;
@@ -658,7 +937,7 @@ function applyPrefs() {
   const r = document.documentElement;
   r.dataset.theme = prefs.theme;
   r.style.setProperty('--fs', prefs.size);
-  $('#seg').style.setProperty('--i', ['testo', 'para', 'both'].indexOf(prefs.view));
+  $('#seg').style.setProperty('--i', ['testo', 'para', 'riass', 'both'].indexOf(prefs.view));
   $$('#seg button').forEach(b => b.setAttribute('aria-checked', b.dataset.arg === prefs.view));
   $('#namesBtn').setAttribute('aria-pressed', prefs.names);
   document.body.classList.toggle('names-off', !prefs.names);
@@ -700,10 +979,15 @@ function renderCanto() {
   /* percorso */
   const stops = E.map((e, i) => '<li class="stop" data-s="' + i + '"><i class="dot"></i><button data-act="ep" data-arg="' + e.n + '"><span class="st">' + esc(e.titolo) + '</span><span class="sr">' + rng(e.da, e.a) + '</span></button></li>').join('') +
     '<li class="stop" data-s="' + E.length + '"><i class="dot"></i><button data-act="endcanto"><span class="st">Fine del canto</span><span class="sr">v. ' + D.n_versi + '</span></button></li>';
-  const more = '<div class="rail-more"><button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button><button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button><button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button><button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button></div>';
+  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button><button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button><button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button><button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button><button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button><button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button></div>';
   const railHTML = '<h2>Il sentiero</h2><ol class="path" id="path"><span class="fill" id="pFill"></span><span class="walker" id="walker"></span>' + stops + '</ol>' + more;
 
-  h += '<div class="shell"><nav class="rail" id="rail" aria-label="Percorso del canto">' + railHTML + '</nav><main class="read" id="main"><div class="col" id="col">';
+  h += '<section class="when" aria-label="Dove e quando siamo"><div class="when-in">' + whenCard(CRON_OF['inferno-1']) + whenProg(CRON_OF['inferno-1'], true) + '</div></section>';
+  const R = D.riassunto;
+  const rsT = t => { const e = E[t.episodio - 1]; return '<article class="rs-t" id="riass-' + t.n + '"><span class="rs-n" aria-hidden="true">' + t.n + '</span><div><h3>' + esc(t.titolo) + '</h3>' +
+    t.blocchi.map(b => b.tipo === 'p' ? '<p class="rs-b">' + inl(b.testo, deco) + '</p>' : '<ul>' + b.voci.map(v => '<li>' + inl(v, deco) + '</li>').join('') + '</ul>').join('') +
+    '<div class="rs-go"><button class="chip" data-act="rsgo" data-arg="' + e.n + '">' + ICON.jump + 'Leggi i versi ' + e.da + '\u2013' + e.a + '</button></div></div></article>'; };
+  h += '<div class="shell"><nav class="rail" id="rail" aria-label="Percorso del canto">' + railHTML + '</nav><main class="read" id="main"><div class="col" id="col"><div class="rs-intro">' + R.intro.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</div>';
   E.forEach(e => {
     const ts = T.filter(t => t.da >= e.da && t.a <= e.a);
     const ps = P.filter(p => p.da >= e.da && p.a <= e.a);
@@ -716,7 +1000,7 @@ function renderCanto() {
       vids.map(v => '<button class="chip" data-act="video" data-arg="' + v.n + '">' + ICON.vid + 'Video ' + v.n + '</button>').join('') + '</div>' +
       '<div class="ep-sum" id="sum-' + e.n + '"><div><p>' + deco(e.testo) + '</p></div></div>' +
       (imgs.length ? '<div class="thumbs">' + imgs.map(im => '<button data-act="img" data-arg="' + im.n + '" aria-label="Apri l\'immagine: ' + esc(im.didascalia) + '" title="' + esc(im.didascalia) + '"><img src="' + im.file + '" alt="" loading="lazy"></button>').join('') + '</div>' : '') +
-      '</header>';
+      '</header><div class="rs-ep">' + R.tappe.filter(t => t.episodio === e.n).map(rsT).join('') + '</div>';
     ps.forEach(p => {
       const tz = ts.filter(t => t.p === p.n - 1);
       h += '<div class="row" data-p="' + p.n + '" id="row-' + p.n + '"><div class="t">' + tz.map(terzHTML).join('') + '</div>' +
@@ -724,6 +1008,8 @@ function renderCanto() {
     });
     h += '</section>';
   });
+  h += '<div class="rs-end">' + R.chiusa.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</div>' +
+    '<section class="rs-senso" id="riass-senso"><h2>Il senso del canto</h2>' + D.senso.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</section>';
   h += '<div class="end-card" id="endcanto"><p class="v1">' + esc(T[T.length - 1].versi[0][1]) + '</p><p style="margin-top:.5rem;color:var(--ink2);font-family:var(--sans);font-size:.92rem">Fine del Canto I. Il cammino continua.</p>' +
     '<div class="nav"><button class="btn pri" data-act="nextcanto">Canto II ' + ICON.right + '</button><button class="btn" data-act="goto" data-arg="sec-voci">Esplora personaggi e luoghi</button></div></div>';
   h += '</div></main></div>';
@@ -739,9 +1025,9 @@ function renderCanto() {
     '<div class="filters" role="group" aria-label="Filtra"><button class="chip" data-act="filter" data-arg="all" aria-pressed="true">Tutti</button><button class="chip" data-act="filter" data-arg="persone" aria-pressed="false">Personaggi</button><button class="chip" data-act="filter" data-arg="simboli" aria-pressed="false">Simboli</button><button class="chip" data-act="filter" data-arg="luoghi" aria-pressed="false">Luoghi</button></div><div class="cards" id="cards">' + cards + '</div></section>' +
     '<section id="sec-img"><div class="sec-h"><h2>Immagini</h2><p>Quattro illustrazioni legate agli episodi del canto.</p></div><div class="gal">' + gal + '</div></section>' +
     '<section id="sec-video"><div class="sec-h"><h2>Video</h2><p>Per ripassare con la voce e le immagini.</p></div><div class="vids">' + vids + '</div></section>' +
-    '<section id="sec-interp"><div class="sec-h"><h2>Il senso del canto</h2><p>L\'interpretazione complessiva, nelle parole della fonte.</p></div><div class="prose"><div class="clamp" id="clamp">' + interp + '</div><button class="btn more-btn" data-act="more" id="moreBtn">Continua a leggere</button></div>' +
+    '<section id="sec-interp"><div class="sec-h"><h2>Interpretazione</h2><p>L\'interpretazione complessiva, nelle parole della fonte.</p></div><div class="prose"><div class="clamp" id="clamp">' + interp + '</div><button class="btn more-btn" data-act="more" id="moreBtn">Continua a leggere</button></div>' +
     '<div class="approf"><h3>' + esc(app0.titolo) + '</h3><p style="color:var(--ink2);font-size:.98rem">' + deco(app0.testo.slice(0, 330).replace(/\s+\S*$/, '')) + '…</p><div class="d-actions"><button class="btn" data-act="approf" data-arg="0">Leggi l\'approfondimento</button></div></div></section>' +
-    '<div class="foot">Prototipo dell\'interfaccia. Solo il Canto I dell\'Inferno contiene dati reali, estratti dalla pagina d\'origine (' + esc(D.sorgente) + '); gli altri canti sono segnaposto. L\'abbinamento tra parafrasi e versi è stimato dall\'archivio, non indicato dalla fonte. Le categorie dei personaggi e i rimandi ad altri canti sono aggiunte editoriali di prova.</div></div>';
+    '<div class="foot">Prototipo dell\'interfaccia. Solo il Canto I dell\'Inferno contiene dati reali di testo, estratti dalla pagina d\'origine (' + esc(D.sorgente) + '); gli altri canti sono segnaposto. L\'abbinamento tra parafrasi e versi è stimato dall\'archivio, non indicato dalla fonte. Le categorie dei personaggi e i rimandi ad altri canti sono aggiunte editoriali di prova. Il Riassunto e «Il senso del canto» sono tratti dal commento scritto a mano per questo canto. La cronologia del viaggio (luoghi, giorni e orari di tutti i cento canti) viene dalla tabella di lavoro: gli orari segnati «ipotetico» sono ipotesi di lettura, e i giorni da 1 a 7 sono un conteggio editoriale.</div></div>';
   return h;
 }
 function videoHTML(v) {
@@ -753,29 +1039,251 @@ function renderSoon(cantica, canto) {
   const c = CANTICHE[cantica];
   return '<section class="soon"><div><div class="rom" aria-hidden="true">' + ROMAN(canto) + '</div><h1>' + c.nome + ', Canto ' + ROMAN(canto) + '</h1>' +
     '<p>Questo canto è ancora in cammino. Quando sarà pronto troverai qui testo, parafrasi, tappe, personaggi, immagini e video, con lo stesso percorso del Canto I.</p>' +
+    '<div class="when-soon">' + whenCard(CRON_OF[cantica + '-' + canto]) + whenProg(CRON_OF[cantica + '-' + canto], true) + '</div>' +
     '<div class="ghost" aria-hidden="true"><i style="width:92%"></i><i style="width:70%"></i><i style="width:84%"></i><i style="width:56%"></i></div>' +
-    '<div class="nav"><button class="btn pri" data-act="canto" data-arg="inferno-1">Torna al Canto I dell\'Inferno</button><button class="btn" data-act="map">Mappa dei canti</button></div>' +
+    '<div class="nav"><button class="btn pri" data-act="canto" data-arg="inferno-1">Torna al Canto I dell\'Inferno</button><button class="btn" data-act="map">Scegli un canto</button><button class="btn" data-act="home">Torna alla home</button></div>' +
     '<div class="nav" style="margin-top:.8rem"><button class="btn" data-act="prevcanto">' + ICON.left + ' Precedente</button><button class="btn" data-act="nextcanto">Successivo ' + ICON.right + '</button></div></div></section>';
 }
+
+/* ============================================================
+   Home: il catalogo dei canti (stile "locandine")
+   ============================================================ */
+let homeIO = null;
+const LASTK = 'dc-last';
+let lastSavedT = -1;
+function loadLast() { try { const o = JSON.parse(localStorage.getItem(LASTK) || 'null'); return o && o.k === 'inferno-1' && o.t > 1 && o.t <= T.length ? o : null; } catch (e) { return null; } }
+function saveLast(t) { if (t === lastSavedT) return; lastSavedT = t; try { localStorage.setItem(LASTK, JSON.stringify({ k: 'inferno-1', t: t })); } catch (e) {} }
+
+const TITLE_I = 'La selva oscura';   /* titolo noto del Canto I; per gli altri canti il segnaposto viene dal luogo in cronologia.js */
+const cap1 = s => s.charAt(0).toUpperCase() + s.slice(1);
+const cutAt = s => s.split(/[,;:]/)[0].trim();
+function placeTitle(c) {
+  if (c.key === 'inferno-1') return { t: TITLE_I, sub: '' };
+  const raw = c.luogo.split(';')[0].trim();
+  const par = (raw.match(/\(([^)]*)\)/) || [])[1] || '';
+  const bare = raw.replace(/\s*\([^)]*\)/g, '').trim();
+  let t;
+  if (/\s–\s/.test(bare)) t = cutAt(bare.split(/\s–\s/).slice(1).join(' – '));
+  else if (/^(Cerchio|Cornice|Cielo)\s+[IVX]+/.test(bare)) {
+    const rest = bare.split(',').slice(1).join(',').trim();
+    t = rest && !/^bolg|^girone/.test(rest) ? cutAt(rest) : '';
+    if (!t || /→/.test(t)) { t = par ? cap1(par) : bare; return { t: t, sub: '' }; }
+  } else t = cutAt(bare);
+  return { t: cap1(t), sub: par && cap1(par) !== cap1(t) ? cap1(par) : '' };
+}
+/* Numero di cerchio / cornice / cielo come numero romano ("4 → 5" diventa "IV–V"). */
+function cercNums(c) { return (String(c.cerchio).match(/\d+/g) || []).map(Number); }
+function cercLabel(c) {
+  const nn = cercNums(c); if (!nn.length) return '';
+  if (c.k === 'paradiso' && nn.length === 1 && nn[0] === 10) return 'Empireo';
+  return CERC[c.k] + ' ' + nn.map(ROMAN).join('\u2013');
+}
+/* Tonalità (0-360) che dà il colore di fondo a una locandina: cambia con il cerchio, la cornice o il cielo. */
+const HUE = {
+  inferno: [150, 42, 330, 28, 46, 195, 12, 2, 22, 205],
+  purgatorio: [195, 28, 36, 44, 56, 70, 100, 135],
+  paradiso: [30, 225, 200, 330, 45, 8, 270, 35, 235, 255, 48]
+};
+function hueOf(c) {
+  const i = cercNums(c)[0] || 0;
+  if (i === 0) { if (c.k === 'inferno') return [0, 150, 40, 265][c.n] || 150; if (c.k === 'purgatorio') return c.n >= 28 ? 125 + (c.n - 28) * 6 : 195 + c.n * 3; return 30; }
+  return HUE[c.k][i] != null ? HUE[c.k][i] : 20;
+}
+/* Illustrazioni generate (SVG): un disegno per cantica e per luogo, deterministico. */
+const sr = seed => { let s = (seed * 7919 + 13) % 2147483646 + 1; return () => (s = (s * 16807) % 2147483647) / 2147483647; };
+function artSVG(k, i, n) {
+  const r = sr(n * 31 + (k === 'purgatorio' ? 1000 : k === 'paradiso' ? 2000 : 0));
+  const f = x => x.toFixed(1);
+  const stars = (cnt, ymax) => { let o = ''; for (let q = 0; q < cnt; q++) o += '<circle cx="' + f(r() * 200) + '" cy="' + f(r() * ymax) + '" r="' + f(.5 + r() * 1.1) + '" fill="#fff" opacity="' + f(.25 + r() * .5) + '"/>'; return o; };
+  const W = 'rgba(255,236,210,'; let s = '';
+  if (k === 'inferno') {
+    if (i === 0) {
+      if (n === 3) s = '<path d="M38 300V132a62 62 0 0 1 124 0v168z" fill="rgba(0,0,0,.55)" stroke="' + W + '.75)" stroke-width="2"/><path d="M62 300V138a38 38 0 0 1 76 0v162" fill="none" stroke="' + W + '.3)" stroke-width="1.5"/><path d="M100 98v202M82 300v-90M118 300v-90" stroke="' + W + '.18)"/>';
+      else if (n === 2) s = '<circle cx="142" cy="136" r="34" fill="rgba(255,205,130,.28)"/><circle cx="142" cy="136" r="15" fill="rgba(255,226,170,.9)"/><path d="M-10 300V214Q54 118 128 168T214 150V300z" fill="rgba(0,0,0,.5)"/><path d="M-10 300V250Q70 196 140 232T214 214V300z" fill="rgba(0,0,0,.4)"/>';
+      else { s = '<circle cx="150" cy="196" r="46" fill="rgba(255,150,70,.22)"/><circle cx="150" cy="196" r="17" fill="rgba(255,205,130,.9)"/>'; for (let q = 0; q < 9; q++) { const x = 8 + q * 22 + r() * 10, w = 4 + r() * 9, l = (r() - .5) * 14; s += '<path d="M' + f(x - w / 2) + ' 300L' + f(x + l) + ' 40L' + f(x + l + w * .6) + ' 40L' + f(x + w / 2) + ' 300z" fill="rgba(0,0,0,' + f(.35 + r() * .45) + ')"/>'; } }
+    } else {
+      s = '<path d="M12 62Q60 250 100 288Q140 250 188 62" fill="rgba(0,0,0,.28)"/>';
+      for (let j = 0; j <= 9; j++) { const y = 62 + j * 22, rx = 90 - j * 9, on = j === i; s += '<ellipse cx="100" cy="' + y + '" rx="' + rx + '" ry="' + f(Math.max(2, rx * .17)) + '" fill="' + (on ? 'rgba(255,190,110,.34)' : 'none') + '" stroke="' + W + (on ? '.95' : '.2') + ')" stroke-width="' + (on ? 2.4 : 1) + '"/>'; }
+    }
+    for (let q = 0; q < 14; q++) s += '<circle cx="' + f(r() * 200) + '" cy="' + f(150 + r() * 150) + '" r="' + f(.6 + r() * 1.3) + '" fill="rgba(255,170,90,' + f(.25 + r() * .5) + ')"/>';
+  } else if (k === 'purgatorio') {
+    s = stars(26, 130);
+    if (i === 0 && n >= 28) {
+      s += '<path d="M-10 300V232Q100 190 210 232V300z" fill="rgba(0,0,0,.4)"/><path d="M-10 300 Q60 240 120 262T210 250" fill="none" stroke="' + W + '.5)" stroke-width="2"/><rect x="96" y="176" width="9" height="76" rx="3" fill="rgba(0,0,0,.55)"/>';
+      for (let q = 0; q < 7; q++) s += '<circle cx="' + f(66 + r() * 70) + '" cy="' + f(128 + r() * 56) + '" r="' + f(20 + r() * 16) + '" fill="rgba(' + (q % 2 ? '255,236,200' : '170,230,190') + ',.2)"/>';
+    } else if (i === 0) {
+      s += '<path d="M40 232L100 60L160 232z" fill="rgba(0,0,0,.35)"/><path d="M-10 300V248Q30 232 60 248T120 248T180 248T214 240V300z" fill="rgba(0,0,0,.45)"/><path d="M0 270Q30 258 60 270T120 270T180 270T210 266" fill="none" stroke="' + W + '.4)" stroke-width="1.4"/><path d="M0 286Q30 274 60 286T120 286T180 286T210 282" fill="none" stroke="' + W + '.25)" stroke-width="1.2"/><path d="M150 40a16 16 0 1 0 14 22a12 12 0 1 1 -14 -22z" fill="rgba(255,240,200,.85)"/>';
+    } else {
+      s += '<path d="M10 276L100 58L190 276z" fill="rgba(0,0,0,.28)"/>';
+      for (let j = 1; j <= 7; j++) { const w = 168 - j * 15, y = 274 - j * 29, on = j === i; s += '<rect x="' + f(100 - w / 2) + '" y="' + y + '" width="' + f(w) + '" height="22" rx="4" fill="' + (on ? 'rgba(255,235,200,.6)' : 'rgba(0,0,0,.22)') + '" stroke="' + W + (on ? '.95' : '.22') + ')" stroke-width="' + (on ? 2 : 1) + '"/>'; }
+      s += '<circle cx="100" cy="46" r="7" fill="rgba(180,240,200,.9)"/><circle cx="100" cy="46" r="16" fill="rgba(180,240,200,.22)"/>';
+    }
+  } else {
+    s = stars(46, 300);
+    const cx = 100, cy = 168;
+    if (i === 10 || n >= 30) {
+      for (let p = 0; p < 16; p++) s += '<ellipse cx="100" cy="112" rx="11" ry="52" transform="rotate(' + (p * 22.5) + ' 100 168)" fill="rgba(255,240,200,.1)" stroke="' + W + '.5)" stroke-width="1"/>';
+      s += '<circle cx="100" cy="168" r="30" fill="rgba(255,236,170,.4)"/><circle cx="100" cy="168" r="11" fill="#fff"/>';
+    } else {
+      const a = (n * 47 % 360) * Math.PI / 180;
+      for (let j = 1; j <= 9; j++) { const rr = 9 + j * 10, on = j === i; s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + rr + '" fill="none" stroke="' + W + (on ? '.9' : '.2') + ')" stroke-width="' + (on ? 1.8 : 1) + '"' + (on ? '' : ' stroke-dasharray="2 4"') + '/>'; if (on) s += '<circle cx="' + f(cx + rr * Math.cos(a)) + '" cy="' + f(cy + rr * Math.sin(a)) + '" r="9" fill="rgba(255,236,170,.9)"/><circle cx="' + f(cx + rr * Math.cos(a)) + '" cy="' + f(cy + rr * Math.sin(a)) + '" r="20" fill="rgba(255,236,170,.25)"/>'; }
+      s += '<circle cx="' + cx + '" cy="' + cy + '" r="3.5" fill="#fff"/>';
+      if (i === 0) s += '<path d="M100 150V40M92 52l8-12 8 12" fill="none" stroke="' + W + '.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>';
+    }
+  }
+  return s;
+}
+function cantoDesc(c) {
+  if (c.key === 'inferno-1') { const ss = sentences(D.argomento.sintesi); return ss.slice(0, 2).join(' '); }
+  return c.luogo;
+}
+function posterHTML(o, tab) {
+  return '<li><button class="pz ' + (o.live ? 'live' : 'arr') + '" style="--h:' + o.h + '" data-act="canto" data-arg="' + o.key + '" data-l="' + Math.min(o.num.length, 6) + '" tabindex="' + (tab ? 0 : -1) + '" aria-label="' + esc(o.label) + '">' +
+    (o.img ? '<img class="art" src="' + o.img + '" alt="" loading="lazy" decoding="async">' : '<svg class="art" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + o.art + '</svg>') +
+    '<span class="bd">' + (o.live ? 'Disponibile' : 'In arrivo') + '</span><span class="num" aria-hidden="true">' + o.num + '</span>' +
+    '<span class="cap"><span class="tt">' + esc(o.title) + '</span>' + (o.kicker ? '<span class="kk">' + esc(o.kicker) + '</span>' : '') +
+    '<span class="more"><span><span class="ds">' + esc(o.desc) + '</span><span class="mt">' + esc(o.meta) + '</span><span class="go">Apri</span></span></span></span></button></li>';
+}
+function cantoPoster(c, tab) {
+  const live = c.key === 'inferno-1', pt = placeTitle(c);
+  return posterHTML({
+    key: c.key, num: c.romano, live: live, h: hueOf(c), title: pt.t, kicker: cercLabel(c) || (live ? '' : CANTICHE[c.k].nome),
+    desc: cantoDesc(c), meta: c.giorno + ', ' + c.data, art: artSVG(c.k, cercNums(c)[0] || 0, c.n), img: live ? D.immagini[1].file : '',
+    label: CANTICHE[c.k].nome + ', Canto ' + c.romano + ': ' + pt.t + (live ? '. Disponibile.' : '. In arrivo.')
+  }, tab);
+}
+function carousel(label, items, attrs) {
+  return '<div class="car"' + (attrs || '') + '><button class="car-btn prev" data-act="carousel" data-arg="-1" aria-label="Scorri indietro: ' + esc(label) + '" disabled>' + ICON.left + '</button>' +
+    '<ul class="track" role="list" aria-label="' + esc(label) + '">' + items + '</ul>' +
+    '<button class="car-btn next" data-act="carousel" data-arg="1" aria-label="Scorri avanti: ' + esc(label) + '">' + ICON.right + '</button></div>';
+}
+const secHead = (id, title, count, sub, extra) => '<header class="h-sh"><h2 id="' + id + '">' + title + '</h2>' + (count ? '<span class="ct">' + count + '</span>' : '') + (extra || '') + (sub ? '<p>' + sub + '</p>' : '') + '</header>';
+const hashHue = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; };
+
+/* Luoghi dell'oltretomba: [indice, nome, descrizione]; gli indici seguono il campo "cerchio" della cronologia. */
+const LUOGHI = {
+  inferno: [[0, 'Antinferno', 'La porta, gli ignavi e il fiume Acheronte'], [1, 'Limbo', 'Gli spiriti magni e chi visse prima di Cristo'], [2, 'Lussuriosi', 'La bufera infernale'], [3, 'Golosi', 'La pioggia eterna e Cerbero'], [4, 'Avari e prodighi', 'Il cerchio di Pluto'], [5, 'Iracondi e accidiosi', 'La palude dello Stige'], [6, 'Eretici', 'Le tombe infuocate della città di Dite'], [7, 'Violenti', 'Il Flegetonte, la selva dei suicidi, il sabbione'], [8, 'Malebolge', 'Dieci bolge per i fraudolenti'], [9, 'Cocito', 'Il lago ghiacciato dei traditori']],
+  purgatorio: [[0, 'Antipurgatorio', 'La spiaggia e i balzi di chi attende'], [1, 'Superbi', 'Prima cornice'], [2, 'Invidiosi', 'Seconda cornice'], [3, 'Iracondi', 'Terza cornice'], [4, 'Accidiosi', 'Quarta cornice'], [5, 'Avari e prodighi', 'Quinta cornice'], [6, 'Golosi', 'Sesta cornice'], [7, 'Lussuriosi', 'Settima cornice'], [8, 'Paradiso terrestre', 'La cima del monte, Matelda e Beatrice']],
+  paradiso: [[1, 'Luna', 'Primo cielo'], [2, 'Mercurio', 'Secondo cielo'], [3, 'Venere', 'Terzo cielo'], [4, 'Sole', 'Quarto cielo'], [5, 'Marte', 'Quinto cielo'], [6, 'Giove', 'Sesto cielo'], [7, 'Saturno', 'Settimo cielo'], [8, 'Stelle Fisse', 'Ottavo cielo'], [9, 'Primo Mobile', 'Nono cielo'], [10, 'Empireo', 'La rosa dei beati e la visione di Dio']]
+};
+function luogoItems(k, i) {
+  if (k === 'inferno' && i === 0) return CRON.filter(c => c.k === k && c.n === 3);
+  if (k === 'purgatorio' && i === 0) return CRON.filter(c => c.k === k && c.n <= 9);
+  if (k === 'purgatorio' && i === 8) return CRON.filter(c => c.k === k && c.n >= 28);
+  return CRON.filter(c => c.k === k && cercNums(c).indexOf(i) >= 0);
+}
+function luogoPoster(k, d, tab) {
+  const i = d[0], its = luogoItems(k, i), first = its[0];
+  const rom = its.length > 1 ? 'Canti ' + its[0].romano + '\u2013' + its[its.length - 1].romano : 'Canto ' + first.romano;
+  const kk = k === 'inferno' ? (i ? 'Cerchio ' + ROMAN(i) : 'Soglia') : k === 'purgatorio' ? (i && i < 8 ? 'Cornice ' + ROMAN(i) : 'Soglia') : 'Cielo ' + ROMAN(i);
+  const live = its.some(c => c.key === 'inferno-1');
+  const hh = hueOf({ k: k, n: first.n, cerchio: i === 8 && k === 'purgatorio' ? '\u2014' : i === 0 ? '\u2014' : String(i) });
+  return posterHTML({ key: first.key, num: i > 0 && !(k === 'purgatorio' && i === 8) ? ROMAN(i) : '\u00b7', live: live, h: hh, title: d[1], kicker: kk, desc: d[2], meta: rom,
+    art: artSVG(k, k === 'purgatorio' && i === 8 ? 0 : i, k === 'purgatorio' && i === 8 ? 28 : first.n), label: d[1] + ', ' + kk + ': ' + rom + '. ' + d[2] }, tab);
+}
+
+function renderHome() {
+  const last = loadLast(), c1 = CRON_OF['inferno-1'], im = D.immagini[0], v1 = T[0].versi.map(v => v[1]);
+  let h = '<div class="home" id="home">';
+  /* copertina */
+  h += '<section class="h-hero" id="hHero" data-k="inferno" aria-labelledby="hh1"><div class="h-art" aria-hidden="true"><img src="' + im.file + '" alt="" fetchpriority="high"></div><div class="h-in">' +
+    '<div class="h-pills"><span class="chip acc"><i class="dot" style="width:8px;height:8px;border-radius:50%;background:var(--accent)"></i>Inferno, Canto I</span>' + (last ? '<span class="chip">Riprendi da dove eri</span>' : '<span class="chip">Da qui si comincia</span>') + '</div>' +
+    '<h1 id="hh1">' + TITLE_I + '</h1><p class="h-v">' + v1.map(s => '<span>' + esc(s) + '</span>').join('') + '</p>' +
+    '<p class="h-meta"><b>Giorno 1</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' + D.n_versi + ' versi, ' + E.length + ' tappe.</p>' +
+    '<div class="hero-cta">' + (last ? '<button class="btn pri" data-act="resume" data-arg="' + last.t + '">' + ICON.play.replace('<svg ', '<svg width="16" height="16" fill="currentColor" ') + 'Riprendi dal verso ' + T[last.t - 1].da + '</button><button class="btn" data-act="canto" data-arg="inferno-1">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-arg="inferno-1">' + ICON.play.replace('<svg ', '<svg width="16" height="16" fill="currentColor" ') + 'Leggi il canto</button>') +
+    '<button class="btn" data-act="rsopen">' + ICON.note + 'Riassunto</button></div></div><p class="h-credit">' + esc(im.didascalia) + '</p></section>';
+  /* ricerca */
+  h += '<button class="h-search" data-act="search" aria-label="Cerca nel sito">' + '<svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Cerca un verso, un personaggio, un luogo\u2026</span><kbd>/</kbd></button>' +
+    '<div class="h-sugg">' + ['Virgilio', 'lupa', 'veltro', 'selva', 'Beatrice', 'Mantova'].map(s => '<button class="chip" data-act="hsq" data-arg="' + s + '">' + s + '</button>').join('') + '</div>';
+  /* le tre cantiche */
+  Object.keys(CANTICHE).forEach(k => {
+    const cs = CRON.filter(c => c.k === k);
+    h += '<section class="h-sec cat k-' + k + '" data-k="' + k + '" aria-labelledby="cat-' + k + '">' + secHead('cat-' + k, CANTICHE[k].nome, CANTICHE[k].canti + ' canti', CANTICHE[k].tag) +
+      carousel(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0)).join('')) + '</section>';
+  });
+  /* personaggi */
+  const pers = VOCI.filter(v => v.cat !== 'luoghi');
+  h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le guide, gli incontri e le tre fiere del Canto I. Tocca un volto per vedere dove compare.') +
+    carousel('Personaggi', pers.map(v => '<li><button class="pr cat-' + v.cat + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + (v.cat === 'persone' ? 'Personaggio' : 'Simbolo') + '</small></button></li>').join('')) + '</section>';
+  /* viaggio */
+  h += '<section class="h-sec" aria-labelledby="h-via">' + secHead('h-via', 'Il viaggio giorno per giorno', '7 giorni', 'Dalla notte nella selva del 7 aprile al 14 aprile 1300, in cento canti.', '<button class="chip" data-act="time">' + ICON.clock + 'Apri la cronologia</button>') +
+    carousel('I sette giorni del viaggio', DAYS.map(d => {
+      const a = d.items[0], b = d.items[d.items.length - 1];
+      return '<li><button class="dy" style="--h1:' + hueOf(a) + ';--h2:' + hueOf(b) + '" data-act="daygo" data-arg="' + d.n + '"><span class="dn" aria-hidden="true">' + d.n + '</span><small>Giorno ' + d.n + '</small><b>' + esc(d.nome) + '</b><small>' + esc(d.data) + '</small><span class="rg">' + SHORT[a.k] + ' ' + a.romano + ' \u2013 ' + (a.k === b.k ? '' : SHORT[b.k] + ' ') + b.romano + ', ' + d.items.length + ' canti</span></button></li>';
+    }).join('')) + '</section>';
+  /* riassunti */
+  const R = D.riassunto, first = plain(R.intro[0]);
+  const ghosts = CRON.slice(1, 9).map(c => '<li><div class="rc ghost" role="group" aria-label="Riassunto di ' + CANTICHE[c.k].nome + ' ' + c.romano + ': in arrivo"><span class="rn">' + CANTICHE[c.k].nome + ' ' + c.romano + '</span><i style="width:94%"></i><i style="width:72%"></i><i style="width:84%"></i><span class="chip">In arrivo</span></div></li>').join('');
+  h += '<section class="h-sec" aria-labelledby="h-ris">' + secHead('h-ris', 'Riassunti', '1 su 100', 'Il racconto di ogni canto, tappa per tappa, e il senso del canto.') +
+    carousel('Riassunti dei canti', '<li><button class="rc" data-act="rsopen"><span class="rn">Inferno I</span><p>' + esc(first) + '</p><span class="chip acc">' + ICON.note + 'Leggi il riassunto</span></button></li>' + ghosts) + '</section>';
+  /* immagini e video */
+  const med = D.immagini.map(m => '<li><button class="md" data-act="img" data-arg="' + m.n + '" aria-label="Apri l\'immagine: ' + esc(m.didascalia) + '"><img src="' + m.file + '" alt="" loading="lazy" decoding="async"><span class="k">Immagine</span><span class="c">' + esc(m.didascalia) + '</span></button></li>').join('') +
+    D.video.map(v => '<li><button class="md" data-act="video" data-arg="' + v.n + '" aria-label="Guarda il video: ' + esc(v.titolo) + '"><img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="k">Video</span><span class="pl">' + ICON.play + '</span><span class="c">' + esc(v.titolo) + '</span></button></li>').join('');
+  h += '<section class="h-sec" aria-labelledby="h-med">' + secHead('h-med', 'Immagini e video', D.immagini.length + ' immagini, ' + D.video.length + ' video', 'Illustrazioni e lezioni legate al Canto I.') + carousel('Immagini e video', med) + '</section>';
+  /* luoghi */
+  h += '<section class="h-sec" aria-labelledby="h-lg">' + secHead('h-lg', 'Luoghi dell\'oltretomba', '', 'I cerchi dell\'Inferno, le cornici del Purgatorio, i cieli del Paradiso.') +
+    '<div class="h-tabs" id="lgTabs" role="group" aria-label="Scegli il regno">' + Object.keys(CANTICHE).map(k => '<button class="chip" data-act="lgtab" data-arg="' + k + '" aria-pressed="' + (k === 'inferno') + '">' + CANTICHE[k].nome + '</button>').join('') + '</div>' +
+    '<div id="lgWrap">' + Object.keys(LUOGHI).map(k => carousel('Luoghi: ' + CANTICHE[k].nome, LUOGHI[k].map((d, i) => luogoPoster(k, d, i === 0)).join(''), ' data-k="' + k + '"' + (k === 'inferno' ? '' : ' hidden'))).join('') + '</div></section>';
+  h += '<p class="h-foot">Prototipo dell\'interfaccia. Solo il Canto I dell\'Inferno contiene testo, parafrasi e riassunto reali: gli altri novantanove canti sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova.</p></div>';
+  return h;
+}
+function carState(car) {
+  const tr = $('.track', car), p = $('.prev', car), n = $('.next', car);
+  p.disabled = tr.scrollLeft <= 2; n.disabled = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 2;
+}
+function initHome() {
+  $$('#home .car').forEach(car => { $('.track', car).addEventListener('scroll', () => carState(car), { passive: true }); carState(car); });
+  const hero = $('#hHero'); if (hero) requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add('go')));
+  if ('IntersectionObserver' in window) {
+    homeIO = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) document.documentElement.dataset.cantica = en.target.dataset.k; }), { rootMargin: '-42% 0px -42% 0px' });
+    $$('#home [data-k]').forEach(el => { if (el.tagName === 'SECTION') homeIO.observe(el); });
+  }
+}
+window.addEventListener('resize', () => $$('#home .car:not([hidden])').forEach(carState));
+document.addEventListener('focusin', e => { const b = e.target.closest && e.target.closest('.pz'); if (!b) return; $$('.pz', b.closest('.track')).forEach(x => { x.tabIndex = x === b ? 0 : -1; }); });
 
 /* ============================================================
    Montaggio / routing
    ============================================================ */
 function key() { return cur.cantica + '-' + cur.canto; }
+function isLive() { return !isHome && key() === 'inferno-1'; }
 function go(k, opt) {
   const m = k.match(/^(inferno|purgatorio|paradiso)-(\d+)$/); if (!m) return;
   const n = +m[2]; if (n < 1 || n > CANTICHE[m[1]].canti) return;
-  cur = { cantica: m[1], canto: n };
+  if (isHome) homeY = scrollY;
+  isHome = false; cur = { cantica: m[1], canto: n };
   closeDrawer(true); sel = null; stack = [];
   mount();
   if (!(opt && opt.keepHash)) { try { history.pushState(null, '', '#/' + cur.cantica + '/' + cur.canto); } catch (e) {} }
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
+function goHome(opt) {
+  if (isHome) { window.scrollTo({ top: 0, behavior: behavior() }); return; }
+  closeDrawer(true); sel = null; stack = [];
+  isHome = true; mount();
+  if (!(opt && opt.keepHash)) { try { history.pushState(null, '', '#/'); } catch (e) {} }
+  window.scrollTo({ top: opt && opt.restore ? homeY : 0, behavior: 'instant' });
+}
 function mount() {
-  const root = document.documentElement; root.dataset.cantica = cur.cantica;
+  const root = document.documentElement;
+  root.dataset.page = isHome ? 'home' : 'canto';
+  const hb = $('#homeBtn'); if (isHome) hb.setAttribute('aria-current', 'page'); else hb.removeAttribute('aria-current');
+  if (homeIO) { homeIO.disconnect(); homeIO = null; }
+  if (isHome) {
+    root.dataset.cantica = 'inferno';
+    $('#pickLabel').textContent = 'Scegli un canto';
+    document.title = 'La Divina Commedia \u2014 Il viaggio, canto per canto';
+    $('#tool').style.display = 'none'; $('.sheet-rail') && $('.sheet-rail').remove();
+    LAY = { terz: [], eps: [], dots: [], area: [0, 1] }; lastCurT = -1; lastEp = -2;
+    $('#where').innerHTML = ''; $('#progress').style.transform = 'scaleX(0)';
+    $('#app').innerHTML = renderHome(); $('#app').removeAttribute('data-view');
+    setAmbient(-1); initHome(); applyPrefs();
+    return;
+  }
+  root.dataset.cantica = cur.cantica;
   $('#pickLabel').textContent = CANTICHE[cur.cantica].nome + ', Canto ' + ROMAN(cur.canto);
   document.title = CANTICHE[cur.cantica].nome + ', Canto ' + ROMAN(cur.canto) + ' — La Divina Commedia';
-  const live = key() === 'inferno-1';
+  const live = isLive();
   $('#tool').style.display = live ? '' : 'none';
   $('#app').innerHTML = live ? renderCanto() : renderSoon(cur.cantica, cur.canto);
   $('#app').dataset.view = prefs.view; root.dataset.view = prefs.view;
@@ -793,9 +1301,9 @@ function route() {
   const m = location.hash.match(/^#\/(inferno|purgatorio|paradiso)\/(\d+)(?:\/t(\d+))?/);
   if (m) {
     const k = m[1] + '-' + m[2];
-    if (k !== key() || !$('#app').children.length) { cur = { cantica: m[1], canto: +m[2] }; if (+m[2] < 1 || +m[2] > CANTICHE[m[1]].canti) cur = { cantica: 'inferno', canto: 1 }; mount(); }
-    if (m[3] && key() === 'inferno-1') setTimeout(() => selectTerz(+m[3], { scroll: true, open: false }), 60);
-  } else if (!$('#app').children.length) { mount(); }
+    if (isHome || k !== key() || !$('#app').children.length) { if (isHome) homeY = scrollY; isHome = false; cur = { cantica: m[1], canto: +m[2] }; if (+m[2] < 1 || +m[2] > CANTICHE[m[1]].canti) cur = { cantica: 'inferno', canto: 1 }; mount(); }
+    if (m[3] && isLive()) setTimeout(() => selectTerz(+m[3], { scroll: true, open: false }), 60);
+  } else if (!isHome || !$('#app').children.length) { closeDrawer(true); sel = null; stack = []; isHome = true; mount(); window.scrollTo({ top: homeY, behavior: 'instant' }); }
 }
 
 /* ============================================================
@@ -867,16 +1375,19 @@ let ticking = false;
 function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; update(); }); } }
 let lastCurT = -1, lastEp = -2;
 function update() {
-  if (key() !== 'inferno-1' || !LAY.terz.length) return;
+  if (!isLive() || !LAY.terz.length) return;
   const sy = scrollY, ref = sy + innerHeight * .4;
   const prog = clamp((ref - LAY.area[0]) / (LAY.area[1] - innerHeight * .2), 0, 1);
   $('#progress').style.transform = 'scaleX(' + prog.toFixed(4) + ')';
-  let ct = null; for (let i = 0; i < LAY.terz.length; i++) { if (LAY.terz[i].top <= ref) ct = LAY.terz[i]; else break; }
+  const riass = prefs.view === 'riass';
+  let ct = null; if (!riass) for (let i = 0; i < LAY.terz.length; i++) { if (LAY.terz[i].top <= ref) ct = LAY.terz[i]; else break; }
   let ei = -1; for (let i = 0; i < LAY.eps.length; i++) if (LAY.eps[i].top <= ref) ei = i;
   const hero = $('#hero'); const inHero = hero && hero.getBoundingClientRect().bottom > innerHeight * .5;
   const w = $('#where');
-  if (ct && !inHero) { const t = T[ct.n - 1]; w.innerHTML = '<b>v. ' + t.da + '</b> di ' + D.n_versi + ' &nbsp;' + Math.round(prog * 100) + '%'; } else { w.innerHTML = ''; }
-  if (ct && ct.n !== lastCurT) { lastCurT = ct.n; $$('.terz.cur').forEach(e => e.classList.remove('cur')); ct.el.classList.add('cur'); }
+  if (riass) { w.innerHTML = ei >= 0 && !inHero ? '<b>Tappa ' + (ei + 1) + '</b> di ' + E.length + ' &nbsp;' + Math.round(prog * 100) + '%' : ''; }
+  else if (ct && !inHero) { const t = T[ct.n - 1]; w.innerHTML = '<b>v. ' + t.da + '</b> di ' + D.n_versi + ' &nbsp;' + Math.round(prog * 100) + '%'; } else { w.innerHTML = ''; }
+  if (!riass && ct && ct.n !== lastCurT) { lastCurT = ct.n; $$('.terz.cur').forEach(e => e.classList.remove('cur')); ct.el.classList.add('cur'); }
+  if (!riass && ct && !inHero) saveLast(ct.n);
   const epKey = inHero ? 0 : ei + 1;
   if (epKey !== lastEp) { lastEp = epKey; setAmbient(epKey); }
   /* sentiero */
@@ -902,6 +1413,7 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { la
 function selectTerz(n, opt) {
   opt = opt || {};
   const t = T[n - 1]; if (!t) return;
+  if (prefs.view === 'riass' && (opt.scroll || opt.open)) showView('testo');
   sel = n;
   $$('.terz.sel').forEach(e => e.classList.remove('sel'));
   $$('.v.focus').forEach(e => e.classList.remove('focus'));
@@ -925,11 +1437,14 @@ function gotoVerse(v, opts) {
   selectTerz(t.n, Object.assign({ verse: v, scroll: true, flash: true }, opts || {}));
 }
 function anchorTerz() { const ref = scrollY + innerHeight * .4; let a = null; LAY.terz.forEach(t => { if (t.top <= ref) a = t; }); return a; }
+function showView(v) { prefs.view = v; applyPrefs(); layout(); onScroll(); }
 function setView(v) {
   if (v === prefs.view) return;
-  const a = anchorTerz(); const off = a ? hostOf(a.el).getBoundingClientRect().top : 0;
-  const run = () => { prefs.view = v; applyPrefs(); layout(); if (a) window.scrollTo({ top: hostOf(a.el).getBoundingClientRect().top + scrollY - off, behavior: 'instant' }); onScroll(); };
-  if (document.startViewTransition && !RM.matches && key() === 'inferno-1') document.startViewTransition(run); else run();
+  const viaR = v === 'riass' || prefs.view === 'riass';   /* da/verso il riassunto si mantiene la tappa, non la terzina */
+  let ep = null; if (viaR) { const ref = scrollY + innerHeight * .4; LAY.eps.forEach(e => { if (e.top <= ref) ep = e.el; }); }
+  const a = viaR ? null : anchorTerz(); const off = a ? hostOf(a.el).getBoundingClientRect().top : 0;
+  const run = () => { prefs.view = v; applyPrefs(); layout(); if (ep) window.scrollTo({ top: ep.getBoundingClientRect().top + scrollY - 130, behavior: 'instant' }); else if (a) window.scrollTo({ top: hostOf(a.el).getBoundingClientRect().top + scrollY - off, behavior: 'instant' }); onScroll(); };
+  if (document.startViewTransition && !RM.matches && isLive()) document.startViewTransition(run); else run();
 }
 
 /* Evidenziazione incrociata testo <-> parafrasi */
@@ -1083,12 +1598,46 @@ function renderMap() {
   const c = CANTICHE[mapTab];
   let h = '<div class="map-tabs" role="tablist">' + Object.keys(CANTICHE).map(k => '<button role="tab" data-act="maptab" data-arg="' + k + '" aria-selected="' + (k === mapTab) + '">' + CANTICHE[k].nome + ' <span style="opacity:.7;font-weight:400">' + CANTICHE[k].canti + '</span></button>').join('') + '</div>';
   h += '<p class="map-tag">' + c.tag + '</p><div class="map-grid">';
-  for (let i = 1; i <= c.canti; i++) { const k = mapTab + '-' + i; h += '<button data-act="canto" data-arg="' + k + '" class="' + (k === 'inferno-1' ? 'live ' : '') + (k === key() ? 'cur' : '') + '" aria-label="' + c.nome + ', canto ' + i + (k === 'inferno-1' ? ' (disponibile)' : ' (in arrivo)') + '">' + ROMAN(i) + '</button>'; }
-  h += '</div><p class="map-note">Per ora è disponibile il Canto I dell\'Inferno (evidenziato). Gli altri canti mostrano una pagina segnaposto, ma la navigazione, il cambio di atmosfera e la ricerca funzionano già.</p>';
+  CRON.filter(x => x.k === mapTab).forEach(x => {
+    const live = x.key === 'inferno-1', cl = cercLabel(x), isCur = !isHome && x.key === key();
+    h += '<button class="mp k-' + x.k + (live ? ' live' : '') + (isCur ? ' cur' : '') + '" style="--h:' + hueOf(x) + '" data-l="' + Math.min(x.romano.length, 6) + '" data-act="canto" data-arg="' + x.key + '" aria-label="' + c.nome + ', canto ' + x.n + (live ? ' (disponibile)' : ' (in arrivo)') + (cl ? ', ' + cl : '') + '"' + (isCur ? ' aria-current="true"' : '') + '><span class="n">' + x.romano + '</span><small>' + esc(cl || (live ? 'Disponibile' : 'In arrivo')) + '</small></button>';
+  });
+  h += '</div><p class="map-note">Per ora è disponibile il Canto I dell\'Inferno (bordo dorato). Gli altri canti mostrano una pagina segnaposto, ma la navigazione, il cambio di atmosfera e la ricerca funzionano già.</p>' +
+    '<div class="map-foot"><button class="btn" data-act="home">' + ICON.left + 'Torna alla home</button></div>';
   $('#mapBox').innerHTML = h;
   document.documentElement.dataset.peek = mapTab;
 }
 function openMap() { mapTab = cur.cantica; renderMap(); showModal('mMap'); }
+
+/* ============================================================
+   Il viaggio nel tempo
+   ============================================================ */
+function renderTime() {
+  let h = '<div class="tm-top"><div><h2>Il viaggio nel tempo</h2><p>Sette giorni, dalla notte del 7 aprile al 14 aprile 1300, in cento canti. Ogni barra è un giorno ed è larga quanto i canti che contiene: scegline uno per saltarci, oppure scegli un canto dall\'elenco.</p></div>' +
+    '<button class="ib" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
+    '<div class="tm-bar" id="tmBar"></div>' +
+    '<div class="tm-legend"><span><i class="sw"></i>orario non segnato come ipotetico</span><span><i class="sw d"></i>orario ipotetico</span><span><strong>7:00</strong> orario esplicito nel testo</span></div>';
+  DAYS.forEach(d => {
+    h += '<section class="td" id="td-' + d.n + '"><header class="td-h"><span class="dn">Giorno ' + d.n + '</span><h3>' + esc(d.nome) + ', ' + esc(d.data) + '</h3><small>' + d.items.length + ' canti' + (d.nota ? '. ' + esc(d.nota) : '') + '</small></header>';
+    d.items.forEach(c => {
+      const cl = cerc(c);
+      h += '<button class="tr k-' + c.k + (c.ipotetico ? ' ipo' : '') + '" data-act="canto" data-arg="' + c.key + '"><span class="tr-id">' + SHORT[c.k] + ' ' + c.romano + '</span>' +
+        '<span class="tr-where">' + esc(c.luogo) + (cl ? '<small>' + esc(cl) + '</small>' : '') + '</span>' +
+        '<span class="tr-when"><span>' + momento(c) + '</span><small>' + esc(c.giorno) + ', ' + esc(c.data) + '</small></span><span class="tr-tag"></span></button>';
+    });
+    h += '</section>';
+  });
+  h += '<p class="tm-note">' + esc(CR.note.ipotetico) + ' ' + esc(CR.note.esplicito) + ' ' + esc(CR.note.cerchio) + ' La divisione in sette giorni è un conteggio editoriale; la notte nella selva, tra il 7 e l\'8 aprile, è compresa nel primo giorno.</p>';
+  $('#timeBox').innerHTML = h;
+}
+function openTime() {
+  if (!$('#timeBox').children.length) renderTime();
+  const c = CRON_OF[key()];
+  $('#tmBar').innerHTML = jbar(c.i, true);
+  $$('#timeBox .tr').forEach(b => { const k = b.dataset.arg, cur = k === key(); b.classList.toggle('cur', cur); const t = $('.tr-tag', b); t.className = 'tr-tag' + (cur ? ' on' : ''); t.textContent = cur ? 'sei qui' : (k === 'inferno-1' ? 'disponibile' : 'in arrivo'); if (cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  showModal('mTime');
+  setTimeout(() => { const el = $('#timeBox .tr.cur'), b = $('#timeBox'); if (el) b.scrollTop = Math.max(0, el.offsetTop - 170); }, 50);
+}
 
 /* ============================================================
    Ricerca
@@ -1102,7 +1651,13 @@ function buildIndex() {
   VOCI.forEach(v => IDX.push({ k: 'Personaggi e luoghi', l: CATLAB[v.cat].split(' ')[0], x: v.nome, act: 'persona', arg: v.slug, w: 5 }));
   E.forEach(e => IDX.push({ k: 'Tappe', l: 'vv. ' + e.da + '–' + e.a, x: e.titolo + ' — ' + e.testo, act: 'ep', arg: e.n, w: 4 }));
   D.approfondimenti.forEach((a, i) => IDX.push({ k: 'Approfondimenti', l: 'Approfondim.', x: a.titolo + ' — ' + a.testo, act: 'approf', arg: i, w: 2 }));
-  D.interpretazione.forEach(p => IDX.push({ k: 'Il senso del canto', l: 'Senso', x: p, act: 'goto', arg: 'sec-interp', w: 1 }));
+  D.interpretazione.forEach(p => IDX.push({ k: 'Interpretazione', l: 'Interpret.', x: p, act: 'goto', arg: 'sec-interp', w: 1 }));
+  const R = D.riassunto;
+  IDX.push({ k: 'Riassunto', l: 'Riassunto', x: plain(R.intro.join(' ')), act: 'riass', arg: '0', w: 2 });
+  R.tappe.forEach(t => IDX.push({ k: 'Riassunto', l: 'Riass. ' + t.n, x: t.titolo + ' \u2014 ' + plain(t.blocchi.map(b => b.tipo === 'p' ? b.testo : b.voci.join(' ')).join(' ')), act: 'riass', arg: String(t.n), w: 3 }));
+  IDX.push({ k: 'Riassunto', l: 'Riassunto', x: plain(R.chiusa.join(' ')), act: 'riass', arg: 'fine', w: 2 });
+  D.senso.forEach(p => IDX.push({ k: 'Il senso del canto', l: 'Senso', x: plain(p), act: 'riass', arg: 'senso', w: 1 }));
+  CRON.forEach(c => IDX.push({ k: 'Viaggio nel tempo', l: SHORT[c.k] + ' ' + c.romano, x: c.luogo + ' \u2014 ' + c.giorno + ', ' + plain(c.momento) + ' \u2014 ' + c.data, act: 'canto', arg: c.key, w: 2 }));
   IDX.forEach(i => { i.n = nrm(i.x); });
 }
 let sList = [], sSel = 0;
@@ -1147,15 +1702,21 @@ $('#sInput').addEventListener('keydown', e => {
 /* ============================================================
    Azioni (delegazione)
    ============================================================ */
-function toLive(fn) { if (key() !== 'inferno-1') { go('inferno-1'); setTimeout(fn, 80); } else fn(); }
+function toLive(fn) { if (!isLive()) { go('inferno-1'); setTimeout(fn, 80); } else fn(); }
 function runAct(act, arg, el) {
   switch (act) {
-    case 'home': if (key() !== 'inferno-1') go('inferno-1'); else window.scrollTo({ top: 0, behavior: behavior() }); break;
+    case 'home': hideModal(); goHome(); break;
+    case 'carousel': { const car = el.closest('.car'), tr = $('.track', car); tr.scrollBy({ left: +arg * tr.clientWidth * .85, behavior: behavior() }); break; }
+    case 'hsq': runAct('search'); $('#sInput').value = arg; search(arg); break;
+    case 'resume': { const n = +arg; go('inferno-1'); if (n > 1) setTimeout(() => selectTerz(n, { scroll: true }), 150); break; }
+    case 'rsopen': { hideModal(); go('inferno-1'); runAct('riass', '0'); break; }
+    case 'daygo': { openTime(); setTimeout(() => runAct('timeday', arg), 120); break; }
+    case 'lgtab': { $$('#lgWrap .car').forEach(c => { c.hidden = c.dataset.k !== arg; if (!c.hidden) carState(c); }); $$('#lgTabs .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.arg === arg)); break; }
     case 'start': { const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
     case 'map': openMap(); break;
     case 'maptab': mapTab = arg; renderMap(); break;
     case 'canto': hideModal(); go(arg); break;
-    case 'prevcanto': case 'nextcanto': { const i = ORDER.indexOf(key()) + (act === 'nextcanto' ? 1 : -1); if (ORDER[i]) go(ORDER[i]); break; }
+    case 'prevcanto': case 'nextcanto': { if (isHome) break; const i = ORDER.indexOf(key()) + (act === 'nextcanto' ? 1 : -1); if (ORDER[i]) go(ORDER[i]); break; }
     case 'search': showModal('mSearch'); $('#sInput').value = ''; search(''); break;
     case 'sq': $('#sInput').value = arg; search(arg); $('#sInput').focus(); break;
     case 'help': showModal('mHelp'); break;
@@ -1169,7 +1730,7 @@ function runAct(act, arg, el) {
     case 'terz-step': { const t = clamp((sel || 1) + (+arg), 1, T.length); selectTerz(t, { open: true, scroll: true, reset: false, replaceTop: true }); stack = [{ type: 'terz', n: t }]; renderDrawer(true); break; }
     case 'goverse': toLive(() => { gotoVerse(+arg); }); break;
     case 'goverse-open': toLive(() => { const t = terzOf(+arg); gotoVerse(+arg, { open: true }); }); break;
-    case 'goverse-push': { gotoVerse(+arg); const t = terzOf(+arg); openDrawer({ type: 'terz', n: t.n, v: +arg }, {}); break; }
+    case 'goverse-push': toLive(() => { gotoVerse(+arg); const t = terzOf(+arg); openDrawer({ type: 'terz', n: t.n, v: +arg }, {}); }); break;
     case 'nota': { const n = N[+arg - 1]; const t = terzOf(n.first); selectTerz(t.n, { open: true, verse: n.first }); break; }
     case 'persona': hideModal(); openDrawer({ type: 'persona', slug: arg }, {}); break;
     case 'ep': { hideModal(); toLive(() => { const e = $('#ep-' + arg); if (e) { const t = T.find(x => x.da >= E[arg - 1].da); window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 110, behavior: behavior() }); if (document.body.classList.contains('sheet-open')) runAct('sheet'); } }); break; }
@@ -1185,7 +1746,14 @@ function runAct(act, arg, el) {
     case 'back': back(); break;
     case 'close': closeDrawer(); break;
     case 'copy': { const t = T[+arg - 1]; copyText(t.versi.map(v => v[1]).join('\n') + '\n— Inferno I, ' + rng(t.da, t.a).replace('vv. ', 'vv. ')); toast('Terzina copiata'); break; }
-    case 'goto': { hideModal(); if (document.body.classList.contains('sheet-open')) runAct('sheet'); const s = document.getElementById(arg); s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
+    case 'goto': { hideModal(); if (document.body.classList.contains('sheet-open')) runAct('sheet'); toLive(() => { const s = document.getElementById(arg); s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); }); break; }
+    case 'riass': { hideModal(); if (document.body.classList.contains('sheet-open')) runAct('sheet'); toLive(() => {
+      if (prefs.view !== 'riass') showView('riass');
+      const s = arg === '0' ? $('.rs-intro') : arg === 'fine' ? $('.rs-end') : arg === 'senso' ? $('#riass-senso') : $('#riass-' + arg);
+      s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 130, behavior: behavior() }); }); break; }
+    case 'rsgo': showView('testo'); runAct('ep', arg); break;
+    case 'time': hideModal(); openTime(); break;
+    case 'timeday': { const d = $('#td-' + arg), b = $('#timeBox'); d && b.scrollTo({ top: d.offsetTop - 6, behavior: behavior() }); break; }
     case 'endcanto': { const s = $('#endcanto'); s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 160, behavior: behavior() }); if (document.body.classList.contains('sheet-open')) runAct('sheet'); break; }
     case 'filter': $$('.filters .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.arg === arg)); $$('#cards .pcard').forEach(c => { c.style.display = (arg === 'all' || c.dataset.cat === arg) ? '' : 'none'; }); break;
     case 'more': { const c = $('#clamp'); const o = c.classList.toggle('open'); $('#moreBtn').textContent = o ? 'Riduci' : 'Continua a leggere'; break; }
@@ -1215,22 +1783,29 @@ document.addEventListener('keydown', e => {
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); runAct('search'); return; }
   if (openModalId === 'mLb') { if (e.key === 'ArrowLeft') runAct('lbstep', '-1'); if (e.key === 'ArrowRight') runAct('lbstep', '1'); return; }
+  if (!openModalId && /^(ArrowLeft|ArrowRight|Home|End)$/.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey) {
+    const tr = e.target.closest && e.target.closest('.track'), cb = e.target.closest && e.target.closest('button');
+    if (tr && cb) { const its = $$(':scope > li > button', tr), i = its.indexOf(cb); if (i >= 0) { e.preventDefault(); const j = e.key === 'Home' ? 0 : e.key === 'End' ? its.length - 1 : clamp(i + (e.key === 'ArrowRight' ? 1 : -1), 0, its.length - 1); its[j].focus(); return; } }
+  }
   if (typing || e.ctrlKey || e.metaKey || e.altKey || openModalId) return;
-  const live = key() === 'inferno-1';
+  const live = isLive();
   switch (e.key) {
     case '/': e.preventDefault(); runAct('search'); break;
     case '?': runAct('help'); break;
+    case 'h': goHome(); break;
     case 'g': runAct('map'); break;
+    case 'v': runAct('time'); break;
     case 't': runAct('theme'); break;
     case 'n': if (live) runAct('names'); break;
     case '1': if (live) setView('testo'); break;
     case '2': if (live) setView('para'); break;
-    case '3': if (live) setView('both'); break;
+    case '3': if (live) setView('riass'); break;
+    case '4': if (live) setView('both'); break;
     case '+': case '=': if (live) runAct('size', '1'); break;
     case '-': case '_': if (live) runAct('size', '-1'); break;
     case '[': runAct('prevcanto'); break;
     case ']': runAct('nextcanto'); break;
-    case 'j': case 'k': { if (!live) break; const base = sel || (anchorTerz() ? anchorTerz().n : 0); const n = clamp(base + (e.key === 'j' ? 1 : -1), 1, T.length); if (!sel && e.key === 'j') { selectTerz(Math.max(1, base), { scroll: true, follow: true }); } else selectTerz(n, { scroll: true, follow: true }); break; }
+    case 'j': case 'k': { if (!live || prefs.view === 'riass') break; const base = sel || (anchorTerz() ? anchorTerz().n : 0); const n = clamp(base + (e.key === 'j' ? 1 : -1), 1, T.length); if (!sel && e.key === 'j') { selectTerz(Math.max(1, base), { scroll: true, follow: true }); } else selectTerz(n, { scroll: true, follow: true }); break; }
     case 'Enter': if (live && sel && !e.target.closest('button, a')) openDrawer({ type: 'terz', n: sel }, { reset: true }); break;
   }
 });

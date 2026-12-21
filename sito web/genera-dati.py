@@ -15,6 +15,59 @@ pers = J('personaggi.json'); vid = J('video.json'); lnk = J('link.json')
 imm = J('immagini.json', 'illustrazioni'); arg = J('argomento.json'); meta = J('metadati.json')
 with open(os.path.join(SRC, 'interpretazione.md'), encoding='utf8') as f: interp_raw = f.read()
 
+# --- commento scritto a mano (formato canto-md): "Il senso del canto" e "Riassunto", copiati verbatim
+MD = os.path.join(HERE, '..', 'Inferno', '1° Canto', 'Inferno, Canto I.md')
+with open(MD, encoding='utf8') as f: md_raw = f.read()
+def sezione(titolo):
+    m = re.search(r'^## ' + re.escape(titolo) + r'\s*$', md_raw, re.M); assert m, titolo
+    rest = md_raw[m.end():]; n = re.search(r'^## ', rest, re.M)
+    return rest[:n.start()] if n else rest
+senso = [b.strip() for b in re.split(r'\n\s*\n', sezione('Il senso del canto')) if b.strip()]
+def parse_riassunto(txt):
+    righe = [r.rstrip() for r in txt.split('\n')]
+    intro, chiusa, tappe, cur_t, blocchi_ul = [], [], [], None, None
+    fase = 'intro'; vuota = False; para = []
+    def flush_p():
+        nonlocal para
+        if para:
+            testo = ' '.join(x.strip() for x in para)
+            if fase == 'intro': intro.append(testo)
+            elif fase == 'chiusa': chiusa.append(testo)
+            else: cur_t['blocchi'].append({'tipo': 'p', 'testo': testo})
+            para = []
+    for r in righe:
+        if r.strip() == '---': continue
+        mt = re.match(r'^(\d+)\. \*\*(.+)\*\*\s*$', r)
+        if mt:
+            flush_p(); fase = 'tappa'; blocchi_ul = None
+            cur_t = {'n': int(mt.group(1)), 'titolo': mt.group(2), 'blocchi': []}; tappe.append(cur_t); continue
+        if not r.strip():
+            flush_p(); blocchi_ul = None; vuota = True; continue
+        mb = re.match(r'^\s+- (.+)$', r)
+        if mb and fase == 'tappa':
+            flush_p()
+            if not blocchi_ul: blocchi_ul = {'tipo': 'ul', 'voci': []}; cur_t['blocchi'].append(blocchi_ul)
+            blocchi_ul['voci'].append(mb.group(1).strip()); continue
+        # riga di testo: nella fase "tappa" una riga NON indentata dopo una riga vuota chiude l'elenco e apre la chiusa
+        if fase == 'tappa' and not r.startswith(' ') and cur_t['blocchi'] and vuota:
+            fase = 'chiusa'
+        vuota = False
+        para.append(r)
+    flush_p()
+    return {'intro': intro, 'tappe': tappe, 'chiusa': chiusa}
+riassunto = parse_riassunto(sezione('Riassunto'))
+assert len(riassunto['tappe']) == 6 and riassunto['intro'] and riassunto['chiusa']
+# la tappa N del riassunto e' collegata a una tappa (episodio) del sito: aggiunta editoriale
+RIASS_EP = {1: 1, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5}
+for t in riassunto['tappe']: t['episodio'] = RIASS_EP[t['n']]
+def _norm(x): return re.sub(r'\s+', ' ', x)
+_all = _norm(md_raw)
+for b in senso + riassunto['intro'] + riassunto['chiusa']: assert _norm(b) in _all, b[:60]
+for t in riassunto['tappe']:
+    assert _norm(t['titolo']) in _all
+    for b in t['blocchi']:
+        for x in ([b['testo']] if b['tipo'] == 'p' else b['voci']): assert _norm(x) in _all, x[:60]
+
 terzine = []
 for t in testo['terzine']:
     terzine.append({'n': t['n'], 'da': t['da'], 'a': t['a'],
@@ -81,7 +134,7 @@ dati = {'cantica': 'inferno', 'canto': 1, 'titolo': meta['titolo_h1'], 'sorgente
         'episodi': episodi, 'terzine': terzine, 'paragrafi': paragrafi, 'note': note_o, 'epigrafi': epigrafi,
         'approfondimenti': [{'titolo': k, 'testo': v} for k, v in appr.items()],
         'voci': voci, 'rimandi_canti': rimandi_canti, 'immagini': immagini, 'video': video,
-        'interpretazione': interp, 'link_esterni': lnk['esterni'], 'n_versi': testo['n_versi']}
+        'interpretazione': interp, 'senso': senso, 'riassunto': riassunto, 'link_esterni': lnk['esterni'], 'n_versi': testo['n_versi']}
 out = os.path.join(HERE, 'dati-canto1.js')
 with open(out, 'w', encoding='utf8') as f:
     f.write('/* Generato da genera-dati.py da Inferno/1° Canto/estrazione/ — non modificare a mano. */\n')
