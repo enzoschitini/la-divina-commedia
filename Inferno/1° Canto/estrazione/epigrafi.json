@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: differiscono per punteggiatura, apostrofi e virgolette (es. epigrafe 1, v. 4: 'dura,' contro 'dura' del Testo). Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Ahi quanto a dir qual era è cosa dura,",
+        "esta selva selvaggia e aspra e forte",
+        "che nel pensier rinova la paura!"
+      ],
+      "testo": "Ahi quanto a dir qual era è cosa dura,\nesta selva selvaggia e aspra e forte\nche nel pensier rinova la paura!",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 4,
+        "a": 6
+      },
+      "terzina": 2,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 4,
+          "tipo": "replace",
+          "epigrafe": "dura,",
+          "testo_verso": "dura"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ed una lupa, che di tutte brame",
+        "sembiava carca ne la sua magrezza",
+        "e molte genti fé già viver grame..."
+      ],
+      "testo": "Ed una lupa, che di tutte brame\nsembiava carca ne la sua magrezza\ne molte genti fé già viver grame...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 50,
+          "tipo": "replace",
+          "epigrafe": "magrezza",
+          "testo_verso": "magrezza,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "grame...",
+          "testo_verso": "grame,"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"A te convien tenere altro viaggio,\"",
+        "rispuose, poi che lagrimar mi vide,",
+        "\"se vuoi campar d'esto loco selvaggio...\""
+      ],
+      "testo": "\"A te convien tenere altro viaggio,\"\nrispuose, poi che lagrimar mi vide,\n\"se vuoi campar d'esto loco selvaggio...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 91,
+        "a": 93
+      },
+      "terzina": 31,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 91,
+          "tipo": "replace",
+          "epigrafe": "\"A",
+          "testo_verso": "«A"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 91,
+          "tipo": "replace",
+          "epigrafe": "viaggio,\"",
+          "testo_verso": "viaggio,»"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 93,
+          "tipo": "replace",
+          "epigrafe": "\"se vuoi",
+          "testo_verso": "«se vuo’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 93,
+          "tipo": "replace",
+          "epigrafe": "d'esto",
+          "testo_verso": "d’esto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 93,
+          "tipo": "replace",
+          "epigrafe": "selvaggio...\"",
+          "testo_verso": "selvaggio;"
+        }
+      ]
+    }
+  ]
+}

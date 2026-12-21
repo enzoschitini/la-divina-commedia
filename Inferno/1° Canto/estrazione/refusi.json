@@ -1,0 +1,150 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 70,
+      "colonna": 88,
+      "sezione": "Note e passi controversi",
+      "categoria": "refuso",
+      "originale": "domendo",
+      "contesto": "à della vita che si trascorre domendo (Dante racconterebbe una visi",
+      "correzione_suggerita": "dormendo",
+      "nota": "manca la 'r'",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 2,
+      "riga_fonte": 70,
+      "colonna": 540,
+      "sezione": "Note e passi controversi",
+      "categoria": "refuso",
+      "originale": "sensibilimente",
+      "contesto": "mente avvenuto (egli è andato sensibilimente nell'Aldilà). In Ps., LXXXIX,",
+      "correzione_suggerita": "sensibilmente",
+      "nota": "'i' di troppo",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 3,
+      "riga_fonte": 80,
+      "colonna": 262,
+      "sezione": "Note e passi controversi",
+      "categoria": "maiuscola mancante",
+      "originale": "italia",
+      "contesto": "i di Dante alludeva a tutta l'italia settentrionale) non esisteva ",
+      "correzione_suggerita": "Italia",
+      "nota": "nome proprio scritto in minuscolo",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 4,
+      "riga_fonte": 395,
+      "colonna": 3,
+      "sezione": "RISORSE DELLA PAGINA",
+      "categoria": "refuso",
+      "originale": "an Pietro",
+      "contesto": "- an Pietro -> https://divinacommedia.wee",
+      "correzione_suggerita": "San Pietro",
+      "nota": "testo del link interno; l'URL è san-pietro.html; manca la 'S' iniziale",
+      "corretto_nei_file_di_testo": false
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 273,
+      "dettaglio": "verso 135 (fine terzina 45) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 32,
+      "dettaglio": "Presentazione di Virgilio (61-90)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 396,
+      "dettaglio": "'XIII' -> Inferno XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 399,
+      "dettaglio": "'Canto II' -> Inferno II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 402,
+      "dettaglio": "'XXII' -> Purgatorio XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 404,
+      "dettaglio": "'XXX' -> Purgatorio XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 407,
+      "dettaglio": "'XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 408,
+      "dettaglio": "'Canto XXXIII' -> Purgatorio XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 411,
+      "dettaglio": "'IX' -> Purgatorio IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'dura,' contro Testo (v. 4) 'dura'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'magrezza' contro Testo (v. 50) 'magrezza,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'grame...' contro Testo (v. 51) 'grame,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '\"A' contro Testo (v. 91) '«A'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'viaggio,\"' contro Testo (v. 91) 'viaggio,»'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe '\"se vuoi' contro Testo (v. 93) '«se vuo’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'd'esto' contro Testo (v. 93) 'd’esto'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'selvaggio...\"' contro Testo (v. 93) 'selvaggio;'"
+    }
+  ],
+  "osservazioni_di_contenuto": [
+    {
+      "riga_fonte": 82,
+      "tipo": "possibile_inversione_di_contenuto",
+      "dettaglio": "La nota dice 'il primo (noia, v. 76) indica la piena e perfetta felicità, il secondo (gioia, v. 78) l'angoscia e la pena': sembra invertita rispetto al significato dei termini. Da verificare; non è un refuso e non è stata toccata."
+    }
+  ]
+}
