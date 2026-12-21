@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il cammino dell'Inferno</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+/* Un solo mondo visivo: la notte infernale. La scena illustrata riempie lo schermo,
+   il testo di ogni tappa scorre sopra, la mappa del cono resta fissa a destra. */
+:root{
+  --ink:#07060a;
+  --parch:#efe4cc;
+  --muted:#b4a88f;
+  --gold:#d9b25f;
+  --ember:#e4682d;
+  --blood:#a3221b;
+  --ice:#a9d8ea;
+  --display:"IM Fell English SC","IM Fell English",Georgia,"Times New Roman",serif;
+  --quote:"IM Fell English",Georgia,serif;
+  --body:"EB Garamond",Georgia,"Times New Roman",serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ink);color:var(--parch);font-family:var(--body);font-size:18px;line-height:1.55}
+body{overflow-x:hidden}
+
+/* ---------- palcoscenico fisso ---------- */
+#stage{position:fixed;inset:0;overflow:hidden;z-index:0;background:#050407}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease;background:var(--bg,#050407)}
+.scene.active{opacity:1}
+.scene.far{display:none}
+.scene svg.art{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.art text{font-family:var(--display);letter-spacing:.04em}
+.art .lab{font-family:var(--quote);font-style:italic}
+#vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 60% 50%,transparent 45%,rgba(0,0,0,.55) 100%)}
+
+/* entrata e uscita degli elementi: scendendo, la scena sale e se ne va */
+.el{transition:transform 1.25s cubic-bezier(.2,.75,.2,1),opacity 1s ease;transform-box:view-box;transform-origin:800px 450px}
+.scene.active .el{transition-delay:var(--d,0s)}
+.scene.future .el[data-fx=rise]{transform:translateY(520px);opacity:0}
+.scene.past   .el[data-fx=rise]{transform:translateY(-620px);opacity:0}
+.scene.future .el[data-fx=drop]{transform:translateY(-520px);opacity:0}
+.scene.past   .el[data-fx=drop]{transform:translateY(-700px);opacity:0}
+.scene.future .el[data-fx=l]{transform:translateX(-760px);opacity:0}
+.scene.past   .el[data-fx=l]{transform:translate(-760px,-200px);opacity:0}
+.scene.future .el[data-fx=r]{transform:translateX(760px);opacity:0}
+.scene.past   .el[data-fx=r]{transform:translate(760px,-200px);opacity:0}
+.scene.future .el[data-fx=zoom]{transform:scale(.55);opacity:0}
+.scene.past   .el[data-fx=zoom]{transform:scale(1.6);opacity:0}
+.scene.future .el[data-fx=fade],.scene.past .el[data-fx=fade]{opacity:0}
+.scene.future .el[data-fx=sink]{transform:translateY(300px);opacity:0}
+.scene.past   .el[data-fx=sink]{transform:translateY(-300px);opacity:0}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s ease var(--d,.3s)}
+.scene.active .draw{stroke-dashoffset:0}
+
+/* animazioni continue */
+.walk .bob{animation:bob .9s ease-in-out infinite}
+.walk .f1{animation:stepA .9s ease-in-out infinite}
+.walk .f2{animation:stepA .9s ease-in-out infinite reverse}
+.vg .bob{animation-delay:-.45s}.vg .f1,.vg .f2{animation-delay:-.45s}
+@keyframes bob{50%{transform:translateY(-1.6px)}}
+@keyframes stepA{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick 1.1s ease-in-out infinite alternate}
+@keyframes flick{0%{transform:scale(1,.86) skewX(3deg)}50%{transform:scale(.94,1.06) skewX(-4deg)}100%{transform:scale(1.03,1.12) skewX(2deg)}}
+.tw{animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+.fall{animation:fall linear infinite}
+@keyframes fall{from{transform:translate(var(--x0,0px),-80px) rotate(var(--r0,0deg))}to{transform:translate(var(--x1,0px),980px) rotate(var(--r1,0deg))}}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateX(-50px)}to{transform:translateX(60px)}}
+.run{animation:run linear infinite}
+@keyframes run{from{transform:translateX(var(--a,-200px))}to{transform:translateX(var(--b,1800px))}}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.spin{transform-box:fill-box;transform-origin:50% 50%;animation:spin 2.2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flap{transform-box:fill-box;animation:flap 2.6s ease-in-out infinite}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.72)}}
+.flapL{transform-origin:100% 20%}.flapR{transform-origin:0% 20%}
+.kick{transform-box:fill-box;transform-origin:50% 100%;animation:kick .6s ease-in-out infinite alternate}
+@keyframes kick{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
+.bub{transform-box:fill-box;transform-origin:50% 50%;animation:bub 2.4s ease-in infinite}
+@keyframes bub{0%{transform:scale(.2);opacity:0}60%{opacity:.9}100%{transform:scale(1.2) translateY(-6px);opacity:0}}
+.pulse{animation:pulse 2.6s ease-in-out infinite alternate}
+@keyframes pulse{from{opacity:.45}to{opacity:1}}
+.whip{transform-box:fill-box;transform-origin:0% 100%;animation:whip 1.1s ease-in-out infinite}
+@keyframes whip{0%,100%{transform:rotate(0)}40%{transform:rotate(-38deg)}}
+.hook{transform-box:fill-box;transform-origin:20% 100%;animation:hook 2s ease-in-out infinite}
+@keyframes hook{0%,100%{transform:rotate(0)}50%{transform:rotate(18deg)}}
+.burn{transform-box:fill-box;transform-origin:50% 100%;animation:burn 4s ease-in-out infinite}
+@keyframes burn{0%,30%{transform:scale(0);opacity:0}45%{transform:scale(1.4);opacity:1}65%{transform:scale(1);opacity:.8}80%,100%{transform:scale(0);opacity:0}}
+.ash{animation:ash 4s ease-in-out infinite}
+@keyframes ash{0%,38%{opacity:1}50%,70%{opacity:0}85%,100%{opacity:1}}
+.bobw{animation:bobw 3.4s ease-in-out infinite alternate}
+@keyframes bobw{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
+
+/* ---------- testo che scorre ---------- */
+#steps{position:relative;z-index:2}
+.step{position:relative;padding:12vh 0 0 3.2vw}
+.panel{position:sticky;top:11vh;width:min(440px,36vw);max-height:84vh;overflow:auto;
+  background:rgba(9,7,10,.78);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);
+  border:1px solid rgba(217,178,95,.28);border-radius:3px;padding:22px 26px 20px;
+  box-shadow:0 18px 60px rgba(0,0,0,.55);scrollbar-width:thin}
+.eyebrow{font-family:var(--display);font-size:.8rem;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;display:flex;gap:.6em;flex-wrap:wrap;align-items:baseline}
+.eyebrow .dot{opacity:.5}
+.panel h2{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.12;margin:.3em 0 .45em;text-wrap:balance;color:#fbf1dc}
+.panel p{margin:0 0 .8em;max-width:62ch}
+.panel blockquote p{margin:0}
+.panel blockquote{margin:1em 0;padding:.2em 0 .2em 1em;border-left:2px solid var(--blood);font-family:var(--quote);font-style:italic;color:#f3d9a4;font-size:1.08rem;line-height:1.45}
+.panel blockquote cite{display:block;font-style:normal;font-family:var(--display);font-size:.74rem;letter-spacing:.12em;color:var(--muted);margin-top:.5em}
+.geo{margin-top:1em;padding:.75em .9em .2em;background:rgba(169,216,234,.07);border:1px solid rgba(169,216,234,.22);border-radius:2px}
+.geo-h{display:flex;align-items:center;gap:.45em;font-family:var(--display);font-size:.78rem;letter-spacing:.14em;color:var(--ice);text-transform:uppercase;margin-bottom:.35em}
+.geo-h svg{width:15px;height:15px}
+.geo p{font-size:.95rem;color:#dfe9ea}
+.intro h1{font-family:var(--display);font-weight:400;font-size:3.2rem;line-height:1;margin:.15em 0 .3em;color:#fff1d6;letter-spacing:.02em}
+.intro .lead{font-size:1.12rem}
+.legend{display:flex;gap:1.1em;flex-wrap:wrap;margin:.6em 0 1em;font-size:.92rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:.4em}
+.sw{width:12px;height:12px;border-radius:50%;display:inline-block}
+.cue{font-family:var(--display);letter-spacing:.16em;font-size:.8rem;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:.6em;margin-top:.6em}
+.cue i{display:inline-block;width:1px;height:26px;background:linear-gradient(var(--gold),transparent);animation:cue 1.6s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(.2);transform-origin:top}60%{transform:scaleY(1)}100%{opacity:0}}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:1em 0}
+.facts div{border:1px solid rgba(217,178,95,.25);padding:.5em .6em;border-radius:2px}
+.facts b{display:block;font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.facts small{color:var(--muted);font-size:.8rem;line-height:1.25;display:block}
+.restart{font:inherit;font-family:var(--display);letter-spacing:.1em;background:transparent;color:var(--gold);border:1px solid var(--gold);padding:.45em 1em;border-radius:2px;cursor:pointer;margin-top:.4em}
+.restart:hover{background:rgba(217,178,95,.12)}
+
+/* ---------- HUD ---------- */
+#hud{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 3.2vw;pointer-events:none;
+  background:linear-gradient(rgba(5,4,7,.8),rgba(5,4,7,0))}
+#hud .brand{font-family:var(--display);letter-spacing:.22em;font-size:.85rem;color:var(--gold)}
+#hud .brand b{font-weight:400;color:var(--parch);margin-left:.7em;letter-spacing:.12em}
+#tempo{font-family:var(--quote);font-style:italic;font-size:.95rem;color:var(--parch);display:flex;align-items:center;gap:.5em;background:rgba(9,7,10,.6);border:1px solid rgba(217,178,95,.25);padding:.25em .8em;border-radius:20px;transition:opacity .4s}
+#tempo svg{width:14px;height:14px;flex:none}
+
+/* ---------- mappa del cono ---------- */
+#map{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:5;width:146px;
+  background:rgba(9,7,10,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(217,178,95,.25);border-radius:3px;padding:10px 8px 8px}
+#map h3{margin:0 0 4px;font-family:var(--display);font-weight:400;font-size:.72rem;letter-spacing:.16em;color:var(--gold);text-align:center;text-transform:uppercase}
+#map svg{display:block;width:100%;height:auto}
+#map .tier{cursor:pointer}
+#map .tier:hover line,#map .tier:focus line{stroke:var(--gold);stroke-opacity:1}
+#map .tier:focus{outline:none}
+#map .tier:focus-visible rect{stroke:var(--gold)}
+#maplabel{font-family:var(--quote);font-style:italic;font-size:.82rem;text-align:center;color:var(--parch);min-height:2.4em;line-height:1.2;margin-top:4px}
+
+/* ---------- barra dei canti ---------- */
+#bar{position:fixed;left:0;right:0;bottom:0;height:22px;z-index:5;pointer-events:none;background:linear-gradient(rgba(5,4,7,0),rgba(5,4,7,.85))}
+#bar .track{position:absolute;left:3.2vw;right:3.2vw;bottom:8px;height:2px;background:rgba(239,228,204,.15)}
+#bar .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--gold),var(--blood))}
+#bar .tick{position:absolute;bottom:-3px;width:1px;height:8px;background:rgba(239,228,204,.35)}
+
+@media (max-width:820px), (max-aspect-ratio:1/1){
+  html,body{font-size:16.5px}
+  .scene svg.art{height:62%}
+  .step{padding:62vh 12px 34vh}
+  .panel{position:relative;top:auto;width:auto;max-height:none;overflow:visible;padding:18px 18px 14px}
+  .intro h1{font-size:2.4rem}
+  #map{top:52px;right:8px;transform:none;width:92px;padding:6px 5px 4px}
+  #map h3,#maplabel{display:none}
+  #hud{padding:10px 12px}
+  #hud .brand b{display:none}
+  #tempo{font-size:.82rem}
+  .facts{grid-template-columns:1fr 1fr 1fr}
+}
+/* ---------- Canto I: pagina chiara sopra il dipinto ---------- */
+body.dipinta #vignette{background:linear-gradient(90deg,rgba(6,20,32,.28),transparent 40%);}
+.step.dipinta .panel{width:min(430px,34vw);color:#1d3330;background:rgba(250,248,238,.93);
+  backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);
+  border:0;border-radius:18px;padding:22px 30px 20px;box-shadow:0 24px 60px -18px rgba(3,24,36,.6),inset 0 0 0 1px rgba(255,255,255,.7)}
+.step.dipinta .eyebrow{font-family:var(--quote);font-style:italic;font-size:1rem;letter-spacing:0;text-transform:none;color:#2d6a4f}
+.step.dipinta .panel h2{font-family:var(--quote);font-size:2.2rem;line-height:1.08;color:#10332c;margin:.2em 0 .5em}
+.step.dipinta .panel p{font-size:1rem;line-height:1.52}
+.step.dipinta .panel blockquote{margin:.8em -30px;padding:.8em 30px;border:0;background:linear-gradient(135deg,#0f3f63,#14594c);color:#fff6d8;font-size:1.16rem;line-height:1.42}
+.step.dipinta .panel blockquote p{font-size:inherit}
+.step.dipinta .panel blockquote cite{font-family:var(--body);font-size:.85rem;letter-spacing:0;color:#a9d8c8}
+.step.dipinta .geo{margin-top:0;padding:0;background:none;border:0}
+.step.dipinta .geo-h{font-family:var(--quote);font-style:italic;font-size:1rem;letter-spacing:0;text-transform:none;color:#1f5f8b}
+.step.dipinta .geo-h use{filter:brightness(.55) saturate(2)}
+.step.dipinta .geo p{font-size:.93rem;line-height:1.45;color:#3d5450;margin:0}
+body.dipinta #map{background:rgba(8,42,56,.72);border:0;border-radius:16px;box-shadow:0 16px 40px -14px rgba(3,24,36,.7),inset 0 0 0 1px rgba(255,255,255,.18)}
+body.dipinta #map h3{font-family:var(--quote);font-style:italic;font-size:.9rem;letter-spacing:0;text-transform:none;color:#ffe9ad}
+body.dipinta #hud{background:linear-gradient(rgba(4,22,44,.62),rgba(4,22,44,0))}
+body.dipinta #tempo{background:rgba(8,42,56,.72);border-color:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+body.dipinta #bar .fill{background:linear-gradient(90deg,#ffe58a,#7fd46a)}
+@media (max-width:820px), (max-aspect-ratio:1/1){
+  .scene[data-dipinta]{background:#0b231d}
+  .scene[data-dipinta] svg.art{-webkit-mask-image:linear-gradient(#000 84%,transparent);mask-image:linear-gradient(#000 84%,transparent)}
+  .step.dipinta .panel{width:auto;padding:22px 22px 20px}
+  .step.dipinta .panel blockquote{margin-left:-22px;margin-right:-22px;padding-left:22px;padding-right:22px}
+  .step.dipinta .panel h2{font-size:1.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important}
+  .el{transition:opacity .6s ease!important}
+  .scene.future .el,.scene.past .el{transform:none!important}
+  .draw{transition:none!important;stroke-dashoffset:0!important}
+}
+</style>
+</head>
+<body>
+<div id="stage" aria-hidden="true"><div id="scenes"></div><div id="vignette"></div></div>
+
+<header id="hud">
+  <div class="brand">INFERNO<b id="hudcanto"></b></div>
+  <div id="tempo" role="status" aria-live="polite"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="#d9b25f"/><path d="M8 4v4l2.6 1.6" stroke="#d9b25f" fill="none"/></svg><span id="tempotxt"></span></div>
+</header>
+
+<nav id="map" aria-label="Mappa dell'Inferno: tocca un cerchio per andarci">
+  <h3>Il cono infernale</h3>
+  <svg id="mapsvg" viewBox="0 0 160 340"></svg>
+  <div id="maplabel"></div>
+</nav>
+
+<div id="bar" aria-hidden="true"><div class="track"><div class="fill" id="barfill"></div></div></div>
+
+<main id="steps"></main>
+
+<!-- definizioni condivise: gradienti, filtri, figure ricorrenti -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+  <linearGradient id="gDante" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d0322a"/><stop offset="1" stop-color="#7c140f"/></linearGradient>
+  <linearGradient id="gVirg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d63c4"/><stop offset="1" stop-color="#172c6e"/></linearGradient>
+  <linearGradient id="gFire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe7a1"/><stop offset=".35" stop-color="#ffa430"/><stop offset=".75" stop-color="#e2401b"/><stop offset="1" stop-color="#8a130c" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset=".45" stop-color="#d6a23a"/><stop offset="1" stop-color="#7a5413"/></linearGradient>
+  <radialGradient id="gwFire"><stop offset="0" stop-color="#ff8a2a" stop-opacity=".9"/><stop offset=".5" stop-color="#d1361a" stop-opacity=".35"/><stop offset="1" stop-color="#7a0f08" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwRed"><stop offset="0" stop-color="#ff3b2a" stop-opacity=".8"/><stop offset="1" stop-color="#5a0505" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwGold"><stop offset="0" stop-color="#fff1b8" stop-opacity="1"/><stop offset=".4" stop-color="#ffd36b" stop-opacity=".45"/><stop offset="1" stop-color="#ffb030" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwWhite"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#e8f2ff" stop-opacity=".35"/><stop offset="1" stop-color="#cfe0ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwIce"><stop offset="0" stop-color="#d9f4ff" stop-opacity=".8"/><stop offset="1" stop-color="#6fb7d4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwGreen"><stop offset="0" stop-color="#9fe0a0" stop-opacity=".55"/><stop offset="1" stop-color="#2f6b3a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwBlue"><stop offset="0" stop-color="#8fb0ff" stop-opacity=".6"/><stop offset="1" stop-color="#1d2d6a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gwDark"><stop offset="0" stop-color="#000" stop-opacity=".85"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <filter id="fBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="fBlur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="fGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+  <!-- anima: il colore arriva da currentColor -->
+  <g id="soul"><circle cx="0" cy="-63" r="6.5" fill="currentColor"/><path fill="currentColor" d="M-7 -55 C-11 -42 -10 -30 -7 -25 L-7 -2 L-2.5 -2 L0 -22 L2.5 -2 L7 -2 L7 -25 C10 -30 11 -42 7 -55 C3 -58 -3 -58 -7 -55Z"/></g>
+  <g id="soulRun"><circle cx="5" cy="-60" r="6.5" fill="currentColor"/><path fill="currentColor" d="M-3 -54 C-6 -44 -6 -34 -4 -27 L-16 -4 L-11 -2 L0 -22 L8 -2 L13 -4 L6 -26 C8 -34 9 -44 6 -54Z M4 -50 L18 -40 L16 -37 L2 -44Z M-2 -50 L-14 -38 L-12 -35 L0 -44Z"/></g>
+  <g id="soulUp"><circle cx="0" cy="-63" r="6.5" fill="currentColor"/><path fill="currentColor" d="M-7 -55 C-11 -42 -10 -30 -7 -25 L-7 -2 L-2.5 -2 L0 -22 L2.5 -2 L7 -2 L7 -25 C10 -30 11 -42 7 -55 C3 -58 -3 -58 -7 -55Z M-6 -53 L-16 -78 L-12 -79 L-3 -56Z M6 -53 L16 -78 L12 -79 L3 -56Z"/></g>
+  <g id="soulHead"><circle cx="0" cy="-12" r="7" fill="currentColor"/><path fill="currentColor" d="M-13 0 C-11 -6 -5 -6 0 -6 C5 -6 11 -6 13 0Z"/></g>
+  <g id="soulLie"><circle cx="-30" cy="-6" r="6.5" fill="currentColor"/><path fill="currentColor" d="M-23 -11 C-10 -13 6 -12 12 -9 L32 -8 L32 -3 L12 -3 C4 0 -12 1 -23 -1Z"/></g>
+  <!-- diavolo -->
+  <g id="devil">
+    <path fill="currentColor" d="M-3 -60 C-28 -92 -50 -74 -56 -50 C-47 -57 -41 -52 -37 -45 C-32 -54 -24 -51 -20 -43 C-15 -51 -9 -53 -3 -47Z"/>
+    <path fill="currentColor" d="M-8 -60 C-13 -45 -11 -31 -8 -23 L-13 -2 L-6 -2 L-2 -19 L2 -2 L9 -2 L5 -24 C9 -34 10 -48 7 -60Z"/>
+    <circle cx="0" cy="-68" r="7.5" fill="currentColor"/>
+    <path fill="currentColor" d="M-5 -73 L-9 -86 L-2 -75Z M4 -74 L8 -87 L7 -72Z"/>
+    <path d="M-8 -27 C-26 -21 -28 -6 -17 -5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <path d="M-17 -5 l-5 3 l6 1z" fill="currentColor"/>
+    <circle cx="3.5" cy="-69" r="1.5" fill="#ff4a1c"/>
+  </g>
+  <!-- fiamma -->
+  <g id="flame"><path fill="url(#gFire)" d="M0 0 C-15 -3 -17 -22 -9 -35 C-7 -27 -3 -27 -3 -31 C-7 -44 -1 -54 4 -64 C6 -51 17 -43 15 -24 C14 -13 10 -1 0 0Z"/><path fill="#fff3c4" opacity=".75" d="M0 -2 C-7 -3 -8 -12 -4 -19 C-2 -15 0 -16 0 -19 C1 -24 3 -28 4 -31 C6 -24 9 -19 7 -10 C6 -5 4 -2 0 -2Z"/></g>
+  <!-- bussola per le note di geografia -->
+  <g id="cmp"><circle cx="8" cy="8" r="6.5" fill="none" stroke="#a9d8ea"/><path d="M8 2.5 L10 8 L8 13.5 L6 8Z" fill="#a9d8ea"/></g>
+</defs>
+</svg>
+
+<script>
+/* ===================== strumenti di disegno ===================== */
+let R = Math.random;
+function rng(seed){let a=seed>>>0;return function(){a=(a+0x6D2B79F5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296;};}
+const r=(a,b)=>a+(b-a)*R();
+const ri=(a,b)=>Math.floor(a+(b-a+1)*R());
+const n1=v=>Math.round(v*10)/10;
+const T=(x,y,s=1,rot=0)=>`translate(${n1(x)} ${n1(y)})`+(s!==1?` scale(${n1(s*100)/100})`:'')+(rot?` rotate(${n1(rot)})`:'');
+const el=(fx,d,inner)=>`<g class="el" data-fx="${fx}" style="--d:${d}s">${inner}</g>`;
+const pv=(css,inner,o='0px 0px')=>`<g class="pv" style="transform:${css};transform-origin:${o}">${inner}</g>`;
+const g=(t,inner,a='')=>`<g transform="${t}" ${a}>${inner}</g>`;
+const glow=(x,y,rx,ry,c,o=1,a='')=>`<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${rx}" ry="${ry}" fill="url(#gw${c})" opacity="${o}" ${a}/>`;
+const txt=(x,y,size,col,s,a='')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${col}" ${a}>${s}</text>`;
+const lab=(x,y,s,col='#efe4cc',size=22,a='')=>`<text class="lab" x="${x}" y="${y}" font-size="${size}" fill="${col}" ${a}>${s}</text>`;
+/* clamp di p su un intervallo [a,b] -> 0..1, da usare dentro calc() */
+const P=(a,b)=>`clamp(0, (var(--p) - ${a}) / ${b-a}, 1)`;
+
+/* ---------- i due poeti ---------- */
+const DANTE=`<ellipse cx="0" cy="0" rx="17" ry="3.5" fill="#000" opacity=".4"/>
+<g><ellipse class="f1" cx="-5" cy="-2" rx="5.5" ry="2.4" fill="#2b1611"/><ellipse class="f2" cx="7" cy="-2" rx="5.5" ry="2.4" fill="#2b1611"/></g>
+<g class="bob">
+<path d="M-9 -70 C-12 -50 -15 -26 -17 -3 C-6 -1 6 -1 16 -3 C14 -26 12 -50 9 -70Z" fill="url(#gDante)"/>
+<path d="M-4 -60 C-5 -40 -7 -20 -8 -4 M4 -58 C5 -40 6 -20 7 -4" stroke="#5c0d0a" stroke-width="1.3" fill="none" opacity=".55"/>
+<path d="M-11.5 -45 Q0 -42 11 -45" stroke="#3a0806" stroke-width="2.2" fill="none"/>
+<path d="M3 -67 C12 -61 15 -50 14 -40 L9 -39 C9 -48 6 -57 0 -62Z" fill="#a0221b"/>
+<circle cx="12" cy="-37.5" r="2.8" fill="#e6c4a0"/>
+<path d="M-3 -77 C-6 -82 -6 -92 1 -94 C5 -95 7 -92 7 -89 L9.8 -84.4 L7.1 -83.8 C7.6 -81.8 7.1 -80.2 6 -79.4 C4.6 -77.8 1.6 -77 -3 -77Z" fill="#e6c4a0"/>
+<circle cx="4.6" cy="-87.2" r=".8" fill="#2a1a10"/>
+<path d="M-6 -82 C-8.5 -93 -2 -99 4 -98 C8.5 -97 9.6 -93.5 7.6 -91 C4 -92.4 0 -92 -1.2 -87 C-1.8 -82 0 -78 3.2 -75 L-9.5 -70.5 C-9.8 -75 -7.6 -78 -6 -82Z" fill="#b8261e"/>
+<path d="M7.6 -91 C4 -92.4 0 -92 -1.2 -87 C-1.8 -82 0 -78 3.2 -75" stroke="#f4ead8" stroke-width="1.7" fill="none"/>
+<path d="M-7 -92 q3 -4 7 -3 M-4 -96 q3 -2.5 7 -.6 M-8.5 -88 q1.5 -3.6 5 -4" stroke="#7d9a3c" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</g>`;
+const VIRG=`<ellipse cx="0" cy="0" rx="18" ry="3.6" fill="#000" opacity=".4"/>
+<g><ellipse class="f1" cx="-5" cy="-2" rx="5.5" ry="2.4" fill="#3a2a1c"/><ellipse class="f2" cx="7" cy="-2" rx="5.5" ry="2.4" fill="#3a2a1c"/></g>
+<g class="bob">
+<path d="M-10 -76 C-13 -52 -15 -27 -16 -3 C-5 -1 6 -1 16 -3 C15 -27 13 -52 10 -76Z" fill="#cfc8b4"/>
+<path d="M-11 -78 C-17 -52 -19 -22 -18 -4 C-10 -2 -2 -2 5 -4 C3 -22 7 -42 12 -58 C13.5 -66 12 -74 9 -78Z" fill="url(#gVirg)"/>
+<path d="M9 -76 C4 -64 -3 -53 -10 -45" stroke="#122459" stroke-width="2.2" fill="none"/>
+<path d="M-6 -58 C-9 -40 -11 -22 -12 -6" stroke="#122459" stroke-width="1.4" fill="none" opacity=".6"/>
+<path d="M5 -72 C13 -66 20 -60 25 -57 L23 -52.5 C17 -55 10 -59 2 -65Z" fill="#2a4fa6"/>
+<circle cx="25.5" cy="-54.5" r="2.8" fill="#ead0b0"/>
+<path d="M-3 -83 C-6 -88 -6 -98 1 -100 C5 -101 7 -98 7 -95 L9.8 -90.4 L7.1 -89.8 C7.6 -87.8 7.1 -86.2 6 -85.4 C4.6 -83.8 1.6 -83 -3 -83Z" fill="#ead0b0"/>
+<path d="M-3 -84 C0 -80 4 -80 6.6 -84.2 C7 -86 6.2 -87.4 5 -86.4 C3 -85 0 -86 -2 -88Z" fill="#e9e4da"/>
+<path d="M-5 -88 C-8 -95 -5 -101 1 -101.5 C-2 -99 -3 -95 -2 -90Z" fill="#dcd6c8"/>
+<circle cx="4.6" cy="-93.2" r=".8" fill="#2a1a10"/>
+<path d="M-5 -97 q2 -4 6 -4 M-1 -101 q3 -2 7 0 M-6.5 -92 q0 -4 3 -6 M3 -101.5 q3 -.5 5 2" stroke="#6f9a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+</g>`;
+function fig(m,cls,x,y,s,o){const fl=o.flip?' scale(-1 1)':'';const rot=o.rot?` rotate(${o.rot})`:'';return `<g transform="${T(x,y,s)}${fl}${rot}"><g class="${o.still?'':'walk'} ${cls}">${m}</g></g>`;}
+const dante=(x,y,s=1.3,o={})=>fig(DANTE,'dt',x,y,s,o);
+const virgil=(x,y,s=1.3,o={})=>fig(VIRG,'vg',x,y,s,o);
+function poets(x,y,s=1.3,o={}){const d=o.flip?-1:1;return virgil(x+30*s*d,y,s,o)+dante(x-16*s*d,y+5*s,s*.97,o);}
+/* aura dei vivi: un alone tenue intorno ai poeti */
+const aura=(x,y,s=1.3)=>glow(x,y-60*s,90*s,80*s,'Gold',.18);
+
+/* ---------- anime, diavoli, fiamme ---------- */
+const soul=(x,y,s=1,c='#d8d0bd',id='soul',a='')=>`<use href="#${id}" transform="${T(x,y,s)}" style="color:${c}" ${a}/>`;
+function devil(x,y,s=1,o={}){const c=o.c||'#140a0b';const fl=o.flip?' scale(-1 1)':'';
+  const hook=o.hook?`<g class="hook" style="animation-delay:-${n1(r(0,2))}s"><path d="M6 -48 L34 -104" stroke="#4a3b30" stroke-width="2.6"/><path d="M34 -104 q8 -2 6 -11 q-1 -4 -5 -3" fill="none" stroke="#8b8580" stroke-width="2.6"/></g>`:'';
+  const whip=o.whip?`<g class="whip" style="animation-delay:-${n1(r(0,1))}s"><path d="M8 -50 C30 -70 52 -60 66 -40" fill="none" stroke="#3b2418" stroke-width="2"/></g>`:'';
+  return `<g transform="${T(x,y,s)}${fl}" style="color:${c}"><use href="#devil"/>${hook}${whip}</g>`;}
+function flame(x,y,s=1,o=''){return `<g transform="${T(x,y,s)}" ${o}><g class="fl" style="animation-delay:-${n1(r(0,1.4))}s;animation-duration:${n1(r(.7,1.4))}s"><use href="#flame"/></g></g>`;}
+function flames(n,x0,x1,y0,y1,s0,s1){let s='';for(let i=0;i<n;i++)s+=flame(r(x0,x1),r(y0,y1),r(s0,s1));return s;}
+
+/* ---------- cielo e terreni ---------- */
+function stars(n,ymax=600,c='#fff'){let s='';for(let i=0;i<n;i++){const rr=r(.6,2.1);s+=`<circle class="tw" cx="${n1(r(0,1600))}" cy="${n1(r(0,ymax))}" r="${n1(rr)}" fill="${c}" style="animation-delay:-${n1(r(0,3))}s;animation-duration:${n1(r(2,5))}s"/>`;}return s;}
+function ridge(y0,amp,col,step=40,o={}){const b=o.bottom||980;let d=`M-60 ${b} L-60 ${n1(y0)}`;for(let x=-60;x<=1680;x+=step){d+=` L${x} ${n1(y0+(R()-.5)*amp+(o.wave?Math.sin(x/o.wl+(o.ph||0))*o.wave:0))}`;}d+=` L1680 ${b}Z`;return `<path d="${d}" fill="${col}" ${o.a||''}/>`;}
+function smooth(pts,col,a=''){/* collina morbida da punti [x,y] */let d=`M${pts[0][0]} ${pts[0][1]}`;for(let i=1;i<pts.length;i++){const p0=pts[i-1],p1=pts[i];const mx=(p0[0]+p1[0])/2;d+=` C${mx} ${p0[1]} ${mx} ${p1[1]} ${p1[0]} ${p1[1]}`;}return `<path d="${d} L${pts[pts.length-1][0]} 980 L${pts[0][0]} 980Z" fill="${col}" ${a}/>`;}
+function mist(n,y0,y1,col='#9fb0a8',op=.08){let s='';for(let i=0;i<n;i++)s+=`<g class="drift" style="animation-delay:-${n1(r(0,14))}s"><ellipse cx="${n1(r(0,1600))}" cy="${n1(r(y0,y1))}" rx="${n1(r(160,380))}" ry="${n1(r(20,50))}" fill="${col}" opacity="${op}" filter="url(#fBlur)"/></g>`;return s;}
+function fall(n,shape,o={}){let s='';for(let i=0;i<n;i++){const x=r(-100,1700),dx=o.dx||0;s+=`<g class="fall" style="--x0:${n1(x)}px;--x1:${n1(x+dx+r(-30,30))}px;--r0:${ri(0,40)}deg;--r1:${o.rot?ri(200,500):0}deg;animation-duration:${n1(r(o.t0||1,o.t1||2))}s;animation-delay:-${n1(r(0,o.t1||2))}s">${typeof shape==='function'?shape():shape}</g>`;}return s;}
+function bubbles(n,x0,x1,y0,y1,c='#2a2420'){let s='';for(let i=0;i<n;i++){const x=r(x0,x1),y=r(y0,y1),rr=r(4,12);s+=`<circle class="bub" cx="${n1(x)}" cy="${n1(y)}" r="${n1(rr)}" fill="none" stroke="${c}" stroke-width="2" style="animation-delay:-${n1(r(0,2.4))}s;animation-duration:${n1(r(1.8,3.2))}s"/>`;}return s;}
+
+/* ---------- alberi ---------- */
+function tree(x,y,h,col,depth=4,o={}){let s='';const bend=o.twist||.35;
+  const br=(x,y,len,ang,w,d)=>{const x2=x+Math.cos(ang)*len,y2=y+Math.sin(ang)*len;
+    if(o.twist){const cx=(x+x2)/2+r(-len*.3,len*.3),cy=(y+y2)/2+r(-len*.3,len*.3);s+=`<path d="M${n1(x)} ${n1(y)}Q${n1(cx)} ${n1(cy)} ${n1(x2)} ${n1(y2)}" stroke="${col}" stroke-width="${n1(w)}" fill="none" stroke-linecap="round"/>`;
+      if(o.thorns&&d<3){for(let k=0;k<2;k++){const t=r(.2,.8),tx=x+(x2-x)*t,ty=y+(y2-y)*t;s+=`<path d="M${n1(tx)} ${n1(ty)}l${n1(r(-9,9))} ${n1(r(-9,4))}" stroke="${col}" stroke-width="1.4"/>`;}}}
+    else s+=`<path d="M${n1(x)} ${n1(y)}L${n1(x2)} ${n1(y2)}" stroke="${col}" stroke-width="${n1(w)}" stroke-linecap="round"/>`;
+    if(d>0){const k=R()<.35?3:2;for(let i=0;i<k;i++)br(x2,y2,len*r(.62,.8),ang+r(-bend-.3,bend+.3)+(i-(k-1)/2)*.55,w*.66,d-1);}
+    else if(o.leaf)s+=`<ellipse cx="${n1(x2)}" cy="${n1(y2)}" rx="${n1(r(14,30))}" ry="${n1(r(10,20))}" fill="${o.leaf}" opacity="${n1(r(.55,.9))}"/>`;};
+  br(x,y,h*.36,-Math.PI/2+r(-.12,.12),h*.065,depth);return `<g>${s}</g>`;}
+
+/* ---------- bestie ---------- */
+const LUPA='M-62 -50 L-50 -57 L-42 -62 L-39 -76 L-33 -61 C-20 -59 0 -57 30 -55 C42 -55 52 -52 57 -46 C66 -46 78 -40 86 -28 C76 -34 66 -37 59 -35 L57 -24 L61 0 L55 0 L49 -25 C31 -29 1 -29 -25 -31 L-27 0 L-33 0 L-36 -33 C-43 -39 -51 -44 -62 -46Z';
+const LEONE='M-70 -64 C-74 -72 -66 -86 -54 -90 C-42 -96 -28 -90 -24 -78 C0 -76 32 -76 50 -70 C58 -66 62 -58 62 -50 C76 -46 90 -56 96 -70 L100 -66 C94 -48 80 -40 62 -40 L60 -24 L64 0 L56 0 L50 -26 C28 -32 -2 -32 -26 -36 L-26 0 L-34 0 L-38 -40 C-50 -46 -64 -52 -70 -64Z';
+const LONZA='M-60 -46 L-48 -52 L-44 -60 L-40 -52 C-24 -54 0 -55 32 -52 C44 -50 52 -46 56 -40 C76 -42 92 -30 104 -40 C96 -22 74 -26 58 -30 L56 -20 L60 0 L54 0 L48 -22 C30 -26 0 -26 -24 -28 L-26 0 L-32 0 L-34 -30 C-42 -34 -52 -40 -60 -42Z';
+function beast(kind,x,y,s,col,flip=false){const d={lupa:LUPA,leone:LEONE,lonza:LONZA}[kind];let extra='';
+  if(kind==='lonza'){for(let i=0;i<16;i++)extra+=`<circle cx="${n1(r(-28,52))}" cy="${n1(r(-50,-30))}" r="${n1(r(2,3.6))}" fill="#2a1a08" opacity=".8"/>`;}
+  if(kind==='leone')extra=`<path d="M-72 -62 C-80 -78 -66 -100 -48 -98 C-30 -98 -18 -86 -22 -70 C-30 -60 -48 -56 -60 -58Z" fill="#5a3410" opacity=".8"/>`;
+  if(kind==='lupa')extra=`<path d="M-20 -32 L-12 -24 L-4 -32 L4 -24 L12 -32" stroke="#000" stroke-width="2" fill="none" opacity=".5"/>`;
+  const eye=kind==='leone'?'-58,-78':kind==='lupa'?'-50,-53':'-50,-49';const [ex,ey]=eye.split(',');
+  return `<g transform="${T(x,y,s)}${flip?' scale(-1 1)':''}"><path d="${d}" fill="${col}"/>${extra}<circle cx="${ex}" cy="${ey}" r="2.2" fill="#ffcf4a"/></g>`;}
+/* centauro rivolto a sinistra, con arco */
+function centaur(x,y,s=1,col='#2b1d16',o={}){const fl=o.flip?' scale(-1 1)':'';
+  return `<g transform="${T(x,y,s)}${fl}"><path fill="${col}" d="M-30 -70 C-34 -54 -30 -40 -22 -36 L-26 0 L-19 0 L-12 -32 C6 -30 26 -30 40 -34 L44 0 L51 0 L52 -36 C60 -40 64 -50 62 -60 C70 -60 78 -52 82 -40 C80 -56 70 -68 58 -70 C40 -74 0 -74 -30 -70Z M-14 -30 L-8 0 L-2 0 L-6 -30Z M30 -32 L34 0 L40 0 L38 -32Z"/>
+  <path fill="${col}" d="M-34 -72 C-38 -86 -38 -100 -32 -110 L-22 -110 C-18 -98 -18 -84 -22 -70Z"/><circle cx="-28" cy="-118" r="8" fill="${col}"/>
+  ${o.bow!==false?`<path d="M-48 -130 Q-66 -100 -48 -70" fill="none" stroke="#7a5a33" stroke-width="2.4"/><path d="M-48 -130 L-48 -70" stroke="#cdbb98" stroke-width=".8"/><path d="M-32 -98 L-50 -100" stroke="${col}" stroke-width="5" stroke-linecap="round"/>`:''}</g>`;}
+
+/* ---------- testi di comodo ---------- */
+const ROMAN=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX','XXXI','XXXII','XXXIII','XXXIV'];
+
+/* ===================== Canto I: fondali dipinti ===================== */
+/* Ogni strato è dipinto una sola volta su un canvas e inserito nell'SVG come immagine. */
+const TELA={x:-80,y:-60,w:1760,h:1040,k:1.1};
+const pitture={};
+function strato(nome,seme,dipingi){
+  const id='pt-'+nome;
+  pitture[nome]=pitture[nome]||new Promise(fatto=>setTimeout(()=>{
+    const cv=document.createElement('canvas');cv.width=TELA.w*TELA.k;cv.height=TELA.h*TELA.k;
+    const c=cv.getContext('2d',{willReadFrequently:true});c.scale(TELA.k,TELA.k);c.translate(-TELA.x,-TELA.y);
+    const a=rng(seme),q=(m,n)=>m+(n-m)*a();
+    try{dipingi(c,q);}catch(e){console.error('strato',nome,e);}
+    cv.toBlob(b=>{if(b)fatto(URL.createObjectURL(b));},'image/webp',.92);
+  },0));
+  pitture[nome].then(url=>{const im=document.getElementById(id);if(im)im.setAttribute('href',url);});
+  return `<image id="${id}" x="${TELA.x}" y="${TELA.y}" width="${TELA.w}" height="${TELA.h}" preserveAspectRatio="none"/>`;
+}
+
+/* ---------- pennelli ---------- */
+const TAU=Math.PI*2;
+function sfumato(c,x0,y0,x1,y1,stops){const g=c.createLinearGradient(x0,y0,x1,y1);stops.forEach(([o,col])=>g.addColorStop(o,col));return g;}
+function cielo(c,stops,y1=900){c.fillStyle=sfumato(c,0,-60,0,y1,stops);c.fillRect(TELA.x,TELA.y,TELA.w,TELA.h);}
+function alone(c,x,y,rx,ry,col,alfa=1){c.save();c.translate(x,y);c.scale(1,ry/rx);const g=c.createRadialGradient(0,0,0,0,0,rx);g.addColorStop(0,`rgba(${col},${alfa})`);g.addColorStop(.45,`rgba(${col},${alfa*.45})`);g.addColorStop(1,`rgba(${col},0)`);c.fillStyle=g;c.beginPath();c.arc(0,0,rx,0,TAU);c.fill();c.restore();}
+function disco(c,x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,TAU);c.fill();}
+function foglia(c,x,y,l,ang,col){const dx=Math.cos(ang)*l,dy=Math.sin(ang)*l,nx=-dy*.34,ny=dx*.34;c.fillStyle=col;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+dx*.5+nx,y+dy*.5+ny,x+dx,y+dy);c.quadraticCurveTo(x+dx*.5-nx,y+dy*.5-ny,x,y);c.fill();}
+/* cumulo: una sola sagoma frastagliata, poi le luci morbide dipinte dentro */
+function nuvola(c,q,cx,base,larg,alt,luce,medio,ombra){
+  const sb=[],torri=[q(-.5,-.15),q(.05,.45)];
+  const cima=u=>Math.max(.12,(1-u*u)*.45,.95-Math.abs(u-torri[0])*2.1,.75-Math.abs(u-torri[1])*2.4);
+  for(let i=0;i<80;i++){const u=q(-1,1),h=cima(u)*alt*Math.sqrt(q(.02,1)),rr=Math.max(5,alt*q(.1,.24)*(1-Math.abs(u)*.45));sb.push([cx+u*larg*.5,base-h,rr]);}
+  const bordo=sb.slice();
+  bordo.forEach(([x,y,rr])=>{for(let k=0;k<5;k++){const a=q(Math.PI*.85,Math.PI*2.15);sb.push([x+Math.cos(a)*rr*.92,y+Math.sin(a)*rr*.92,rr*q(.22,.42)]);}});
+  const tela=document.createElement('canvas'),x0=cx-larg,y0=base-alt*2;tela.width=larg*2*TELA.k;tela.height=alt*2.2*TELA.k;
+  const d=tela.getContext('2d');d.scale(TELA.k,TELA.k);d.translate(-x0,-y0);
+  d.beginPath();d.rect(x0,y0,larg*2,base-y0);d.clip();
+  d.fillStyle=medio;d.beginPath();sb.forEach(([x,y,rr])=>{d.moveTo(x+rr,y);d.arc(x,y,rr,0,TAU);});d.fill();
+  d.globalCompositeOperation='source-atop';
+  d.fillStyle=sfumato(d,0,base-alt*.55,0,base,[[0,'rgba(0,0,0,0)'],[1,ombra]]);d.fillRect(x0,y0,larg*2,alt*2.2);
+  bordo.concat(sb.slice(80).filter((_,i)=>i%3===0)).sort((a,b)=>b[1]-a[1]).forEach(([x,y,rr])=>{const alto=(base-y)/alt;if(alto<.14)return;
+    const g=d.createRadialGradient(x-rr*.3,y-rr*.45,0,x-rr*.3,y-rr*.45,rr*1.15);g.addColorStop(0,luce);g.addColorStop(.62,luce);g.addColorStop(1,'rgba(255,255,255,0)');
+    d.globalAlpha=Math.min(.95,.25+alto);d.fillStyle=g;d.beginPath();d.arc(x-rr*.1,y-rr*.15,rr*.95,0,TAU);d.fill();});
+  d.globalAlpha=1;d.globalCompositeOperation='destination-out';
+  d.fillStyle=sfumato(d,0,base-alt*.3,0,base,[[0,'rgba(0,0,0,0)'],[1,'rgba(0,0,0,.92)']]);d.fillRect(x0,base-alt*.3,larg*2,alt*.3);
+  c.drawImage(tela,x0,y0,larg*2,alt*2.2);
+}
+/* cirri: fili sottili mossi dal vento */
+function cirri(c,q,n,x0,x1,y0,y1){c.lineCap='round';for(let i=0;i<n;i++){const x=q(x0,x1),y=q(y0,y1);for(let k=0;k<12;k++){const xx=x+q(-70,70),yy=y+q(-14,14),l=q(30,130);c.strokeStyle=`rgba(255,255,255,${q(.12,.42)})`;c.lineWidth=q(.8,3.2);c.beginPath();c.moveTo(xx,yy);c.quadraticCurveTo(xx+l*.5,yy-q(2,12),xx+l,yy-q(4,20));c.stroke();}}}
+/* profilo irregolare, a più frequenze */
+function profilo(q,y0,amp,passo=14){const f=[q(0,6),q(0,6),q(0,6)];const p=[];for(let x=TELA.x;x<=TELA.x+TELA.w+passo;x+=passo)p.push([x,y0+Math.sin(x/230+f[0])*amp*.6+Math.sin(x/97+f[1])*amp*.3+Math.sin(x/37+f[2])*amp*.1]);return p;}
+function riempi(c,pts,col,fondo=990){c.fillStyle=col;c.beginPath();c.moveTo(pts[0][0],fondo);pts.forEach(p=>c.lineTo(p[0],p[1]));c.lineTo(pts[pts.length-1][0],fondo);c.closePath();c.fill();}
+function monti(c,q,y,amp,cima,piede){const p=profilo(q,y,amp,12);riempi(c,p,sfumato(c,0,y-amp,0,y+170,[[0,cima],[1,piede]]));}
+const yDi=(pts,x)=>{let i=1;while(i<pts.length-1&&pts[i][0]<x)i++;const a=pts[i-1],b=pts[i];return a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0]);};
+/* bosco lontano: chiome tonde a tre toni, dal fondo al primo piano */
+function chiome(c,q,y0,y1,r0,r1,toni,pend){
+  const [scuro,medio,chiaro]=toni;
+  for(let y=y0;y<y1;){const t=(y-y0)/(y1-y0),rr=r0+(r1-r0)*t;
+    for(let x=TELA.x+q(0,rr);x<TELA.x+TELA.w;x+=rr*q(1,1.5)){const yy=y+q(-.4,.4)*rr+(pend?pend(x):0),k=rr*q(.75,1.25);
+      disco(c,x,yy,k,scuro);disco(c,x-k*.18,yy-k*.24,k*.74,medio);
+      for(let i=0;i<7;i++)disco(c,x+q(-.65,.2)*k,yy+q(-.85,-.15)*k,k*q(.1,.22),chiaro);}
+    y+=rr*.72;}
+}
+/* massa di fogliame: ombra di fondo, poi foglie più chiare verso la luce */
+function fronda(c,q,cx,cy,rx,ry,toni,o={}){
+  const n=o.n||260,l=o.l||16,lx=o.lx??-.45,ly=o.ly??-.9;
+  for(let i=0;i<14;i++){const a=q(0,TAU),d=Math.sqrt(q(0,1))*.7;disco(c,cx+Math.cos(a)*rx*d,cy+Math.sin(a)*ry*d,Math.min(rx,ry)*q(.3,.5),toni[0]);}
+  for(let i=0;i<n;i++){const a=q(0,TAU),d=Math.pow(q(0,1),.45),u=Math.cos(a)*d,v=Math.sin(a)*d;
+    const luce=(u*lx+v*ly)*.75+q(-.3,.35)+(i/n-.6)*.8;
+    const k=luce>.62?3:luce>.3?2:luce>-.1?1:0;
+    foglia(c,cx+u*rx,cy+v*ry,l*q(.65,1.25),a+q(-.9,.9)+.5,toni[k]);}
+}
+/* abete: tronco e palchi di rami cadenti */
+function abete(c,q,x,base,h,toni,tronco){
+  const w=h*.026;c.fillStyle=tronco;c.beginPath();c.moveTo(x-w,base);c.lineTo(x-w*.18,base-h*.96);c.lineTo(x+w*.18,base-h*.96);c.lineTo(x+w,base);c.fill();
+  for(let i=0;i<46;i++){const t=i/45,y=base-h*(.18+.8*t),len=h*.2*(1-t*.86)*q(.7,1.25);
+    [-1,1].forEach(lato=>{const l=len*q(.7,1.1),ex=x+lato*l,ey=y+l*q(.2,.42);
+      c.strokeStyle=toni[0];c.lineWidth=Math.max(1,w*.3*(1-t));c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+lato*l*.55,y+l*.02,ex,ey);c.stroke();
+      for(let k=0;k<26;k++){const s=q(.08,1),px=x+lato*l*s,py=y+(ey-y)*s*s+q(-3,4);const tono=q(0,1)<.16&&lato<0?2:q(0,1)<.45?1:0;
+        foglia(c,px,py,q(7,15)*(h/520),Math.PI/2-lato*q(.3,1.25),toni[tono]);}});}
+  foglia(c,x,base-h*.94,h*.07,-Math.PI/2,toni[1]);
+}
+/* tronco contorto con radici, corteccia e muschio */
+function tronco(c,q,x,base,top,w,piega,col,luce,muschio){
+  const n=26,sx=[],dx=[];
+  for(let i=0;i<=n;i++){const t=i/n,cx=x+Math.sin(t*3.1)*piega+piega*t*.6,y=base+(top-base)*t,ww=w*(1-t*.5)*(1+Math.pow(1-t,6)*1.6);sx.push([cx-ww/2,y]);dx.push([cx+ww/2,y]);}
+  c.beginPath();sx.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));dx.reverse().forEach(p=>c.lineTo(p[0],p[1]));c.closePath();
+  c.fillStyle=col;c.fill();c.save();c.clip();
+  dx.reverse();
+  for(let i=0;i<150;i++){const k=ri0(q,1,n),u=q(0,1),px=sx[k][0]+(dx[k][0]-sx[k][0])*u,py=sx[k][1];c.strokeStyle=u>.72?luce:'rgba(0,0,0,.4)';c.lineWidth=q(1,3.4);c.beginPath();c.moveTo(px,py);c.quadraticCurveTo(px+q(-7,7),py-q(14,30),px+q(-5,5),py-q(30,64));c.stroke();}
+  for(let i=0;i<90;i++){const k=ri0(q,0,n*.6|0);disco(c,sx[k][0]+q(0,w*.45),sx[k][1]+q(-12,12),q(1.5,5),muschio);}
+  c.restore();
+  c.strokeStyle=luce;c.lineWidth=2.5;c.beginPath();dx.forEach((p,i)=>i?c.lineTo(p[0]-2,p[1]):c.moveTo(p[0]-2,p[1]));c.stroke();
+}
+const ri0=(q,a,b)=>Math.floor(q(a,b+.999));
+/* roccia a blocchi sfaccettati */
+function sasso(c,q,x,y,rx,ry,col,luce,ombra){
+  const p=[];for(let i=0;i<8;i++){const a=i/8*TAU+q(-.22,.22);p.push([x+Math.cos(a)*rx*q(.82,1.14),y+Math.sin(a)*ry*q(.78,1.14)]);}
+  const traccia=()=>{c.beginPath();p.forEach((v,i)=>i?c.lineTo(v[0],v[1]):c.moveTo(v[0],v[1]));c.closePath();};
+  traccia();c.fillStyle=col;c.fill();c.save();c.clip();
+  c.fillStyle=luce;c.beginPath();c.ellipse(x-rx*.16,y-ry*.72,rx*.95,ry*.62,-.1,0,TAU);c.fill();
+  c.fillStyle=ombra;c.beginPath();c.ellipse(x+rx*.25,y+ry*.86,rx*1.15,ry*.52,.1,0,TAU);c.fill();
+  c.restore();traccia();c.strokeStyle=ombra;c.lineWidth=1.4;c.stroke();
+}
+function erba(c,q,x,y,h,col){for(let i=0;i<9;i++){const b=x+q(-h*.5,h*.5),alt=h*q(.5,1.15);c.strokeStyle=col;c.lineWidth=q(1,2.4);c.beginPath();c.moveTo(b,y);c.quadraticCurveTo(b+q(-4,4),y-alt*.6,b+q(-h*.45,h*.45),y-alt);c.stroke();}}
+function fiore(c,q,x,y,r,col){for(let i=0;i<5;i++){const a=i/5*TAU+q(0,1);disco(c,x+Math.cos(a)*r,y+Math.sin(a)*r*.6,r*.75,col);}disco(c,x,y,r*.55,'#ffd64a');}
+function nebbia(c,q,n,y0,y1,col,alfa){for(let i=0;i<n;i++){const x=q(-100,1700),y=q(y0,y1),rx=q(90,260);for(let k=0;k<6;k++)alone(c,x+q(-rx,rx)*.8,y+q(-14,14),rx*q(.3,.65),rx*q(.08,.18),col,alfa);}}
+/* sentiero di lastre che si allarga verso chi guarda */
+function sentiero(c,q,y0,y1,xc,w0,w1,col,luce,ombra){
+  for(let y=y0;y<y1;){const t=(y-y0)/(y1-y0),w=w0+(w1-w0)*t*t,h=6+t*26,x=xc(t);
+    c.fillStyle=ombra;c.beginPath();c.ellipse(x,y+3,w*.62,h*.9,0,0,TAU);c.fill();
+    for(let px=x-w/2;px<x+w/2;){const lw=h*q(1.4,2.8);sasso(c,q,px+lw/2,y+q(-3,3),lw*.52,h*.5,col,luce,ombra);px+=lw*.92;}
+    y+=h*.78;}
+}
+/* cespugli e fiori lungo il margine basso */
+function sottobosco(c,q,y,toni,fiori){
+  for(let x=TELA.x;x<1680;x+=q(60,130))fronda(c,q,x,y+q(-10,50),q(60,120),q(30,70),toni,{n:110,l:19});
+  if(fiori)for(let i=0;i<90;i++){const x=q(0,1600),yy=y+q(-45,30);fiore(c,q,x,yy,q(2.4,4.6),fiori[ri0(q,0,fiori.length-1)]);}
+}
+
+/* ---------- figure a campiture, con contorno e ombra ---------- */
+const INK='#1b1420';
+const forma=(d,fill,extra='',s=2)=>`<path d="${d}" fill="${fill}" stroke="${INK}" stroke-width="${s}" stroke-linejoin="round" ${extra}/>`;
+const tinta=(d,fill,o=1)=>`<path d="${d}" fill="${fill}" opacity="${o}"/>`;
+const tratto=(d,col,w=1.6,o=1)=>`<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${o}"/>`;
+const ombraTerra=(rx,ry=9)=>`<ellipse cx="0" cy="0" rx="${rx}" ry="${ry}" fill="#08101c" opacity=".38"/>`;
+
+/* Dante, rivolto a destra: lucco rosso, cappuccio e corona d'alloro (altezza circa 250) */
+const DANTE_P=ombraTerra(56)+
+forma('M-20 -14 C-28 -8 -30 0 -18 1 L4 1 C4 -6 -4 -12 -8 -14Z','#4a2a20')+
+forma('M14 -14 C10 -8 12 0 24 1 L44 1 C42 -8 30 -12 24 -15Z','#5c3426')+
+`<g class="bob">`+
+forma('M-22 -176 C-36 -150 -50 -92 -64 -24 C-44 -8 -16 -6 2 -14 C16 -4 38 -8 48 -18 C36 -68 30 -122 26 -172 C14 -188 -8 -190 -22 -176Z','#c9312b')+
+tinta('M-22 -176 C-36 -150 -50 -92 -64 -24 C-52 -14 -40 -12 -30 -12 C-30 -70 -20 -120 -8 -168Z','#7d1620')+
+tinta('M2 -14 C0 -54 2 -96 6 -130 C10 -90 18 -44 30 -10 C18 -6 8 -8 2 -14Z','#8d1a22')+
+tratto('M-38 -30 C-32 -74 -22 -108 -14 -128 M20 -24 C16 -56 16 -92 18 -112','#6a101c',2.4,.85)+
+tratto('M26 -172 C30 -122 36 -68 48 -18','#ff8a5c',3.4,.95)+
+forma('M-24 -122 C-6 -112 14 -112 30 -120 L31 -110 C14 -100 -8 -102 -26 -111Z','#5b2a1c')+
+forma('M-8 -106 l10 1 l-2 30 l-9 -2Z','#8a5a2c','',1.4)+
+forma('M2 -168 C14 -150 30 -134 46 -132 L58 -144 L68 -136 C62 -118 46 -108 32 -112 C14 -118 -4 -134 -10 -152Z','#d8402f')+
+tinta('M-10 -152 C-4 -134 14 -118 32 -112 C40 -110 46 -112 52 -116 C36 -120 14 -134 2 -154Z','#8d1a22')+
+forma('M58 -144 C62 -152 72 -152 74 -146 C76 -140 72 -135 68 -136Z','#f2c6a0','',1.6)+
+forma('M-4 -190 L12 -190 L14 -174 C8 -170 0 -170 -6 -176Z','#d79c7c','',1.4)+
+forma('M-12 -212 C-12 -232 6 -240 17 -230 C22 -224 22 -219 22 -216 L29 -203 L22 -201 C23 -197 22 -195 20 -194 C21 -190 19 -186 14 -185 C6 -183 -2 -186 -6 -192Z','#f4cba6')+
+tinta('M-12 -212 C-12 -200 -8 -190 6 -185 C2 -192 0 -200 0 -212Z','#c98a6c',.75)+
+tratto('M9 -216 q5 -3 10 -1','#3a1e16',2.2)+`<ellipse cx="14.5" cy="-210.5" rx="2" ry="2.4" fill="${INK}"/>`+
+tratto('M14 -193 q4 1 6 -1','#8a3f36',1.4)+
+forma('M-20 -214 C-26 -240 -4 -252 14 -244 C24 -240 28 -231 24 -224 C14 -230 2 -230 -4 -222 C-10 -212 -4 -196 6 -186 L-30 -168 C-34 -180 -26 -190 -22 -196 C-26 -202 -22 -206 -20 -214Z','#d63a2e')+
+tinta('M-20 -214 C-26 -202 -22 -198 -22 -196 C-28 -188 -34 -180 -30 -168 L-10 -178 C-18 -190 -18 -204 -14 -218Z','#8d1a22')+
+tratto('M-12 -243 C2 -252 20 -244 25 -231','#ff9a68',3)+
+[[-17,-228,-2.5],[-12,-236,-2.1],[-4,-242,-1.7],[5,-243,-1.2],[13,-240,-.7],[20,-234,-.2],[-20,-218,2.9]].map(([x,y,a])=>`<ellipse cx="${x}" cy="${y}" rx="7.5" ry="3.2" fill="#6fae46" stroke="#1f3d1c" stroke-width="1.2" transform="rotate(${Math.round(a*57)} ${x} ${y})"/>`).join('')+
+`</g>`;
+
+/* Virgilio, rivolto a destra: tunica chiara e mantello blu mosso dal vento */
+const VIRG_P=ombraTerra(58)+
+forma('M-16 -12 C-22 -6 -22 1 -10 1 L10 1 C10 -6 2 -12 -2 -14Z','#7a5434')+
+forma('M14 -12 C10 -6 14 1 24 1 L42 1 C40 -8 30 -12 24 -14Z','#8d6440')+
+`<g class="bob"><g class="sway" style="transform-origin:90% 8%;animation-duration:4.4s">`+
+forma('M-6 -194 C-46 -180 -52 -120 -66 -76 C-80 -46 -104 -34 -124 -36 C-104 -14 -70 -12 -44 -30 C-28 -74 -22 -128 4 -178Z','#2f5fc0')+
+tinta('M-124 -36 C-104 -14 -70 -12 -44 -30 C-36 -52 -30 -78 -24 -100 C-44 -50 -74 -30 -124 -36Z','#173a84')+
+tratto('M-12 -192 C-44 -176 -52 -122 -66 -78 C-80 -50 -100 -38 -118 -37','#8fc0ff',3)+
+`</g>`+
+forma('M-22 -180 C-32 -140 -38 -76 -42 -12 C-22 -4 20 -4 40 -12 C36 -76 30 -140 24 -180 C10 -192 -10 -192 -22 -180Z','#f3ecdc')+
+tinta('M-22 -180 C-32 -140 -38 -76 -42 -12 C-32 -9 -24 -8 -16 -8 C-18 -70 -12 -130 -6 -174Z','#b9b4c4')+
+tratto('M-4 -116 C-8 -76 -8 -40 -12 -10 M14 -112 C16 -72 20 -40 24 -10','#a59fb2',2.2)+
+tratto('M24 -180 C30 -140 36 -76 40 -12','#fffbea',3.4)+
+tratto('M-38 -20 C-14 -12 16 -12 37 -20','#d9a62e',4)+
+forma('M-22 -180 C-30 -168 -30 -146 -22 -128 C-4 -118 14 -104 30 -86 C38 -96 36 -112 26 -122 C10 -140 4 -164 6 -188 C-4 -192 -14 -190 -22 -180Z','#3a6fd0')+
+tinta('M-22 -128 C-4 -118 14 -104 30 -86 C32 -90 34 -94 34 -98 C14 -116 -4 -128 -24 -140Z','#1d468f')+
+`<circle cx="6" cy="-178" r="5.5" fill="#f0bd45" stroke="${INK}" stroke-width="1.6"/>`+
+forma('M10 -170 C24 -156 38 -148 50 -150 L66 -166 L76 -158 C68 -140 54 -128 40 -130 C24 -134 8 -148 2 -160Z','#f7f1e2')+
+tinta('M2 -160 C8 -148 24 -134 40 -130 C48 -129 54 -131 60 -136 C42 -138 24 -148 12 -164Z','#b9b4c4')+
+forma('M66 -166 C68 -176 74 -180 78 -178 L80 -184 L84 -182 L82 -174 C86 -168 82 -159 76 -158Z','#eec19c','',1.6)+
+forma('M-4 -196 L12 -196 L14 -182 C8 -178 0 -178 -6 -184Z','#cf9678','',1.4)+
+forma('M-12 -218 C-12 -238 6 -246 17 -236 C22 -230 22 -225 22 -222 L28 -210 L22 -208 C22 -200 18 -192 10 -192 C2 -192 -4 -196 -7 -202Z','#eec19c')+
+forma('M-6 -204 C-2 -206 4 -204 10 -202 C16 -200 20 -203 22 -206 C24 -192 20 -180 10 -176 C2 -180 -6 -190 -6 -204Z','#f1eee6','',1.6)+
+tratto('M9 -222 q5 -3 10 -1','#d8d4ca',2.6)+`<ellipse cx="14.5" cy="-216.5" rx="2" ry="2.3" fill="${INK}"/>`+
+forma('M-12 -218 C-22 -236 -8 -252 8 -249 C16 -248 22 -241 21 -236 C12 -240 4 -239 0 -232 C-4 -226 -2 -218 -6 -208 C-10 -202 -16 -200 -20 -202 C-14 -206 -12 -212 -12 -218Z','#ece9e0')+
+[[-13,-236,-52],[-7,-244,-32],[2,-248,-8],[11,-247,18],[18,-241,42]].map(([x,y,a])=>`<ellipse cx="${x}" cy="${y}" rx="7.5" ry="3.2" fill="#d9b23c" stroke="#5a430f" stroke-width="1.2" transform="rotate(${a} ${x} ${y})"/>`).join('')+
+`</g>`;
+function poeta(m,x,y,s=1,flip=false,anima=false){return `<g transform="${T(x,y,s)}${flip?' scale(-1 1)':''}"><g class="${anima?'walk':''}">${m}</g></g>`;}
+
+/* ---------- le tre fiere, rivolte a sinistra ---------- */
+function zampa(d,col,piede){return forma(d,col)+(piede?tratto(piede,INK,1.4,.7):'');}
+const coda=(d,col,w)=>tratto(d,INK,w+4)+tratto(d,col,w);
+const occhio=(x,y,iride='#ffd21f')=>`<path d="M${x-7} ${y} Q${x} ${y-6} ${x+7} ${y-1} Q${x} ${y+4} ${x-7} ${y}Z" fill="${iride}" stroke="${INK}" stroke-width="1.8"/><ellipse cx="${x-.5}" cy="${y-.6}" rx="1.5" ry="3" fill="${INK}"/>`;
+
+function leoneP(){
+  let criniera='';
+  const ciocche=(cx,cy,rr,n,col,l)=>{let d='';for(let i=0;i<n;i++){const a=i/n*TAU,b=(i+.5)/n*TAU,cc=(i+1)/n*TAU;const k=rr+l*(.6+.4*Math.sin(i*2.7));
+    d+=(i?'':`M${n1(cx+Math.cos(a)*rr)} ${n1(cy+Math.sin(a)*rr*1.06)}`)+`Q${n1(cx+Math.cos(a+.1)*k)} ${n1(cy+Math.sin(a+.1)*k*1.06)} ${n1(cx+Math.cos(b+.16)*(k+6))} ${n1(cy+Math.sin(b+.16)*(k+6)*1.06+5)}Q${n1(cx+Math.cos(b)*rr*.96)} ${n1(cy+Math.sin(b)*rr)} ${n1(cx+Math.cos(cc)*rr)} ${n1(cy+Math.sin(cc)*rr*1.06)}`;}return forma(d+'Z',col);};
+  criniera=ciocche(-62,-122,46,17,'#8a3f17',18)+ciocche(-66,-126,35,15,'#b9621f',13)+ciocche(-72,-130,25,12,'#d98a2c',9);
+  return ombraTerra(150,13)+
+  coda('M92 -96 C136 -100 146 -60 138 -36 C134 -22 142 -14 152 -20','#d99a3e',9)+forma('M148 -28 C166 -34 176 -18 166 -4 C158 -14 146 -12 144 -18Z','#8a3f17')+
+  zampa('M-34 -80 C-40 -50 -48 -28 -52 -8 C-62 -6 -66 2 -54 2 L-32 2 C-28 -24 -18 -48 -8 -72Z','#a96c2a')+
+  zampa('M52 -78 C66 -58 62 -34 52 -14 C42 -8 38 2 52 2 L70 2 C76 -24 92 -46 94 -70Z','#a96c2a')+
+  forma('M-58 -108 C-30 -124 20 -112 54 -112 C90 -116 106 -96 100 -72 C94 -52 72 -46 54 -54 C24 -48 -6 -48 -28 -54 C-58 -50 -74 -78 -58 -108Z','#e0a447')+
+  tinta('M-28 -54 C-6 -48 24 -48 54 -54 C72 -46 94 -52 100 -72 C86 -62 66 -66 50 -68 C24 -62 -4 -64 -30 -72Z','#a9641f')+
+  tratto('M-20 -116 C14 -110 52 -116 80 -110','#ffe09a',4)+tratto('M54 -100 C40 -86 42 -68 54 -56','#a9641f',2.6)+
+  zampa('M-64 -82 C-68 -52 -72 -28 -76 -10 C-90 -8 -94 3 -78 3 L-52 3 C-48 -24 -40 -50 -26 -74Z','#e0a447','M-80 2 l1 -7 M-70 3 l1 -7 M-61 3 l1 -7')+
+  zampa('M62 -86 C86 -76 92 -54 80 -36 C74 -24 76 -14 80 -8 C68 -8 62 3 76 3 L98 3 C96 -16 108 -30 108 -52 C112 -74 100 -96 84 -100Z','#e0a447','M76 2 l1 -7 M86 3 l1 -7')+
+  criniera+
+  forma('M-96 -158 C-96 -174 -80 -176 -74 -162Z','#c27a2a')+forma('M-52 -160 C-40 -174 -28 -164 -36 -150Z','#c27a2a')+
+  forma('M-96 -154 C-80 -170 -52 -166 -46 -146 C-42 -130 -52 -116 -60 -108 C-68 -90 -90 -88 -98 -100 C-108 -100 -118 -108 -116 -118 C-118 -130 -108 -144 -96 -154Z','#eab455')+
+  tinta('M-116 -118 C-112 -104 -102 -98 -98 -100 C-90 -88 -68 -90 -60 -108 C-72 -102 -92 -104 -100 -114Z','#b97527')+
+  forma('M-116 -122 C-108 -128 -96 -126 -92 -118 C-94 -110 -108 -108 -116 -112Z','#f8dfa8','',1.6)+
+  forma('M-118 -124 C-112 -130 -104 -128 -104 -124 L-112 -117Z','#7a3b22','',1.4)+
+  tratto('M-112 -117 C-108 -106 -98 -104 -90 -108','#5a2a14',2.2)+tratto('M-92 -148 C-98 -138 -102 -132 -108 -128','#ffe7b0',3)+
+  tratto('M-90 -143 l18 -3 M-62 -146 l12 4','#6a2e10',3.4)+occhio(-82,-137)+occhio(-57,-137)+
+  tratto('M-98 -112 l-26 6 M-98 -108 l-22 14','#fff3d8',1,.8);
+}
+function lonzaP(q){
+  let rosette='';
+  const zone=[[-34,-96,28,16],[0,-92,30,18],[34,-96,28,17],[62,-92,22,18],[-52,-78,16,18],[74,-66,14,20],[10,-76,34,8],[-62,-40,8,22]];
+  zone.forEach(([cx,cy,rx,ry])=>{for(let i=0;i<9;i++){const x=cx+q(-rx,rx),y=cy+q(-ry,ry),k=q(3,5.4);rosette+=`<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${n1(k*.7)}" ry="${n1(k*.55)}" fill="#a9621c"/>`+tratto(`M${n1(x-k)} ${n1(y)} q0 ${n1(-k)} ${n1(k)} ${n1(-k*.8)} M${n1(x+k*.4)} ${n1(y+k*.8)} q${n1(k*.8)} ${n1(-k*.2)} ${n1(k*.6)} ${n1(-k)}`,'#2a1608',2.4);}});
+  return ombraTerra(132,11)+
+  coda('M88 -90 C132 -92 130 -30 156 -30 C174 -32 176 -58 162 -68','#eab04a',11)+
+  [[122,-56],[138,-36],[158,-32],[170,-50]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.6" fill="#2a1608"/>`).join('')+
+  zampa('M-30 -70 C-34 -46 -46 -24 -58 -6 C-68 -4 -68 3 -58 3 L-42 3 C-30 -18 -16 -40 -6 -62Z','#b67b2c')+
+  zampa('M46 -70 C58 -50 50 -30 38 -12 C28 -8 30 3 40 3 L56 3 C64 -20 82 -40 86 -62Z','#b67b2c')+
+  forma('M-62 -100 C-34 -112 4 -96 34 -108 C68 -118 100 -100 94 -74 C88 -56 68 -52 52 -58 C28 -66 8 -54 -18 -56 C-48 -52 -76 -72 -62 -100Z','#f0b84e')+
+  tinta('M-40 -62 C-14 -52 10 -58 30 -64 C54 -60 76 -50 92 -70 C76 -66 60 -74 40 -76 C16 -66 -18 -66 -46 -74Z','#f8e0ae')+
+  zampa('M-64 -82 C-64 -52 -72 -30 -86 -10 C-98 -8 -98 3 -84 3 L-68 3 C-54 -22 -38 -46 -30 -70Z','#f0b84e','M-86 2 l1 -6 M-78 3 l1 -6')+
+  zampa('M58 -88 C82 -80 90 -60 76 -42 C68 -30 68 -18 70 -8 C58 -6 58 3 70 3 L90 3 C90 -16 102 -34 102 -56 C104 -78 92 -98 76 -100Z','#f0b84e','M70 2 l1 -6 M79 3 l1 -6')+
+  rosette+
+  tratto('M-44 -106 C-16 -106 6 -98 34 -106 C58 -114 82 -106 90 -94','#ffe4a0',3.4)+
+  forma('M-90 -140 C-94 -158 -78 -160 -72 -144Z','#e4a63e')+forma('M-56 -142 C-46 -156 -34 -148 -40 -132Z','#e4a63e')+
+  forma('M-94 -138 C-78 -152 -48 -148 -42 -128 C-38 -112 -46 -100 -56 -94 C-64 -82 -84 -80 -92 -90 C-102 -90 -112 -98 -110 -108 C-112 -120 -104 -132 -94 -138Z','#f2bd55')+
+  tinta('M-110 -108 C-106 -94 -98 -90 -92 -90 C-84 -80 -64 -82 -56 -94 C-70 -90 -88 -94 -96 -104Z','#fbe7bc')+
+  forma('M-112 -114 C-106 -118 -98 -116 -98 -112 L-106 -105Z','#8a3d2e','',1.4)+
+  tratto('M-106 -105 C-102 -95 -92 -94 -86 -99 M-106 -105 C-108 -98 -110 -98 -110 -98','#5a2a14',2)+
+  occhio(-87,-121,'#b7e04a')+occhio(-62,-121,'#b7e04a')+
+  [[-70,-140],[-58,-134],[-50,-118],[-80,-134],[-52,-104],[-70,-108]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.6" fill="#3a200a"/>`).join('')+
+  tratto('M-98 -100 l-28 2 M-97 -96 l-24 10','#fff6dd',1,.85);
+}
+function lupaP(){
+  return ombraTerra(142,11)+
+  forma('M80 -108 C112 -110 136 -82 146 -46 C150 -28 144 -14 132 -10 C138 -26 126 -30 122 -42 C112 -60 96 -74 78 -82Z','#55505c')+
+  tratto('M100 -96 C118 -84 134 -62 140 -40','#8d8794',3)+
+  zampa('M-28 -68 C-30 -46 -40 -26 -46 -6 C-56 -5 -58 3 -46 3 L-32 3 C-26 -20 -14 -42 -4 -62Z','#3b3844')+
+  zampa('M40 -72 C54 -54 46 -36 38 -22 C32 -12 34 -6 36 -4 C26 -2 26 3 38 3 L50 3 C50 -14 62 -24 70 -38 C78 -52 80 -62 78 -72Z','#3b3844')+
+  forma('M-66 -112 L-52 -128 L-46 -118 L-34 -132 L-28 -118 L-14 -126 L-10 -112 C14 -104 40 -106 66 -112 C92 -112 98 -88 86 -76 C70 -64 52 -74 38 -74 C20 -72 2 -52 -22 -52 C-50 -48 -76 -74 -66 -112Z','#6d6775')+
+  tinta('M-66 -86 C-56 -56 -40 -50 -22 -52 C2 -52 20 -72 38 -74 C52 -74 70 -64 86 -76 C68 -76 52 -86 34 -86 C14 -82 -2 -66 -24 -66 C-40 -66 -54 -72 -66 -86Z','#45404f')+
+  tratto('M-30 -96 q8 12 2 30 M-15 -94 q8 12 2 28 M0 -92 q7 10 2 22 M14 -91 q5 8 1 16','#48434f',3.2,.9)+
+  tratto('M-8 -112 C18 -104 44 -108 68 -112 C80 -112 88 -106 91 -98','#c9c2d0',3.4)+
+  zampa('M-60 -80 C-58 -54 -66 -32 -74 -10 C-86 -8 -88 3 -74 3 L-58 3 C-52 -20 -40 -44 -30 -68Z','#6d6775','M-76 2 l1 -6 M-68 3 l1 -6')+
+  zampa('M58 -94 C82 -88 86 -66 72 -52 C62 -42 66 -26 72 -8 C60 -6 60 3 72 3 L90 3 C86 -16 80 -30 86 -44 C96 -58 100 -80 90 -100Z','#6d6775','M72 2 l1 -6 M81 3 l1 -6')+
+  forma('M-58 -118 L-54 -130 L-62 -126 L-62 -142 L-72 -132 L-92 -126 C-92 -104 -74 -84 -52 -74 L-46 -84 L-40 -70 L-34 -86 L-24 -78 L-26 -96 C-34 -108 -44 -116 -58 -118Z','#57515f')+
+  forma('M-78 -126 L-66 -160 L-54 -124Z','#4a4553')+tinta('M-72 -128 L-66 -148 L-61 -127Z','#a5707a')+
+  forma('M-96 -130 L-94 -162 L-76 -132Z','#6d6775')+tinta('M-91 -133 L-90 -150 L-81 -134Z','#a5707a')+
+  forma('M-96 -132 C-78 -140 -58 -130 -56 -112 C-58 -98 -68 -90 -80 -90 L-126 -88 C-138 -90 -140 -98 -132 -102 L-110 -114 C-108 -124 -104 -130 -96 -132Z','#7a7483')+
+  forma('M-130 -90 L-84 -88 C-92 -76 -110 -72 -124 -78Z','#3a1418')+
+  tinta('M-126 -89 l4 9 l4 -9 M-114 -88 l4 8 l4 -8 M-100 -88 l3 7 l4 -7','#fff6e4')+
+  forma('M-124 -78 C-110 -72 -92 -76 -84 -86 C-84 -72 -100 -64 -116 -68Z','#57515f','',1.8)+
+  forma('M-139 -101 C-136 -107 -128 -105 -128 -101 L-135 -95Z','#211b28','',1.4)+
+  tratto('M-96 -134 C-108 -122 -116 -112 -132 -103','#d5cede',3)+
+  tratto('M-106 -124 l20 4','#241d2b',3.6)+occhio(-93,-114,'#ff9a1f');
+}
+function fiera(corpo,x,y,s,flip=false){return `<g transform="${T(x,y,s)}${flip?' scale(-1 1)':''}">${corpo}</g>`;}
+
+/* luccichii sospesi: lucciole di notte, polline al mattino */
+function lucciole(n,x0,x1,y0,y1,col){let s='';for(let i=0;i<n;i++){const x=n1(r(x0,x1)),y=n1(r(y0,y1)),k=n1(r(1.4,3));s+=`<g class="bobw" style="animation-delay:-${n1(r(0,3))}s;animation-duration:${n1(r(2.4,5))}s"><g class="tw" style="animation-delay:-${n1(r(0,3))}s"><circle cx="${x}" cy="${y}" r="${n1(k*4)}" fill="${col}" opacity=".16"/><circle cx="${x}" cy="${y}" r="${k}" fill="${col}"/></g></g>`;}return s;}
+function uccelli(n,x0,x1,y0,y1){let s='';for(let i=0;i<n;i++){const x=r(x0,x1),y=r(y0,y1),k=r(5,11);s+=tratto(`M${n1(x-k)} ${n1(y)} q${n1(k*.5)} ${n1(-k*.6)} ${n1(k)} 0 q${n1(k*.5)} ${n1(-k*.6)} ${n1(k)} 0`,'#1d3a66',2,.75);}return `<g class="drift">${s}</g>`;}
+
+const rngQ=seme=>{const a=rng(seme);return (m,n)=>m+(n-m)*a();};
+
+/* ===================== LE TAPPE: canti I – XVII ===================== */
+const SCENES=[];
+const S=o=>SCENES.push(o);
+
+/* ---- 0. apertura ---- */
+S({id:'inizio',intro:true,c:[],luogo:'Prima di cominciare',tempo:'Anno del Giubileo, 1300',m:6,fx:1050,
+bg:'radial-gradient(ellipse at 62% 112%,#5a170a 0%,#1a070a 42%,#030205 78%)',len:1.5,
+title:'Il cammino dell\'Inferno',
+testo:`Trentaquattro canti, nove cerchi, circa un giorno sotto terra. Questa pagina ripercorre passo dopo passo la discesa di Dante e Virgilio, dalla selva oscura fino al centro della Terra e poi su, verso le stelle dell'altro emisfero.`,
+art:()=>
+el('fade',0,stars(140,520))+
+el('fade',.1,`<circle cx="1330" cy="165" r="44" fill="#f2e9d3"/>${glow(1330,165,160,160,'White',.35)}`)+
+el('rise',.15,ridge(560,40,'#140e16',70,{wave:46,wl:230}))+
+el('rise',.3,ridge(650,30,'#0c080e',45,{wave:28,wl:150}))+
+el('zoom',.5,glow(1050,930,620,200,'Fire',.7)+glow(1050,960,300,90,'Red',.6))+
+el('rise',.45,(()=>{let s='';for(let i=0;i<22;i++)s+=tree(r(-40,1660),r(890,940),r(280,460),'#050306',3,{leaf:'#050306'});return s;})())+
+el('rise',.7,dante(1060,842,1.05))
+});
+
+/* ---- mappa generale ---- */
+S({id:'forma',c:[],luogo:'Il cosmo di Dante',tempo:'Anno del Giubileo, 1300',m:6,fx:1060,
+bg:'radial-gradient(ellipse at 66% 50%,#16121e 0%,#07060b 70%)',len:1.7,
+title:'La forma dell\'Inferno',
+testo:`L'Inferno è una voragine a forma di imbuto che si apre sotto Gerusalemme e si restringe, cerchio dopo cerchio, fino al centro della Terra. Lì sta Lucifero, conficcato nel ghiaccio. Dall'altra parte del globo, nell'emisfero delle acque, si alza la montagna del Purgatorio con in cima il Paradiso terrestre.`,
+verso:`Da questa parte cadde giù dal cielo;<br>e la terra, che pria di qua si sporse,<br>per paura di lui fé del mar velo`,rif:'Inf. XXXIV, 121-123',
+geo:`Il testo lo spiega solo alla fine: cadendo dal cielo, Lucifero sprofondò nell'emisfero sud. La terra, per orrore, si ritrasse sotto il mare e corse verso nord, lasciando il vuoto dell'Inferno. Quella che fuggì verso l'alto formò la montagna del Purgatorio. I poeti scendono sempre in cerchio, quasi sempre tenendosi a sinistra.`,
+art:()=>{const cx=980,cy=430,R0=320;let s='';
+s+=el('fade',0,stars(90,900,'#cfd8ff'));
+s+=el('zoom',.1,`<circle cx="${cx}" cy="${cy}" r="${R0}" fill="#1c1410" stroke="#5a4a3a" stroke-width="2"/>
+<path d="M${cx-R0} ${cy} A${R0} ${R0} 0 0 1 ${cx+R0} ${cy}" fill="none" stroke="#6b5a3a" stroke-width="14" opacity=".9"/>
+<path d="M${cx-R0} ${cy} A${R0} ${R0} 0 0 0 ${cx+R0} ${cy}" fill="none" stroke="#1f4f7a" stroke-width="14" opacity=".9"/>`);
+// imbuto con i cerchi
+let funnel=`<path d="M${cx-175} ${cy-R0+28} L${cx+175} ${cy-R0+28} L${cx} ${cy}Z" fill="#3a0f0a"/>`;
+for(let i=1;i<=9;i++){const y=cy-R0+28+i*(R0-28)/9.6,w=175*(1-i/9.6);funnel+=`<path d="M${n1(cx-w)} ${n1(y)} L${n1(cx+w)} ${n1(y)}" stroke="#e0592a" stroke-opacity="${n1(.25+i*.06)}" stroke-width="2"/>`;}
+s+=el('drop',.4,funnel+glow(cx,cy-40,140,200,'Fire',.5)+`<path class="draw" pathLength="1" d="M${cx-175} ${cy-R0+28} L${cx} ${cy} L${cx+175} ${cy-R0+28}" fill="none" stroke="#ffb35a" stroke-width="2.5"/>`);
+s+=el('fade',.8,`<circle cx="${cx}" cy="${cy}" r="9" fill="#a9d8ea"/>${glow(cx,cy,50,50,'Ice',.8)}`);
+s+=el('rise',.9,`<path class="draw" pathLength="1" style="--d:1s" d="M${cx} ${cy} C${cx+40} ${cy+80} ${cx-40} ${cy+160} ${cx+10} ${cy+240} C${cx+30} ${cy+290} ${cx} ${cy+320} ${cx} ${cy+R0-8}" fill="none" stroke="#a9d8ea" stroke-width="2.5" stroke-dasharray="1"/>`);
+s+=el('rise',1,`<path d="M${cx-70} ${cy+R0-6} L${cx+70} ${cy+R0-6} L${cx} ${cy+R0+110}Z" fill="#3e5a2e"/>${[1,2,3,4,5,6,7].map(i=>`<path d="M${n1(cx-70+i*9)} ${n1(cy+R0-6+i*14)} L${n1(cx+70-i*9)} ${n1(cy+R0-6+i*14)}" stroke="#a8c07a" stroke-opacity=".5"/>`).join('')}<circle cx="${cx}" cy="${cy+R0+108}" r="7" fill="#9fe08a"/>${glow(cx,cy+R0+108,40,40,'Green',.9)}`);
+s+=el('drop',.6,`<path d="M${cx-14} ${cy-R0-2} l6 -18 l6 10 l6 -16 l6 12 l4 -8 l4 20Z" fill="#d9b25f"/>${glow(cx,cy-R0-8,40,30,'Gold',.6)}`);
+s+=el('fade',.7,(()=>{let t='';for(let i=0;i<9;i++){const a=-2.25+i*.05;t+=tree(cx+Math.cos(a)*R0,cy+Math.sin(a)*R0,48,'#2f5a3a',2);}return t;})());
+const L=(x1,y1,x2,y2,t,sub,d,anc)=>{const a=anc||(x2>x1?'start':'end'),dx=a==='start'?8:-8;return el('fade',d,`<path d="M${n1(x1)} ${n1(y1)} L${n1(x2)} ${n1(y2)}" stroke="#d9b25f" stroke-opacity=".55"/>${lab(n1(x2+dx),n1(y2+6),t,'#efe4cc',21,`text-anchor="${a}"`)}${sub?lab(n1(x2+dx),n1(y2+26),sub,'#b4a88f',15,`text-anchor="${a}"`):''}`);};
+s+=L(cx+16,cy-R0-12,cx+70,cy-R0-34,'Gerusalemme','',1.1);
+s+=L(cx-214,cy-R0*.78-30,cx-240,cy-R0*.78-86,'Selva oscura','luogo non precisato',1.2,'start');
+s+=L(cx+60,cy-150,cx+190,cy-150,'Inferno','nove cerchi a imbuto',1.3);
+s+=L(cx+12,cy,cx+140,cy+40,'Lucifero','centro della Terra',1.4);
+s+=L(cx+14,cy+200,cx+140,cy+200,'Natural burella','',1.5);
+s+=L(cx+60,cy+R0+30,cx+140,cy+R0+40,'Purgatorio','',1.6);
+s+=L(cx-14,cy+R0+108,cx-120,cy+R0+110,'Paradiso terrestre','',1.7);
+s+=el('fade',1.2,lab(cx-150,cy-70,'emisfero delle terre','#c9a978',18,'text-anchor="middle"')+lab(cx-150,cy+120,'emisfero delle acque','#8fb7d8',18,'text-anchor="middle"'));
+return s;}
+});
+
+/* ---- I. la selva ---- */
+S({id:'selva',c:[1],luogo:'La selva oscura',tempo:'Notte del giovedì santo, 1300',m:18,fx:1060,dipinta:true,
+bg:'linear-gradient(#0b2350 0%,#12486a 45%,#06201f 75%,#020b0c 100%)',len:1.6,
+title:'Smarrito nella selva oscura',
+testo:`Dante ha trentacinque anni, «nel mezzo del cammin» di una vita che per la Bibbia dura settanta. Si ritrova in una selva fitta e selvaggia senza sapere come ci sia entrato: era così pieno di sonno quando lasciò la strada giusta che non lo ricorda. La selva è il peccato e lo smarrimento; la notte che vi passa è piena di paura.`,
+verso:`Nel mezzo del cammin di nostra vita<br>mi ritrovai per una selva oscura,<br>ché la diritta via era smarrita.`,rif:'Inf. I, 1-3',
+geo:`Dante non dice dove sia la selva. Sappiamo solo che si trova sulla superficie della Terra, ai piedi di un colle, e che l'ingresso dell'Inferno è raggiungibile a piedi da lì in un giorno di cammino.`,
+art:()=>{let s='';
+const ab=['#0a2b35','#11444a','#3f8f86'];
+s+=el('fade',0,strato('selva-cielo',11,(c,q)=>{
+  cielo(c,[[0,'#08163c'],[.3,'#123a72'],[.55,'#2c7f9c'],[.72,'#8fd0c8'],[1,'#0d3a3c']],760);
+  for(let i=0;i<260;i++){const y=q(-40,360);c.globalAlpha=q(.3,1)*(1-y/480);disco(c,q(-60,1660),y,q(.6,1.9),'#e6f4ff');}c.globalAlpha=1;
+  alone(c,1085,185,360,330,'170,230,255',.55);disco(c,1085,185,66,'#f4fbff');
+  [[-20,-14,15],[18,8,21],[-6,26,10],[24,-24,8]].forEach(([dx,dy,k])=>{c.globalAlpha=.3;disco(c,1085+dx,185+dy,k,'#9fc6dc');});c.globalAlpha=1;
+  nuvola(c,q,640,250,340,80,'#7fb4d6','#2f6292','#1c3f70');
+  nuvola(c,q,1420,330,420,120,'#a8d8ea','#3c7aa4','#245383');
+  nuvola(c,q,960,420,300,52,'#b8e6ea','#4f98ae','#327694');
+  monti(c,q,470,46,'#3d7fa8','#7cc4c2');monti(c,q,520,38,'#245f7e','#5aa6a8');
+}))+uccelli(3,900,1300,120,230);
+s+=el('rise',.1,strato('selva-valle',23,(c,q)=>{
+  const p=profilo(q,560,26);riempi(c,p,sfumato(c,0,540,0,800,[[0,'#1d5866'],[1,'#0b2c30']]));
+  chiome(c,q,566,700,7,17,['#0f3d48','#1a5a60','#3f9290']);
+  c.strokeStyle='#6fc0c4';c.lineCap='round';c.globalAlpha=.85;
+  [[1150,568,1070,586,1,2],[1070,586,1170,610,2,4],[1170,610,1010,644,4,7],[1010,644,1090,700,7,12]].forEach(([x0,y0,x1,y1,w0,w1])=>{c.lineWidth=(w0+w1)/2;c.beginPath();c.moveTo(x0,y0);c.bezierCurveTo(x0,(y0+y1)/2,x1,(y0+y1)/2,x1,y1);c.stroke();});
+  c.globalAlpha=1;chiome(c,q,668,720,11,17,['#0f3d48','#1a5a60','#3f9290']);
+  nebbia(c,q,9,590,700,'170,226,222',.2);
+  [[420,760,330],[500,720,260],[1500,740,300],[1360,700,210],[1640,780,420],[300,800,420],[760,690,150],[1270,670,140]].forEach(([x,y,h])=>abete(c,q,x,y,h,ab,'#0a2028'));
+  nebbia(c,q,8,700,790,'130,200,200',.16);
+}));
+s+=el('rise',.2,strato('selva-terra',37,(c,q)=>{
+  const p=profilo(q,775,20);riempi(c,p,sfumato(c,0,750,0,940,[[0,'#17463c'],[.5,'#0b2a26'],[1,'#051413']]));
+  for(let i=0;i<340;i++){const x=q(-60,1660);erba(c,q,x,yDi(p,x)+q(4,130),q(8,22),q(0,1)<.3?'#3f8f6a':'#1b5244');}
+  sentiero(c,q,768,960,t=>1120-140*t+Math.sin(t*5)*46*(1-t),26,330,'#4b7276','#8ebbb4','#12303a');
+  for(let i=0;i<120;i++){const x=q(-60,1660);if(Math.abs(x-1020)>190)erba(c,q,x,q(800,930),q(16,34),'#2a7258');}
+  for(let i=0;i<60;i++){const x=q(200,1600),y=q(790,920);if(Math.abs(x-1020)>170)fiore(c,q,x,y,q(2,3.4),'#bfeaff');}
+  alone(c,1100,790,380,120,'190,240,230',.2);
+}));
+s+=el('fade',.5,lucciole(28,500,1520,420,820,'#d8ff9a'));
+s+=el('rise',.45,poeta(DANTE_P,1040,868,.98,false));
+s+=el('l',.3,pv(`translateY(calc(var(--p) * -26px))`,strato('selva-sinistra',41,(c,q)=>{
+  tronco(c,q,120,990,-60,120,40,'#0b222a','#2f6a70','#1f5a44');
+  tronco(c,q,420,990,-40,74,-34,'#0d2830','#37787c','#24664c');
+  tronco(c,q,590,940,120,30,26,'#0e2d35','#3d8284','#24664c');
+  const t=['#04171b','#0a2c30','#155049','#35826a'];
+  [[60,60,330,190],[370,30,300,140],[20,330,230,190],[560,70,180,100],[80,620,170,150]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:520,l:23,lx:.6}));
+  [[30,900,230,130],[260,950,210,100]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:380,l:27,lx:.6}));
+})));
+s+=el('r',.35,pv(`translateY(calc(var(--p) * -36px))`,strato('selva-destra',53,(c,q)=>{
+  tronco(c,q,1490,990,-60,108,-46,'#0b222a','#3d868a','#1f5a44');
+  tronco(c,q,1350,950,-30,50,30,'#0e2c34','#4a9694','#24664c');
+  tronco(c,q,1640,990,-60,92,20,'#081a21','#2f6a70','#1a4c3a');
+  const t=['#04171b','#0b3032','#1a5c50','#4aa684'];
+  [[1560,70,300,190],[1330,40,250,120],[1620,330,210,190],[1590,600,150,140]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:500,l:22,lx:-.7}));
+  [[1570,900,230,140],[1340,970,220,90]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:380,l:27,lx:-.7}));
+})));
+return s;}
+});
+
+/* ---- I. il colle e le tre fiere ---- */
+S({id:'colle',c:[1],luogo:'Ai piedi del colle',tempo:'Alba del venerdì santo',m:14,fx:985,dipinta:true,
+bg:'linear-gradient(#1a5cc4 0%,#7fc4f0 40%,#ffdf9a 55%,#3f8a3c 70%,#123418 100%)',len:1.7,
+title:'Il colle e le tre fiere',
+testo:`All'alba Dante esce dalla selva e vede un colle con la cima già illuminata dal sole. Prova a salire, ma tre fiere gli sbarrano la strada: una lonza agile dal pelo maculato, un leone con la testa alta e una lupa magrissima, carica di tutte le brame. La lupa lo spinge indietro, a poco a poco, «là dove 'l sol tace».`,
+verso:`Ed ecco, quasi al cominciar de l'erta,<br>una lonza leggera e presta molto,<br>che di pel macolato era coverta`,rif:'Inf. I, 31-33',
+geo:`È la mattina di primavera in cui il sole sorge nella costellazione dell'Ariete, come al momento della Creazione. Per questo Dante spera. Le tre fiere sono di solito lette come lussuria, superbia e avarizia: anticipano la divisione dei peccati che troveremo più giù.`,
+art:()=>{let s='';
+s+=el('fade',0,strato('colle-cielo',61,(c,q)=>{
+  cielo(c,[[0,'#0f4db8'],[.3,'#2f8ae0'],[.55,'#8fd0f4'],[.72,'#fff0c4'],[1,'#ffd98a']],620);
+  alone(c,1240,215,520,430,'255,236,170',.85);
+  nuvola(c,q,720,330,430,210,'#ffffff','#e4f1fd','#8fb8e8');
+  nuvola(c,q,1500,390,500,230,'#fffdf2','#e8eefa','#96b4e4');
+  nuvola(c,q,240,420,520,190,'#ffffff','#dcecfc','#86aee2');
+  nuvola(c,q,980,455,380,90,'#fff8e2','#f4e6dc','#b7bfe0');
+  cirri(c,q,6,80,1500,30,180);
+  monti(c,q,490,44,'#6c9fd8','#c3e0ee');monti(c,q,540,40,'#4683b4','#a5d4d4');
+}))+uccelli(5,700,1000,150,300);
+s+=el('rise',.1,strato('colle-colle',71,(c,q)=>{
+  const p=profilo(q,585,18);riempi(c,p,'#3f8d72');chiome(c,q,590,700,8,16,['#2f7a66','#4a9a6c','#96cf78']);
+  nebbia(c,q,6,590,660,'214,240,236',.22);
+  /* il colle, con la cima presa dal sole */
+  const colle=()=>{c.beginPath();c.moveTo(640,720);c.bezierCurveTo(860,640,1000,470,1110,372);c.bezierCurveTo(1160,322,1230,300,1268,318);c.bezierCurveTo(1340,330,1400,420,1500,500);c.bezierCurveTo(1590,560,1660,590,1720,600);c.lineTo(1720,900);c.lineTo(640,900);c.closePath();};
+  colle();c.fillStyle=sfumato(c,1230,300,960,760,[[0,'#f6e27a'],[.18,'#b9d25a'],[.45,'#549a48'],[1,'#20603a']]);c.fill();
+  c.save();colle();c.clip();
+  c.fillStyle='rgba(14,66,74,.45)';c.beginPath();c.moveTo(1268,318);c.bezierCurveTo(1280,420,1360,520,1330,760);c.lineTo(1720,900);c.lineTo(1720,320);c.fill();
+  for(let i=0;i<44;i++){const x=q(720,1660),y=q(430,720);if(y<360+Math.abs(x-1230)*.55)continue;const k=(y-300)/420;
+    for(let n=ri0(q,3,9);n>0;n--){const cx=x+q(-34,34),cy=y+q(-10,10),rr=5+k*9;disco(c,cx,cy,rr,'#1d5a3c');disco(c,cx-rr*.25,cy-rr*.3,rr*.7,cx<1280?'#4f9a44':'#2c7048');disco(c,cx-rr*.4,cy-rr*.55,rr*.28,cx<1280?'#d6e464':'#5a9c5c');}}
+  for(let i=0;i<2600;i++){const x=q(700,1700),y=q(330,720);erba(c,q,x,y,4+(y-300)*.022,x<1300?(q(0,1)<.5?'rgba(222,236,104,.75)':'rgba(40,116,58,.8)'):'rgba(22,86,66,.8)');}
+  /* costoni di roccia */
+  [[1205,345,9,70],[1262,372,8,92],[1150,452,6,64],[1350,470,8,80],[1082,530,4,52]].forEach(([x,y,n,l])=>{for(let i=0;i<n;i++){const t=i/n;sasso(c,q,x+q(-14,14)+(x<1240?-t*l*.5:t*l*.35),y+t*l+q(-6,6),q(10,24)*(1-t*.3),q(8,20),x<1280?'#c0986c':'#6f6a66',x<1280?'#fff0b4':'#a8a890',x<1280?'#7a5a54':'#39414a');}});
+  /* bosco che risale il pendio */
+  for(let y=505;y<730;y+=15)for(let x=700+q(0,22);x<1720;x+=q(17,30)){const soglia=520+Math.abs(x-1250)*-.12+Math.sin(x/61)*38+(x>1290?-60:40);if(y<soglia)continue;const k=(6+(y-500)*.055)*q(.7,1.25),al=x<1285,yy=y+q(-7,7);
+    disco(c,x,yy,k,'#144636');disco(c,x-k*.2,yy-k*.25,k*.72,al?'#3d8a40':'#1f604a');for(let m=0;m<4;m++)disco(c,x-k*.3+q(-.3,.2)*k,yy-k*.5+q(-.25,.2)*k,k*q(.12,.22),al?'#c2dc58':'#4c8e5e');}
+  [['#7a6a4a',1],['#f2dc9c',0]].forEach(([col,o])=>{c.strokeStyle=col;c.lineCap='round';[[1000,720,1140,620,1090,550,12],[1090,550,1050,490,1170,465,8],[1170,465,1270,430,1225,390,5.5],[1225,390,1200,360,1236,324,3.5]].forEach(([a,b,cx,cy,x,y,w])=>{c.lineWidth=w+o*3;c.beginPath();c.moveTo(a,b);c.quadraticCurveTo(cx,cy,x,y);c.stroke();});});
+  c.restore();
+  /* chiome sul profilo, per rompere la linea del pendio */
+  [[640,720,860,640,1000,470,1110,372],[1268,318,1340,330,1420,400,1500,500],[1500,500,1590,560,1660,590,1720,600]].forEach((b,n)=>{for(let t=0;t<1;t+=.022){const u=1-t,x=u*u*u*b[0]+3*u*u*t*b[2]+3*u*t*t*b[4]+t*t*t*b[6],y=u*u*u*b[1]+3*u*u*t*b[3]+3*u*t*t*b[5]+t*t*t*b[7];if(y<345)continue;const k=q(6,13);disco(c,x+q(-6,6),y+q(0,8),k,'#1d5238');disco(c,x-k*.2,y+4-k*.25,k*.68,n?'#2c6e4c':'#5c9e44');disco(c,x-k*.35,y+4-k*.5,k*.24,n?'#5a9c5c':'#d2e266');}});
+  alone(c,1225,320,240,170,'255,240,160',.6);
+  [[430,720,360],[520,690,270],[340,740,420],[1560,720,380],[1640,740,450],[1480,700,240]].forEach(([x,y,h])=>abete(c,q,x,y,h,['#0f4a46','#1c6c56','#7ec06a'],'#3a2c28'));
+}));
+s+=el('rise',.2,strato('colle-prato',83,(c,q)=>{
+  const p=profilo(q,708,16);riempi(c,p,sfumato(c,0,690,0,940,[[0,'#a8d84e'],[.3,'#58a83c'],[1,'#17502c']]));
+  for(let i=0;i<700;i++){const x=q(-60,1660),y=yDi(p,x)+q(2,200);erba(c,q,x,y,6+(y-690)*.09,q(0,1)<.4?'#d4ee6a':q(0,1)<.5?'#2f7e34':'#8cc846');}
+  sentiero(c,q,712,960,t=>1000-290*t+Math.sin(t*4.4)*60*(1-t),40,380,'#c2a986','#f7e2b2','#7a6552');
+  for(let i=0;i<300;i++){const x=q(-40,1640),y=q(740,930);if(Math.abs(x-840)<150)continue;fiore(c,q,x,y,1.4+(y-700)*.012,['#ffffff','#fff07a','#ffb4c8','#b9c4ff'][ri0(q,0,3)]);}
+  [[520,790,44,28],[1380,770,58,36],[1440,800,34,22]].forEach(([x,y,rx,ry])=>{alone(c,x,y+ry,rx*1.5,ry*.7,'10,50,30',.6);sasso(c,q,x,y,rx,ry,'#8d8f86','#e8e2c4','#4c5658');});
+}));
+s+=el('r',.55,fiera(leoneP(),1305,752,.9));
+s+=el('r',.65,fiera(lonzaP(rngQ(5)),1090,810,.92));
+s+=el('r',.75,pv(`translateX(calc(var(--p) * -110px))`,fiera(lupaP(),935,884,1.04)));
+s+=el('rise',.4,poeta(DANTE_P,648,872,1.02,false));
+s+=el('fade',.6,lucciole(22,500,1500,420,800,'#fff6b8'));
+s+=el('l',.35,pv(`translateY(calc(var(--p) * -28px))`,strato('colle-sinistra',97,(c,q)=>{
+  tronco(c,q,60,990,-60,104,24,'#2c2824','#a88a52','#4f8a34');
+  abete(c,q,330,900,840,['#0c3a30','#17604a','#7cc058'],'#3a2a22');
+  const t=['#0a2e20','#17562e','#3f9234','#b6e24a'];
+  [[40,40,300,180],[20,300,190,170],[50,560,170,160],[90,850,240,170],[320,940,200,100]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:520,l:23,lx:.6}));
+})));
+s+=el('r',.4,pv(`translateY(calc(var(--p) * -38px))`,strato('colle-destra',101,(c,q)=>{
+  tronco(c,q,1610,990,-60,92,-26,'#33291f','#c9a45c','#5c9436');
+  const t=['#0a2e20','#1a5a2e','#48992f','#d2ee52'];
+  [[1570,50,260,170],[1650,270,150,170],[1640,520,130,140],[1600,880,200,160],[1400,970,210,90]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:520,l:22,lx:-.7}));
+})));
+return s;}
+});
+
+/* ---- I. appare Virgilio ---- */
+S({id:'virgilio',c:[1],luogo:'Nel gran diserto',tempo:'Venerdì santo, mattina',m:16,fx:1000,dipinta:true,
+bg:'linear-gradient(#1460c8 0%,#8fd4f8 48%,#3f9a66 66%,#14402a 100%)',len:1.6,
+title:'«Miserere di me»',
+testo:`Mentre precipita verso il basso, Dante vede qualcuno: una figura che sembra fioca, come chi non parla da molto tempo. È Virgilio, il poeta dell'Eneide, il suo maestro. Gli spiega che la lupa non lascia passare nessuno e che per salvarsi serve un'altra strada: attraversare l'Inferno e il Purgatorio. Poi Beatrice lo guiderà in Paradiso.`,
+verso:`Tu se' lo mio maestro e 'l mio autore,<br>tu se' solo colui da cu' io tolsi<br>lo bello stilo che m'ha fatto onore.`,rif:'Inf. I, 85-87',
+geo:`Il colle, la selva e il deserto sono il mondo dei vivi. La «via più lunga» che Virgilio propone è un giro attorno alla Terra: giù fino al centro, su per l'altro emisfero, poi in cielo.`,
+art:()=>{let s='';
+s+=el('fade',0,strato('virg-cielo',113,(c,q)=>{
+  cielo(c,[[0,'#0a48b4'],[.32,'#1f7ade'],[.6,'#79c6f6'],[.8,'#d8f2fa'],[1,'#eef8ee']],540);
+  alone(c,1110,120,520,420,'255,250,214',.6);
+  nuvola(c,q,690,372,470,290,'#ffffff','#eaf4ff','#8ab4ea');
+  nuvola(c,q,1010,392,340,190,'#ffffff','#e6f2fe','#90b8ea');
+  nuvola(c,q,1370,366,450,260,'#ffffff','#e8f3ff','#8cb2e8');
+  nuvola(c,q,230,400,480,180,'#ffffff','#e0effd','#86aee6');
+  nuvola(c,q,1700,410,300,150,'#ffffff','#e4f0fe','#90b4e8');
+  cirri(c,q,6,80,1500,30,180);
+  monti(c,q,430,40,'#5a92d4','#b6dcf0');monti(c,q,470,34,'#3f7cbc','#9dd0e4');
+}))+uccelli(6,820,1250,150,300);
+s+=el('rise',.1,strato('virg-valle',127,(c,q)=>{
+  riempi(c,profilo(q,495,14),sfumato(c,0,480,0,780,[[0,'#6fbcb4'],[1,'#2f7a58']]));
+  for(let i=0;i<150;i++){const y=q(505,640);c.globalAlpha=.75;c.fillStyle=['#8fd69a','#4f9c86','#b4e488','#3f8c80'][ri0(q,0,3)];c.beginPath();c.ellipse(q(-60,1660),y,q(30,110),q(3,9),0,0,TAU);c.fill();}c.globalAlpha=1;
+  chiome(c,q,508,575,3,6,['#2c716a','#46947a','#8ccc84']);
+  c.lineCap='round';
+  [[1210,502,1120,514,1,3],[1120,514,1240,530,3,5],[1240,530,1040,552,5,9],[1040,552,1180,590,9,15],[1180,590,990,650,15,28]].forEach(([x0,y0,x1,y1,w0,w1])=>{[['#3f86a8',(w0+w1)/2+3],['#9fdcf2',(w0+w1)/2]].forEach(([col,w])=>{c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.moveTo(x0,y0);c.bezierCurveTo(x0,(y0+y1)/2,x1,(y0+y1)/2,x1,y1);c.stroke();});});
+  nebbia(c,q,7,530,610,'235,250,250',.24);
+  chiome(c,q,650,830,11,34,['#155a40','#2b8748','#a4da54'],x=>Math.sin(x/210)*34+(x>780&&x<1180?26:0));
+  nebbia(c,q,9,640,760,'240,252,248',.3);
+}));
+s+=el('rise',.2,strato('virg-rupe',131,(c,q)=>{
+  const orlo=[[300,778],[470,756],[640,792],[820,772],[1010,790],[1190,768],[1330,792],[1470,752],[1660,760]];
+  c.beginPath();c.moveTo(300,1000);orlo.forEach(p=>c.lineTo(p[0],p[1]));c.lineTo(1700,1000);c.closePath();c.fillStyle='#4a5a62';c.fill();
+  for(let x=320;x<1700;x+=q(16,30)){const su=yDi(orlo,x)+q(8,30),w=q(14,34),luce=q(0,1);c.fillStyle=luce<.3?'#8b948a':luce<.7?'#5f7074':'#425660';c.beginPath();c.moveTo(x,su);c.lineTo(x+w,su+q(-6,10));c.lineTo(x+w+q(-8,8),1000);c.lineTo(x+q(-10,6),1000);c.fill();c.strokeStyle='#263844';c.lineWidth=q(1.5,3);c.beginPath();c.moveTo(x,su);c.lineTo(x+q(-6,6),su+70);c.lineTo(x+q(-9,9),1000);c.stroke();c.strokeStyle='rgba(240,232,190,.5)';c.lineWidth=2;c.beginPath();c.moveTo(x+4,su+4);c.lineTo(x+q(0,8),su+q(30,90));c.stroke();}
+  for(let i=0;i<9;i++)fronda(c,q,q(380,1650),q(880,960),q(30,70),q(22,44),['#0e3a2a','#1d6434','#4ea036','#bce04c'],{n:90,l:13,lx:.4});
+  for(let x=330;x<1640;){const w=q(58,104);sasso(c,q,x+w/2,yDi(orlo,x+w/2)+q(2,10),w*.6,q(17,26),'#b8ab90','#fbeec2','#635f5c');x+=w*.86;}
+  for(let i=0;i<420;i++){const x=q(330,1650),y=yDi(orlo,x)+q(-10,24);disco(c,x,y,q(2,6),q(0,1)<.5?'#5ea836':'#9ed24a');}
+  for(let i=0;i<120;i++){const x=q(330,1650);erba(c,q,x,yDi(orlo,x)+q(-6,8),q(9,22),q(0,1)<.5?'#c4e858':'#4c9a34');}
+  for(let i=0;i<22;i++){const x=q(360,1600),y=yDi(orlo,x)+14;c.strokeStyle='#2c6a2c';c.lineWidth=2;let yy=y,xx=x;c.beginPath();c.moveTo(xx,yy);const lun=q(40,130);for(;yy<y+lun;yy+=12){xx+=q(-5,5);c.lineTo(xx,yy);}c.stroke();for(let k=y;k<y+lun;k+=10){foglia(c,x+q(-6,6),k,q(8,13),q(.2,2.9),q(0,1)<.5?'#4f9c34':'#a8da46');}}
+  abete(c,q,420,772,230,['#10463e','#1f6e52','#8ecc62'],'#3a2c24');
+}));
+s+=el('r',.35,pv(`translateX(calc(var(--p) * 90px))`,fiera(lupaP(),1285,788,.55,true)));
+s+=el('fade',.45,glow(1105,640,190,230,'Gold',.95)+glow(1105,786,110,22,'White',.8));
+s+=el('fade',.6,poeta(VIRG_P,1105,790,1.12,true));
+s+=el('l',.3,poeta(DANTE_P,860,798,1.1,false));
+s+=el('fade',.7,lucciole(20,780,1420,380,760,'#fff4b0'));
+s+=el('l',.35,pv(`translateY(calc(var(--p) * -28px))`,strato('virg-sinistra',139,(c,q)=>{
+  tronco(c,q,70,990,-60,96,30,'#2c2a22','#b89a58','#5a9a34');
+  abete(c,q,250,930,780,['#0b3a32','#166248','#86c85a'],'#3a2a22');
+  const t=['#0a3024','#175c30','#44a036','#c4ea4c'];
+  [[30,70,280,190],[10,330,170,180],[60,590,180,160],[130,860,260,170],[370,950,190,110]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:540,l:23,lx:.65}));
+})));
+s+=el('r',.4,pv(`translateY(calc(var(--p) * -36px))`,strato('virg-destra',149,(c,q)=>{
+  abete(c,q,1540,900,860,['#0b3a32','#186648','#94d260'],'#3a2a22');
+  abete(c,q,1660,940,720,['#082c28','#104c3c','#5aa04c'],'#2c201c');
+  const t=['#0a3024','#1a6030','#4ea832','#dcf454'];
+  [[1610,60,200,150],[1650,420,140,190],[1620,690,170,170],[1600,900,210,150],[1420,970,200,90]].forEach(([x,y,rx,ry])=>fronda(c,q,x,y,rx,ry,t,{n:500,l:22,lx:-.7}));
+})));
+return s;}
+});
+
+/* ---- II. le tre donne ---- */
+S({id:'donne',c:[2],luogo:'Al calare della sera',tempo:'Venerdì santo, tramonto',m:20,fx:1050,
+bg:'linear-gradient(#141030 0%,#3a2552 30%,#8a4a5a 55%,#e07a45 68%,#1a100c 76%,#0a0606 100%)',len:1.6,
+title:'Tre donne benedette',
+testo:`Si fa sera e Dante esita: chi è lui per fare un viaggio che hanno fatto solo Enea e san Paolo? Virgilio gli racconta perché è venuto. Maria ha visto lo smarrimento di Dante e ha chiamato santa Lucia; Lucia è corsa da Beatrice, e Beatrice è scesa nel Limbo a chiedere aiuto a Virgilio, piangendo. Rassicurato, Dante riparte.`,
+verso:`I' son Beatrice che ti faccio andare;<br>vegno del loco ove tornar disio;<br>amor mi mosse, che mi fa parlare.`,rif:'Inf. II, 70-72',
+geo:`Il secondo canto è un prologo: non ci si muove quasi. Ma fissa l'ora d'inizio del viaggio vero e proprio, la sera del venerdì santo. Da qui in poi le indicazioni del tempo diventano una bussola per capire quanto i poeti scendono.`,
+art:()=>{let s='';
+s+=el('fade',0,stars(60,380,'#f4e8ff'));
+const donna=(x,y,c,name,d)=>el('drop',d,`<g class="bobw" style="animation-delay:-${d}s">${glow(x,y,110,110,c==='#9fc4ff'?'Blue':'Gold',.85)}<circle cx="${x}" cy="${y-26}" r="9" fill="#fff8ea"/><path d="M${x-18} ${y+40} C${x-14} ${y} ${x-8} ${y-18} ${x} ${y-20} C${x+8} ${y-18} ${x+14} ${y} ${x+18} ${y+40}Z" fill="${c}" opacity=".92"/><path d="M${x-12} ${y-22} C${x-6} ${y-40} ${x+6} ${y-40} ${x+12} ${y-22}" fill="none" stroke="#fff" stroke-opacity=".6"/></g>${lab(x,y+76,name,'#fff1d6',22,'text-anchor="middle"')}`);
+s+=donna(820,190,'#9fc4ff','Maria',.3)+donna(1060,130,'#ffe39a','Lucia',.5)+donna(1300,210,'#e9a0a0','Beatrice',.7);
+s+=el('fade',.9,`<path class="draw" pathLength="1" style="--d:1.2s" d="M1300 290 C1250 450 1150 560 1000 640" stroke="#ffe7b0" stroke-width="3" stroke-dasharray="1" fill="none" opacity=".6"/>`);
+s+=el('rise',.1,smooth([[300,860],[700,760],[1100,720],[1500,760],[1700,780]],'#170f0d'));
+s+=el('rise',.4,poets(1020,842,1.4,{still:true}));
+return s;}
+});
+
+/* ---- III. la porta ---- */
+S({id:'porta',c:[3],luogo:'La porta dell\'Inferno',tempo:'Venerdì santo, sera',m:32,fx:1050,
+bg:'radial-gradient(ellipse at 66% 58%,#3a0d08 0%,#120708 40%,#050304 80%)',len:1.7,
+title:'«Lasciate ogne speranza»',
+testo:`Sopra una porta Dante legge parole di colore scuro. È la porta stessa che parla: è stata fatta dalla giustizia divina, prima di lei esistono solo cose eterne, e chi entra deve lasciare ogni speranza. Dante si spaventa; Virgilio gli prende la mano con il volto sereno e lo porta dentro, «a le segrete cose».`,
+verso:`Dinanzi a me non fuor cose create<br>se non etterne, e io etterno duro.<br>Lasciate ogne speranza, voi ch'intrate.`,rif:'Inf. III, 7-9',
+geo:`La porta non ha battenti né serrature. Lo dirà Virgilio nel canto VIII: Cristo la sfondò scendendo nel Limbo, e da allora resta aperta. Non si scende ancora: la porta dà su una pianura buia, l'Antinferno.`,
+art:()=>{const cx=1050;let s='';
+s+=el('fade',0,glow(cx,600,320,300,'Fire',.75));
+s+=el('rise',.05,ridge(820,24,'#0f0a0a',60));
+let gate=`<path d="M${cx-230} 900 L${cx-230} 330 L${cx+230} 330 L${cx+230} 900 L${cx+120} 900 L${cx+120} 560 A120 120 0 0 0 ${cx-120} 560 L${cx-120} 900Z" fill="#2c2624"/>`;
+for(let y=360;y<900;y+=42)gate+=`<path d="M${cx-230} ${y} L${cx-120} ${y} M${cx+120} ${y} L${cx+230} ${y}" stroke="#18120f" stroke-width="2"/>`;
+for(let y=360;y<900;y+=84)gate+=`<path d="M${cx-175} ${y} L${cx-175} ${y+42} M${cx+175} ${y+42} L${cx+175} ${y+84}" stroke="#18120f" stroke-width="2"/>`;
+gate+=`<rect x="${cx-270}" y="220" width="540" height="125" fill="#3a3330"/><rect x="${cx-262}" y="228" width="524" height="109" fill="none" stroke="#1d1715" stroke-width="2"/>`;
+gate+=txt(cx,262,19,'#120c0a','PER ME SI VA NE LA CITTÀ DOLENTE,','text-anchor="middle"')+txt(cx,290,19,'#120c0a','PER ME SI VA NE L\'ETTERNO DOLORE,','text-anchor="middle"')+txt(cx,318,19,'#120c0a','PER ME SI VA TRA LA PERDUTA GENTE.','text-anchor="middle"');
+gate+=`<path d="M${cx-120} 560 A120 120 0 0 1 ${cx+120} 560 L${cx+120} 900 L${cx-120} 900Z" fill="#1a0504"/>`+glow(cx,760,120,200,'Red',.8);
+gate+=`<rect x="${cx-128}" y="610" width="12" height="26" fill="#18120f"/><rect x="${cx-128}" y="780" width="12" height="26" fill="#18120f"/>`;
+s+=el('rise',.2,gate);
+s+=el('fade',.8,txt(cx,192,26,'#e9b98a','LASCIATE OGNE SPERANZA, VOI CH\'INTRATE','text-anchor="middle" letter-spacing=".12em"'));
+s+=el('rise',.5,pv(`translate(calc(var(--p) * 60px), calc(var(--p) * -60px)) scale(calc(1 - var(--p) * .3))`,`${poets(cx-40,880,1.5)}`,'1010px 880px'));
+return s;}
+});
+
+/* ---- III. gli ignavi ---- */
+S({id:'ignavi',c:[3],luogo:'Antinferno · gli ignavi',tempo:'Venerdì santo, sera',m:44,fx:1000,
+bg:'linear-gradient(#0e0c0c 0%,#1d1814 60%,#0c0a08 100%)',len:1.6,
+title:'Gli ignavi dietro l\'insegna',
+testo:`Nell'aria senza stelle si sentono sospiri e lingue diverse. Sono gli ignavi, quelli che vissero «sanza 'nfamia e sanza lodo»: non scelsero mai da che parte stare. Ora corrono per sempre dietro un'insegna che gira senza fermarsi, punti da mosconi e vespe. Il loro sangue misto alle lacrime cola ai piedi, dove lo raccolgono vermi. Tra loro c'è «colui che fece per viltade il gran rifiuto».`,
+verso:`Fama di loro il mondo esser non lassa;<br>misericordia e giustizia li sdegna:<br>non ragioniam di lor, ma guarda e passa.`,rif:'Inf. III, 49-51',
+geo:`L'Antinferno è una fascia di terra tra la porta e il fiume Acheronte. Non è ancora un cerchio: chi sta qui non è stato accolto né dal cielo né dall'Inferno, nemmeno insieme agli angeli che non si schierarono nella ribellione di Lucifero.`,
+art:()=>{let s='';
+s+=el('rise',0,ridge(700,40,'#1b1612',60,{wave:20,wl:180}));
+s+=el('rise',.1,ridge(800,20,'#110d0b',40));
+const crowd=(off)=>{let t=`<g class="run" style="--a:-600px;--b:1900px;animation-duration:10s;animation-delay:${off}s">`;
+  t+=`<g transform="translate(40 640)"><path d="M0 0 L0 -150" stroke="#6e5a44" stroke-width="3"/><g class="spin" style="animation-duration:1.2s"><path d="M0 -150 L46 -140 L0 -118Z" fill="#e8e0cc"/></g></g>`;
+  for(let i=0;i<46;i++){const x=-r(20,560),y=r(660,800);t+=soul(x,y,r(.7,1.05),'#b9b09c','soulRun');if(R()<.6)t+=`<circle cx="${n1(x+r(-14,14))}" cy="${n1(y-r(40,80))}" r="2.6" fill="#1d1a12"/>`;}
+  return t+'</g>';};
+s+=el('fade',.2,crowd(0)+crowd(-5));
+s+=el('fade',.3,(()=>{let t='';for(let i=0;i<30;i++){const x=r(500,1600),y=r(820,880);t+=`<path d="M${n1(x)} ${n1(y)} q4 -4 8 0 t8 0" stroke="#6b4a3a" stroke-width="2" fill="none"/>`;}return t;})());
+s+=el('rise',.4,poets(1330,868,1.4,{flip:true,still:true}));
+return s;}
+});
+
+/* ---- III. Acheronte e Caronte ---- */
+S({id:'acheronte',c:[3],luogo:'La riva d\'Acheronte',tempo:'Venerdì santo, notte',m:52,fx:1050,
+bg:'linear-gradient(#0d0e14 0%,#151821 45%,#0b0c10 100%)',len:1.8,
+title:'Caronte, «con occhi di bragia»',
+testo:`Sulla riva del fiume si accalcano le anime dei dannati, pronte a passare. Arriva su una barca un vecchio bianco di capelli, che urla: è Caronte. Vede Dante vivo e lo rifiuta: un'altra barca, più leggera, lo porterà. Virgilio lo zittisce. Le anime si gettano nella barca una dopo l'altra, come le foglie d'autunno. Poi la terra trema, un vento porta una luce rossa e Dante cade svenuto.`,
+verso:`Caron dimonio, con occhi di bragia,<br>loro accennando, tutte le raccoglie;<br>batte col remo qualunque s'adagia.`,rif:'Inf. III, 109-111',
+geo:`Dante non racconta come attraversa l'Acheronte: sviene su una riva e si risveglia sull'altra. È il primo dei quattro fiumi infernali (Acheronte, Stige, Flegetonte, Cocito), che nascono tutti dalle lacrime di una statua, il Veglio di Creta (canto XIV).`,
+art:()=>{let s='';
+s+=el('rise',0,ridge(470,30,'#07080b',50,{wave:16,wl:140}));
+s+=el('fade',.1,`<rect x="-20" y="500" width="1660" height="300" fill="#1b2130"/>`+(()=>{let t='';for(let i=0;i<40;i++){const x=r(0,1600),y=r(520,780);t+=`<path d="M${n1(x)} ${n1(y)} q20 -6 40 0" stroke="#3c4a60" stroke-width="2" fill="none" opacity=".7"/>`;}return t;})());
+s+=el('l',.3,pv(`translateX(calc(var(--p) * -260px))`,`<g class="bobw"><path d="M1040 640 L1260 640 C1250 680 1220 700 1150 704 C1090 702 1060 680 1040 640Z" fill="#2a1a12"/><path d="M1060 646 L1240 646" stroke="#4a3426" stroke-width="3"/>
+<path d="M1196 640 C1192 600 1190 560 1196 530 L1218 530 C1224 560 1224 600 1220 640Z" fill="#3e3a3a"/><circle cx="1206" cy="516" r="14" fill="#cfc6b6"/><path d="M1192 520 C1190 540 1200 560 1210 560 C1224 556 1226 534 1220 522Z" fill="#f2ede4"/>
+<circle cx="1210" cy="514" r="3.2" fill="#ff5a1c" filter="url(#fGlow)"/><circle cx="1201" cy="514" r="3.2" fill="#ff5a1c" filter="url(#fGlow)"/>
+<path d="M1176 470 L1240 720" stroke="#5a4030" stroke-width="5"/>${soul(1090,640,.8,'#a9a298')}${soul(1120,640,.8,'#a9a298')}</g>`));
+s+=el('rise',.2,ridge(820,24,'#0c0b0b',40));
+s+=el('l',.3,(()=>{let t='';for(let i=0;i<60;i++)t+=soul(r(460,1000),r(830,910),r(.75,1),i%3?'#a9a196':'#8f887d');return t;})());
+s+=el('r',.4,poets(1300,880,1.4,{flip:true,still:true}));
+s+=`<g style="opacity:calc(${P(.72,.8)} * (1 - ${P(.86,.98)}))"><rect x="-20" y="-20" width="1660" height="940" fill="#c4220f" opacity=".55"/><path d="M820 0 L780 160 L840 170 L760 380 L860 200 L800 190 L860 0Z" fill="#ffd6a0"/></g>`;
+return s;}
+});
+
+/* ---- IV. Limbo ---- */
+S({id:'limbo',c:[4],luogo:'I cerchio · Limbo',tempo:'Venerdì santo, notte',m:66,fx:1080,
+bg:'linear-gradient(#0d1016 0%,#141a1c 55%,#10180f 70%,#070a06 100%)',len:1.7,
+title:'Il Limbo e il nobile castello',
+testo:`Un tuono sveglia Dante: è sull'orlo della «valle d'abisso dolorosa». Nel primo cerchio non si piange, si sospira: qui stanno i bambini non battezzati e i giusti vissuti prima di Cristo, senza colpa ma senza fede. Quattro grandi poeti vengono incontro a Virgilio, Omero con la spada in mano, Orazio, Ovidio e Lucano, e accolgono Dante come sesto della loro schiera.`,
+verso:`Venimmo al piè d'un nobile castello,<br>sette volte cerchiato d'alte mura,<br>difeso intorno d'un bel fiumicello.`,rif:'Inf. IV, 106-108',
+geo:`Il castello è l'unico luogo luminoso dell'Inferno: un fuoco vince l'emisfero di tenebre. I poeti passano il fiumicello «come terra dura», entrano per sette porte e arrivano a un prato verde dove stanno gli spiriti magni: Aristotele, Socrate, Platone, Cesare, Saladino.`,
+art:()=>{const cx=1120;let s='';
+s+=el('zoom',0,glow(cx,520,520,330,'Gold',.75));
+s+=el('rise',.05,ridge(660,40,'#0d120e',70,{wave:24,wl:200}));
+let c='';for(let i=6;i>=0;i--){const w=300-i*34,y=640-i*30,h=48,col=['#5d5548','#6a6252','#776e5c','#857b67','#938873','#a1967f','#b0a58c'][i];
+  c+=`<rect x="${cx-w}" y="${y-h}" width="${2*w}" height="${h}" fill="${col}"/>`;for(let x=cx-w;x<cx+w;x+=22)c+=`<rect x="${x}" y="${y-h-10}" width="12" height="10" fill="${col}"/>`;}
+c+=`<path d="M${cx-40} 640 L${cx-40} 600 A40 40 0 0 1 ${cx+40} 600 L${cx+40} 640Z" fill="#2a2418"/>`;
+s+=el('rise',.25,c);
+s+=el('fade',.45,`<ellipse cx="${cx}" cy="668" rx="380" ry="34" fill="none" stroke="#6aa0c8" stroke-width="10" opacity=".7"/>`);
+s+=el('rise',.35,`<path d="M-40 980 L-40 720 C400 700 900 690 1660 720 L1660 980Z" fill="#1d3320"/>`);
+s+=el('fade',.6,[0,1,2,3].map(i=>`<g transform="${T(800+i*46,760,1)}"><path d="M-9 0 C-10 -30 -8 -48 0 -52 C8 -48 10 -30 9 0Z" fill="#d6cfbf"/><circle cx="0" cy="-58" r="6" fill="#e6dccb"/>${i===0?'<path d="M10 -40 L18 -4" stroke="#bfc4cc" stroke-width="2.4"/>':''}</g>`).join('')+lab(870,800,'Omero, Orazio, Ovidio, Lucano','#efe4cc',19,'text-anchor="middle"'));
+s+=el('rise',.4,poets(1300,880,1.45,{flip:true}));
+return s;}
+});
+
+/* ---- V. Minosse ---- */
+S({id:'minosse',c:[5],luogo:'II cerchio · l\'entrata',tempo:'Venerdì santo, notte',m:80,fx:1080,
+bg:'radial-gradient(ellipse at 70% 40%,#3a120c 0%,#160807 50%,#070303 100%)',len:1.6,
+title:'Minosse giudica e manda',
+testo:`Il secondo cerchio è più stretto e pieno di dolore. All'ingresso ringhia Minosse, giudice infernale. Ogni anima davanti a lui confessa tutto; lui decide il cerchio e lo comunica girandosi la coda intorno al corpo: tante volte quante sono i gradi che l'anima deve scendere. Vede Dante e lo minaccia, ma Virgilio usa la formula che aprirà ogni ostacolo: «vuolsi così colà dove si puote ciò che si vuole».`,
+verso:`Stavvi Minòs orribilmente, e ringhia:<br>essamina le colpe ne l'intrata;<br>giudica e manda secondo ch'avvinghia.`,rif:'Inf. V, 4-6',
+geo:`Da qui comincia l'Inferno vero e proprio, con una regola fissa: più si scende, più il cerchio è stretto e più la pena è grave. I cerchi dal II al V puniscono l'incontinenza, cioè chi non ha saputo frenare gli istinti.`,
+art:()=>{const cx=1150;let s='';
+s+=el('fade',0,glow(cx,360,380,380,'Red',.55));
+s+=el('rise',.1,`<path d="M${cx-200} 980 C${cx-220} 700 ${cx-180} 480 ${cx-110} 380 C${cx-70} 330 ${cx+70} 330 ${cx+110} 380 C${cx+180} 480 ${cx+220} 700 ${cx+200} 980Z" fill="#1c0b09"/>
+<path d="M${cx-60} 300 C${cx-70} 220 ${cx-30} 180 ${cx} 180 C${cx+30} 180 ${cx+70} 220 ${cx+60} 300 C${cx+40} 340 ${cx-40} 340 ${cx-60} 300Z" fill="#241010"/>
+<path d="M${cx-46} 200 L${cx-90} 120 L${cx-30} 186Z M${cx+46} 200 L${cx+90} 120 L${cx+30} 186Z" fill="#241010"/>
+<circle cx="${cx-22}" cy="248" r="7" fill="#ffb347" filter="url(#fGlow)"/><circle cx="${cx+22}" cy="248" r="7" fill="#ffb347" filter="url(#fGlow)"/>
+<path d="M${cx-30} 290 L${cx+30} 290 L${cx+24} 304 L${cx-24} 304Z" fill="#000"/><path d="M${cx-26} 291 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7 l4 7 l4 -7" fill="none" stroke="#efe4cc" stroke-width="1.6"/>`);
+s+=el('fade',.5,`<ellipse class="draw" pathLength="1" cx="${cx}" cy="620" rx="230" ry="60" fill="none" stroke="#3a1714" stroke-width="30"/><ellipse class="draw" pathLength="1" style="--d:.9s" cx="${cx}" cy="740" rx="240" ry="64" fill="none" stroke="#3a1714" stroke-width="28"/><path d="M${cx+240} 740 C${cx+330} 760 ${cx+360} 840 ${cx+300} 880" fill="none" stroke="#3a1714" stroke-width="22" stroke-linecap="round"/>`+lab(cx,540,'due giri di coda: secondo cerchio','#f0c89a',20,'text-anchor="middle"'));
+s+=el('l',.3,(()=>{let t='';for(let i=0;i<18;i++)t+=soul(620+i*18+r(-6,6),880+r(-6,10),.9,'#b3a796');return t;})());
+s+=el('r',.4,poets(1440,890,1.4,{flip:true,still:true}));
+return s;}
+});
+
+/* ---- V. la bufera ---- */
+S({id:'bufera',c:[5],luogo:'II cerchio · lussuriosi',tempo:'Venerdì santo, notte',m:86,fx:1050,
+bg:'linear-gradient(#0a0912 0%,#1b1628 50%,#0b0a10 100%)',len:1.8,
+title:'La bufera infernale',
+testo:`Il luogo è «d'ogne luce muto» e mugghia come il mare in tempesta. Una bufera che non si ferma mai trascina le anime dei lussuriosi, che si sottomisero alla passione: le sbatte come stormi di storni d'inverno, mentre alcune passano in fila come gru. Ci sono Semiramide, Didone, Cleopatra, Elena, Achille, Paride, Tristano. Poi due anime vanno insieme, leggere nel vento: Paolo e Francesca.`,
+verso:`Amor, ch'a nullo amato amar perdona,<br>mi prese del costui piacer sì forte,<br>che, come vedi, ancor non m'abbandona.`,rif:'Inf. V, 103-105',
+geo:`La pena segue la regola del contrappasso: chi in vita si lasciò travolgere dalla passione ora è travolto dal vento. Le anime gridano più forte quando passano davanti alla «ruina», un punto franato del cerchio. Alla fine del racconto Dante sviene di nuovo, «come corpo morto cade».`,
+art:()=>{let s='';
+s+=el('fade',0,(()=>{let t='';for(let i=0;i<36;i++){const y=r(60,780),x=r(-400,1600);t+=`<g class="run" style="--a:-300px;--b:1900px;animation-duration:${n1(r(1.4,3))}s;animation-delay:-${n1(r(0,3))}s"><path d="M${n1(x-1300)} ${n1(y)} q120 -${n1(r(10,40))} 260 0" stroke="#c9c6e6" stroke-opacity=".14" stroke-width="2" fill="none"/></g>`;}return t;})());
+const orbit=(n,cx,cy,rx,ry,dur,c)=>{let t='';for(let i=0;i<n;i++){const k=r(.85,1.15);t+=`<use href="#soulLie" style="color:${c}" opacity="${n1(r(.55,.95))}"><animateMotion dur="${dur}s" begin="-${n1(i*dur/n+r(0,.6))}s" repeatCount="indefinite" rotate="auto" path="M${cx-rx*k} ${cy} a${rx*k} ${ry*k} 0 1 1 ${2*rx*k} 0 a${rx*k} ${ry*k} 0 1 1 ${-2*rx*k} 0"/></use>`;}return t;};
+s+=el('fade',.2,orbit(26,1050,330,520,170,9,'#cbbfd8')+orbit(16,1000,400,340,110,6,'#e2d6ea'));
+s+=el('fade',.4,`<g class="run" style="--a:1900px;--b:-400px;animation-duration:14s">${Array.from({length:12},(_,i)=>`<use href="#soulLie" transform="translate(${i*46} ${120+i*14}) scale(.7)" style="color:#bdb2c8"/>`).join('')}</g>`);
+s+=el('fade',.6,pv(`translate(calc(var(--p) * -240px), calc(var(--p) * 220px))`,`<g class="bobw">${glow(1260,430,110,70,'Gold',.6)}<use href="#soulLie" transform="translate(1250 420) rotate(-14)" style="color:#ffe8d0"/><use href="#soulLie" transform="translate(1268 446) rotate(-10)" style="color:#f6d9c4"/></g>`+lab(1260,500,'Paolo e Francesca','#ffe1bd',20,'text-anchor="middle"')));
+s+=el('rise',.1,ridge(830,40,'#0b0a0f',50,{wave:10,wl:100}));
+s+=el('rise',.4,poets(1090,860,1.4));
+return s;}
+});
+
+/* ---- VI. i golosi ---- */
+S({id:'golosi',c:[6],luogo:'III cerchio · golosi',tempo:'Venerdì santo, notte',m:100,fx:1060,
+bg:'linear-gradient(#17171a 0%,#26241f 55%,#141210 100%)',len:1.7,
+title:'Cerbero e la pioggia eterna',
+testo:`Nel terzo cerchio cade una pioggia eterna, fredda e pesante: grandine grossa, acqua sporca e neve. La terra puzza, e i golosi ci stanno sdraiati dentro come in un fango. Su di loro latra Cerbero con tre gole, occhi rossi, barba nera e unta, ventre largo e unghie che graffiano gli spiriti. Virgilio gli getta in bocca due pugni di terra e il mostro si calma, come un cane affamato che morde il cibo. Un'anima si alza: è Ciacco, fiorentino.`,
+verso:`Grandine grossa, acqua tinta e neve<br>per l'aere tenebroso si riversa;<br>pute la terra che questo riceve.`,rif:'Inf. VI, 10-12',
+geo:`Ciacco fa la prima profezia politica del poema: le lotte tra Bianchi e Neri a Firenze. Lasciandolo, i poeti camminano «sovra l'ombre» distese, mettendo i piedi sui corpi vani, e girano in tondo fino al punto in cui si scende al quarto cerchio.`,
+art:()=>{const cx=1150;let s='';
+s+=el('rise',0,`<path d="M-40 980 L-40 640 C400 620 1200 620 1660 640 L1660 980Z" fill="#2a2620"/>`+(()=>{let t='';for(let i=0;i<10;i++)t+=`<ellipse cx="${n1(r(0,1600))}" cy="${n1(r(680,880))}" rx="${n1(r(40,120))}" ry="${n1(r(6,14))}" fill="#3a3a38" opacity=".7"/>`;return t;})());
+s+=el('fade',.15,(()=>{let t='';for(let i=0;i<34;i++)t+=`<use href="#soulLie" transform="${T(r(0,1600),r(690,900),r(.8,1.2))}" style="color:#7d776b"/>`;return t;})());
+s+=el('rise',.3,`<g transform="translate(${cx} 760)">${glow(0,-120,260,160,'Red',.35)}
+<path d="M-140 -40 C-150 -110 -80 -160 40 -150 C140 -140 190 -90 180 -20 L200 0 L170 0 L150 -30 C100 -30 0 -30 -60 -36 L-70 0 L-100 0 L-104 -40Z" fill="#1d1712"/>
+${[[-150,-210,-12],[-205,-160,-30],[-95,-245,8]].map(([x,y,a])=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M60 80 C40 40 20 10 0 0 L-40 0 L-62 12 L-40 24 L-10 26 C10 40 30 70 40 90Z" fill="#231b15"/><path d="M-60 12 L-38 18 L-60 22" fill="#5a0e08"/><circle cx="-20" cy="6" r="4.2" fill="#ff3a18" filter="url(#fGlow)"/><path d="M-10 0 L-6 -16 L4 -2" fill="#231b15"/><path d="M-30 26 C-20 40 0 44 10 30" fill="#0a0806"/></g>`).join('')}</g>`);
+s+=el('fade',.1,fall(150,()=>`<path d="M0 0 l-6 26" stroke="#9fb0b8" stroke-opacity=".5" stroke-width="1.5"/>`,{t0:.6,t1:1.1,dx:-60})+fall(40,()=>`<circle r="${n1(r(2,4))}" fill="#e8eef0" opacity=".8"/>`,{t0:1,t1:1.6,dx:-40}));
+s+=el('l',.4,poets(760,880,1.45));
+return s;}
+});
+
+/* ---- VII. Pluto, avari e prodighi ---- */
+S({id:'pluto',c:[7],luogo:'IV cerchio · avari e prodighi',tempo:'Dopo la mezzanotte',m:115,fx:1060,
+bg:'linear-gradient(#120e09 0%,#221a10 55%,#0b0806 100%)',len:1.6,
+title:'«Pape Satàn, pape Satàn aleppe!»',
+testo:`Pluto, il demone della ricchezza, grida parole incomprensibili con voce chioccia. Virgilio lo zittisce e lui crolla a terra come le vele gonfie quando l'albero si spezza. Nel quarto cerchio due schiere, avari e prodighi, spingono enormi pesi col petto lungo un mezzo cerchio. Si scontrano, si insultano e tornano indietro, per ricominciare dall'altra parte.`,
+verso:`Percotëansi 'ncontro; e poscia pur lì<br>si rivolgea ciascun, voltando a retro,<br>gridando: «Perché tieni?» e «Perché burli?»`,rif:'Inf. VII, 28-30',
+geo:`Il cerchio è diviso in due metà: gli avari a sinistra, i prodighi a destra. Ognuno percorre il proprio semicerchio fino al punto d'incontro, «a la mezza giostra», e torna indietro. Tra loro ci sono molti chierici, papi e cardinali, irriconoscibili.`,
+art:()=>{const cx=1120;let s='';
+s+=el('fade',0,`<ellipse cx="${cx}" cy="660" rx="520" ry="150" fill="#2a2116"/><ellipse cx="${cx}" cy="660" rx="520" ry="150" fill="none" stroke="#5a4528" stroke-width="3" stroke-dasharray="10 10"/>`);
+const grp=(dir,col,del)=>{let t=`<g style="animation:${dir>0?'clashL':'clashR'} 4s ease-in-out infinite;animation-delay:${del}s">`;for(let i=0;i<6;i++){const x=cx-dir*(120+i*64),y=640+i*16;t+=`<circle cx="${n1(x+dir*14)}" cy="${n1(y-18)}" r="22" fill="#4a3d2c" stroke="#2a2016" stroke-width="2"/>`+`<g transform="${T(x-dir*8,y+4,.95)}${dir<0?' scale(-1 1)':''}"><use href="#soulRun" style="color:${col}"/></g>`;}return t+'</g>';};
+s+=`<style>@keyframes clashL{0%,100%{transform:translateX(-60px)}50%{transform:translateX(40px)}}@keyframes clashR{0%,100%{transform:translateX(60px)}50%{transform:translateX(-40px)}}</style>`;
+s+=el('l',.3,grp(1,'#b9a888',0)+lab(cx-300,520,'«Perché tieni?»','#f0c89a',24,'text-anchor="middle"'));
+s+=el('r',.4,grp(-1,'#a89a80',0)+lab(cx+190,520,'«Perché burli?»','#f0c89a',24,'text-anchor="middle"'));
+s+=el('l',.2,pv(`scale(1, calc(1 - var(--p) * .55))`,`${glow(1120,470,160,120,'Fire',.35)}<g transform="translate(1120 560) scale(1.25) translate(-730 -880)"><path d="M640 880 C620 780 650 700 700 660 C690 630 700 600 730 590 C760 590 780 620 770 650 C820 690 840 780 820 880Z" fill="#2c2117"/><circle cx="742" cy="615" r="4" fill="#ffb03a" filter="url(#fGlow)"/><path d="M728 640 L760 640 L752 650 L734 650Z" fill="#000"/></g>`,'1120px 560px'));
+s+=el('rise',.5,poets(1120,895,1.4,{flip:true,still:true}));
+return s;}
+});
+
+/* ---- VII-VIII. la palude Stige ---- */
+S({id:'stige',c:[7,8],luogo:'V cerchio · palude Stige',tempo:'Notte fonda',m:130,fx:1050,
+bg:'linear-gradient(#0c0d0b 0%,#191b14 45%,#11130d 100%)',len:1.9,
+title:'Lo Stige e la barca di Flegiàs',
+testo:`Un ruscello bollente scende in una palude grigia: lo Stige. Nel fango gli iracondi si colpiscono con mani, testa, petto e piedi e si strappano la carne a morsi. Sotto l'acqua gli accidiosi sospirano e fanno salire bolle in superficie. Due fiammelle sulla cima di una torre danno un segnale e arriva veloce come una freccia Flegiàs, il barcaiolo. Durante la traversata Filippo Argenti si aggrappa alla barca, e Virgilio lo respinge.`,
+verso:`Tosto che 'l duca e io nel legno fui,<br>segando se ne va l'antica prora<br>de l'acqua più che non suol con altrui.`,rif:'Inf. VIII, 28-30',
+geo:`I poeti girano a lungo intorno alla palude, tra la riva secca e il fango, prima di arrivare alla torre. La barca affonda più del solito perché Dante, unico vivo, ha un peso. Dall'altra parte appaiono le mura di Dite: al di là di queste si apre il «basso inferno».`,
+art:()=>{let s='';
+s+=el('fade',0,glow(1300,430,320,120,'Red',.55)+`<path d="M1060 470 L1060 420 L1100 420 L1100 470 M1130 470 L1130 380 L1160 380 L1160 470 M1200 470 a40 40 0 0 1 80 0 M1300 470 L1300 400 L1330 400 L1330 470 M1360 470 a30 30 0 0 1 60 0 M1440 470 L1440 410 L1470 410 L1470 470" fill="#7a1a10" stroke="#c4401c" stroke-width="2"/><rect x="1000" y="468" width="560" height="10" fill="#4a120c"/>`);
+s+=el('rise',.05,`<rect x="-20" y="480" width="1660" height="440" fill="#232619"/>`+(()=>{let t='';for(let i=0;i<50;i++){const x=r(0,1600),y=r(500,880);t+=`<path d="M${n1(x)} ${n1(y)} q16 -4 32 0" stroke="#3a3e2a" stroke-width="2" fill="none"/>`;}return t;})());
+s+=el('drop',.2,`<rect x="760" y="270" width="54" height="220" fill="#1a1712"/><path d="M754 270 L820 270 L814 250 L760 250Z" fill="#1a1712"/>`+flame(775,250,.35)+flame(800,250,.35)+flame(1380,440,.25));
+s+=el('fade',.3,(()=>{let t='';for(let i=0;i<26;i++)t+=soul(r(200,1500),r(640,900),r(.9,1.2),'#6b665a',R()<.5?'soulHead':'soulUp');return t;})()+bubbles(40,100,1600,560,900,'#454a34'));
+s+=el('l',.4,pv(`translate(calc(var(--p) * 520px), calc(var(--p) * -140px)) scale(calc(1 - var(--p) * .25))`,`<g><g class="bobw">${poets(640,782,1.25,{still:true})}<path d="M560 770 L780 770 C770 800 740 812 680 814 C610 812 580 800 560 770Z" fill="#2a1a12"/><path d="M780 770 C800 760 812 744 816 730" stroke="#2a1a12" stroke-width="8" fill="none"/>
+<g transform="translate(560 770)"><path d="M0 0 C-4 -30 -2 -60 6 -74 L22 -74 C28 -60 28 -30 24 0Z" fill="#2a1712"/><circle cx="14" cy="-84" r="12" fill="#3a2418"/><path d="M-10 -60 L-30 40" stroke="#5a4030" stroke-width="4"/></g></g></g>`,'680px 800px'));
+return s;}
+});
+
+/* ---- VIII-IX. le mura di Dite e le Furie ---- */
+S({id:'dite',c:[8,9],luogo:'Le mura della città di Dite',tempo:'Notte fonda',m:144,fx:1060,
+bg:'linear-gradient(#0c0505 0%,#2a0a06 40%,#120605 100%)',len:1.8,
+title:'Le porte chiuse e le Furie',
+testo:`Le moschee di Dite sono rosse come uscite dal fuoco; le mura sembrano di ferro. Sopra le porte più di mille angeli caduti gridano contro Dante e chiudono i battenti in faccia a Virgilio. Lui torna lento, con gli occhi a terra. Sulla cima di una torre appaiono le tre Furie, Megera, Aletto e Tesifone, sporche di sangue e con serpenti al posto dei capelli. Chiamano Medusa: Virgilio fa voltare Dante e gli copre gli occhi con le proprie mani.`,
+verso:`O voi ch'avete li 'ntelletti sani,<br>mirate la dottrina che s'asconde<br>sotto 'l velame de li versi strani.`,rif:'Inf. IX, 61-63',
+geo:`Dite è una città fortificata dentro l'Inferno: le sue mura, circondate dallo Stige come da un fossato, separano i peccati d'incontinenza da quelli di malizia (violenza e frode). Tutto ciò che sta sotto è il «basso inferno».`,
+art:()=>{let s='';
+s+=el('fade',0,glow(1050,320,600,260,'Red',.5));
+s+=el('rise',.1,`<path d="M520 300 L560 300 L560 240 a30 30 0 0 1 60 0 L620 300 L760 300 L760 220 L800 220 L800 300 L1180 300 L1180 200 a40 40 0 0 1 80 0 L1260 300 L1420 300 L1420 230 L1460 230 L1460 300 L1660 300 L1660 420 L520 420Z" fill="#6a1a10" stroke="#e05a24" stroke-width="2"/>`);
+let wall=`<rect x="480" y="380" width="1200" height="380" fill="url(#gWallD)"/><defs><linearGradient id="gWallD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8361a"/><stop offset=".15" stroke-width="0" stop-color="#5a150c"/><stop offset="1" stop-color="#1c0705"/></linearGradient></defs>`;
+for(let x=480;x<1680;x+=30)wall+=`<rect x="${x}" y="364" width="18" height="18" fill="#7a1e10"/>`;
+wall+=`<rect x="1260" y="160" width="110" height="600" fill="#4a120b" stroke="#c8461c" stroke-width="2"/><rect x="1250" y="150" width="130" height="16" fill="#6a1a10"/>`;
+wall+=`<path d="M990 760 L990 560 A60 60 0 0 1 1110 560 L1110 760Z" fill="#120403" stroke="#d8501f" stroke-width="3"/><path d="M1050 500 L1050 760" stroke="#d8501f" stroke-width="2"/>`;
+s+=el('rise',.2,wall);
+s+=el('drop',.4,(()=>{let t='';for(let i=0;i<30;i++)t+=devil(r(500,1660),r(372,380),r(.55,.8),{flip:R()<.5,c:'#120708'});return t;})());
+s+=el('drop',.6,[1285,1315,1345].map((x,i)=>`<g class="sway" style="animation-delay:-${i}s"><path d="M${x-10} 150 C${x-12} 120 ${x-8} 100 ${x} 96 C${x+8} 100 ${x+12} 120 ${x+10} 150Z" fill="#5a0d0a"/><circle cx="${x}" cy="88" r="8" fill="#c9b6a0"/>${[0,1,2,3,4].map(k=>`<path d="M${x-6+k*3} 82 q${-10+k*5} -14 ${-6+k*3} -26" stroke="#3f8a3a" stroke-width="2.2" fill="none"/>`).join('')}</g>`).join('')+lab(1250,110,'le Furie','#9fe0a0',20,'text-anchor="end"'));
+s+=el('rise',.3,`<rect x="-20" y="780" width="1660" height="140" fill="#1a1c14"/>`+bubbles(16,0,1600,800,900,'#3a3e2a'));
+s+=el('l',.5,virgil(880,830,1.45,{still:true,flip:true})+dante(820,836,1.4,{still:true,flip:true})+`<path d="M854 744 L826 760" stroke="#ead0b0" stroke-width="5" stroke-linecap="round"/>`);
+return s;}
+});
+
+/* ---- IX. il messo celeste ---- */
+S({id:'messo',c:[9],luogo:'La porta di Dite si apre',tempo:'Notte fonda',m:146,fx:1040,
+bg:'linear-gradient(#0c0606 0%,#2a0c08 45%,#120807 100%)',len:1.6,
+title:'Il messo celeste',
+testo:`Sull'acqua torbida arriva un fracasso, come un vento che spezza i rami di una foresta. Le anime fuggono come rane davanti alla biscia. Un messo del cielo attraversa lo Stige a piedi asciutti, scostando con la mano l'aria grassa. Arriva alla porta, la apre con una verghetta senza trovare resistenza, rimprovera i diavoli e se ne va senza dire una parola ai poeti.`,
+verso:`vid'io più di mille anime distrutte<br>fuggir così dinanzi ad un ch'al passo<br>passava Stige con le piante asciutte.`,rif:'Inf. IX, 79-81',
+geo:`Appena entrati i poeti girano a destra, una delle rarissime volte: il cammino nell'Inferno va quasi sempre verso sinistra. Davanti a loro si stende una grande campagna piena di tombe.`,
+art:()=>{let s='';
+s+=el('fade',0,glow(1050,400,500,240,'Red',.45));
+let wall=`<rect x="480" y="380" width="1200" height="380" fill="#3a0f09"/><rect x="480" y="380" width="1200" height="40" fill="#8a2612"/>`;
+wall+=`<path d="M990 760 L990 560 A60 60 0 0 1 1110 560 L1110 760Z" fill="#fff0d0" opacity=".25"/>${glow(1050,640,90,140,'Gold',.8)}`;
+wall+=`<g style="transform-origin:990px 700px;transform:rotateY(0)"><path d="M990 760 L990 560 A60 60 0 0 1 1010 516 L1000 760Z" fill="#120403" stroke="#d8501f"/></g><path d="M1110 760 L1110 560 A60 60 0 0 0 1090 516 L1100 760Z" fill="#120403" stroke="#d8501f"/>`;
+s+=el('rise',.1,wall);
+s+=el('rise',.2,`<rect x="-20" y="740" width="1660" height="180" fill="#1a1c14"/>`);
+s+=el('fade',.3,(()=>{let t='';for(let i=0;i<34;i++){const x=r(500,1500),y=r(760,890);t+=`<g class="run" style="--a:0px;--b:${R()<.5?-400:400}px;animation-duration:${n1(r(2,4))}s;animation-delay:-${n1(r(0,4))}s">${soul(x,y,.8,'#7a7462','soulHead')}</g>`;}return t;})());
+s+=el('l',.4,pv(`translateX(calc(var(--p) * 420px))`,`${glow(560,700,120,170,'White',.9)}<path d="M540 790 C536 740 540 690 560 670 C580 690 584 740 580 790Z" fill="#f6f2ff"/><circle cx="560" cy="656" r="11" fill="#fffbf0"/><path d="M574 700 L620 650" stroke="#ffe7a0" stroke-width="3"/><path d="M548 680 C520 640 500 630 480 640 C500 660 520 690 546 700Z M572 680 C600 640 620 630 640 640 C620 660 600 690 574 700Z" fill="#fff" opacity=".35"/>`));
+s+=el('r',.5,poets(1360,880,1.4,{flip:true,still:true}));
+return s;}
+});
+
+/* ---- IX-X. gli eretici ---- */
+S({id:'eretici',c:[9,10],luogo:'VI cerchio · eretici',tempo:'Notte fonda',m:156,fx:1080,
+bg:'linear-gradient(#1a0806 0%,#2e0d07 40%,#120404 100%)',len:1.8,
+title:'Le tombe infuocate',
+testo:`Come ad Arles, dove il Rodano ristagna, o a Pola, il terreno è pieno di sepolcri. Ma qui sono roventi: tra un sepolcro e l'altro ci sono fiamme, e dai coperchi sollevati escono lamenti. Dentro bruciano gli eretici, «che l'anima col corpo morta fanno». Da una tomba si alza Farinata degli Uberti, fiero, come se disprezzasse l'Inferno; accanto a lui spunta la testa di Cavalcante, che cerca il figlio Guido.`,
+verso:`Vedi là Farinata che s'è dritto:<br>da la cintola in sù tutto 'l vedrai.`,rif:'Inf. X, 32-33',
+geo:`I poeti camminano per un sentiero stretto «tra 'l muro de la terra e li martìri», cioè lungo l'interno delle mura. Dopo il giudizio universale i coperchi verranno chiusi per sempre, con i corpi dentro.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="300" width="1660" height="120" fill="#3a0f09"/><rect x="-20" y="300" width="1660" height="16" fill="#8a2612"/>`);
+const rowT=(y,w,h,n,x0,d)=>{let t='';for(let i=0;i<n;i++){const x=x0+i*(w*1.6)+r(-10,10);t+=`<g>${glow(x+w/2,y-h*.5,w*.9,h*1.3,'Fire',.55)}<rect x="${n1(x)}" y="${n1(y-h)}" width="${w}" height="${h}" fill="#4a1c12" stroke="#d8501f" stroke-width="1.5"/><path d="M${n1(x-4)} ${n1(y-h)} L${n1(x+w+4)} ${n1(y-h)} L${n1(x+w)} ${n1(y-h-h*.9)} L${n1(x)} ${n1(y-h-h*.7)}Z" fill="#5a2418" opacity=".9"/>${flame(x+w*.5,y-h,w/70)}</g>`;}return el('rise',d,t);};
+s+=rowT(470,60,26,14,-20,.1)+rowT(560,84,36,10,-40,.2)+rowT(680,120,50,7,-80,.3);
+s+=el('rise',.5,`<g>${glow(1230,700,200,150,'Fire',.7)}<rect x="1150" y="720" width="170" height="70" fill="#4a1c12" stroke="#d8501f" stroke-width="2"/><path d="M1144 720 L1326 720 L1316 610 L1150 640Z" fill="#5a2418"/>
+<path d="M1196 720 C1194 680 1200 650 1214 640 L1250 640 C1262 650 1268 680 1266 720Z" fill="#c9b8a0"/><circle cx="1232" cy="624" r="14" fill="#d8c6ac"/><path d="M1210 660 L1186 676 M1254 660 L1278 676" stroke="#c9b8a0" stroke-width="7" stroke-linecap="round"/>
+<circle cx="1176" cy="712" r="10" fill="#b8a690"/>${flame(1170,720,.5)+flame(1300,720,.6)}</g>`+lab(1232,590,'Farinata','#ffd9a8',20,'text-anchor="middle"'));
+s+=el('rise',.35,rowT(860,160,60,2,1450,0).replace(/<g class="el"[^>]*>|<\/g>$/g,''));
+s+=el('l',.4,poets(800,880,1.45));
+return s;}
+});
+
+/* ---- XI. l'ordinamento dell'Inferno ---- */
+S({id:'ordine',c:[11],luogo:'VI cerchio · la tomba di papa Anastasio',tempo:'Sabato santo, verso le 4 del mattino',m:160,fx:1060,
+bg:'radial-gradient(ellipse at 70% 50%,#1b1118 0%,#09070b 70%)',len:1.9,
+title:'Virgilio spiega la mappa',
+testo:`Dal basso sale un puzzo terribile. I poeti si fermano dietro il coperchio di una grande tomba, con la scritta «Anastasio papa guardo», per abituarsi all'odore. Per non perdere tempo Virgilio spiega com'è fatto l'Inferno sotto di loro: tre cerchi più piccoli, uno dentro l'altro. Il canto XI è la legenda della mappa: senza di lui la discesa sarebbe un labirinto.`,
+verso:`Lo nostro scender conviene esser tardo,<br>sì che s'ausi un poco in prima il senso<br>al tristo fiato; e poi no i fia riguardo.`,rif:'Inf. XI, 10-12',
+geo:`Lo schema segue l'Etica di Aristotele. Fuori da Dite c'è l'incontinenza (cerchi II–V). Dentro c'è la malizia, che si divide in violenza (VII cerchio, tre gironi: contro il prossimo, contro sé stessi, contro Dio, natura e arte) e frode. La frode contro chi non si fida è nell'VIII cerchio, in dieci bolge; il tradimento di chi si fida è nel IX, il più profondo.`,
+art:()=>{const cx=1060,top=110,ap=820,hw=250;let s='';
+const W=y=>hw*(ap-y)/(ap-top);
+const band=(y0,y1,col,name,sub,d,side)=>{const w0=W(y0),w1=W(y1),ym=(y0+y1)/2;const lx=side?n1(cx+W(ym)+16):cx,anc=side?'start':'middle';return el('r',d,`<path d="M${n1(cx-w0)} ${y0} L${n1(cx+w0)} ${y0} L${n1(cx+w1)} ${y1} L${n1(cx-w1)} ${y1}Z" fill="${col}" stroke="#07060a" stroke-width="2"/>${lab(lx,ym+(sub?-3:7),name,'#fff6e4',side?19:20,`text-anchor="${anc}"`)}${sub?lab(lx,ym+17,sub,side?'#b4a88f':'#f3e6cc',15,`text-anchor="${anc}"`):''}`);};
+s+=band(110,170,'#4c5466','Antinferno · I Limbo','',.1);
+s+=band(170,320,'#41608a','II–V · incontinenza','lussuria, gola, avarizia, ira',.2);
+s+=el('fade',.25,`<path d="M${n1(cx-W(320)-10)} 320 L${n1(cx+W(320)+10)} 320" stroke="#e0592a" stroke-width="5"/>`+lab(n1(cx-W(320)-16),326,'mura di Dite','#ff8a5a',18,'text-anchor="end"'));
+s+=band(320,380,'#9a5a1c','VI · eretici','',.3);
+s+=band(380,520,'#9a2216','VII · violenza','3 gironi',.4);
+s+=band(520,700,'#6a2a72','VIII · frode','10 bolge',.5);
+s+=band(700,820,'#7ab4cc','IX · tradimento','Cocito, 4 zone',.6,true);
+s+=el('fade',.7,`<circle cx="${cx}" cy="${ap}" r="6" fill="#fff"/>`+lab(cx,ap+30,'Lucifero','#a9d8ea',18,'text-anchor="middle"'));
+s+=el('l',.2,`${glow(810,800,220,90,'Fire',.25)}<rect x="680" y="740" width="270" height="110" fill="#3a2a26" stroke="#7a5a48"/><path d="M668 740 L962 740 L950 664 L680 700Z" fill="#4a3630" stroke="#7a5a48"/>`+txt(815,800,16,'#1a1210','ANASTASIO PAPA GUARDO','text-anchor="middle"'));
+s+=el('l',.35,virgil(760,690,1.15,{still:true})+dante(880,694,1.1,{still:true,flip:true}));
+return s;}
+});
+
+/* ---- XII. la ruina e il Minotauro ---- */
+S({id:'ruina',c:[12],luogo:'Discesa al VII cerchio',tempo:'Sabato santo, prima dell\'alba',m:166,fx:1050,
+bg:'linear-gradient(#120c0a 0%,#1d130e 50%,#0a0605 100%)',len:1.9,
+title:'La frana e il Minotauro',
+testo:`Per scendere al settimo cerchio non c'è un sentiero ma una frana, come quella che a sud di Trento ha colpito il fianco dell'Adige. In cima alla frana sta disteso il Minotauro, «l'infamia di Creti»: vedendo i poeti si morde da solo per la rabbia. Virgilio lo provoca e, mentre il mostro salta qua e là come un toro ferito, i due corrono giù tra le pietre.`,
+verso:`Così prendemmo via giù per lo scarco<br>di quelle pietre, che spesso moviensi<br>sotto i miei piedi per lo novo carco.`,rif:'Inf. XII, 28-30',
+geo:`Virgilio spiega l'origine della frana: è crollata durante il terremoto che scosse la Terra alla morte di Cristo, poco prima che lui scendesse a liberare i patriarchi dal Limbo. Questo stesso terremoto ha rotto anche i ponti della sesta bolgia: lo scopriremo a nostre spese nel canto XXIII. Le pietre si muovono sotto i piedi di Dante perché lui ha un corpo.`,
+art:()=>{let s='';
+s+=el('fade',0,glow(1480,900,360,200,'Red',.6));
+s+=el('l',.05,`<path d="M-40 0 L520 0 L620 260 L1000 560 L1400 880 L-40 980Z" fill="#1a110c"/>`);
+s+=el('r',.05,`<path d="M1660 0 L900 0 L960 220 L1300 480 L1660 640Z" fill="#140d0a"/>`);
+s+=el('rise',.15,(()=>{let t='';for(let i=0;i<90;i++){const k=R(),x=760+k*700+r(-140,140),y=240+k*660+r(-60,60),w=r(14,44);t+=`<path d="M${n1(x)} ${n1(y)} l${n1(w)} ${n1(-w*.3)} l${n1(w*.3)} ${n1(w*.6)} l${n1(-w*.9)} ${n1(w*.4)}Z" fill="${['#3a2c22','#4a3a2c','#2e231b','#5a4634'][ri(0,3)]}"/>`;}return t;})());
+s+=el('drop',.4,`${glow(950,250,130,110,'Red',.5)}<g transform="translate(950 300)" class="sway"><path d="M-30 0 C-34 -40 -30 -70 -10 -84 L14 -84 C30 -70 34 -40 30 0 L40 40 L20 40 L8 4 L-8 4 L-20 40 L-40 40Z" fill="#4a3022"/><path d="M-18 -84 C-22 -106 -12 -124 0 -124 C12 -124 22 -106 18 -84Z" fill="#5a3a26"/><path d="M-14 -116 C-34 -122 -44 -140 -40 -150 C-30 -136 -20 -130 -10 -124Z M14 -116 C34 -122 44 -140 40 -150 C30 -136 20 -130 10 -124Z" fill="#d6c7a8"/><circle cx="-6" cy="-108" r="2.6" fill="#ff4a1c"/><circle cx="6" cy="-108" r="2.6" fill="#ff4a1c"/></g>`+lab(950,140,'il Minotauro','#f0c89a',20,'text-anchor="middle"'));
+s+=el('fade',.5,pv(`translate(calc(var(--p) * 380px), calc(var(--p) * 380px))`,poets(1000,420,1.25)));
+return s;}
+});
+
+/* ---- XII. il Flegetonte ---- */
+S({id:'flegetonte',c:[12],luogo:'VII cerchio, 1° girone · violenti contro il prossimo',tempo:'Sabato santo, prima dell\'alba',m:172,fx:1060,
+bg:'linear-gradient(#1a0505 0%,#2a0806 45%,#0c0202 100%)',len:1.9,
+title:'Il fiume di sangue e i centauri',
+testo:`In fondo alla frana scorre un fiume di sangue bollente ad arco: il Flegetonte. Dentro bollono i violenti contro il prossimo: tiranni immersi fino alle ciglia, omicidi fino alla gola, altri solo fino ai piedi. Lungo la riva corrono a migliaia i centauri armati di frecce, che colpiscono chi esce dal sangue più del dovuto. Chirone, il loro capo, incarica Nesso di guidare i poeti e di portare Dante sulla groppa.`,
+verso:`ma ficca li occhi a valle, ché s'approccia<br>la riviera del sangue in la qual bolle<br>qual che per violenza in altrui noccia.`,rif:'Inf. XII, 46-48',
+geo:`Il fiume gira intorno a tutto il cerchio. Da una parte è profondo, dall'altra il livello cala fino a lasciare scoperti solo i piedi: lì c'è il guado, l'unico punto dove si può attraversare. Nesso porta Dante proprio in quel punto e torna indietro da solo.`,
+art:()=>{let s='';
+s+=el('rise',0,ridge(440,30,'#160605',50,{wave:20,wl:150}));
+s+=el('fade',.1,`<path d="M-40 520 C400 470 1200 470 1660 540 L1660 760 C1200 700 400 700 -40 760Z" fill="url(#gBl)"/><defs><linearGradient id="gBl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a0805"/><stop offset=".5" stop-color="#b3180f"/><stop offset="1" stop-color="#6a0a06"/></linearGradient></defs>`+bubbles(50,0,1600,520,740,'#ff6a4a')+mist(8,480,680,'#ff8a6a',.08));
+s+=el('fade',.25,(()=>{let t='';for(let i=0;i<26;i++){const x=r(0,1600);t+=soul(x,r(560,740),r(.8,1.05),'#d9b4a0','soulHead');}return t;})());
+s+=el('rise',.2,ridge(790,20,'#1d0907',40));
+s+=el('r',.3,`<g class="run" style="--a:300px;--b:-1900px;animation-duration:7s">${centaur(1700,470,1,'#1e130e')}${centaur(1840,476,.95,'#1e130e')}${centaur(2000,470,1,'#1e130e')}</g>`);
+s+=el('l',.4,pv(`translate(calc(var(--p) * 520px), calc(var(--p) * -300px)) scale(calc(1 - var(--p) * .3))`,`<g>${dante(740,780,1.25,{still:true,flip:true})}${centaur(760,880,1.4,'#2b1d16',{flip:true,bow:false})}${virgil(860,880,1.4)}</g>`,'800px 880px'));
+return s;}
+});
+
+/* ---- XIII. la selva dei suicidi ---- */
+S({id:'suicidi',c:[13],luogo:'VII cerchio, 2° girone · violenti contro sé stessi',tempo:'Sabato santo, prima dell\'alba',m:178,fx:1050,
+bg:'linear-gradient(#141114 0%,#1d181a 55%,#0a0809 100%)',len:1.8,
+title:'Il bosco che sanguina',
+testo:`Prima ancora che Nesso abbia finito di riattraversare il fiume, i poeti entrano in un bosco senza sentieri. Le foglie sono scure, i rami storti, al posto dei frutti ci sono spine velenose. Ci nidificano le Arpie, uccelli con il volto umano. Dante spezza un rametto e il tronco sanguina e parla: è Pier della Vigna, consigliere di Federico II. Poi due anime nude corrono rompendo i rami, inseguite da cagne nere: sono gli scialacquatori.`,
+verso:`Non fronda verde, ma di color fosco;<br>non rami schietti, ma nodosi e 'nvolti;<br>non pomi v'eran, ma stecchi con tòsco.`,rif:'Inf. XIII, 4-6',
+geo:`Il secondo girone è un anello di bosco stretto tra il fiume di sangue, all'esterno, e il deserto di sabbia, all'interno. Chi si è tolto la vita diventa pianta: solo spezzando un ramo l'anima può parlare, attraverso la ferita.`,
+art:()=>{let s='';
+s+=el('rise',0,(()=>{let t='';for(let i=0;i<18;i++)t+=tree(r(-40,1660),r(760,820),r(420,620),'#2a2023',4,{twist:.7,thorns:true});return t;})());
+s+=el('fade',.2,mist(6,500,760,'#b0a0a8',.06));
+s+=el('rise',.25,(()=>{let t='';for(let i=0;i<9;i++)t+=tree(r(-60,1680),r(880,920),r(620,900),'#120d0f',4,{twist:.8,thorns:true});return t;})());
+const harpy=(x,y,s0)=>`<g transform="${T(x,y,s0)}"><path d="M-14 0 C-18 -14 -10 -26 0 -26 C10 -26 18 -14 14 0Z" fill="#2a1a14"/><path d="M-12 -14 C-36 -30 -44 -10 -40 2 C-30 -6 -20 -6 -10 -4Z M12 -14 C36 -30 44 -10 40 2 C30 -6 20 -6 10 -4Z" fill="#1d120e"/><circle cx="0" cy="-32" r="7" fill="#c8b39c"/><path d="M-6 -38 C-4 -46 4 -46 6 -38" fill="#3a2a20"/></g>`;
+s+=el('drop',.4,harpy(860,380,1.2)+harpy(1380,300,1)+harpy(1200,440,1.1)+harpy(640,280,.9));
+s+=el('fade',.5,`<style>@keyframes drip{0%{transform:translateY(0);opacity:0}10%{opacity:1}100%{transform:translateY(330px);opacity:0}}</style><path d="M1140 600 C1160 560 1170 530 1200 512" stroke="#2a2023" stroke-width="7" fill="none"/>`+[0,1,2,3].map(k=>`<circle cx="${1142+k%2*4}" cy="560" r="3.2" fill="#c41a10" style="animation:drip 1.8s ease-in infinite;animation-delay:-${k*.45}s"/>`).join(''));
+s+=el('fade',.55,`<g class="run" style="--a:-500px;--b:2000px;animation-duration:6s">${soul(0,860,1.1,'#c6b8a8','soulRun')}${soul(-70,850,1,'#c6b8a8','soulRun')}${beast('lupa',-240,870,.8,'#060505',true)}${beast('lupa',-360,860,.75,'#060505',true)}</g>`);
+s+=el('r',.4,poets(1110,880,1.45,{flip:true,still:true}));
+return s;}
+});
+
+/* ---- XIV-XVI. il sabbione ---- */
+S({id:'sabbione',c:[14,16],luogo:'VII cerchio, 3° girone · violenti contro Dio, natura e arte',tempo:'Sabato santo, prima dell\'alba',m:186,fx:1040,
+bg:'linear-gradient(#2a0d05 0%,#6a2a0e 38%,#a0461a 52%,#3a1608 75%,#160803 100%)',len:2,
+title:'Il deserto di sabbia e la pioggia di fuoco',
+testo:`Oltre il bosco c'è una pianura di sabbia arida e spessa. Dall'alto scendono lente larghe falde di fuoco, come la neve sulle Alpi quando non c'è vento. I bestemmiatori stanno supini: tra loro Capaneo, che sfida Dio anche adesso. I sodomiti corrono senza mai fermarsi: uno afferra Dante per il lembo della veste, è il suo maestro Brunetto Latini. Gli usurai stanno seduti al bordo, con una borsa appesa al collo.`,
+verso:`Sovra tutto 'l sabbion, d'un cader lento,<br>piovean di foco dilatate falde,<br>come di neve in alpe sanza vento.`,rif:'Inf. XIV, 28-30',
+geo:`I poeti non mettono mai piede sulla sabbia. Camminano sull'argine di pietra di un ruscello rosso che esce dal bosco e taglia il deserto: il vapore del ruscello spegne le fiamme sopra di loro. È il Flegetonte che continua la sua corsa verso il fondo.`,
+art:()=>{let s='';
+s+=el('rise',0,`<path d="M-40 980 L-40 470 C500 450 1100 450 1660 470 L1660 980Z" fill="url(#gSand)"/><defs><linearGradient id="gSand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b0582a"/><stop offset="1" stop-color="#4a1e0c"/></linearGradient></defs>`);
+s+=el('rise',.1,`<path d="M1000 470 L1030 470 L1300 980 L1140 980Z" fill="#7a7068"/><path d="M1010 470 L1022 470 L1240 980 L1190 980Z" fill="#b3180f"/>`+mist(5,560,900,'#e9d9cc',.1));
+s+=el('fade',.2,(()=>{let t='';for(let i=0;i<14;i++)t+=`<use href="#soulLie" transform="${T(r(0,900),r(600,900),r(.9,1.3))}" style="color:#d8b49a"/>`+flame(r(0,950),r(620,900),r(.3,.5));return t;})());
+s+=el('fade',.3,`<g class="run" style="--a:1900px;--b:-300px;animation-duration:9s">${Array.from({length:10},(_,i)=>`<use href="#soulRun" transform="translate(${i*50} ${560+i*6}) scale(-.65 .65)" style="color:#d0a88a"/>`).join('')}</g>`);
+s+=el('fade',.25,fall(70,()=>`<path d="M0 0 C-6 -2 -6 -10 0 -18 C6 -10 6 -2 0 0Z" fill="#ffb347" transform="scale(${n1(r(.8,1.6))})"/>`,{t0:4,t1:7,dx:20,rot:false}));
+s+=el('rise',.4,pv(`translate(calc(var(--p) * 120px), calc(var(--p) * 120px))`,poets(1110,720,1.15)));
+return s;}
+});
+
+/* ---- XVI-XVII. la cascata e Gerione ---- */
+S({id:'cascata',c:[16,17],luogo:'L\'orlo del burrone',tempo:'Sabato santo, prima dell\'alba',m:196,fx:1080,
+bg:'linear-gradient(#0e0907 0%,#170d09 50%,#2a0805 100%)',len:1.9,
+title:'La corda gettata nel buio',
+testo:`Il ruscello rosso arriva all'orlo del cerchio e precipita giù con un rombo assordante, come la cascata dell'Acquacheta sopra San Benedetto dell'Alpe. Dante porta legata in vita una corda con cui un tempo pensava di prendere la lonza: Virgilio se la fa dare e la getta nel burrone. Dal buio sale nuotando nell'aria una figura che farebbe paura a chiunque: Gerione, «la fiera con la coda aguzza».`,
+verso:`Ecco la fiera con la coda aguzza,<br>che passa i monti e rompe i muri e l'armi!<br>Ecco colei che tutto 'l mondo appuzza!`,rif:'Inf. XVII, 1-3',
+geo:`Tra il settimo e l'ottavo cerchio non c'è nessuna frana: c'è un dirupo verticale altissimo. L'unico modo di scendere è in volo. Mentre Virgilio tratta con Gerione, Dante va da solo a vedere gli usurai seduti sull'orlo, con le borse colorate degli stemmi di famiglia.`,
+art:()=>{let s='';
+s+=el('fade',0,glow(1350,1000,500,260,'Fire',.55));
+s+=el('l',.05,`<path d="M-40 520 L1120 520 L1150 560 L1130 980 L-40 980Z" fill="#2a1a12"/><path d="M-40 520 L1120 520" stroke="#4a3022" stroke-width="6"/>`);
+s+=el('fade',.15,`<path d="M-40 540 L1110 530" stroke="#b3180f" stroke-width="16"/>`+(()=>{let t='';for(let i=0;i<14;i++)t+=`<g class="fall" style="--x0:${n1(1120+r(-6,14))}px;--x1:${n1(1150+r(0,40))}px;animation-duration:${n1(r(.6,1))}s;animation-delay:-${n1(r(0,1))}s"><path d="M0 560 l0 40" stroke="#d62a18" stroke-width="${ri(3,7)}" opacity=".85"/></g>`;return t;})());
+s+=el('l',.3,(()=>{let t='';for(let i=0;i<6;i++){const x=520+i*70;t+=soul(x,520,.85,'#c2a890')+`<rect x="${x-7}" y="476" width="14" height="14" fill="${['#e7c63a','#3a6ad8','#d8d8d8','#d83a3a','#3aa84a','#c4c4c4'][i]}"/>`;}return t;})());
+s+=el('rise',.4,poets(980,520,1.3,{still:true}));
+s+=el('fade',.5,`<path d="M1018 452 C1120 400 1240 560 1300 700" stroke="#e8dcc0" stroke-width="2" stroke-dasharray="6 6" fill="none" style="opacity:calc(1 - ${P(.2,.5)})"/>`);
+s+=el('fade',.4,pv(`translateY(calc((1 - var(--p)) * 260px))`,`<g transform="translate(1340 650)"><path d="M-40 0 C-60 60 -20 160 60 260 L140 260 C80 160 40 60 40 0Z" fill="#3a2a1c"/>${[0,1,2,3,4].map(k=>`<circle cx="${-10+k*12}" cy="${40+k*42}" r="8" fill="none" stroke="#d6a43a" stroke-width="2"/>`).join('')}<circle cx="0" cy="-24" r="30" fill="#d8c0a0"/><path d="M-26 -10 C-20 20 20 20 26 -10 C20 0 -20 0 -26 -10Z" fill="#8a7050"/><circle cx="-10" cy="-30" r="2.4" fill="#2a1a10"/><circle cx="10" cy="-30" r="2.4" fill="#2a1a10"/>
+<path d="M-50 20 L-90 -20 L-84 -26 L-44 6Z M50 20 L90 -20 L84 -26 L44 6Z" fill="#5a4030"/>${glow(0,-20,90,90,'Gold',.2)}</g>`));
+return s;}
+});
+
+/* ---- XVII. il volo su Gerione ---- */
+S({id:'volo',c:[17],luogo:'Il volo nel burrone',tempo:'Sabato santo, prima dell\'alba',m:206,fx:1000,
+bg:'radial-gradient(ellipse at 60% 120%,#5a1408 0%,#1a0606 45%,#050303 85%)',len:2.1,
+title:'Il volo su Gerione',
+testo:`Gerione ha il volto di un uomo giusto, ma il corpo da serpente, due zampe pelose fino alle ascelle e il dorso dipinto di nodi e rotelle, più colorato dei tessuti dei Tartari. La coda biforcuta termina con una punta di scorpione. Virgilio siede davanti alla coda per proteggere Dante; Dante, terrorizzato, sale davanti a lui. La fiera si stacca dalla riva come una barca e comincia a scendere lentamente, girando nel vuoto.`,
+verso:`Ella sen va notando lenta lenta;<br>rota e discende, ma non me n'accorgo<br>se non che al viso e di sotto mi venta.`,rif:'Inf. XVII, 115-117',
+geo:`Il buio è totale: Dante capisce che sta scendendo solo dal vento che gli sale in faccia e da fuochi e lamenti che si fanno sempre più vicini. Pensa a Fetonte e a Icaro, che caddero dal cielo. Gerione li depone ai piedi della parete rocciosa e sparisce «come da corda cocca», come una freccia.`,
+art:()=>{let s='';
+s+=pv(`translateY(calc(var(--p) * -420px))`,el('fade',0,`<path d="M-40 -400 L240 -400 L300 200 L220 700 L280 1300 L-40 1300Z" fill="#120a08"/><path d="M1660 -400 L1380 -400 L1320 300 L1420 800 L1360 1300 L1660 1300Z" fill="#0f0807"/>`+(()=>{let t='';for(let i=0;i<10;i++)t+=flame(r(60,260),r(100,1200),.35)+flame(r(1380,1560),r(100,1200),.35);return t;})()));
+s+=pv(`scale(calc(1 + var(--p) * .6))`,el('fade',.2,glow(800,980,600,180,'Fire',.8)+flames(14,300,1300,900,960,.5,.9)),'800px 900px');
+const ger=`<g>
+<path d="M120 -10 C220 -40 300 30 400 0 C480 -24 540 20 600 10 C640 4 660 -14 690 -30 L700 -20 C672 4 650 26 600 30 C530 40 480 6 400 26 C300 54 220 -8 120 30Z" fill="#3a2a1c"/>
+${Array.from({length:12},(_,k)=>`<circle cx="${150+k*42}" cy="${8+Math.sin(k)*14}" r="9" fill="none" stroke="${['#d6a43a','#3a8ad8','#c43a3a'][k%3]}" stroke-width="2.6"/>`).join('')}
+${Array.from({length:6},(_,k)=>`<path d="M${170+k*80} -6 q10 -14 20 0 q10 14 20 0" fill="none" stroke="#d8c08a" stroke-width="2"/>`).join('')}
+<path d="M690 -30 L726 -60 L716 -34 L740 -40Z" fill="#7a4a2a"/>
+<path d="M-40 0 C-40 -50 40 -60 120 -30 L130 30 C60 50 -20 40 -40 0Z" fill="#4a3424"/>
+<path d="M0 20 L-30 70 L-20 72 L10 30Z M60 30 L40 80 L52 80 L76 34Z" fill="#5a4030"/>
+<circle cx="-56" cy="-14" r="26" fill="#d8c0a0"/><path d="M-80 -2 C-74 26 -38 26 -32 -2 C-40 6 -72 6 -80 -2Z" fill="#8a7050"/><circle cx="-64" cy="-20" r="2.4" fill="#2a1a10"/>
+</g>`;
+const riders=`${virgil(70,-26,1,{still:true,flip:true})}${dante(10,-24,.95,{still:true,flip:true})}<path d="M-30 -20 C30 -40 90 -40 130 -24 L130 -6 C90 -14 30 -12 -30 0Z" fill="#4a3424"/>`;
+s+=el('zoom',.3,`<g><g><animateMotion dur="12s" repeatCount="indefinite" path="M860 450 a200 70 0 1 1 400 0 a200 70 0 1 1 -400 0"/><g transform="scale(-1.35 1.35)"><g class="bobw">${ger}${riders}</g></g></g></g>`);
+return s;}
+});
+
+/* ===================== LE TAPPE: canti XVIII – XXXIV ===================== */
+const ROCK='#3e3833',ROCK2='#2a2522',ROCK3='#1a1614';
+/* arco di pietra (ponte di Malebolge) */
+const arch=(x0,x1,y,h,col=ROCK,th=34)=>`<path d="M${x0} ${y} Q${(x0+x1)/2} ${y-h} ${x1} ${y} L${x1} ${y+th} Q${(x0+x1)/2} ${y-h+th*1.2} ${x0} ${y+th}Z" fill="${col}"/><path d="M${x0} ${y} Q${(x0+x1)/2} ${y-h} ${x1} ${y}" fill="none" stroke="#5e5650" stroke-width="2"/>`;
+function ipocrita(x,y,s=1){return `<g transform="${T(x,y,s)}"><path d="M-17 0 C-19 -40 -15 -66 0 -78 C15 -66 19 -40 17 0Z" fill="url(#gGold)"/><path d="M-11 -60 C-8 -76 8 -76 11 -60 C6 -64 -6 -64 -11 -60Z" fill="#7a5413"/><path d="M-8 -50 L-10 -2 M2 -54 L3 -2 M10 -48 L12 -2" stroke="#8a6420" stroke-width="1.3" opacity=".7"/></g>`;}
+function giant(x,y,h,col='#1d1a1a',o=''){const w=h*.36;return `<g transform="translate(${x} ${y})"><path d="M${-w} 0 C${-w*1.05} ${-h*.4} ${-w*.9} ${-h*.62} ${-w*.55} ${-h*.72} C${-w*.3} ${-h*.78} ${-w*.18} ${-h*.8} ${-w*.16} ${-h*.86} C${-w*.2} ${-h*.98} ${w*.2} ${-h*.98} ${w*.16} ${-h*.86} C${w*.18} ${-h*.8} ${w*.3} ${-h*.78} ${w*.55} ${-h*.72} C${w*.9} ${-h*.62} ${w*1.05} ${-h*.4} ${w} 0Z" fill="${col}"/>${o}</g>`;}
+
+/* ---- XVIII. Malebolge dall'alto ---- */
+S({id:'malebolge',c:[18],luogo:'VIII cerchio · Malebolge',tempo:'Sabato santo, prima dell\'alba',m:212,fx:1000,
+bg:'radial-gradient(ellipse at 62% 55%,#1a1416 0%,#0b090a 70%)',len:2,
+title:'Malebolge, vista dall\'alto',
+testo:`Gerione li ha lasciati in un luogo tutto di pietra color del ferro. Al centro si apre un pozzo largo e profondo; tra il pozzo e la parete esterna il terreno è diviso in dieci fossati concentrici, le «bolge», come i fossati intorno a un castello. Dalla base della parete partono scogli di roccia che fanno da ponti: scavalcano argini e fossi, come i raggi di una ruota, fino al pozzo.`,
+verso:`così da imo de la roccia scogli<br>movien che ricidien li argini e ' fossi<br>infino al pozzo che i tronca e raccogli.`,rif:'Inf. XVIII, 16-18',
+geo:`Questa è la chiave per capire i canti XVIII–XXX. I poeti procedono verso il centro camminando sopra i ponti e guardano giù in ogni bolgia. Scendono sul fondo solo in pochi casi: nella terza bolgia, nella sesta, dove i ponti sono tutti crollati, e nella settima. Il fondo di Malebolge è inclinato verso il pozzo, quindi ogni argine interno è più basso di quello esterno.`,
+art:()=>{const cx=1010,cy=460,R0=380,k=.42;let s='';
+const names=['ruffiani e seduttori','adulatori','simoniaci','indovini','barattieri','ipocriti','ladri','consiglieri fraudolenti','seminatori di discordia','falsari'];
+s+=el('zoom',0,(()=>{let t=`<ellipse cx="${cx}" cy="${cy}" rx="${R0+30}" ry="${(R0+30)*k}" fill="#4a423b"/>`;
+ for(let i=0;i<10;i++){const ro=R0-i*32;t+=`<ellipse cx="${cx}" cy="${cy+i*3}" rx="${ro}" ry="${n1(ro*k)}" fill="#5a5048"/><ellipse cx="${cx}" cy="${cy+i*3+2}" rx="${ro-7}" ry="${n1((ro-7)*k)}" fill="${i===4?'#120c0a':i===9?'#1a1e16':'#1d1715'}"/>`;}
+ t+=`<ellipse cx="${cx}" cy="${cy+30}" rx="56" ry="24" fill="#5a5048"/><ellipse cx="${cx}" cy="${cy+31}" rx="46" ry="19" fill="#000"/>`+glow(cx,cy+31,60,26,'Ice',.5);return t;})());
+s+=el('fade',.5,(()=>{let t='';for(let a=0;a<10;a++){const ang=a*Math.PI/5+.3;for(let i=0;i<10;i++){if(i===5)continue;const r1=R0-i*32,r2=R0-(i+1)*32+4;t+=`<path d="M${n1(cx+Math.cos(ang)*r1)} ${n1(cy+i*3+Math.sin(ang)*r1*k)} L${n1(cx+Math.cos(ang)*r2)} ${n1(cy+i*3+Math.sin(ang)*r2*k)}" stroke="#8a8078" stroke-width="3.2"/>`;}}return t;})());
+const a0=1.95;let path='';for(let i=0;i<=10;i++){const rr=R0+10-i*32;path+=(i?' L':'M')+n1(cx+Math.cos(a0)*rr)+' '+n1(cy+i*3+Math.sin(a0)*rr*k);}
+s+=el('fade',.9,`<path class="draw" pathLength="1" style="--d:1.2s" d="${path}" fill="none" stroke="#ff4a2a" stroke-width="4" stroke-linecap="round"/>`+lab(n1(cx+Math.cos(a0)*(R0+40))-70,n1(cy+Math.sin(a0)*(R0+40)*k)+20,'il cammino dei poeti','#ff8a6a',19,'text-anchor="middle"'));
+s+=el('fade',1,(()=>{let t='';for(let i=0;i<10;i++){const rr=R0-i*32-14;t+=txt(n1(cx+Math.cos(-.35)*rr),n1(cy+i*3+Math.sin(-.35)*rr*k)+6,15,'#efe4cc',i+1,'text-anchor="middle"');}return t;})());
+s+=el('rise',.6,names.map((n,i)=>{const x=i<5?720:1090,y=752+(i%5)*27;return `${txt(x,y,15,'#d9b25f',(i+1)+'.','text-anchor="end"')}${lab(x+8,y,n+(i===5?' (ponti crollati)':''),i===5?'#ff8a6a':'#efe4cc',17)}`;}).join('')+lab(712,718,'le dieci bolge, dall\'esterno al centro','#b4a88f',16));
+s+=el('fade',1.1,lab(cx,cy+90,'il pozzo dei giganti','#a9d8ea',17,'text-anchor="middle"'));
+return s;}
+});
+
+/* ---- XVIII. prima e seconda bolgia ---- */
+S({id:'ruffiani',c:[18],luogo:'VIII cerchio · 1ª e 2ª bolgia',tempo:'Sabato santo, prima dell\'alba',m:216,fx:1000,
+bg:'linear-gradient(#0c0a0a 0%,#1a1513 55%,#0a0807 100%)',len:1.8,
+title:'Le fruste dei demoni cornuti',
+testo:`Nella prima bolgia due file di anime nude camminano in direzioni opposte, come i pellegrini del Giubileo sul ponte di Castel Sant'Angelo, che a Roma andavano da una parte verso San Pietro e dall'altra verso il monte. Demoni cornuti li frustano da dietro e nessuno aspetta il secondo colpo: sono ruffiani e seduttori, tra loro Giasone. Nella seconda bolgia gli adulatori sono immersi nello sterco.`,
+verso:`Ahi come facean lor levar le berze<br>a le prime percosse! già nessuno<br>le seconde aspettava né le terze.`,rif:'Inf. XVIII, 37-39',
+geo:`Qui si vede per la prima volta il sistema dei ponti: i poeti salgono sullo scoglio, guardano dall'alto dell'arco e passano oltre. Nella seconda bolgia il fondo è così profondo che bisogna salire sul punto più alto del ponte per vederlo.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="300" width="1660" height="700" fill="#16110f"/>`+ridge(300,30,'#24201c',50));
+s+=el('rise',.1,`<path d="M-40 980 L-40 700 C400 690 1000 690 1300 700 L1300 980Z" fill="#3a2c24"/>`+glow(700,820,600,120,'Fire',.18));
+const row=(y,dir,dur,c)=>`<g class="run" style="--a:${dir>0?-500:1800}px;--b:${dir>0?1800:-500}px;animation-duration:${dur}s">${Array.from({length:22},(_,i)=>`<use href="#soul" transform="translate(${i*60*(dir>0?-1:1)} ${y+(i%2)*6}) scale(${dir>0?1:-1} 1)" style="color:${c}"/>`).join('')}</g>`;
+s+=el('fade',.2,row(780,1,16,'#cbb8a2')+row(850,-1,18,'#bba894'));
+s+=el('fade',.35,devil(560,760,1.15,{whip:true})+devil(980,840,1.2,{whip:true,flip:true})+devil(250,850,1.1,{whip:true}));
+s+=el('r',.3,`<rect x="1300" y="560" width="70" height="420" fill="#2a2420"/><rect x="1370" y="740" width="300" height="240" fill="#3a2a14"/>`+(()=>{let t='';for(let i=0;i<12;i++)t+=soul(r(1390,1640),r(770,900),.9,'#7a6a4a','soulHead');return t;})()+lab(1520,720,'2ª bolgia','#b4a88f',17,'text-anchor="middle"'));
+s+=el('drop',.2,arch(260,1420,520,170,ROCK,40));
+s+=el('drop',.5,poets(860,437,1.2,{flip:true}));
+return s;}
+});
+
+/* ---- XIX. simoniaci ---- */
+S({id:'simoniaci',c:[19],luogo:'VIII cerchio · 3ª bolgia · simoniaci',tempo:'Sabato santo, prima dell\'alba',m:220,fx:1050,
+bg:'linear-gradient(#0e0e12 0%,#24242c 55%,#101014 100%)',len:1.8,
+title:'Le buche e le piante dei piedi in fiamme',
+testo:`Il fondo e le pareti della terza bolgia sono di pietra livida, piena di buche rotonde tutte uguali, come i pozzetti del battistero di San Giovanni a Firenze. Da ogni buca spuntano le gambe di un peccatore fino alle cosce; il resto è dentro. Le piante dei piedi bruciano e le gambe si agitano così forte che spezzerebbero corde. Sono i simoniaci, che vendettero le cose sacre. Uno è papa Niccolò III, che scambia Dante per Bonifacio VIII arrivato prima del tempo.`,
+verso:`Fuor de la bocca a ciascun soperchiava<br>d'un peccator li piedi e de le gambe<br>infino al grosso, e l'altro dentro stava.`,rif:'Inf. XIX, 22-24',
+geo:`È la prima volta che i poeti scendono nel fondo di una bolgia. Virgilio porta Dante in braccio giù per l'argine interno, che è più basso; poi lo riporta su, fino al ponte successivo, e lo posa dolcemente su uno scoglio così ripido che sarebbe difficile anche per le capre.`,
+art:()=>{let s='';
+s+=el('rise',0,`<path d="M-40 980 L-40 380 L300 360 L640 560 L1660 560 L1660 980Z" fill="#3e3e4a"/><path d="M-40 380 L300 360 L640 560" fill="none" stroke="#5a5a6a" stroke-width="3"/>`);
+const hole=(x,y,s0,big)=>{const fl=big?1:.45;return `<g transform="${T(x,y,s0)}"><ellipse cx="0" cy="0" rx="26" ry="9" fill="#0a0a0e"/><ellipse cx="0" cy="-1" rx="26" ry="9" fill="none" stroke="#6a6a7a" stroke-width="2"/><g class="kick" style="animation-delay:-${n1(r(0,.6))}s;animation-duration:${n1(r(.35,.7))}s"><path d="M-9 0 L-11 -54 L-4 -56 L-2 0Z" fill="#d6bfa6"/>${flame(-7,-54,fl*.5)}</g><g class="kick" style="animation-delay:-${n1(r(0,.6))}s;animation-duration:${n1(r(.35,.7))}s"><path d="M3 0 L5 -54 L12 -52 L9 0Z" fill="#d6bfa6"/>${flame(8,-53,fl*.5)}</g>${big?glow(0,-50,50,40,'Fire',.6):''}</g>`;};
+s+=el('fade',.2,(()=>{let t='';for(let row=0;row<4;row++)for(let i=0;i<7;i++)t+=hole(700+i*140+(row%2)*70,600+row*80,.6+row*.15,false);return t;})());
+s+=el('rise',.4,hole(1180,880,1.6,true)+lab(1180,930,'Niccolò III','#ffb38a',20,'text-anchor="middle"'));
+s+=el('l',.3,pv(`translate(calc(${P(0,.7)} * 520px), calc(${P(0,.7)} * 330px))`,`<g transform="translate(420 520)">${virgil(0,0,1.3)}<g transform="translate(14 -70) rotate(-70)">${dante(0,0,.9,{still:true})}</g></g>`));
+return s;}
+});
+
+/* ---- XX. indovini ---- */
+S({id:'indovini',c:[20],luogo:'VIII cerchio · 4ª bolgia · indovini',tempo:'Sabato santo, alba (circa le 6)',m:223,fx:1050,
+bg:'linear-gradient(#0d0c10 0%,#1b1a22 55%,#0b0a0d 100%)',len:1.7,
+title:'Chi volle guardare avanti cammina all\'indietro',
+testo:`Dall'alto del ponte Dante vede una processione silenziosa e lenta, al passo delle litanie. Ogni anima ha la testa girata verso la schiena: le lacrime scendono e bagnano le natiche. Sono gli indovini, che vollero vedere troppo lontano nel futuro e ora possono guardare solo all'indietro. Ci sono Anfiarao, Tiresia, Manto. Dante piange, appoggiato a una roccia, e Virgilio lo rimprovera duramente.`,
+verso:`Qui vive la pietà quand'è ben morta;<br>chi è più scellerato che colui<br>che al giudicio divin passion comporta?`,rif:'Inf. XX, 28-30',
+geo:`Alla fine del canto Virgilio indica l'ora: la luna, che chiama «Caino e le spine», tramonta sul mare a ovest di Siviglia. Sulla Terra è l'alba del sabato santo. Sono sottoterra da circa dodici ore.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="380" width="1660" height="620" fill="#1b1a20"/><path d="M-40 980 L-40 690 C500 680 1100 680 1660 690 L1660 980Z" fill="#26242c"/>`);
+const ind=(i)=>`<g transform="translate(${i*82} ${760+(i%3)*24})"><use href="#soul" style="color:#bdb6c4"/><path d="M-5 -63 L-12 -61 L-5 -59Z" fill="#8a8494"/><circle cx="-6" cy="-40" r="1.8" fill="#9fc8ff"/><circle cx="-7" cy="-30" r="1.8" fill="#9fc8ff"/></g>`;
+s+=el('fade',.2,`<g class="run" style="--a:-600px;--b:1800px;animation-duration:44s">${Array.from({length:18},(_,i)=>ind(-i)).join('')}</g><g class="run" style="--a:-600px;--b:1800px;animation-duration:44s;animation-delay:-22s">${Array.from({length:18},(_,i)=>ind(-i)).join('')}</g>`);
+s+=el('drop',.1,arch(200,1560,400,140,ROCK,44)+`<path d="M1060 330 l40 -30 l30 6 l16 30Z" fill="${ROCK2}"/>`);
+s+=el('drop',.4,dante(1080,333,1.2,{still:true,flip:true})+virgil(1170,330,1.25,{still:true,flip:true}));
+return s;}
+});
+
+/* ---- XXI-XXII. barattieri ---- */
+S({id:'barattieri',c:[21,22],luogo:'VIII cerchio · 5ª bolgia · barattieri',tempo:'Sabato santo, circa le 7 del mattino',m:226,fx:1040,
+bg:'linear-gradient(#0b0909 0%,#161212 50%,#070606 100%)',len:2,
+title:'La pece bollente e i Malebranche',
+testo:`La quinta bolgia è piena di pece densa che bolle, come nell'Arsenale di Venezia d'inverno, quando si calafatano le navi. Ci sono i barattieri, che vendettero le cariche pubbliche. Un diavolo nero arriva di corsa con un dannato sulle spalle, un anziano di Lucca, e lo butta giù. Se un peccatore affiora, i Malebranche lo uncinano con i raffi, come i cuochi spingono la carne nella pentola. Il loro capo, Malacoda, offre ai poeti una scorta di dieci diavoli.`,
+verso:`Quale ne l'arzanà de' Viniziani<br>bolle l'inverno la tenace pece<br>a rimpalmare i legni lor non sani`,rif:'Inf. XXI, 7-9',
+geo:`Malacoda mente. Dice che il ponte successivo è crollato, ma che poco più avanti ce n'è un altro intatto. In realtà sulla sesta bolgia non ne è rimasto nessuno. La sua frase dà anche l'ora: il crollo risale a 1266 anni fa, ieri, cinque ore più tardi di adesso. Se Cristo è morto a mezzogiorno, ora sono le 7 di sabato mattina. La scorta: Barbariccia, Alichino, Calcabrina, Cagnazzo, Libicocco, Draghignazzo, Ciriatto, Graffiacane, Farfarello, Rubicante.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="360" width="1660" height="640" fill="#1a1514"/><path d="M-40 360 L1660 380 L1660 470 L-40 450Z" fill="#2a2320"/>`);
+s+=el('fade',.1,`<path d="M-40 980 L-40 560 C400 545 1200 545 1660 560 L1660 980Z" fill="url(#gPitch)"/><defs><linearGradient id="gPitch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2622"/><stop offset=".2" stop-color="#0c0a09"/><stop offset="1" stop-color="#050404"/></linearGradient></defs>`+bubbles(60,0,1600,580,920,'#5a5048')+(()=>{let t='';for(let i=0;i<9;i++){const x=r(200,1500),y=r(640,880);t+=`<path class="bub" d="M${n1(x-26)} ${n1(y)} Q${n1(x)} ${n1(y-30)} ${n1(x+26)} ${n1(y)}" fill="#3a3330" style="animation-duration:${n1(r(3,5))}s;animation-delay:-${n1(r(0,5))}s"/>`;}return t;})());
+s+=el('fade',.25,devil(560,560,1.3,{hook:true})+devil(840,566,1.25,{hook:true,flip:true})+devil(1420,566,1.3,{hook:true}));
+s+=el('fade',.3,`<g class="run" style="--a:1800px;--b:-500px;animation-duration:6s"><g transform="translate(0 452)">${devil(0,0,1.3,{c:'#050303'})}<use href="#soulLie" transform="translate(-6 -78) rotate(-12) scale(.8)" style="color:#c8b6a0"/></g></g>`);
+s+=el('r',.4,devil(1120,560,1.15,{hook:true,flip:true})+poets(1240,560,1.3,{flip:true})+devil(1400,560,1.15,{hook:true,flip:true}));
+return s;}
+});
+
+/* ---- XXIII. la fuga ---- */
+S({id:'fuga',c:[23],luogo:'Dalla 5ª alla 6ª bolgia',tempo:'Sabato santo, mattina',m:229,fx:960,
+bg:'linear-gradient(#0d0a0a 0%,#1a1412 50%,#0b0807 100%)',len:2.3,
+title:'La fuga giù per la pendente roccia',
+testo:`Due diavoli sono caduti nella pece litigando, per colpa di un dannato che li ha imbrogliati. Dante capisce che i Malebranche, furiosi, se la prenderanno con loro, e li vede già arrivare con le ali tese. Virgilio non esita: lo prende come una madre che si sveglia per il fuoco, afferra il figlio e scappa senza fermarsi nemmeno a mettersi una camicia. Si lascia andare supino giù per la parete di roccia che chiude la bolgia successiva, tenendo Dante sul petto.`,
+verso:`e giù dal collo de la ripa dura<br>supin si diede a la pendente roccia,<br>che l'un de' lati a l'altra bolgia tura.`,rif:'Inf. XXIII, 43-45',
+geo:`I poeti stavano camminando sull'argine tra la quinta e la sesta bolgia. Ogni argine ha due pareti: una verso la bolgia da cui si viene, una verso quella successiva. Virgilio scivola lungo la seconda, che chiude la sesta bolgia, «come l'acqua in un canale». I diavoli arrivano sull'orlo un attimo dopo, ma non possono scendere: la Provvidenza li vuole custodi della quinta bolgia e toglie loro il potere di uscirne.`,
+art:()=>{let s='';
+s+=el('fade',0,glow(160,470,320,120,'Fire',.25)+`<path d="M-40 420 C100 410 260 410 380 420 L380 520 L-40 520Z" fill="#0c0a09"/>`+bubbles(10,0,360,430,500,'#4a4038'));
+s+=el('l',.05,`<path d="M-40 520 L380 520 L420 300 L640 262 L1400 820 L1660 820 L1660 980 L-40 980Z" fill="#2e2824"/><path d="M380 520 L420 300 L640 262 L1400 820" fill="none" stroke="#6a5e54" stroke-width="3"/>`);
+s+=el('fade',.2,(()=>{let t='';for(let i=0;i<40;i++){const k=R(),x=660+k*720,y=276+k*530;t+=`<path d="M${n1(x)} ${n1(y+r(4,20))} l${n1(r(10,30))} ${n1(r(4,14))}" stroke="#4a403a" stroke-width="2"/>`;}return t;})()+lab(1020,520,'la parete che chiude la sesta bolgia','#b4a88f',19,'transform="rotate(36.4 1020 520)" text-anchor="middle"'));
+s+=el('r',.3,`<path d="M1400 820 L1660 820" stroke="#6a5e54" stroke-width="3"/>`+ipocrita(1470,826,1.1)+ipocrita(1560,830,1.15)+ipocrita(1640,826,1.1));
+s+=el('fade',.2,pv(`translateX(calc(${P(0,.45)} * 800px))`,`<g>${[0,1,2,3].map(k=>`<g transform="translate(${-120-k*90} ${200+k*18})"><g class="bobw" style="animation-delay:-${k*.7}s">${devil(0,0,1.35+k*.05,{hook:true})}<path d="M-6 -60 C-60 -120 -110 -90 -120 -40 C-100 -60 -80 -56 -70 -40 C-60 -60 -40 -56 -30 -40 C-20 -56 -10 -56 -4 -46Z" fill="#140a0b"/></g></g>`).join('')}</g>`)+`<g style="opacity:${P(.45,.6)}">${lab(880,180,'qui i diavoli devono fermarsi','#ff8a6a',20,'text-anchor="middle"')}</g>`);
+s+=el('fade',.3,pv(`translate(calc(${P(.12,.85)} * 640px), calc(${P(.12,.85)} * 471px))`,`<g transform="translate(660 300) rotate(-53.6)"><g transform="translate(0 0)">${virgil(0,0,1.35,{still:true})}</g><g transform="translate(30 -6)">${dante(0,0,1.15,{still:true})}</g></g>`+(()=>{let t='';for(let i=0;i<8;i++)t+=`<circle cx="${n1(600-r(0,60))}" cy="${n1(250-r(0,50))}" r="${n1(r(2,5))}" fill="#6a5e54" opacity=".7"/>`;return t;})()));
+return s;}
+});
+
+/* ---- XXIII. ipocriti ---- */
+S({id:'ipocriti',c:[23],luogo:'VIII cerchio · 6ª bolgia · ipocriti',tempo:'Sabato santo, mattina',m:231,fx:1050,
+bg:'linear-gradient(#0f0c08 0%,#211a10 55%,#0c0906 100%)',len:1.8,
+title:'Le cappe d\'oro foderate di piombo',
+testo:`In fondo trovano una «gente dipinta» che cammina piangendo, lentissima. Portano grandi cappe con il cappuccio calato sugli occhi, come i monaci di Cluny: fuori sono dorate da abbagliare, dentro sono di piombo, così pesanti che si avanza a fatica. Sono gli ipocriti. A terra, crocifisso con tre pali, giace Caifas, che consigliò di sacrificare Cristo: tutti gli passano sopra e lui sente il peso di ciascuno.`,
+verso:`Di fuor dorate son, sì ch'elli abbaglia;<br>ma dentro tutte piombo, e gravi tanto,<br>che Federigo le mettea di paglia.`,rif:'Inf. XXIII, 64-66',
+geo:`Frate Catalano rivela l'inganno di Malacoda: tutti i ponti su questa bolgia sono crollati con il terremoto. Per uscire bisogna arrampicarsi sulle macerie di uno di essi, che formano una specie di rampa sulla parete. Virgilio se ne va a grandi passi, turbato dall'ira.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="320" width="1660" height="660" fill="#1d1710"/>`+ridge(560,20,'#2a2216',60));
+s+=el('drop',.1,`<path d="M1140 330 Q1300 180 1460 300 L1470 340 Q1300 230 1160 360Z" fill="${ROCK}"/><path d="M1040 360 L1180 340 L1300 620 L960 620Z" fill="${ROCK2}"/>`+(()=>{let t='';for(let i=0;i<26;i++){const x=r(980,1280),y=r(360,610);t+=`<path d="M${n1(x)} ${n1(y)} l${n1(r(10,30))} -${n1(r(4,14))} l${n1(r(4,12))} ${n1(r(8,20))}Z" fill="${['#4a423b','#3a332e','#5a5048'][ri(0,2)]}"/>`;}return t;})()+lab(1130,300,'il ponte crollato','#b4a88f',18,'text-anchor="middle"'));
+s+=el('rise',.2,`<path d="M-40 980 L-40 700 C500 690 1100 690 1660 700 L1660 980Z" fill="#2a2216"/>`);
+s+=el('fade',.3,`<g transform="translate(1190 846)"><use href="#soulLie" transform="scale(1.6)" style="color:#c9b49a"/><path d="M-44 -18 L-44 0 M-74 -14 L-74 0 M30 -14 L30 0" stroke="#4a3022" stroke-width="5"/></g>`+lab(1190,890,'Caifas','#f0c89a',18,'text-anchor="middle"'));
+const proc=(off)=>`<g class="run" style="--a:-700px;--b:1800px;animation-duration:70s;animation-delay:${off}s">${Array.from({length:14},(_,i)=>ipocrita(-i*58,780+(i%3)*18,1.3)).join('')}</g>`;
+s+=el('fade',.25,proc(0)+proc(-35));
+s+=el('rise',.4,poets(860,880,1.4));
+return s;}
+});
+
+/* ---- XXIV. la scalata ---- */
+S({id:'scalata',c:[24],luogo:'Risalita sulle macerie verso la 7ª bolgia',tempo:'Sabato santo, mattina',m:233,fx:1060,
+bg:'linear-gradient(#0e0b0a 0%,#1c1714 55%,#0b0908 100%)',len:2,
+title:'«Omai convien che tu così ti spoltre»',
+testo:`Virgilio si volta verso Dante con lo stesso volto dolce che aveva ai piedi del colle e lo prende in braccio. Lo spinge da un masso all'altro: «aggrappati a questa, ma prima prova se ti regge». Per un ipocrita con la cappa di piombo sarebbe impossibile. Arrivati in cima Dante è senza fiato e si siede. Virgilio lo scuote: chi resta seduto su un cuscino non diventa famoso. Dante si alza e mostra più fiato di quanto ne abbia.`,
+verso:`Ma perché Malebolge inver' la porta<br>del bassissimo pozzo tutta pende,<br>lo sito di ciascuna valle porta<br>che l'una costa surge e l'altra scende`,rif:'Inf. XXIV, 37-40',
+geo:`Ecco perché la salita è possibile: Malebolge è tutta inclinata verso il pozzo centrale. Ogni bolgia ha la parete esterna più alta e quella interna più bassa. I poeti salgono proprio la parete interna della sesta bolgia, la più corta. Se fosse stata quella esterna, dice Dante, lui non ce l'avrebbe fatta.`,
+art:()=>{let s='';
+s+=el('l',0,`<path d="M-40 980 L-40 860 L400 860 L1260 260 L1660 240 L1660 980Z" fill="#2e2824"/>`);
+s+=el('rise',.1,(()=>{let t='';for(let i=0;i<70;i++){const k=R(),x=420+k*840+r(-60,60),y=860-k*600+r(-30,40),w=r(18,50);t+=`<path d="M${n1(x)} ${n1(y)} l${n1(w)} ${n1(-w*.25)} l${n1(w*.2)} ${n1(w*.6)} l${n1(-w*1.1)} ${n1(w*.3)}Z" fill="${['#4a423b','#3a332e','#5a5048','#2a2522'][ri(0,3)]}"/>`;}return t;})());
+s+=el('fade',.3,pv(`translate(calc(var(--p) * 560px), calc(var(--p) * -400px))`,virgil(640,690,1.35,{flip:false})+dante(570,744,1.3)));
+const prof=(()=>{let d='M1180 70',x=1180,y=70;for(let i=0;i<10;i++){d+=` L${x+12} ${y+34} L${x+24} ${y+22}`;x+=24;y+=22-0+3;}return d;})();
+s+=el('drop',.5,`<g transform="translate(-390 668)"><rect x="1150" y="30" width="440" height="190" fill="rgba(7,6,10,.75)" stroke="#a9d8ea" stroke-opacity=".35"/>`+`<path d="M1170 70 ${(()=>{let t='',x=1170,y=70;for(let i=0;i<10;i++){t+=`L${x+14} ${y+42} L${x+28} ${y+6} `;x+=28;y+=6;}return t+`L${x+20} ${y+60}`;})()}" fill="none" stroke="#efe4cc" stroke-width="2"/>`+lab(1370,58,'Malebolge in sezione','#a9d8ea',17,'text-anchor="middle"')+lab(1560,206,'verso il pozzo →','#a9d8ea',15,'text-anchor="end"')+lab(1180,206,'parete esterna','#b4a88f',14)+'</g>');
+return s;}
+});
+
+/* ---- XXIV-XXV. ladri ---- */
+S({id:'ladri',c:[24,25],luogo:'VIII cerchio · 7ª bolgia · ladri',tempo:'Sabato santo, mattina',m:236,fx:1060,
+bg:'linear-gradient(#090b09 0%,#141a12 55%,#070806 100%)',len:1.8,
+title:'Serpenti, cenere e metamorfosi',
+testo:`La settima bolgia è piena di serpenti di ogni specie, più di quanti ne abbia mai prodotti il deserto di Libia. In mezzo corrono anime nude e spaventate, con le mani legate dietro la schiena dai serpenti. Uno viene morso alla nuca, prende fuoco, diventa cenere e si ricompone, come la fenice: è Vanni Fucci, ladro di Pistoia, che poi fa un gesto osceno verso Dio. Nel canto XXV uomini e serpenti si scambiano la forma sotto gli occhi di Dante.`,
+verso:`Al fine de le sue parole il ladro<br>le mani alzò con amendue le fiche,<br>gridando: «Togli, Dio, ch'a te le squadro!»`,rif:'Inf. XXV, 1-3',
+geo:`I poeti scendono il ponte fino all'argine che separa la settima dall'ottava bolgia: da lì, più in basso, la vista sul fondo è chiara. Anche il centauro Caco passa di corsa, con serpenti sulla groppa e un drago che sputa fuoco sulle spalle.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="380" width="1660" height="600" fill="#151a13"/>`);
+s+=el('fade',.1,(()=>{let t='';for(let i=0;i<90;i++){const x=r(0,1600),y=r(560,900),l=r(30,80);t+=`<g class="sway" style="animation-duration:${n1(r(1.2,2.6))}s;animation-delay:-${n1(r(0,2))}s"><path d="M${n1(x)} ${n1(y)} q${n1(l/4)} -${n1(l/5)} ${n1(l/2)} 0 t${n1(l/2)} 0" fill="none" stroke="${['#3a5a2a','#5a6a2a','#2a4a3a','#6a5a2a'][ri(0,3)]}" stroke-width="${ri(3,6)}" stroke-linecap="round"/></g>`;}return t;})());
+s+=el('fade',.2,(()=>{let t='';for(let i=0;i<12;i++)t+=`<g class="run" style="--a:${r(-400,0)}px;--b:${r(300,700)}px;animation-duration:${n1(r(3,6))}s;animation-delay:-${n1(r(0,6))}s">${soul(r(400,1200),r(720,880),1,'#c9b8a2','soulRun')}</g>`;return t;})());
+s+=el('rise',.4,`<g transform="translate(1180 800)"><g class="ash"><use href="#soul" transform="scale(1.5)" style="color:#d8c4aa"/></g><g class="burn">${flame(0,0,2)}</g><ellipse cx="0" cy="2" rx="22" ry="5" fill="#5a5048"/></g>`+lab(1180,850,'Vanni Fucci','#f0c89a',19,'text-anchor="middle"'));
+s+=el('drop',.2,arch(300,1700,430,120,ROCK,40));
+s+=el('drop',.5,poets(1000,368,1.15,{still:true,flip:true}));
+return s;}
+});
+
+/* ---- XXVI-XXVII. consiglieri fraudolenti ---- */
+S({id:'fiamme',c:[26,27],luogo:'VIII cerchio · 8ª bolgia · consiglieri fraudolenti',tempo:'Sabato santo, mezzogiorno',m:239,fx:1060,
+bg:'linear-gradient(#08070a 0%,#110d10 55%,#050405 100%)',len:2,
+title:'Le fiamme che parlano',
+testo:`Risaliti sul ponte, i poeti vedono la bolgia piena di fiammelle, come le lucciole che il contadino vede giù nella valle in una sera d'estate. Ogni fiamma nasconde un peccatore: sono i consiglieri fraudolenti. Una fiamma è divisa in due punte: dentro ci sono Ulisse e Diomede. Ulisse racconta il suo ultimo viaggio oltre le colonne d'Ercole e il naufragio davanti a una montagna altissima. Nel canto XXVII parla Guido da Montefeltro.`,
+verso:`Considerate la vostra semenza:<br>fatti non foste a viver come bruti,<br>ma per seguir virtute e canoscenza.`,rif:'Inf. XXVI, 118-120',
+geo:`Per salire dalla settima bolgia i poeti usano le sporgenze di roccia per cui erano scesi: Virgilio tira su Dante. La montagna che Ulisse vede prima di affondare è quella del Purgatorio, nell'emisfero delle acque: la stessa a cui arriveranno Dante e Virgilio alla fine di questa cantica.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="420" width="1660" height="560" fill="#0d0a0c"/>`);
+s+=el('fade',.15,(()=>{let t='';for(let i=0;i<46;i++){const x=r(0,1600),y=r(520,900),sc=.25+(y-520)/900;t+=`<g class="run" style="--a:-${ri(0,80)}px;--b:${ri(40,160)}px;animation-duration:${n1(r(8,16))}s;animation-direction:alternate;animation-delay:-${n1(r(0,8))}s">${glow(x,y-20*sc,40*sc,40*sc,'Fire',.6)}${flame(x,y,sc)}</g>`;}return t;})());
+s+=el('zoom',.4,`<g transform="translate(1060 760)">${glow(0,-60,160,140,'Fire',.9)}${flame(-14,0,1.8)}<g transform="translate(18 4)">${flame(0,0,1.45)}</g></g>`+lab(1060,800,'Ulisse e Diomede','#ffd9a8',20,'text-anchor="middle"'));
+s+=el('drop',.2,arch(200,1700,440,130,ROCK,40));
+s+=el('drop',.5,poets(1280,378,1.15,{still:true,flip:true}));
+return s;}
+});
+
+/* ---- XXVIII. seminatori di discordia ---- */
+S({id:'scismatici',c:[28],luogo:'VIII cerchio · 9ª bolgia · seminatori di discordia',tempo:'Sabato santo, primo pomeriggio',m:242,fx:1050,
+bg:'linear-gradient(#120606 0%,#220a08 55%,#0a0404 100%)',len:1.8,
+title:'La spada del diavolo',
+testo:`Nemmeno mettendo insieme tutti i feriti delle guerre del Sud Italia si arriverebbe allo spettacolo della nona bolgia. Le anime girano mutilate: un diavolo, a un certo punto del giro, le taglia con la spada; mentre fanno il giro della bolgia le ferite si chiudono, e quando ripassano davanti a lui vengono tagliate di nuovo. Maometto ha il corpo aperto dal mento in giù. Bertran de Born porta la propria testa in mano, come una lanterna.`,
+verso:`e 'l capo tronco tenea per le chiome,<br>pesol con mano a guisa di lanterna:<br>e quel mirava noi e dicea: «Oh me!»`,rif:'Inf. XXVIII, 121-123',
+geo:`Il meccanismo della pena si capisce solo se si immagina la bolgia come una pista circolare: il diavolo sta fermo in un punto, le anime girano. È lo stesso principio di molte pene di Malebolge: chi divise in vita è diviso nel corpo, per sempre.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="380" width="1660" height="600" fill="#1c0a08"/><path d="M-40 980 L-40 700 C500 690 1100 690 1660 700 L1660 980Z" fill="#2a100c"/>`+(()=>{let t='';for(let i=0;i<20;i++)t+=`<ellipse cx="${n1(r(0,1600))}" cy="${n1(r(720,900))}" rx="${n1(r(20,60))}" ry="${n1(r(4,9))}" fill="#5a0d08" opacity=".7"/>`;return t;})());
+const walker=(i)=>`<g transform="translate(${-i*90} ${790+(i%2)*20})"><use href="#soul" style="color:#c9a898"/>${i%3===0?'<path d="M0 -56 L0 -8" stroke="#6a0a06" stroke-width="3"/>':''}</g>`;
+s+=el('fade',.2,`<g class="run" style="--a:-400px;--b:1800px;animation-duration:26s">${Array.from({length:14},(_,i)=>walker(i)).join('')}</g><g class="run" style="--a:-400px;--b:1800px;animation-duration:26s;animation-delay:-13s">${Array.from({length:14},(_,i)=>walker(i)).join('')}</g>`);
+s+=el('r',.35,`<g transform="translate(1400 820) scale(1.6)" style="color:#120606"><use href="#devil"/><g class="whip" style="animation-duration:1.4s"><path d="M8 -50 L60 -96" stroke="#c8c8d0" stroke-width="3.5"/><path d="M4 -46 L14 -56" stroke="#4a3a30" stroke-width="4"/></g></g>`);
+s+=el('rise',.45,`<g transform="translate(1100 816)"><path fill="#d0b0a0" d="M-9 -55 C-12 -42 -11 -30 -8 -25 L-8 -2 L-3 -2 L0 -22 L3 -2 L8 -2 L8 -25 C11 -30 12 -42 9 -55 C4 -58 -4 -58 -9 -55Z"/><path d="M8 -50 L26 -48" stroke="#d0b0a0" stroke-width="5" stroke-linecap="round"/>${glow(34,-34,40,40,'Gold',.7)}<path d="M26 -48 L32 -46" stroke="#3a2418" stroke-width="2"/><circle cx="34" cy="-36" r="8" fill="#d8bca8"/><circle cx="36" cy="-38" r="1.4" fill="#2a1a10"/></g>`+lab(1110,858,'Bertran de Born','#f0c89a',18,'text-anchor="middle"'));
+s+=el('drop',.2,arch(150,1300,420,110,ROCK,40));
+s+=el('drop',.5,poets(760,365,1.15,{still:true}));
+return s;}
+});
+
+/* ---- XXIX-XXX. falsari ---- */
+S({id:'falsari',c:[29,30],luogo:'VIII cerchio · 10ª bolgia · falsari',tempo:'Sabato santo, circa l\'una del pomeriggio',m:246,fx:1040,
+bg:'linear-gradient(#0a0c08 0%,#151a10 55%,#070806 100%)',len:1.9,
+title:'La bolgia degli ammalati',
+testo:`Dall'ultima bolgia sale un puzzo di membra marce, come se tutti i malati degli ospedali di Valdichiana, della Maremma e della Sardegna d'estate stessero in un'unica fossa. I falsari giacciono uno sull'altro o si trascinano carponi. Gli alchimisti si grattano la scabbia con le unghie. Gianni Schicchi corre rabbioso e morde. Maestro Adamo, falsario di fiorini, ha la pancia gonfia d'idropisia come un liuto e litiga con Sinone, che brucia di febbre.`,
+verso:`pensa, se tu annoverar le credi,<br>che miglia ventidue la valle volge.`,rif:'Inf. XXIX, 8-9',
+geo:`Due dati preziosi per misurare l'Inferno. La nona bolgia ha una circonferenza di 22 miglia; la decima, più interna, di 11 miglia, ed è larga almeno mezzo miglio. In poco spazio il cerchio si dimezza: l'imbuto si stringe in fretta verso il fondo. Virgilio dice anche che la luna è sotto i loro piedi, cioè che è circa l'una del pomeriggio.`,
+art:()=>{let s='';
+s+=el('rise',0,`<rect x="-20" y="380" width="1660" height="600" fill="#141810"/><path d="M-40 980 L-40 690 C500 680 1100 680 1660 690 L1660 980Z" fill="#1d2216"/>`);
+s+=el('fade',.1,(()=>{let t='';for(let i=0;i<30;i++)t+=`<use href="#soulLie" transform="${T(r(0,1600),r(720,920),r(.9,1.25))}${R()<.5?' scale(-1 1)':''}" style="color:#9a9a7a"/>`;return t;})()+(()=>{let t='';for(let i=0;i<14;i++){const x=r(100,1600);t+=`<path class="pulse" d="M${n1(x)} 700 q10 -30 0 -60 t0 -60" stroke="#8aa04a" stroke-opacity=".3" stroke-width="3" fill="none" style="animation-delay:-${n1(r(0,2))}s"/>`;}return t;})());
+s+=el('fade',.25,`<g class="run" style="--a:-200px;--b:1800px;animation-duration:5s">${soul(0,820,1.1,'#b8aa8a','soulRun')}${soul(-80,814,1.1,'#c8b89a','soulRun')}</g>`);
+s+=el('rise',.4,`<g transform="translate(1150 800)"><ellipse cx="0" cy="-40" rx="34" ry="38" fill="#a8a07a"/><circle cx="0" cy="-92" r="9" fill="#a8a07a"/><path d="M-6 -84 L-8 -76 L8 -76 L6 -84Z" fill="#a8a07a"/><path d="M-10 -4 L-12 0 M10 -4 L12 0" stroke="#a8a07a" stroke-width="4"/><path d="M-20 -70 L-40 -50 M20 -70 L40 -50" stroke="#a8a07a" stroke-width="4"/></g>`+lab(1150,842,'Maestro Adamo','#d8d0a0',18,'text-anchor="middle"')+`<g transform="translate(1290 800)">${soul(0,0,1.2,'#d8a080')}<path class="pulse" d="M-6 -82 q6 -14 0 -28 M6 -82 q6 -14 0 -28" stroke="#ffb090" stroke-opacity=".6" stroke-width="2" fill="none"/></g>`+lab(1290,842,'Sinone','#d8d0a0',18,'text-anchor="middle"'));
+s+=el('l',.35,poets(760,700,1.3,{flip:false,still:true}));
+return s;}
+});
+
+/* ---- XXXI. i giganti ---- */
+S({id:'giganti',c:[31],luogo:'Il pozzo dei giganti',tempo:'Sabato santo, pomeriggio',m:256,fx:1060,
+bg:'linear-gradient(#141418 0%,#232329 50%,#0b0b0e 100%)',len:2.1,
+title:'Le torri che erano giganti',
+testo:`È più scuro della sera e meno della notte. Un corno suona più forte di quello di Orlando a Roncisvalle. Dante crede di vedere torri, come quelle di Monteriggioni; Virgilio lo corregge: sono giganti, conficcati nel pozzo dall'ombelico in giù, intorno all'orlo. Nembrot blatera parole incomprensibili; Fialte è incatenato con cinque giri di catena. Anteo, che non è legato, prende i poeti nella mano e li deposita sul fondo, piegandosi come la torre Garisenda di Bologna.`,
+verso:`però che, come su la cerchia tonda<br>Montereggion di torri si corona,<br>così la proda che 'l pozzo circonda<br>torreggiavan di mezza la persona<br>li orribili giganti`,rif:'Inf. XXXI, 40-44',
+geo:`Il pozzo è l'ultimo dislivello verticale dell'Inferno, al centro di Malebolge. Senza Anteo non si potrebbe scendere. Il fondo del pozzo è già il nono cerchio: un lago ghiacciato che si chiama Cocito.`,
+art:()=>{let s='';
+s+=el('fade',0,mist(10,200,700,'#b8b8c8',.07));
+s+=el('rise',.05,`<ellipse cx="980" cy="700" rx="620" ry="170" fill="#1f1f25"/><ellipse cx="980" cy="712" rx="560" ry="140" fill="#060608"/>`+glow(980,760,420,100,'Ice',.35));
+s+=el('fade',.2,giant(620,640,300,'#18181d')+giant(800,600,260,'#1a1a1f')+giant(1160,600,270,'#1a1a1f',`<path d="M-30 -230 L-70 -270" stroke="#4a4038" stroke-width="10"/><path d="M-70 -270 l-14 -6 l4 14z" fill="#4a4038"/>`)+lab(1160,330,'Nembrot e il corno','#d8d8e8',18,'text-anchor="middle"')+giant(1330,650,300,'#18181d',`${[0,1,2,3,4].map(k=>`<path d="M-100 ${-60-k*30} Q0 ${-46-k*30} 100 ${-60-k*30}" stroke="#7a7268" stroke-width="5" fill="none"/>`).join('')}`)+lab(1330,366,'Fialte incatenato','#d8d8e8',18,'text-anchor="middle"'));
+s+=el('rise',.3,`<g style="transform-origin:980px 900px;transform:rotate(calc(${P(.2,.6)} * -12deg + ${P(.6,1)} * 12deg))">${glow(980,520,300,320,'White',.08)}${giant(980,900,620,'#2a2a31')}<g style="transform:translate(calc(${P(.15,.55)} * -60px), calc(${P(.15,.55)} * 380px))"><path d="M880 420 C900 380 980 380 1010 420 L1000 460 C970 440 910 440 890 460Z" fill="#121215"/>${virgil(915,425,.9,{still:true})}${dante(955,428,.85,{still:true})}<path d="M876 430 C900 450 980 452 1012 430 L1010 470 L880 470Z" fill="#121215"/></g></g>`+lab(1150,240,'Anteo','#d8d8e8',20,'text-anchor="middle"'));
+return s;}
+});
+
+/* ---- XXXII. Cocito ---- */
+S({id:'cocito',c:[32],luogo:'IX cerchio · Caina e Antenora',tempo:'Sabato santo, pomeriggio',m:270,fx:1050,
+bg:'linear-gradient(#0d141a 0%,#1d2c36 45%,#4a6a7a 62%,#14202a 100%)',len:1.9,
+title:'Il lago di ghiaccio',
+testo:`Sotto i piedi c'è un lago gelato che sembra di vetro: il Danubio in Austria d'inverno non ha mai avuto una crosta così spessa. Se ci cadessero sopra i monti Tambernicchi o la Pania, l'orlo non scricchiolerebbe nemmeno. I traditori sono confitti nel ghiaccio fino al volto, lividi, e battono i denti come le cicogne. Camminando tra le teste, Dante ne colpisce una con il piede: è Bocca degli Abati, traditore a Montaperti.`,
+verso:`Per ch'io mi volsi, e vidimi davante<br>e sotto i piedi un lago che per gelo<br>avea di vetro e non d'acqua sembiante.`,rif:'Inf. XXXII, 22-24',
+geo:`Cocito è diviso in quattro zone concentriche, senza confini visibili. Caina, per i traditori dei parenti (testa china). Antenora, per i traditori della patria. Tolomea, per i traditori degli ospiti (faccia all'insù). Giudecca, per i traditori dei benefattori, coperti interamente dal ghiaccio. Al centro, Lucifero.`,
+art:()=>{let s='';
+s+=el('rise',0,`<path d="M-40 980 L-40 520 C500 500 1100 500 1660 520 L1660 980Z" fill="url(#gIceL)"/><defs><linearGradient id="gIceL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc6d6"/><stop offset=".4" stop-color="#5a8aa0"/><stop offset="1" stop-color="#1a3444"/></linearGradient></defs>`+(()=>{let t='';for(let i=0;i<24;i++){const x=r(0,1600),y=r(540,900);t+=`<path d="M${n1(x)} ${n1(y)} l${n1(r(40,140))} ${n1(r(-6,6))}" stroke="#e6f6ff" stroke-opacity=".35" stroke-width="1.5"/>`;}return t;})());
+s+=el('fade',.2,(()=>{let t='';for(let i=0;i<34;i++){const y=r(580,920),sc=.6+(y-580)/400;t+=`<g transform="${T(r(0,1600),y,sc)}"><circle cx="0" cy="-8" r="7" fill="#8ea6b8"/><path d="M-6 -10 L6 -10" stroke="#5a6a7a" stroke-width="1.5"/><ellipse cx="0" cy="0" rx="13" ry="3" fill="#cfe9f4" opacity=".5"/></g>`;}return t;})());
+s+=el('fade',.2,fall(50,()=>`<circle r="${n1(r(1,2.6))}" fill="#fff" opacity=".7"/>`,{t0:5,t1:9,dx:120}));
+s+=el('drop',.5,`<g transform="translate(1290 730)"><rect x="-130" y="-120" width="260" height="250" fill="rgba(7,10,14,.7)" stroke="#a9d8ea" stroke-opacity=".35"/>${[90,66,42,20].map((rr,i)=>`<circle cx="0" cy="10" r="${rr}" fill="${['#2a4a5a','#3a6070','#5a8496','#8ab4c6'][i]}"/>`).join('')}<circle cx="0" cy="10" r="4" fill="#fff"/>${lab(0,-96,'le quattro zone','#a9d8ea',16,'text-anchor="middle"')}${txt(0,-62,12,'#e6f6ff','CAINA','text-anchor="middle"')}${txt(0,-38,12,'#e6f6ff','ANTENORA','text-anchor="middle"')}${txt(0,-14,11,'#0b141a','TOLOMEA','text-anchor="middle"')}${txt(0,40,10,'#0b141a','GIUDECCA','text-anchor="middle"')}</g>`);
+s+=el('rise',.4,poets(1000,760,1.35));
+return s;}
+});
+
+/* ---- XXXII-XXXIII. Ugolino e la Tolomea ---- */
+S({id:'ugolino',c:[33],luogo:'IX cerchio · Antenora e Tolomea',tempo:'Sabato santo, pomeriggio',m:278,fx:1030,
+bg:'linear-gradient(#0a1016 0%,#16242e 50%,#0a1218 100%)',len:1.9,
+title:'Il conte Ugolino',
+testo:`Due dannati sono gelati nella stessa buca: la testa dell'uno sta sopra l'altra come un cappello, e la morde alla nuca come un affamato morde il pane. È il conte Ugolino che rode l'arcivescovo Ruggieri, il quale lo fece morire di fame nella torre della Muda a Pisa, insieme ai figli e ai nipoti. Più avanti, nella Tolomea, le anime stanno con la faccia all'insù: le lacrime gelano negli occhi come visiere di cristallo.`,
+verso:`La bocca sollevò dal fiero pasto<br>quel peccator, forbendola a' capelli<br>del capo ch'elli avea di retro guasto.`,rif:'Inf. XXXIII, 1-3',
+geo:`Nella Tolomea, spiega frate Alberigo, l'anima può cadere qui mentre il corpo è ancora vivo sulla Terra, governato da un demonio. Dante sente un vento sul viso e si chiede da dove venga, visto che laggiù non c'è sole a muovere l'aria: lo scoprirà presto.`,
+art:()=>{let s='';
+s+=el('fade',0,`<path d="M1230 120 L1290 120 L1290 520 L1230 520Z M1220 110 L1300 110 L1300 130 L1220 130Z" fill="#1a2a34" opacity=".6"/><rect x="1250" y="200" width="20" height="30" fill="#0a1016" opacity=".6"/>`+lab(1260,560,'la torre della Muda','#8aaabb',16,'text-anchor="middle"'));
+s+=el('rise',.05,`<path d="M-40 980 L-40 600 C500 590 1100 590 1660 600 L1660 980Z" fill="#6a96aa"/>`+(()=>{let t='';for(let i=0;i<20;i++){const x=r(0,1600),y=r(620,900);t+=`<path d="M${n1(x)} ${n1(y)} l${n1(r(40,140))} ${n1(r(-6,6))}" stroke="#e6f6ff" stroke-opacity=".35" stroke-width="1.5"/>`;}return t;})());
+s+=el('rise',.3,`<g transform="translate(1060 820)"><ellipse cx="0" cy="0" rx="70" ry="16" fill="#3a5a6a"/><circle cx="-8" cy="-14" r="20" fill="#9aaab4"/><path d="M-18 -28 C-4 -60 30 -60 40 -30 C30 -20 10 -26 2 -30Z" fill="#b8c0c4"/><circle cx="26" cy="-44" r="18" fill="#b0bcc4"/><path d="M10 -32 C4 -24 -2 -22 -10 -24" stroke="#7a1a14" stroke-width="5" fill="none"/><circle cx="34" cy="-48" r="2" fill="#2a1a10"/><path d="M-6 -2 l6 10" stroke="#7a1a14" stroke-width="3"/></g>`+lab(1060,880,'Ugolino e Ruggieri','#e6f6ff',19,'text-anchor="middle"'));
+s+=el('r',.4,(()=>{let t='';for(let i=0;i<7;i++){const x=1250+i*55,y=700+(i%2)*40;t+=`<g transform="${T(x,y,.9)}"><ellipse cx="0" cy="0" rx="22" ry="8" fill="#8ea6b8"/><circle cx="-6" cy="-3" r="3.5" fill="#e6f8ff"/><circle cx="4" cy="-3" r="3.5" fill="#e6f8ff"/></g>`;}return t;})()+lab(1420,790,'Tolomea: lacrime gelate','#e6f6ff',17,'text-anchor="middle"'));
+s+=el('l',.4,poets(820,840,1.4));
+return s;}
+});
+
+/* ---- XXXIV. Lucifero ---- */
+S({id:'lucifero',c:[34],luogo:'IX cerchio · Giudecca',tempo:'Sabato santo, verso le 6 di sera',m:286,fx:1080,
+bg:'linear-gradient(#0a1218 0%,#1a2a34 50%,#38586a 70%,#0c161c 100%)',len:2.1,
+title:'«Vexilla regis prodeunt inferni»',
+testo:`Da lontano, nella nebbia, Lucifero sembra un mulino a vento. Le anime della Giudecca sono interamente coperte dal ghiaccio e trasparenti, come festuche nel vetro: chi sdraiato, chi in piedi, chi capovolto, chi piegato ad arco. L'imperatore del regno doloroso esce dal ghiaccio a metà del petto. Ha tre facce: rossa davanti, giallo-bianca a destra, nera a sinistra. Sotto ciascuna, due grandi ali senza piume, da pipistrello: sbattendole fa i tre venti che gelano Cocito.`,
+verso:`Lo 'mperador del doloroso regno<br>da mezzo 'l petto uscia fuor de la ghiaccia;<br>e più con un gigante io mi convegno,<br>che i giganti non fan con le sue braccia`,rif:'Inf. XXXIV, 28-31',
+geo:`Piange da sei occhi e con le tre bocche maciulla tre traditori. In quella davanti c'è Giuda, con la testa dentro e le gambe fuori. Dalle bocche laterali pendono a testa in giù Bruto e Cassio, che tradirono Cesare. Il vento che Dante sentiva nella Tolomea veniva da queste ali.`,
+art:()=>{const cx=1080;let s='';
+s+=el('fade',0,mist(8,200,600,'#c8e4f0',.07));
+const wing=(side,y,sc,del)=>`<g transform="translate(${cx+side*80} ${y}) scale(${side*sc} ${sc})"><g class="flap ${side>0?'flapR':'flapL'}" style="animation-delay:-${del}s"><path d="M0 0 C120 -120 300 -140 440 -60 C400 -40 380 0 390 30 C340 0 300 10 290 50 C250 20 200 30 190 70 C150 40 100 40 80 80 C60 50 30 30 0 30Z" fill="#141a20" stroke="#2a3a44" stroke-width="2"/><path d="M0 10 L440 -60 M0 14 L290 50 M0 18 L190 70" stroke="#2a3a44" stroke-width="2"/></g></g>`;
+s+=el('fade',.2,wing(-1,330,1,0)+wing(1,330,1,.3)+wing(-1,420,.8,.8)+wing(1,420,.8,1.1));
+s+=el('rise',.3,`<path d="M${cx-230} 900 C${cx-240} 700 ${cx-200} 560 ${cx-130} 480 C${cx-60} 450 ${cx+60} 450 ${cx+130} 480 C${cx+200} 560 ${cx+240} 700 ${cx+230} 900Z" fill="#161c22"/>${(()=>{let t='';for(let i=0;i<60;i++){const x=cx+r(-210,210),y=r(500,880);t+=`<path d="M${n1(x)} ${n1(y)} l${n1(r(-6,6))} 14" stroke="#2a343c" stroke-width="2"/>`;}return t;})()}`);
+const face=(x,y,col,rot,mouth)=>`<g transform="translate(${x} ${y}) rotate(${rot})"><ellipse cx="0" cy="0" rx="72" ry="86" fill="${col}"/><ellipse cx="-24" cy="-16" rx="10" ry="6" fill="#ffcf4a"/><ellipse cx="24" cy="-16" rx="10" ry="6" fill="#ffcf4a"/><circle cx="-24" cy="-16" r="3" fill="#000"/><circle cx="24" cy="-16" r="3" fill="#000"/><path d="M-24 -8 L-28 40 M24 -8 L28 40" stroke="#a9d8ea" stroke-width="2" opacity=".7"/><path d="M-36 34 C-20 52 20 52 36 34 L30 56 C10 66 -10 66 -30 56Z" fill="#2a0806"/>${mouth}</g>`;
+s+=el('drop',.5,face(cx-120,320,'#141012',-24,`<g transform="translate(0 52)"><use href="#soulUp" transform="scale(.8 -.8)" style="color:#b8a898"/></g>`)+face(cx+120,320,'#d8cc9a',24,`<g transform="translate(0 52)"><use href="#soulUp" transform="scale(.8 -.8)" style="color:#b8a898"/></g>`)+face(cx,290,'#8a1a14',0,`<g transform="translate(0 50)"><g class="kick" style="animation-duration:.5s"><path d="M-8 0 L-14 60 L-6 62 L0 4Z M8 0 L14 60 L6 62 L0 4Z" fill="#c8b6a0"/></g></g>`));
+s+=el('rise',.45,`<path d="M-40 980 L-40 620 C500 610 1100 610 1660 620 L1660 980Z" fill="#8fb8c8" opacity=".92"/>`+(()=>{let t='';for(let i=0;i<14;i++)t+=`<use href="#${['soul','soulLie','soulUp'][ri(0,2)]}" transform="${T(r(0,1600),r(700,900),r(.9,1.3),r(-90,180))}" style="color:#d8eef6" opacity=".35"/>`;return t;})()+lab(1460,690,'Giudecca: anime tutte nel ghiaccio','#e6f6ff',17,'text-anchor="middle"'));
+s+=el('fade',.4,fall(70,`<path d="M0 0 l-24 2" stroke="#e6f6ff" stroke-opacity=".45" stroke-width="1.5"/>`,{t0:.8,t1:1.6,dx:-300}));
+s+=el('rise',.6,poets(880,880,1.3));
+return s;}
+});
+
+/* ---- XXXIV. il capovolgimento ---- */
+S({id:'capovolta',c:[34],luogo:'Il centro della Terra',tempo:'Sabato santo, verso le 6 di sera',tempo2:'Sabato mattina, le 7 e mezza (ora dell\'emisfero australe)',m:292,fx:1060,
+bg:'radial-gradient(ellipse at 64% 50%,#1a2a34 0%,#0a1016 55%,#040608 100%)',len:2.6,
+title:'Giù per il pelo di Lucifero',
+testo:`Virgilio dice che è ora di andare: hanno visto tutto. Dante gli si aggrappa al collo; lui aspetta che le ali siano ben aperte, si attacca ai fianchi pelosi di Lucifero e scende di ciuffo in ciuffo, tra il pelo folto e le croste di ghiaccio. Arrivato all'anca, con grande fatica gira la testa dove prima aveva le gambe e comincia a salire. Dante crede di tornare all'Inferno; poi alza gli occhi e vede le gambe di Lucifero puntate verso l'alto.`,
+verso:`quand'io mi volsi, tu passasti 'l punto<br>al qual si traggon d'ogne parte i pesi.`,rif:'Inf. XXXIV, 110-111',
+geo:`È il passaggio più difficile da immaginare. L'anca di Lucifero coincide con il centro della Terra, il punto verso cui tutto cade. Superato quello, il «basso» diventa «alto»: chi scendeva ora sale, anche se fa la stessa strada. Cambia anche l'ora: nell'emisfero di Gerusalemme è sera, in quello opposto è mattina. Scorrendo, la scena si capovolge come si capovolge il mondo di Dante.`,
+art:()=>{const cx=1060,cy=450;let s='';
+const flip=P(.42,.6);
+let world=`<rect x="-200" y="-300" width="2000" height="${cy-20+300}" fill="#2a4a5a"/><rect x="-200" y="${cy-20}" width="2000" height="800" fill="#24180f"/>`;
+world+=`<path d="M${cx-170} -300 C${cx-200} 100 ${cx-150} 360 ${cx-90} ${cy} C${cx-40} ${cy+40} ${cx+40} ${cy+40} ${cx+90} ${cy} C${cx+150} 360 ${cx+200} 100 ${cx+170} -300Z" fill="#141a20"/>`;
+world+=`<path d="M${cx-90} ${cy} C${cx-100} ${cy+200} ${cx-90} ${cy+400} ${cx-70} 1200 L${cx-10} 1200 C${cx-12} ${cy+400} ${cx-14} ${cy+200} ${cx-6} ${cy+40}Z M${cx+90} ${cy} C${cx+100} ${cy+200} ${cx+90} ${cy+400} ${cx+70} 1200 L${cx+10} 1200 C${cx+12} ${cy+400} ${cx+14} ${cy+200} ${cx+6} ${cy+40}Z" fill="#141a20"/>`;
+for(let i=0;i<120;i++){const y=r(-280,1180),side=R()<.5?-1:1,w=y<cy?170-(y+300)/(cy+300)*80:80;const x=cx+side*r(w*.3,w);world+=`<path d="M${n1(x)} ${n1(y)} l${n1(side*r(4,10))} 16" stroke="#2e3a44" stroke-width="2"/>`;}
+world+=`<path d="M${cx+170} -300 C${cx+200} 100 ${cx+150} 360 ${cx+90} ${cy} L${cx+260} ${cy-20} L${cx+300} -300Z" fill="#9fc6d6" opacity=".9"/><path d="M${cx-170} -300 C${cx-200} 100 ${cx-150} 360 ${cx-90} ${cy} L${cx-260} ${cy-20} L${cx-300} -300Z" fill="#9fc6d6" opacity=".9"/>`;
+world+=`<path d="M${cx+90} ${cy} C${cx+120} ${cy+200} ${cx+120} ${cy+500} ${cx+110} 1200 L${cx+260} 1200 L${cx+260} ${cy-20}Z" fill="#0a0705"/>`;
+const py=`calc(140px + ${P(0,.42)} * 290px + ${P(.6,1)} * 380px)`;
+world+=`<g class="pv" style="transform:translate(${cx+128}px, ${py})"><g style="transform:rotate(calc(${flip} * 180deg));transform-origin:0px -60px">${virgil(0,0,1.15,{still:true,flip:true})}<g transform="translate(10 -40) rotate(-12)">${dante(0,0,.9,{still:true,flip:true})}</g></g></g>`;
+s+=el('fade',.1,`<g style="transform:rotate(calc(${flip} * 180deg));transform-origin:${cx}px ${cy}px">${world}</g>`);
+s+=el('fade',.4,`<circle cx="${cx}" cy="${cy}" r="7" fill="#fff"/>${glow(cx,cy,60,60,'White',.6)}<path d="M${cx+20} ${cy} L${cx+140} ${cy}" stroke="#fff" stroke-opacity=".5" stroke-dasharray="4 6"/>`+lab(cx+150,cy-4,'centro della Terra','#ffffff',21)+lab(cx+150,cy+20,'«il punto al qual si traggon','#cfe4ee',15)+lab(cx+150,cy+38,'d\'ogne parte i pesi»','#cfe4ee',15));
+s+=`<g style="opacity:calc(1 - ${P(.35,.45)})">${lab(cx+150,170,'scendono ↓','#a9d8ea',22)}</g><g style="opacity:${P(.62,.72)}">${lab(cx+150,170,'ora salgono ↑','#ffd9a8',22)}</g>`;
+return s;}
+});
+
+/* ---- XXXIV. la natural burella ---- */
+S({id:'burella',c:[34],luogo:'La natural burella',tempo:'Da sabato mattina all\'alba di Pasqua',m:318,fx:1040,
+bg:'linear-gradient(#000 0%,#0a0806 50%,#050403 100%)',len:2,
+title:'Il cammino nascosto',
+testo:`Si trovano in una grotta naturale con un pavimento irregolare e poca luce. Virgilio spiega tutto: Lucifero cadde dal cielo da questa parte; la terra fuggì per paura e si nascose sotto il mare. Ora i poeti seguono il rumore di un ruscelletto che scende tra le rocce e risalgono, senza mai riposare, Virgilio davanti e Dante dietro, finché attraverso un'apertura rotonda vedono le cose belle del cielo.`,
+verso:`Lo duca e io per quel cammino ascoso<br>intrammo a ritornar nel chiaro mondo;<br>e sanza cura aver d'alcun riposo,<br>salimmo sù, el primo e io secondo`,rif:'Inf. XXXIV, 133-136',
+geo:`La galleria è lunga quanto il raggio della Terra. Dante non la descrive quasi per niente, ma il calcolo dei tempi dice che la risalita dura circa ventun'ore: dalle 7 e mezza di sabato mattina, ora dell'altro emisfero, all'alba della domenica di Pasqua.`,
+art:()=>{let s='';
+s+=el('fade',0,`<rect x="-20" y="-20" width="1660" height="940" fill="#0b0806"/>`);
+const tun='M760 980 C700 820 900 760 960 640 C1020 520 820 460 900 340 C960 250 1140 230 1160 120 L1240 100 C1240 260 1060 280 1010 360 C950 460 1120 540 1060 660 C990 790 840 840 900 980Z';
+s+=el('rise',.1,`<path d="${tun}" fill="#2a1f18"/>`+glow(1200,100,140,90,'Blue',.8)+`<circle cx="1200" cy="100" r="40" fill="#101830"/>${stars(0)}<circle cx="1190" cy="92" r="2" fill="#fff"/><circle cx="1214" cy="104" r="1.5" fill="#fff"/><circle cx="1196" cy="112" r="1.2" fill="#fff"/>`);
+s+=el('fade',.3,`<path d="M1200 140 C1120 260 1000 300 990 360 C960 460 1080 540 1020 660 C970 780 860 840 860 980" fill="none" stroke="#5a8ac8" stroke-width="4" stroke-dasharray="10 10"><animate attributeName="stroke-dashoffset" from="0" to="-40" dur="1s" repeatCount="indefinite"/></path>`+lab(1110,560,'il ruscelletto','#8fb7d8',18));
+s+=el('fade',.4,pv(`translate(calc(${P(0,.5)} * 180px + ${P(.5,1)} * 160px), calc(var(--p) * -700px))`,poets(820,900,.95)));
+return s;}
+});
+
+/* ---- XXXIV. a riveder le stelle ---- */
+S({id:'stelle',c:[34],luogo:'L\'emisfero australe',tempo:'Domenica di Pasqua, prima dell\'alba',m:334,fx:1060,outro:true,
+bg:'linear-gradient(#050a1e 0%,#122048 45%,#3a3a6a 62%,#c07a5a 70%,#1a2030 74%,#0a1018 100%)',len:1.9,
+title:'«E quindi uscimmo a riveder le stelle»',
+testo:`Tutte e tre le cantiche finiscono con la parola «stelle». Dante e Virgilio escono su una spiaggia deserta dell'emisfero delle acque, sotto un cielo che nessun vivo vede dal tempo di Adamo ed Eva. Davanti a loro si alza la montagna del Purgatorio. Comincia la seconda cantica.`,
+verso:`salimmo sù, el primo e io secondo,<br>tanto ch'i' vidi de le cose belle<br>che porta 'l ciel, per un pertugio tondo.<br>E quindi uscimmo a riveder le stelle.`,rif:'Inf. XXXIV, 136-139',
+extra:`<div class="facts"><div><b>34</b><small>canti dell'Inferno, uno di proemio a tutta la Commedia</small></div><div><b>~24</b><small>ore di discesa, dal venerdì sera al sabato sera</small></div><div><b>~21</b><small>ore di risalita nella natural burella</small></div></div><button class="restart" type="button" id="restart">Torna alla selva oscura</button>`,
+art:()=>{let s='';
+s+=el('fade',0,stars(220,560));
+s+=el('fade',.2,[[1280,430],[1320,400],[1352,436],[1316,462]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="#fff"/>${glow(x,y,26,26,'White',.9)}`).join('')+lab(1316,500,'le quattro stelle','#e8eeff',17,'text-anchor="middle"'));
+s+=el('fade',.3,`<circle cx="740" cy="560" r="5" fill="#fff8e0"/>${glow(740,560,40,40,'Gold',.9)}`);
+s+=el('rise',.1,`<path d="M1380 640 L1500 300 L1520 260 L1540 300 L1660 640Z" fill="#141a2a"/><path d="M1460 410 L1580 410 M1440 470 L1600 470 M1420 530 L1620 530" stroke="#2a3048" stroke-width="2"/>`+glow(1520,250,60,40,'Green',.6));
+s+=el('rise',.2,`<rect x="-20" y="640" width="1660" height="300" fill="#16233a"/>`+(()=>{let t='';for(let i=0;i<40;i++){const x=r(0,1600),y=r(650,760);t+=`<path class="pulse" d="M${n1(x)} ${n1(y)} l${n1(r(20,70))} 0" stroke="#cfd8ff" stroke-opacity=".35" style="animation-delay:-${n1(r(0,2))}s"/>`;}return t;})());
+s+=el('rise',.3,`<path d="M-40 980 L-40 800 C300 790 700 780 1000 800 C1200 812 1400 830 1660 840 L1660 980Z" fill="#2a2a30"/><path d="M640 820 C640 760 720 740 760 780 L780 820Z" fill="#141416"/>`);
+s+=el('rise',.5,poets(930,826,1.35));
+return s;}
+});
+
+/* ===================== motore dello scorrimento ===================== */
+(function(){
+const N=SCENES.length;
+const scenesEl=document.getElementById('scenes'),stepsEl=document.getElementById('steps');
+const cantoLabel=c=>!c.length?'Prima del viaggio':(c.length>1&&c[1]!==c[0]?`Canti ${ROMAN[c[0]]}–${ROMAN[c[1]]}`:`Canto ${ROMAN[c[0]]}`);
+function panel(s){
+  if(s.intro)return `<div class="panel intro"><div class="eyebrow">Dante Alighieri · Commedia · Inferno</div><h1>${s.title}</h1><p class="lead">${s.testo}</p>
+  <div class="legend"><span><i class="sw" style="background:#c22a20"></i>Dante, con il cappuccio rosso</span><span><i class="sw" style="background:#2f55b5"></i>Virgilio, con il manto blu</span></div>
+  <p>A destra la mappa del cono infernale segna dove si trovano i poeti; in alto, l'ora del viaggio. Ogni tappa ha i versi del canto e una nota sulla geografia, per le cose che il testo dà per scontate.</p><div class="cue"><i></i>Scorri per scendere</div></div>`;
+  return `<div class="panel"><div class="eyebrow"><span>${cantoLabel(s.c)}</span><span class="dot">·</span><span>${s.luogo}</span></div><h2>${s.title}</h2><p>${s.testo}</p>${s.verso?`<blockquote><p>${s.verso}</p><cite>${s.rif}</cite></blockquote>`:''}${s.geo?`<div class="geo"><div class="geo-h"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#cmp"/></svg>Geografia del viaggio</div><p>${s.geo}</p></div>`:''}${s.extra||''}</div>`;
+}
+SCENES.forEach((s,i)=>{
+  const div=document.createElement('div');div.className='scene future far';div.style.setProperty('--bg',s.bg);div.style.setProperty('--p','0');
+  scenesEl.appendChild(div);s.el=div;if(s.dipinta)div.dataset.dipinta='';s.built=false;s.i=i;
+  const sec=document.createElement('section');sec.className='step'+(s.dipinta?' dipinta':'');sec.id=s.id;sec.style.minHeight=(s.len||1.6)*100+'vh';
+  sec.setAttribute('aria-label',(s.c.length?cantoLabel(s.c)+': ':'')+s.title);sec.innerHTML=panel(s);stepsEl.appendChild(sec);s.sec=sec;
+});
+function build(s){R=rng(s.i*977+31);let art='';try{art=s.art();}catch(e){console.error('scena',s.id,e);}
+  s.el.innerHTML=`<svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${art}</svg>`;s.svg=s.el.firstChild;s.built=true;fit(s);}
+function fit(s){if(!s.svg)return;const W=s.svg.clientWidth||innerWidth,H=s.svg.clientHeight||innerHeight,a=W/H;
+  if(a>=16/9){s.svg.setAttribute('viewBox','0 0 1600 900');s.svg.setAttribute('preserveAspectRatio',s.dipinta?'xMidYMax slice':'xMidYMid slice');return;}
+  const w=Math.min(1600,Math.max(900*a,820)),x=Math.max(0,Math.min(1600-w,(s.fx||1000)-w/2));
+  s.svg.setAttribute('viewBox',`${Math.round(x)} 0 ${Math.round(w)} 900`);s.svg.setAttribute('preserveAspectRatio',w>900*a+1?'xMidYMid meet':'xMidYMid slice');}
+
+/* ---------- mappa ---------- */
+const TIERS=[[18,'Selva oscura','selva'],[44,'Antinferno','ignavi'],[66,'I · Limbo','limbo'],[84,'II · Lussuriosi','minosse'],[100,'III · Golosi','golosi'],[115,'IV · Avari e prodighi','pluto'],[130,'V · Stige','stige'],[144,'Mura di Dite','dite'],[156,'VI · Eretici','eretici'],[176,'VII · Violenti','ruina'],[198,'Il burrone di Gerione','cascata'],[226,'VIII · Malebolge','malebolge'],[256,'Pozzo dei giganti','giganti'],[274,'IX · Cocito','cocito'],[292,'Centro della Terra','capovolta'],[320,'Natural burella','burella']];
+const hw=y=>72*(292-y)/262;
+const ms=document.getElementById('mapsvg');
+let m=`<defs><linearGradient id="gMap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a1a10"/><stop offset=".55" stop-color="#2a0c0a"/><stop offset=".85" stop-color="#1a2a34"/><stop offset="1" stop-color="#6a9aac"/></linearGradient></defs>`;
+m+=`<path d="M2 30 L158 30" stroke="#6b5a3a" stroke-width="2"/>`;
+for(let i=0;i<6;i++)m+=`<path d="M${14+i*9} 30 l0 -10 M${10+i*9} 24 l4 -6 l4 6" stroke="#3f6b45" stroke-width="1.4" fill="none"/>`;
+m+=`<path d="M8 30 L152 30 L80 292Z" fill="url(#gMap)" stroke="#d9b25f" stroke-opacity=".4"/>`;
+m+=`<path d="M80 292 C90 300 70 312 80 322 C88 330 78 334 80 340" stroke="#a9d8ea" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/>`;
+TIERS.forEach(([y,name,id],k)=>{const w=y>=30&&y<=292?hw(y):30;const nextY=(TIERS[k+1]||[340])[0],prevY=k?TIERS[k-1][0]:0;const y0=(prevY+y)/2,y1=(y+nextY)/2;
+  m+=`<g class="tier" tabindex="0" role="link" data-id="${id}" aria-label="Vai a: ${name}"><title>${name}</title><rect x="0" y="${y0}" width="160" height="${y1-y0}" fill="transparent" stroke="transparent"/>${y>30&&y<292?`<line x1="${80-w}" y1="${y}" x2="${80+w}" y2="${y}" stroke="#efe4cc" stroke-opacity=".3" stroke-width="1"/>`:''}</g>`;});
+m+=`<polyline id="trail" fill="none" stroke="#ff5a3a" stroke-width="1.6" stroke-opacity=".75" stroke-linejoin="round" points=""/><circle id="mdot" r="4.5" fill="#d0322a" stroke="#fff" stroke-width="1.4"/><circle id="mdot2" r="9" fill="none" stroke="#ff5a3a" stroke-opacity=".6"><animate attributeName="r" values="5;11;5" dur="2s" repeatCount="indefinite"/></circle>`;
+ms.innerHTML=m;
+const pos=SCENES.map((s,i)=>{const y=s.m;let x=80;if(y<30)x=30+i*14;else if(y<=292)x=80+hw(y)*.5*Math.sin(i*1.25);return [Math.round(x*10)/10,y];});
+ms.addEventListener('click',e=>{const t=e.target.closest('.tier');if(t)go(t.dataset.id);});
+ms.addEventListener('keydown',e=>{const t=e.target.closest('.tier');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(t.dataset.id);}});
+function go(id){const s=SCENES.find(x=>x.id===id);if(s)window.scrollTo({top:s.sec.offsetTop+4,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+
+/* ---------- barra dei canti ---------- */
+const track=document.querySelector('#bar .track');
+SCENES.forEach((s,i)=>{if(s.c.length){const t=document.createElement('div');t.className='tick';t.style.left=(i/(N-1)*100)+'%';track.appendChild(t);}});
+const fillEl=document.getElementById('barfill'),hudC=document.getElementById('hudcanto'),tempoT=document.getElementById('tempotxt'),mapLab=document.getElementById('maplabel');
+const trail=document.getElementById('trail'),dot=document.getElementById('mdot'),dot2=document.getElementById('mdot2');
+
+/* ---------- stato ---------- */
+let cur=-1,tops=[],hts=[],lastTempo='';
+function measure(){tops=SCENES.map(s=>s.sec.offsetTop);hts=SCENES.map(s=>s.sec.offsetHeight);SCENES.forEach(s=>s.built&&fit(s));}
+function setActive(i){
+  if(i===cur)return;cur=i;
+  SCENES.forEach((s,j)=>{const d=Math.abs(j-i);if(d<=2&&!s.built)build(s);if(!s.built)return;
+    const st=j<i?'past':j>i?'future':'active';
+    if(j===i&&s.el.classList.contains('far')){s.el.className='scene future';void s.el.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>{if(cur===j)s.el.className='scene active';}));}
+    else s.el.className='scene '+st+(d<=1?'':' far');
+    if(j<i)s.el.style.setProperty('--p','1');else if(j>i)s.el.style.setProperty('--p','0');});
+  const s=SCENES[i];document.body.classList.toggle('dipinta',!!s.dipinta);hudC.textContent=s.c.length?cantoLabel(s.c):'';
+  const [x,y]=pos[i];dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot2.setAttribute('cx',x);dot2.setAttribute('cy',y);
+  trail.setAttribute('points',pos.slice(0,i+1).map(p=>p.join(',')).join(' '));
+  let tn=TIERS[0][1];TIERS.forEach(t=>{if(s.m>=t[0]-6)tn=t[1];});if(s.id==='inizio'||s.id==='forma')tn='Sulla superficie della Terra';if(s.id==='stelle')tn='Emisfero australe, davanti al Purgatorio';
+  mapLab.textContent=tn;
+}
+function setTempo(t){if(t!==lastTempo){lastTempo=t;tempoT.textContent=t;}}
+let ticking=false;
+function frame(){ticking=false;const y=scrollY+innerHeight*.5;let i=0;while(i<N-1&&tops[i+1]<=y)i++;
+  setActive(i);const s=SCENES[i];const p=Math.min(1,Math.max(0,(y-tops[i])/hts[i]));
+  s.el.style.setProperty('--p',p.toFixed(4));
+  setTempo(s.tempo2&&p>.55?s.tempo2:s.tempo);
+  fillEl.style.width=((i+p)/(N-1)*100).toFixed(2)+'%';}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame);}},{passive:true});
+addEventListener('resize',()=>{measure();frame();});
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='restart')window.scrollTo({top:0,behavior:'smooth'});});
+measure();frame();
+SCENES.forEach(s=>{if(s.dipinta&&!s.built){R=rng(s.i*977+31);try{s.art();}catch(e){console.error('scena',s.id,e);}}});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure();frame();});
+})();
+
+
+</script>
+</body>
+</html>

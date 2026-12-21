@@ -27,3 +27,14 @@ Il sito (`index.html`) è una pagina statica: si apre con il doppio clic, senza 
 ## Progressi di lettura
 
 Segnalibri, posizione, percentuali e canti letti si salvano solo nel browser (`localStorage`, chiave `dc-progress`, versione 1). Dalle impostazioni (icona a ingranaggio) si può attivare la ripresa automatica o azzerare i progressi.
+
+## Approfondimenti e mappe
+
+- `contenuti/notion/*.md`: i tre testi estratti da Notion (premesse, senso dell'opera, citazioni celebri), verbatim. `estrai-notion.py` li estrae; `indice.json` ne riassume titoli e parole.
+- `genera-approfondimenti.py` (solo libreria standard) li converte in `dati/approfondimenti.js` (`window.APPROFONDIMENTI`: sezioni, blocchi, citazioni, tempo di lettura). Per le citazioni usa anche `contenuti/notion/citazioni-canti.json` (generato da `genera-collegamenti-citazioni.py`): la citazione ha il link ai versi solo se il canto e' nel sito.
+- Dalla cartella `sito web`: `python genera-approfondimenti.py`. Rilancialo dopo ogni modifica ai .md o dopo aver aggiunto canti (rigenera prima `citazioni-canti.json`).
+- Il sito li mostra nella home (sezione «Approfondimenti»), nel lettore `#/approfondimenti/<id>` (indice, tempo di lettura, dimensione testo, ripresa dal punto lasciato: `localStorage`, chiave `dc-appr`) e nella ricerca. Le citazioni hanno filtro per cantica e ricerca.
+- Non compaiono nel sito (restano nei .md): la nota dell'autore «AGGIUNGERE: ...» e le immagini `notion-file-block://`.
+- **Nuovo approfondimento**: copia il .md in `contenuti/notion/`, aggiungi una voce in `ELENCO` di `genera-approfondimenti.py` (id, file, tipo `testo`, titolo breve, sottotitolo) e rilancia lo script. Per mostrarne il titolo breve nelle card della home non serve toccare `index.html`; le etichette editoriali opzionali (`APPR_KICK`, `APPR_SHORT`) sono in `index.html`.
+- `mappe/cammino-inferno.html` (schermo intero, sempre scura: si apre in una nuova scheda dalla card «Il cammino dell'Inferno») e `mappe/cerchi-inferno.html` (mostrata in un iframe in `#/mappa/cerchi`, con link «Apri a schermo intero»). I due file sono originali e non vanno modificati.
+- Scorciatoie nuove: `a` (Approfondimenti), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
