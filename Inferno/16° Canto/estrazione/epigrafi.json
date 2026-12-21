@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Ahimè, che piaghe vidi ne' lor membri,",
+        "recenti e vecchie, da le fiamme incese!",
+        "Ancor men duol pur ch'i' me ne rimembri..."
+      ],
+      "testo": "Ahimè, che piaghe vidi ne' lor membri,\nrecenti e vecchie, da le fiamme incese!\nAncor men duol pur ch'i' me ne rimembri...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 10,
+        "a": 12
+      },
+      "terzina": 4,
+      "verifica": {
+        "similarita": 0.989,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 10,
+          "tipo": "replace",
+          "epigrafe": "ne'",
+          "testo_verso": "ne’"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 10,
+          "tipo": "replace",
+          "epigrafe": "membri,",
+          "testo_verso": "membri"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 11,
+          "tipo": "replace",
+          "epigrafe": "recenti",
+          "testo_verso": "ricenti"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "ch'i'",
+          "testo_verso": "ch’i’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "rimembri...",
+          "testo_verso": "rimembri."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"La gente nuova e i sùbiti guadagni",
+        "orgoglio e dismisura han generata,",
+        "Fiorenza, in te, sì che tu già ten piagni\"..."
+      ],
+      "testo": "\"La gente nuova e i sùbiti guadagni\norgoglio e dismisura han generata,\nFiorenza, in te, sì che tu già ten piagni\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 73,
+        "a": 75
+      },
+      "terzina": 25,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "\"La",
+          "testo_verso": "«La"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "piagni\"...",
+          "testo_verso": "piagni»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "El disse a me: \"Tosto verrà di sovra",
+        "ciò ch'io attendo e che il tuo pensier sogna;",
+        "tosto convien ch'al tuo viso si scovra\"..."
+      ],
+      "testo": "El disse a me: \"Tosto verrà di sovra\nciò ch'io attendo e che il tuo pensier sogna;\ntosto convien ch'al tuo viso si scovra\"...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 121,
+        "a": 123
+      },
+      "terzina": 41,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 121,
+          "tipo": "replace",
+          "epigrafe": "\"Tosto",
+          "testo_verso": "«Tosto"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 122,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 122,
+          "tipo": "replace",
+          "epigrafe": "sogna;",
+          "testo_verso": "sogna:"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 123,
+          "tipo": "replace",
+          "epigrafe": "ch'al",
+          "testo_verso": "ch’al"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 123,
+          "tipo": "replace",
+          "epigrafe": "scovra\"...",
+          "testo_verso": "scovra»."
+        }
+      ]
+    }
+  ]
+}

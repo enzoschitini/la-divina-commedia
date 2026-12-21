@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      323,
+      330
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2866478.jpg?259",
+      "didascalia": "G. Stradano, Il III Cerchio (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto VI",
+      "og_image": {
+        "n": 1,
+        "marcatore": "og:image n.1 (COPERTINA CANDIDATA PRINCIPALE)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        323,
+        324
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-il-iii-cerchio-1587.jpg",
+        "width": 259,
+        "height": 332,
+        "size_bytes": 36185,
+        "sha256": "c69f65490b3f7f4bd083632a01d56fb27c88b9859f95084abe34de2a5636ec18",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8336126.jpg?215",
+      "didascalia": "Cerbero (min. ferrarese, XV sec.)",
+      "alt": "Picture",
+      "sezione": "Incontro coi golosi. Cerbero (1-33)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        325,
+        326
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Incontro coi golosi. Cerbero"
+      },
+      "sezione_pagina": "Incontro coi golosi. Cerbero",
+      "aggiunti": {
+        "file": "02_cerbero-min-ferrarese-xv-sec.jpg",
+        "width": 214,
+        "height": 264,
+        "size_bytes": 30262,
+        "sha256": "a9b6e99d809c6da6bd570b574c636a5f3ffcc326f1a74a5d54e5cd3c3a774531",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309447121.jpg",
+      "didascalia": "G. Doré, I golosi",
+      "alt": "Picture",
+      "sezione": "Incontro con Ciacco (34-57)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        327,
+        328
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con Ciacco"
+      },
+      "sezione_pagina": "Incontro con Ciacco",
+      "aggiunti": {
+        "file": "03_dore-golosi.jpg",
+        "width": 273,
+        "height": 184,
+        "size_bytes": 32512,
+        "sha256": "32a9982de7f5faf6fb5a5ceed19e9a161f9700d8e7890a3148ddc802cf72c2c4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8815572.jpg?263",
+      "didascalia": "Il III Cerchio, ms. della British Library",
+      "alt": "Picture",
+      "sezione": "Domanda di Dante su alcuni fiorentini illustri (76-93)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "og:image n.4 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        329,
+        330
+      ],
+      "riga_didascalia_nel_testo": 44,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Domanda di Dante su alcuni fiorentini illustri"
+      },
+      "sezione_pagina": "Domanda di Dante su alcuni fiorentini illustri",
+      "aggiunti": {
+        "file": "04_il-iii-cerchio-ms-della-british-library.jpg",
+        "width": 263,
+        "height": 133,
+        "size_bytes": 21814,
+        "sha256": "04b08e0632e319fae85ad405d23d2130c165d688e59da6b83eac8112f32f2a40",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

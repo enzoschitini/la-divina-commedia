@@ -1,0 +1,179 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      6,
+      22
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"Flegiàs, Flegiàs, tu gridi a vòto,\"",
+        "disse lo mio segnore, \"a questa volta:",
+        "più non ci avrai che sol passando il loto\"..."
+      ],
+      "testo": "\"Flegiàs, Flegiàs, tu gridi a vòto,\"\ndisse lo mio segnore, \"a questa volta:\npiù non ci avrai che sol passando il loto\"...",
+      "righe_fonte": [
+        6,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "\"Flegiàs,",
+          "testo_verso": "«Flegiàs,"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "vòto,\"",
+          "testo_verso": "vòto»,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "segnore, \"a",
+          "testo_verso": "segnore «a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "loto\"...",
+          "testo_verso": "loto»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Tutti gridavano: \"A Filippo Argenti!\";",
+        "e 'l fiorentino spirito bizzarro",
+        "in sé medesmo si volvea co' denti..."
+      ],
+      "testo": "Tutti gridavano: \"A Filippo Argenti!\";\ne 'l fiorentino spirito bizzarro\nin sé medesmo si volvea co' denti...",
+      "righe_fonte": [
+        12,
+        16
+      ],
+      "versi_riferimento": {
+        "da": 61,
+        "a": 63
+      },
+      "terzina": 21,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "\"A",
+          "testo_verso": "«A"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "Argenti!\";",
+          "testo_verso": "Argenti!»;"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 62,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "co' denti...",
+          "testo_verso": "co’ denti."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Lo buon maestro disse: \"Omai, figliuolo,",
+        "s'appressa la città c'ha nomeDite,",
+        "co' gravi cittadin, col grande stuolo\"..."
+      ],
+      "testo": "Lo buon maestro disse: \"Omai, figliuolo,\ns'appressa la città c'ha nomeDite,\nco' gravi cittadin, col grande stuolo\"...",
+      "righe_fonte": [
+        18,
+        22
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "\"Omai,",
+          "testo_verso": "«Omai,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 68,
+          "tipo": "replace",
+          "epigrafe": "s'appressa",
+          "testo_verso": "s’appressa"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 68,
+          "tipo": "replace",
+          "epigrafe": "c'ha nomeDite,",
+          "testo_verso": "c’ha nome Dite,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "co'",
+          "testo_verso": "coi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "stuolo\"...",
+          "testo_verso": "stuolo»."
+        }
+      ]
+    }
+  ]
+}

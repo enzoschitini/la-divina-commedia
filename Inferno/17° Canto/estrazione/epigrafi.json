@@ -1,0 +1,179 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"Ecco la fiera con la coda aguzza,",
+        "che passa i monti e rompe i muri e l'armi!",
+        "Ecco colei che tutto 'l mondo appuzza!\"..."
+      ],
+      "testo": "\"Ecco la fiera con la coda aguzza,\nche passa i monti e rompe i muri e l'armi!\nEcco colei che tutto 'l mondo appuzza!\"...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 1,
+        "a": 3
+      },
+      "terzina": 1,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 1,
+          "tipo": "replace",
+          "epigrafe": "\"Ecco",
+          "testo_verso": "«Ecco"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 2,
+          "tipo": "replace",
+          "epigrafe": "monti",
+          "testo_verso": "monti,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 2,
+          "tipo": "replace",
+          "epigrafe": "l'armi!",
+          "testo_verso": "l’armi!"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 3,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 3,
+          "tipo": "replace",
+          "epigrafe": "appuzza!\"...",
+          "testo_verso": "appuzza!»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "E un che d'una scrofa azzurra e grossa",
+        "segnato avea lo suo sacchetto bianco,",
+        "mi disse: \"Che fai tu in questa fossa?\"..."
+      ],
+      "testo": "E un che d'una scrofa azzurra e grossa\nsegnato avea lo suo sacchetto bianco,\nmi disse: \"Che fai tu in questa fossa?\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 64,
+        "a": 66
+      },
+      "terzina": 22,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 64,
+          "tipo": "replace",
+          "epigrafe": "d'una",
+          "testo_verso": "d’una"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 66,
+          "tipo": "replace",
+          "epigrafe": "\"Che",
+          "testo_verso": "«Che"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 66,
+          "tipo": "replace",
+          "epigrafe": "fossa?\"...",
+          "testo_verso": "fossa?"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "...là v'era 'l petto, la coda rivolse,",
+        "e, quella tesa, come anguilla mosse,",
+        "e con le branche l'aere a sé raccolse..."
+      ],
+      "testo": "...là v'era 'l petto, la coda rivolse,\ne, quella tesa, come anguilla mosse,\ne con le branche l'aere a sé raccolse...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "...là v'era 'l",
+          "testo_verso": "là ’v’era ’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "e,",
+          "testo_verso": "e"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "anguilla",
+          "testo_verso": "anguilla,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "l'aere",
+          "testo_verso": "l’aere"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "raccolse...",
+          "testo_verso": "raccolse."
+        }
+      ]
+    }
+  ]
+}

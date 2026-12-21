@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      324,
+      333
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1440087.jpg?296",
+      "didascalia": "J.A. Koch, Barattieri (1800-1805)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXI",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA CANDIDATA (og:image principale)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        324,
+        325
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_koch-barattieri-1800-1805.jpg",
+        "width": 296,
+        "height": 362,
+        "size_bytes": 43449,
+        "sha256": "bb0af7c743ca683e1cc90bb8f7518832e6dc20476dadf5a27ccd34de445e3bdf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/734557.jpg?266",
+      "didascalia": "P. Della Quercia, Barattieri (XV sec.)",
+      "alt": "Picture",
+      "sezione": "Arrivo di un peccatore; i Malebranche (22-57)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        326,
+        327
+      ],
+      "riga_didascalia_nel_testo": 27,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Arrivo di un peccatore; i Malebranche"
+      },
+      "sezione_pagina": "Arrivo di un peccatore; i Malebranche",
+      "aggiunti": {
+        "file": "02_della-quercia-barattieri-xv-sec.jpg",
+        "width": 266,
+        "height": 142,
+        "size_bytes": 23280,
+        "sha256": "a21d28c4ed277d1d356b77d5a52e4f6748407572cb88396174ed30b1bf3c1786",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309449391.jpg",
+      "didascalia": "G. Doré, I Malebranche",
+      "alt": "Picture",
+      "sezione": "Virgilio va a parlamentare coi diavoli (58-87)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        328,
+        329
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Virgilio va a parlamentare coi diavoli"
+      },
+      "sezione_pagina": "Virgilio va a parlamentare coi diavoli",
+      "aggiunti": {
+        "file": "03_dore-malebranche.jpg",
+        "width": 268,
+        "height": 194,
+        "size_bytes": 31147,
+        "sha256": "e67d7f1f354e9e4cc2a3c011b94ddeb530a773863cd704634982583b8abbfea9",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309449418.jpg",
+      "didascalia": "G. Doré, Dante e i Malebranche",
+      "alt": "Picture",
+      "sezione": "Dante si mostra ai Malebranche; bugie di Malacoda (88-126)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        330,
+        331
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Dante si mostra ai Malebranche; bugie di Malacoda"
+      },
+      "sezione_pagina": "Dante si mostra ai Malebranche; bugie di Malacoda",
+      "aggiunti": {
+        "file": "04_dore-dante-malebranche.jpg",
+        "width": 265,
+        "height": 190,
+        "size_bytes": 24408,
+        "sha256": "2afaff472e0193abaae2e0c96baf2aca97d2cf6801d40d3ef54060fe3664fa0b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9051678.jpg?275",
+      "didascalia": "A. di Buonaiuto, Affreschi di S. Maria Novella",
+      "alt": "Picture",
+      "sezione": "La cronologia del viaggio dantesco",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        332,
+        333
+      ],
+      "riga_didascalia_nel_testo": 54,
+      "episodio": null,
+      "sezione_pagina": "La cronologia del viaggio dantesco",
+      "aggiunti": {
+        "file": "05_di-buonaiuto-affreschi-di-maria-novella.jpg",
+        "width": 275,
+        "height": 191,
+        "size_bytes": 21359,
+        "sha256": "9f3734e29919925cc3e83fca988bc3db44871fa9d0c9bf101f9df373cff17018",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

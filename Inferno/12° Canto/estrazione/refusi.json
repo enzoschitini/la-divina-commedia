@@ -1,0 +1,110 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 309,
+      "colonna": 133,
+      "sezione": "Parafrasi",
+      "categoria": "parola_ripetuta",
+      "originale": "che che",
+      "contesto": " abbassa, voglio che tu creda che che dall'altra parte il fiume abb",
+      "correzione_suggerita": "che",
+      "nota": "stessa parola due volte di seguito",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 237,
+      "dettaglio": "verso 138 (fine terzina 46) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 99,
+      "dettaglio": "Testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 240,
+      "dettaglio": "Parafrasi"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 364,
+      "dettaglio": "'Canto XIV' -> Inferno XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 366,
+      "dettaglio": "'IX' -> Inferno IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 370,
+      "dettaglio": "'II' -> Inferno II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '\"...' contro Testo (v. 19) ''"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'bestia,' contro Testo (v. 19) 'bestia:'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'dalla' contro Testo (v. 20) 'da la'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'pene...\"' contro Testo (v. 21) 'pene».'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '...e' contro Testo (v. 55) 'e'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 55) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'caccia...' contro Testo (v. 57) 'caccia.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 104) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe '\"E'' contro Testo (v. 104) '«E’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'l'aver' contro Testo (v. 105) 'l’aver'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'piglio...\"' contro Testo (v. 105) 'piglio.'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

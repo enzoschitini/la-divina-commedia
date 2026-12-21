@@ -1,0 +1,176 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Link interni",
+    "righe": [
+      360,
+      368
+    ]
+  },
+  "regola": "Solo dati della fonte: testo e URL dei link interni; cantica/canto ricavati dall'URL. Nessuna classificazione persona/luogo: la fonte non la fornisce. 'occorrenze_righe' = righe di content.txt (prima di RISORSE) in cui compare il testo del link (parola intera, senza distinguere maiuscole; 'A / B' cerca entrambi; se il testo non compare si prova lo slug dell'URL).",
+  "voci": [
+    {
+      "testo": "Gerione",
+      "url": "https://divinacommedia.weebly.com/gerione.html",
+      "slug": "gerione",
+      "riga_fonte": 360,
+      "termini_cercati": [
+        "Gerione"
+      ],
+      "occorrenze_righe": [
+        19,
+        31,
+        272
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Virgilio",
+      "url": "https://divinacommedia.weebly.com/virgilio.html",
+      "slug": "virgilio",
+      "riga_fonte": 361,
+      "termini_cercati": [
+        "Virgilio"
+      ],
+      "occorrenze_righe": [
+        19,
+        25,
+        31,
+        35,
+        41,
+        49,
+        57,
+        79,
+        272
+      ],
+      "n_occorrenze": 9,
+      "tipo": "voce"
+    },
+    {
+      "testo": "VIII Cerchio / Malebolge",
+      "url": "https://divinacommedia.weebly.com/malebolge.html",
+      "slug": "malebolge",
+      "riga_fonte": 362,
+      "termini_cercati": [
+        "VIII Cerchio",
+        "Malebolge"
+      ],
+      "occorrenze_righe": [
+        3,
+        5,
+        19,
+        23,
+        25,
+        31,
+        55,
+        73,
+        82,
+        264
+      ],
+      "n_occorrenze": 10,
+      "tipo": "voce"
+    },
+    {
+      "testo": "ruffiani e seduttori / ruffiani / seduttori",
+      "url": "https://divinacommedia.weebly.com/ruffiani-e-seduttori.html",
+      "slug": "ruffiani-e-seduttori",
+      "riga_fonte": 363,
+      "termini_cercati": [
+        "ruffiani e seduttori",
+        "ruffiani",
+        "seduttori"
+      ],
+      "occorrenze_righe": [
+        19,
+        27,
+        29,
+        31,
+        35,
+        37,
+        41,
+        55,
+        57,
+        59,
+        65
+      ],
+      "n_occorrenze": 11,
+      "tipo": "voce"
+    },
+    {
+      "testo": "adulatori",
+      "url": "https://divinacommedia.weebly.com/adulatori.html",
+      "slug": "adulatori",
+      "riga_fonte": 364,
+      "termini_cercati": [
+        "adulatori"
+      ],
+      "occorrenze_righe": [
+        19,
+        39,
+        43,
+        45,
+        55
+      ],
+      "n_occorrenze": 5,
+      "tipo": "voce"
+    },
+    {
+      "testo": "lussuriosi",
+      "url": "https://divinacommedia.weebly.com/lussuriosi-dannati.html",
+      "slug": "lussuriosi-dannati",
+      "riga_fonte": 365,
+      "termini_cercati": [
+        "lussuriosi"
+      ],
+      "occorrenze_righe": [
+        57
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "simoniaci",
+      "url": "https://divinacommedia.weebly.com/simon-mago.html",
+      "slug": "simon-mago",
+      "riga_fonte": 366,
+      "termini_cercati": [
+        "simoniaci"
+      ],
+      "occorrenze_righe": [
+        61
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "barattieri",
+      "url": "https://divinacommedia.weebly.com/barattieri.html",
+      "slug": "barattieri",
+      "riga_fonte": 367,
+      "termini_cercati": [
+        "barattieri"
+      ],
+      "occorrenze_righe": [
+        61
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "ladri",
+      "url": "https://divinacommedia.weebly.com/ladri.html",
+      "slug": "ladri",
+      "riga_fonte": 368,
+      "termini_cercati": [
+        "ladri"
+      ],
+      "occorrenze_righe": [
+        61
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    }
+  ],
+  "rimandi_a_canti": []
+}

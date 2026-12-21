@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      360,
+      366
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6733900.jpg?278",
+      "didascalia": "B. Di Fruosino, Guido da Montefeltro (1420 ca.)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXVII",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA candidata, og:image n.1",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        360,
+        361
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_di-fruosino-guido-da-montefeltro-1420-ca.jpg",
+        "width": 278,
+        "height": 298,
+        "size_bytes": 31638,
+        "sha256": "4886b26932a41ec56b914067bcc6fc16db4d5088183dc297196ce79e302b55b3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8535554.jpg?272",
+      "didascalia": "An. lomb., I consiglieri fraudolenti (1440 ca.)",
+      "alt": "Picture",
+      "sezione": "Il racconto di Guido: la sua vita sino alla conversione (58-84)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "COPERTINA candidata, og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        362,
+        363
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Il racconto di Guido: la sua vita sino alla conversione"
+      },
+      "sezione_pagina": "Il racconto di Guido: la sua vita sino alla conversione",
+      "aggiunti": {
+        "file": "02_an-lomb-consiglieri-fraudolenti-1440-ca.jpg",
+        "width": 272,
+        "height": 180,
+        "size_bytes": 14090,
+        "sha256": "c89eb75f67307fbf50fa69c8c4785e9a835a3fe8c71f0ebe87d05d649dfda6bf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7241102.jpg",
+      "didascalia": "B. Genelli, Disputa per l'anima di Guido",
+      "alt": "Picture",
+      "sezione": "Il racconto di Guido: il consiglio fraudolento al papa (85-111)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "COPERTINA candidata, og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        364,
+        365
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Il racconto di Guido: il consiglio fraudolento al papa"
+      },
+      "sezione_pagina": "Il racconto di Guido: il consiglio fraudolento al papa",
+      "aggiunti": {
+        "file": "03_genelli-disputa-per-anima-di-guido.jpg",
+        "width": 250,
+        "height": 171,
+        "size_bytes": 26617,
+        "sha256": "f9695ac64141d22ec26b85bdffcb0fe1bc4646457faf058ce38650e811daa5b5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

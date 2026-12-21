@@ -1,0 +1,1829 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Testo",
+    "righe": [
+      96,
+      237
+    ]
+  },
+  "regola": "Il testo di ogni verso è identico alla fonte, senza il numero stampato a fine riga. 'numero_in_fonte' riporta il numero che la fonte stampa a fine terzina (null altrove). I numeri mancanti nella fonte NON sono stati inventati: vedi 'anomalie'.",
+  "n_versi": 142,
+  "n_terzine": 48,
+  "terzine": [
+    {
+      "n": 1,
+      "da": 1,
+      "a": 3,
+      "righe_fonte": [
+        96,
+        98
+      ],
+      "versi": [
+        {
+          "n": 1,
+          "testo": "Poi che la carità del natio loco",
+          "riga_fonte": 96,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 2,
+          "testo": "mi strinse, raunai le fronde sparte,",
+          "riga_fonte": 97,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 3,
+          "testo": "e rende’le a colui, ch’era già fioco.",
+          "riga_fonte": 98,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 3,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "da": 4,
+      "a": 6,
+      "righe_fonte": [
+        99,
+        101
+      ],
+      "versi": [
+        {
+          "n": 4,
+          "testo": "Indi venimmo al fine ove si parte",
+          "riga_fonte": 99,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 5,
+          "testo": "lo secondo giron dal terzo, e dove",
+          "riga_fonte": 100,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 6,
+          "testo": "si vede di giustizia orribil arte.",
+          "riga_fonte": 101,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 6,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "da": 7,
+      "a": 9,
+      "righe_fonte": [
+        102,
+        104
+      ],
+      "versi": [
+        {
+          "n": 7,
+          "testo": "A ben manifestar le cose nove,",
+          "riga_fonte": 102,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 8,
+          "testo": "dico che arrivammo ad una landa",
+          "riga_fonte": 103,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 9,
+          "testo": "che dal suo letto ogne pianta rimove.",
+          "riga_fonte": 104,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 9,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "da": 10,
+      "a": 12,
+      "righe_fonte": [
+        105,
+        107
+      ],
+      "versi": [
+        {
+          "n": 10,
+          "testo": "La dolorosa selva l’è ghirlanda",
+          "riga_fonte": 105,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 11,
+          "testo": "intorno, come ’l fosso tristo ad essa:",
+          "riga_fonte": 106,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 12,
+          "testo": "quivi fermammo i passi a randa a randa.",
+          "riga_fonte": 107,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 12,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "da": 13,
+      "a": 15,
+      "righe_fonte": [
+        108,
+        110
+      ],
+      "versi": [
+        {
+          "n": 13,
+          "testo": "Lo spazzo era una rena arida e spessa,",
+          "riga_fonte": 108,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 14,
+          "testo": "non d’altra foggia fatta che colei",
+          "riga_fonte": 109,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 15,
+          "testo": "che fu da’ piè di Caton già soppressa.",
+          "riga_fonte": 110,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 15,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "da": 16,
+      "a": 18,
+      "righe_fonte": [
+        111,
+        113
+      ],
+      "versi": [
+        {
+          "n": 16,
+          "testo": "O vendetta di Dio, quanto tu dei",
+          "riga_fonte": 111,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 17,
+          "testo": "esser temuta da ciascun che legge",
+          "riga_fonte": 112,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 18,
+          "testo": "ciò che fu manifesto a li occhi miei!",
+          "riga_fonte": 113,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 18,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "da": 19,
+      "a": 21,
+      "righe_fonte": [
+        114,
+        116
+      ],
+      "versi": [
+        {
+          "n": 19,
+          "testo": "D’anime nude vidi molte gregge",
+          "riga_fonte": 114,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 20,
+          "testo": "che piangean tutte assai miseramente,",
+          "riga_fonte": 115,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 21,
+          "testo": "e parea posta lor diversa legge.",
+          "riga_fonte": 116,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 21,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "da": 22,
+      "a": 24,
+      "righe_fonte": [
+        117,
+        119
+      ],
+      "versi": [
+        {
+          "n": 22,
+          "testo": "Supin giacea in terra alcuna gente,",
+          "riga_fonte": 117,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 23,
+          "testo": "alcuna si sedea tutta raccolta,",
+          "riga_fonte": 118,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 24,
+          "testo": "e altra andava continuamente.",
+          "riga_fonte": 119,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 24,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "da": 25,
+      "a": 27,
+      "righe_fonte": [
+        120,
+        122
+      ],
+      "versi": [
+        {
+          "n": 25,
+          "testo": "Quella che giva intorno era più molta,",
+          "riga_fonte": 120,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 26,
+          "testo": "e quella men che giacea al tormento,",
+          "riga_fonte": 121,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 27,
+          "testo": "ma più al duolo avea la lingua sciolta.",
+          "riga_fonte": 122,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 27,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "da": 28,
+      "a": 30,
+      "righe_fonte": [
+        123,
+        125
+      ],
+      "versi": [
+        {
+          "n": 28,
+          "testo": "Sovra tutto ’l sabbion, d’un cader lento,",
+          "riga_fonte": 123,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 29,
+          "testo": "piovean di foco dilatate falde,",
+          "riga_fonte": 124,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 30,
+          "testo": "come di neve in alpe sanza vento.",
+          "riga_fonte": 125,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 30,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "da": 31,
+      "a": 33,
+      "righe_fonte": [
+        126,
+        128
+      ],
+      "versi": [
+        {
+          "n": 31,
+          "testo": "Quali Alessandro in quelle parti calde",
+          "riga_fonte": 126,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 32,
+          "testo": "d’India vide sopra ’l suo stuolo",
+          "riga_fonte": 127,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 33,
+          "testo": "fiamme cadere infino a terra salde,",
+          "riga_fonte": 128,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 33,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "da": 34,
+      "a": 36,
+      "righe_fonte": [
+        129,
+        131
+      ],
+      "versi": [
+        {
+          "n": 34,
+          "testo": "per ch’ei provide a scalpitar lo suolo",
+          "riga_fonte": 129,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 35,
+          "testo": "con le sue schiere, acciò che lo vapore",
+          "riga_fonte": 130,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 36,
+          "testo": "mei si stingueva mentre ch’era solo:",
+          "riga_fonte": 131,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 36,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "da": 37,
+      "a": 39,
+      "righe_fonte": [
+        132,
+        134
+      ],
+      "versi": [
+        {
+          "n": 37,
+          "testo": "tale scendeva l’etternale ardore;",
+          "riga_fonte": 132,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 38,
+          "testo": "onde la rena s’accendea, com’esca",
+          "riga_fonte": 133,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 39,
+          "testo": "sotto focile, a doppiar lo dolore.",
+          "riga_fonte": 134,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 39,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "da": 40,
+      "a": 42,
+      "righe_fonte": [
+        135,
+        137
+      ],
+      "versi": [
+        {
+          "n": 40,
+          "testo": "Sanza riposo mai era la tresca",
+          "riga_fonte": 135,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 41,
+          "testo": "de le misere mani, or quindi or quinci",
+          "riga_fonte": 136,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 42,
+          "testo": "escotendo da sé l’arsura fresca.",
+          "riga_fonte": 137,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 42,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "da": 43,
+      "a": 45,
+      "righe_fonte": [
+        138,
+        140
+      ],
+      "versi": [
+        {
+          "n": 43,
+          "testo": "I’ cominciai: «Maestro, tu che vinci",
+          "riga_fonte": 138,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 44,
+          "testo": "tutte le cose, fuor che ’ demon duri",
+          "riga_fonte": 139,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 45,
+          "testo": "ch’a l’intrar de la porta incontra uscinci,",
+          "riga_fonte": 140,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 45,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "da": 46,
+      "a": 48,
+      "righe_fonte": [
+        141,
+        143
+      ],
+      "versi": [
+        {
+          "n": 46,
+          "testo": "chi è quel grande che non par che curi",
+          "riga_fonte": 141,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 47,
+          "testo": "lo ’ncendio e giace dispettoso e torto,",
+          "riga_fonte": 142,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 48,
+          "testo": "sì che la pioggia non par che ’l marturi?».",
+          "riga_fonte": 143,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 48,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "da": 49,
+      "a": 51,
+      "righe_fonte": [
+        144,
+        146
+      ],
+      "versi": [
+        {
+          "n": 49,
+          "testo": "E quel medesmo, che si fu accorto",
+          "riga_fonte": 144,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 50,
+          "testo": "ch’io domandava il mio duca di lui,",
+          "riga_fonte": 145,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 51,
+          "testo": "gridò: «Qual io fui vivo, tal son morto.",
+          "riga_fonte": 146,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 51,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "da": 52,
+      "a": 54,
+      "righe_fonte": [
+        147,
+        149
+      ],
+      "versi": [
+        {
+          "n": 52,
+          "testo": "Se Giove stanchi ’l suo fabbro da cui",
+          "riga_fonte": 147,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 53,
+          "testo": "crucciato prese la folgore aguta",
+          "riga_fonte": 148,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 54,
+          "testo": "onde l’ultimo dì percosso fui;",
+          "riga_fonte": 149,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 54,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "da": 55,
+      "a": 57,
+      "righe_fonte": [
+        150,
+        152
+      ],
+      "versi": [
+        {
+          "n": 55,
+          "testo": "o s’elli stanchi li altri a muta a muta",
+          "riga_fonte": 150,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 56,
+          "testo": "in Mongibello a la focina negra,",
+          "riga_fonte": 151,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 57,
+          "testo": "chiamando \"Buon Vulcano, aiuta, aiuta!\",",
+          "riga_fonte": 152,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 57,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "da": 58,
+      "a": 60,
+      "righe_fonte": [
+        153,
+        155
+      ],
+      "versi": [
+        {
+          "n": 58,
+          "testo": "sì com’el fece a la pugna di Flegra,",
+          "riga_fonte": 153,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 59,
+          "testo": "e me saetti con tutta sua forza,",
+          "riga_fonte": 154,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 60,
+          "testo": "non ne potrebbe aver vendetta allegra».",
+          "riga_fonte": 155,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 60,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "da": 61,
+      "a": 63,
+      "righe_fonte": [
+        156,
+        158
+      ],
+      "versi": [
+        {
+          "n": 61,
+          "testo": "Allora il duca mio parlò di forza",
+          "riga_fonte": 156,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 62,
+          "testo": "tanto, ch’i’ non l’avea sì forte udito:",
+          "riga_fonte": 157,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 63,
+          "testo": "«O Capaneo, in ciò che non s’ammorza",
+          "riga_fonte": 158,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 63,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "da": 64,
+      "a": 66,
+      "righe_fonte": [
+        159,
+        161
+      ],
+      "versi": [
+        {
+          "n": 64,
+          "testo": "la tua superbia, se’ tu più punito:",
+          "riga_fonte": 159,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 65,
+          "testo": "nullo martiro, fuor che la tua rabbia,",
+          "riga_fonte": 160,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 66,
+          "testo": "sarebbe al tuo furor dolor compito».",
+          "riga_fonte": 161,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 66,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "da": 67,
+      "a": 69,
+      "righe_fonte": [
+        162,
+        164
+      ],
+      "versi": [
+        {
+          "n": 67,
+          "testo": "Poi si rivolse a me con miglior labbia",
+          "riga_fonte": 162,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 68,
+          "testo": "dicendo: «Quei fu l’un d’i sette regi",
+          "riga_fonte": 163,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 69,
+          "testo": "ch’assiser Tebe; ed ebbe e par ch’elli abbia",
+          "riga_fonte": 164,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 69,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "da": 70,
+      "a": 72,
+      "righe_fonte": [
+        165,
+        167
+      ],
+      "versi": [
+        {
+          "n": 70,
+          "testo": "Dio in disdegno, e poco par che ’l pregi;",
+          "riga_fonte": 165,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 71,
+          "testo": "ma, com’io dissi lui, li suoi dispetti",
+          "riga_fonte": 166,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 72,
+          "testo": "sono al suo petto assai debiti fregi.",
+          "riga_fonte": 167,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 72,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "da": 73,
+      "a": 75,
+      "righe_fonte": [
+        168,
+        170
+      ],
+      "versi": [
+        {
+          "n": 73,
+          "testo": "Or mi vien dietro, e guarda che non metti,",
+          "riga_fonte": 168,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 74,
+          "testo": "ancor, li piedi ne la rena arsiccia;",
+          "riga_fonte": 169,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 75,
+          "testo": "ma sempre al bosco tien li piedi stretti».",
+          "riga_fonte": 170,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 75,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "da": 76,
+      "a": 78,
+      "righe_fonte": [
+        171,
+        173
+      ],
+      "versi": [
+        {
+          "n": 76,
+          "testo": "Tacendo divenimmo là ’ve spiccia",
+          "riga_fonte": 171,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 77,
+          "testo": "fuor de la selva un picciol fiumicello,",
+          "riga_fonte": 172,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 78,
+          "testo": "lo cui rossore ancor mi raccapriccia.",
+          "riga_fonte": 173,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 78,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "da": 79,
+      "a": 81,
+      "righe_fonte": [
+        174,
+        176
+      ],
+      "versi": [
+        {
+          "n": 79,
+          "testo": "Quale del Bulicame esce ruscello",
+          "riga_fonte": 174,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 80,
+          "testo": "che parton poi tra lor le peccatrici,",
+          "riga_fonte": 175,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 81,
+          "testo": "tal per la rena giù sen giva quello.",
+          "riga_fonte": 176,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 81,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "da": 82,
+      "a": 84,
+      "righe_fonte": [
+        177,
+        179
+      ],
+      "versi": [
+        {
+          "n": 82,
+          "testo": "Lo fondo suo e ambo le pendici",
+          "riga_fonte": 177,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 83,
+          "testo": "fatt’era ’n pietra, e ’ margini dallato;",
+          "riga_fonte": 178,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 84,
+          "testo": "per ch’io m’accorsi che ’l passo era lici.",
+          "riga_fonte": 179,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 84,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "da": 85,
+      "a": 87,
+      "righe_fonte": [
+        180,
+        182
+      ],
+      "versi": [
+        {
+          "n": 85,
+          "testo": "«Tra tutto l’altro ch’i’ t’ho dimostrato,",
+          "riga_fonte": 180,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 86,
+          "testo": "poscia che noi intrammo per la porta",
+          "riga_fonte": 181,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 87,
+          "testo": "lo cui sogliare a nessuno è negato,",
+          "riga_fonte": 182,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 87,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "da": 88,
+      "a": 90,
+      "righe_fonte": [
+        183,
+        185
+      ],
+      "versi": [
+        {
+          "n": 88,
+          "testo": "cosa non fu da li tuoi occhi scorta",
+          "riga_fonte": 183,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 89,
+          "testo": "notabile com’è ’l presente rio,",
+          "riga_fonte": 184,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 90,
+          "testo": "che sovra sé tutte fiammelle ammorta».",
+          "riga_fonte": 185,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 90,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "da": 91,
+      "a": 93,
+      "righe_fonte": [
+        186,
+        188
+      ],
+      "versi": [
+        {
+          "n": 91,
+          "testo": "Queste parole fuor del duca mio;",
+          "riga_fonte": 186,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 92,
+          "testo": "per ch’io ’l pregai che mi largisse ’l pasto",
+          "riga_fonte": 187,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 93,
+          "testo": "di cui largito m’avea il disio.",
+          "riga_fonte": 188,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 93,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "da": 94,
+      "a": 96,
+      "righe_fonte": [
+        189,
+        191
+      ],
+      "versi": [
+        {
+          "n": 94,
+          "testo": "«In mezzo mar siede un paese guasto»,",
+          "riga_fonte": 189,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 95,
+          "testo": "diss’elli allora, «che s’appella Creta,",
+          "riga_fonte": 190,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 96,
+          "testo": "sotto ’l cui rege fu già ’l mondo casto.",
+          "riga_fonte": 191,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 96,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "da": 97,
+      "a": 99,
+      "righe_fonte": [
+        192,
+        194
+      ],
+      "versi": [
+        {
+          "n": 97,
+          "testo": "Una montagna v’è che già fu lieta",
+          "riga_fonte": 192,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 98,
+          "testo": "d’acqua e di fronde, che si chiamò Ida:",
+          "riga_fonte": 193,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 99,
+          "testo": "or è diserta come cosa vieta.",
+          "riga_fonte": 194,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 99,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "da": 100,
+      "a": 102,
+      "righe_fonte": [
+        195,
+        197
+      ],
+      "versi": [
+        {
+          "n": 100,
+          "testo": "Rea la scelse già per cuna fida",
+          "riga_fonte": 195,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 101,
+          "testo": "del suo figliuolo, e per celarlo meglio,",
+          "riga_fonte": 196,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 102,
+          "testo": "quando piangea, vi facea far le grida.",
+          "riga_fonte": 197,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 102,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "da": 103,
+      "a": 105,
+      "righe_fonte": [
+        198,
+        200
+      ],
+      "versi": [
+        {
+          "n": 103,
+          "testo": "Dentro dal monte sta dritto un gran veglio,",
+          "riga_fonte": 198,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 104,
+          "testo": "che tien volte le spalle inver’ Dammiata",
+          "riga_fonte": 199,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 105,
+          "testo": "e Roma guarda come suo speglio.",
+          "riga_fonte": 200,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 105,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "da": 106,
+      "a": 108,
+      "righe_fonte": [
+        201,
+        203
+      ],
+      "versi": [
+        {
+          "n": 106,
+          "testo": "La sua testa è di fin oro formata,",
+          "riga_fonte": 201,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 107,
+          "testo": "e puro argento son le braccia e ’l petto,",
+          "riga_fonte": 202,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 108,
+          "testo": "poi è di rame infino a la forcata;",
+          "riga_fonte": 203,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 108,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "da": 109,
+      "a": 111,
+      "righe_fonte": [
+        204,
+        206
+      ],
+      "versi": [
+        {
+          "n": 109,
+          "testo": "da indi in giuso è tutto ferro eletto,",
+          "riga_fonte": 204,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 110,
+          "testo": "salvo che ’l destro piede è terra cotta;",
+          "riga_fonte": 205,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 111,
+          "testo": "e sta ’n su quel più che ’n su l’altro, eretto.",
+          "riga_fonte": 206,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 111,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "da": 112,
+      "a": 114,
+      "righe_fonte": [
+        207,
+        209
+      ],
+      "versi": [
+        {
+          "n": 112,
+          "testo": "Ciascuna parte, fuor che l’oro, è rotta",
+          "riga_fonte": 207,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 113,
+          "testo": "d’una fessura che lagrime goccia,",
+          "riga_fonte": 208,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 114,
+          "testo": "le quali, accolte, foran quella grotta.",
+          "riga_fonte": 209,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 114,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "da": 115,
+      "a": 117,
+      "righe_fonte": [
+        210,
+        212
+      ],
+      "versi": [
+        {
+          "n": 115,
+          "testo": "Lor corso in questa valle si diroccia:",
+          "riga_fonte": 210,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 116,
+          "testo": "fanno Acheronte, Stige e Flegetonta;",
+          "riga_fonte": 211,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 117,
+          "testo": "poi sen van giù per questa stretta doccia",
+          "riga_fonte": 212,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 117,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "da": 118,
+      "a": 120,
+      "righe_fonte": [
+        213,
+        215
+      ],
+      "versi": [
+        {
+          "n": 118,
+          "testo": "infin, là ove più non si dismonta,",
+          "riga_fonte": 213,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 119,
+          "testo": "fanno Cocito; e qual sia quello stagno",
+          "riga_fonte": 214,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 120,
+          "testo": "tu lo vedrai, però qui non si conta».",
+          "riga_fonte": 215,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 120,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "da": 121,
+      "a": 123,
+      "righe_fonte": [
+        216,
+        218
+      ],
+      "versi": [
+        {
+          "n": 121,
+          "testo": "E io a lui: «Se ’l presente rigagno",
+          "riga_fonte": 216,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 122,
+          "testo": "si diriva così dal nostro mondo,",
+          "riga_fonte": 217,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 123,
+          "testo": "perché ci appar pur a questo vivagno?».",
+          "riga_fonte": 218,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 123,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "da": 124,
+      "a": 126,
+      "righe_fonte": [
+        219,
+        221
+      ],
+      "versi": [
+        {
+          "n": 124,
+          "testo": "Ed elli a me: «Tu sai che ’l loco è tondo;",
+          "riga_fonte": 219,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 125,
+          "testo": "e tutto che tu sie venuto molto,",
+          "riga_fonte": 220,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 126,
+          "testo": "pur a sinistra, giù calando al fondo,",
+          "riga_fonte": 221,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 126,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "da": 127,
+      "a": 129,
+      "righe_fonte": [
+        222,
+        224
+      ],
+      "versi": [
+        {
+          "n": 127,
+          "testo": "non se’ ancor per tutto il cerchio vòlto:",
+          "riga_fonte": 222,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 128,
+          "testo": "per che, se cosa n’apparisce nova,",
+          "riga_fonte": 223,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 129,
+          "testo": "non de’ addur maraviglia al tuo volto».",
+          "riga_fonte": 224,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 129,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "da": 130,
+      "a": 132,
+      "righe_fonte": [
+        225,
+        227
+      ],
+      "versi": [
+        {
+          "n": 130,
+          "testo": "E io ancor: «Maestro, ove si trova",
+          "riga_fonte": 225,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 131,
+          "testo": "Flegetonta e Letè? ché de l’un taci,",
+          "riga_fonte": 226,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 132,
+          "testo": "e l’altro di’ che si fa d’esta piova».",
+          "riga_fonte": 227,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 132,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "da": 133,
+      "a": 135,
+      "righe_fonte": [
+        228,
+        230
+      ],
+      "versi": [
+        {
+          "n": 133,
+          "testo": "«In tutte tue question certo mi piaci»,",
+          "riga_fonte": 228,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 134,
+          "testo": "rispuose; «ma ’l bollor de l’acqua rossa",
+          "riga_fonte": 229,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 135,
+          "testo": "dovea ben solver l’una che tu faci.",
+          "riga_fonte": 230,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 135,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "da": 136,
+      "a": 138,
+      "righe_fonte": [
+        231,
+        233
+      ],
+      "versi": [
+        {
+          "n": 136,
+          "testo": "Letè vedrai, ma fuor di questa fossa,",
+          "riga_fonte": 231,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 137,
+          "testo": "là dove vanno l’anime a lavarsi",
+          "riga_fonte": 232,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 138,
+          "testo": "quando la colpa pentuta è rimossa».",
+          "riga_fonte": 233,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 138,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "da": 139,
+      "a": 141,
+      "righe_fonte": [
+        234,
+        236
+      ],
+      "versi": [
+        {
+          "n": 139,
+          "testo": "Poi disse: «Omai è tempo da scostarsi",
+          "riga_fonte": 234,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 140,
+          "testo": "dal bosco; fa che di retro a me vegne:",
+          "riga_fonte": 235,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": false,
+          "numero_mancante_in_fonte": false
+        },
+        {
+          "n": 141,
+          "testo": "li margini fan via, che non son arsi,",
+          "riga_fonte": 236,
+          "numero_presente_in_fonte": false,
+          "numero_in_fonte": null,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": true
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "da": 142,
+      "a": 142,
+      "righe_fonte": [
+        237,
+        237
+      ],
+      "versi": [
+        {
+          "n": 142,
+          "testo": "e sopra loro ogne vapor si spegne».",
+          "riga_fonte": 237,
+          "numero_presente_in_fonte": true,
+          "numero_in_fonte": 142,
+          "numero_atteso_in_fonte": true,
+          "numero_mancante_in_fonte": false
+        }
+      ]
+    }
+  ],
+  "anomalie": [
+    {
+      "tipo": "numero_di_verso_mancante_nella_fonte",
+      "verso": 141,
+      "riga_fonte": 236,
+      "nota": "la fonte non stampa il numero 141 a fine terzina (terzina 47 di 3 versi); la riga finisce con ','"
+    }
+  ]
+}

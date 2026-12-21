@@ -1,0 +1,62 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=sKhQ4cglNfw",
+        "embed_url": "https://www.youtube.com/embed/sKhQ4cglNfw?wmode=opaque",
+        "titolo_youtube": null,
+        "sezione": null,
+        "righe_fonte": [
+          343,
+          344
+        ],
+        "canale_dichiarato_nelle_risorse": {
+          "nome": "La Divina Commedia in HD",
+          "url": null
+        },
+        "posizione_originale": "dopo le sezioni episodiche, prima di \"Interpretazione complessiva\"; YouTube, canale \"La Divina Commedia in HD\"",
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video con il riassunto del Canto, tratto dal canale YouTube \"La Divina Commedia in HD\""
+          ],
+          "righe_fonte": [
+            42,
+            42
+          ],
+          "testo_in_risorse": null,
+          "riga_testo_in_risorse": null,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA",
+          "riga_fonte": 374
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Profezia della sconfitta dei Guelfi Bianchi",
+        "da": 127,
+        "a": 151,
+        "sezione_in_risorse_coincide": null
+      },
+      "derivati": {
+        "id_youtube": "sKhQ4cglNfw"
+      },
+      "aggiunti": {
+        "author_name": "La Divina Commedia in HD",
+        "author_url": "https://www.youtube.com/@LaDivinaCommediainHD",
+        "title_oembed": "La Divina Commedia in HD - INFERNO, canto XXIV [24]",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    }
+  ],
+  "descrizioni_non_associate": []
+}

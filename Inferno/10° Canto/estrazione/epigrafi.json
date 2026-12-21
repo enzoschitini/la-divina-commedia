@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      6,
+      22
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Ed el mi disse: \"Volgiti! Che fai?",
+        "Vedi là Farinata che s'è dritto:",
+        "da la cintola in sù tutto il vedrai\" ..."
+      ],
+      "testo": "Ed el mi disse: \"Volgiti! Che fai?\nVedi là Farinata che s'è dritto:\nda la cintola in sù tutto il vedrai\" ...",
+      "righe_fonte": [
+        6,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 0.993,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "\"Volgiti!",
+          "testo_verso": "«Volgiti!"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 32,
+          "tipo": "replace",
+          "epigrafe": "s'è",
+          "testo_verso": "s’è"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "il vedrai\" ...",
+          "testo_verso": "’l vedrai»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Di subito drizzato, gridò: \"Come?",
+        "dicesti 'elli ebbe?' non viv'elli ancora?",
+        "non fiere li occhi suoi lo dolce lume?\"..."
+      ],
+      "testo": "Di subito drizzato, gridò: \"Come?\ndicesti 'elli ebbe?' non viv'elli ancora?\nnon fiere li occhi suoi lo dolce lume?\"...",
+      "righe_fonte": [
+        12,
+        16
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "drizzato,",
+          "testo_verso": "drizzato"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "\"Come?",
+          "testo_verso": "«Come?"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 68,
+          "tipo": "replace",
+          "epigrafe": "'elli ebbe?'",
+          "testo_verso": "\"elli ebbe\"?"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 68,
+          "tipo": "replace",
+          "epigrafe": "viv'elli",
+          "testo_verso": "viv’elli"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "lume?\"...",
+          "testo_verso": "lume?»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Dissemi: \"Qui con più di mille giaccio:",
+        "qua dentro è 'l secondo Federico,",
+        "e 'l Cardinale; e de li altri mi taccio\" ..."
+      ],
+      "testo": "Dissemi: \"Qui con più di mille giaccio:\nqua dentro è 'l secondo Federico,\ne 'l Cardinale; e de li altri mi taccio\" ...",
+      "righe_fonte": [
+        18,
+        22
+      ],
+      "versi_riferimento": {
+        "da": 118,
+        "a": 120
+      },
+      "terzina": 40,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 118,
+          "tipo": "replace",
+          "epigrafe": "\"Qui",
+          "testo_verso": "«Qui"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 119,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "replace",
+          "epigrafe": "taccio\" ...",
+          "testo_verso": "taccio»."
+        }
+      ]
+    }
+  ]
+}

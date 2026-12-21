@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      350,
+      358
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6704653.jpg?226",
+      "didascalia": "I simoniaci (acquerello di W. Blake)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XIX",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image principale",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        350,
+        352
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_simoniaci-acquerello-di-blake.jpg",
+        "width": 225,
+        "height": 325,
+        "size_bytes": 27865,
+        "sha256": "cbcaca1be804ff44bb4175cfe50adbed91f65e96eaf79d082880da1e70abe2af",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448988.jpg",
+      "didascalia": "G. Doré, Dante e Virgilio nella III Bolgia",
+      "alt": "Picture",
+      "sezione": "Incontro con papa Niccolò III (31-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        353,
+        355
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con papa Niccolò III"
+      },
+      "sezione_pagina": "Incontro con papa Niccolò III",
+      "aggiunti": {
+        "file": "02_dore-dante-virgilio-nella-iii-bolgia.jpg",
+        "width": 238,
+        "height": 241,
+        "size_bytes": 27966,
+        "sha256": "75bcd19c7ecbe1036a10888cdf7ba016560ea619b06473852406cd83b660af12",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4881499.jpg",
+      "didascalia": "Miniatura del Codex Altonensis",
+      "alt": "Picture",
+      "sezione": "Invettiva contro i papi simoniaci (88-117)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        356,
+        358
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Invettiva contro i papi simoniaci"
+      },
+      "sezione_pagina": "Invettiva contro i papi simoniaci",
+      "aggiunti": {
+        "file": "03_miniatura-del-codex-altonensis.jpg",
+        "width": 200,
+        "height": 307,
+        "size_bytes": 39553,
+        "sha256": "621aa93e6dc450a4a4341d468122b9de23c4e2027e48456181a57c29dac9dccf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

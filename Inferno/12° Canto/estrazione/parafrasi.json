@@ -1,0 +1,868 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Parafrasi",
+    "righe": [
+      241,
+      311
+    ]
+  },
+  "regola": "I paragrafi (una riga della fonte ciascuno) sono identici alla fonte. La mappa verso -> paragrafo NON è presente nella fonte: è sempre 'stimata'.",
+  "metodo_mappa": "La fonte ha 36 paragrafi di parafrasi contro 47 terzine, senza indicazione dei versi. Metodo: allineamento ordinato e contiguo paragrafi -> terzine, scelto per massima somma di similarità lessicale (stemmi di 5 lettere, pesi idf, glosse tra parentesi comprese), con prior un paragrafo per terzina; i confini coincidono sempre con confini di terzina. Va verificato a mano se serve certezza (campo 'confidenza'). 27 paragrafi = 1 terzina, 7 = 2 terzine, 2 = 3 o più terzine.",
+  "n_paragrafi": 36,
+  "paragrafi": [
+    {
+      "n": 1,
+      "testo": "Il luogo dove giungemmo per scendere al Cerchio successivo era impervio, e, anche per ciò che vi era (il Minotauro), tale che nessuno vorrebbe vederlo.",
+      "riga_fonte": 241,
+      "versi": {
+        "da": 1,
+        "a": 3
+      },
+      "terzine": {
+        "da": 1,
+        "a": 1,
+        "indici": [
+          1
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 1-1 (vv. 1-3): similarità 0.06; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(il Minotauro)"
+      ]
+    },
+    {
+      "n": 2,
+      "testo": "Come quella frana che colpì il letto dell'Adige a sud di Trento, per un terremoto o per mancanza di sostegno, tale che dalla cima del monte da cui si mosse fino alla pianura la roccia è sì dirupata, ma darebbe accesso a qualcuno che scendesse dall'alto:",
+      "riga_fonte": 243,
+      "versi": {
+        "da": 4,
+        "a": 9
+      },
+      "terzine": {
+        "da": 2,
+        "a": 3,
+        "indici": [
+          2,
+          3
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 2-3 (vv. 4-9): similarità 0.28; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 3,
+      "testo": "così era la discesa di quel burrone infernale; e proprio all'inizio del dirupo era distesa la vergogna di Creta, che fu concepita nella finta vacca; e quando (il Minotauro) ci vide, si morse come colui che è sopraffatto dall'ira.",
+      "riga_fonte": 245,
+      "versi": {
+        "da": 10,
+        "a": 15
+      },
+      "terzine": {
+        "da": 4,
+        "a": 5,
+        "indici": [
+          4,
+          5
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 4-5 (vv. 10-15): similarità 0.23; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(il Minotauro)"
+      ]
+    },
+    {
+      "n": 4,
+      "testo": "Il mio maestro gridò verso di lui: «Forse credi che qui ci sia il duca d'Atene (Teseo), che nel mondo ti procurò la morte?",
+      "riga_fonte": 247,
+      "versi": {
+        "da": 16,
+        "a": 18
+      },
+      "terzine": {
+        "da": 6,
+        "a": 6,
+        "indici": [
+          6
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 6-6 (vv. 16-18): similarità 0.57; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Teseo)"
+      ]
+    },
+    {
+      "n": 5,
+      "testo": "Vattene via, bestia: infatti costui non viene seguendo le istruzioni di tua sorella (Arianna), ma va a vedere le vostre pene».",
+      "riga_fonte": 249,
+      "versi": {
+        "da": 19,
+        "a": 21
+      },
+      "terzine": {
+        "da": 7,
+        "a": 7,
+        "indici": [
+          7
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 7-7 (vv. 19-21): similarità 0.41; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Arianna)"
+      ]
+    },
+    {
+      "n": 6,
+      "testo": "Come il toro che si libera dai lacci nel momento in cui ha ricevuto il colpo mortale, e non riesce a camminare ma barcolla qua e là, così vidi che faceva il Minotauro; e il saggio Virgilio gridò: «Corri al passaggio: è bene che tu scenda, mentre il mostro è in preda alla furia».",
+      "riga_fonte": 251,
+      "versi": {
+        "da": 22,
+        "a": 27
+      },
+      "terzine": {
+        "da": 8,
+        "a": 9,
+        "indici": [
+          8,
+          9
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 8-9 (vv. 22-27): similarità 0.32; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 7,
+      "testo": "Così ci incamminammo giù per il dirupo di quelle pietre, che spesso si muovevano sotto i miei piedi per il peso cui non erano abituate.",
+      "riga_fonte": 253,
+      "versi": {
+        "da": 28,
+        "a": 30
+      },
+      "terzine": {
+        "da": 10,
+        "a": 10,
+        "indici": [
+          10
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 10-10 (vv. 28-30): similarità 0.44; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 8,
+      "testo": "Io andavo pensando, e Virgilio disse: «Tu pensi forse a questa frana, che è sorvegliata da quel mostro adirato che or ora ho ammansito.",
+      "riga_fonte": 255,
+      "versi": {
+        "da": 31,
+        "a": 33
+      },
+      "terzine": {
+        "da": 11,
+        "a": 11,
+        "indici": [
+          11
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 11-11 (vv. 31-33): similarità 0.37; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 9,
+      "testo": "Ora voglio che tu sappia che l'altra volta in cui discesi quaggiù nel basso Inferno, quella roccia non era ancora crollata.",
+      "riga_fonte": 257,
+      "versi": {
+        "da": 34,
+        "a": 36
+      },
+      "terzine": {
+        "da": 12,
+        "a": 12,
+        "indici": [
+          12
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 12-12 (vv. 34-36): similarità 0.45; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 10,
+      "testo": "Certo però poco prima, se capisco bene, che venisse Colui (Cristo risorto) che trasse dal I Cerchio gli spiriti dei patriarchi, la profonda valle fetida (l'Inferno) tremò da ogni parte, così che pensai che l'Universo sentisse amore, per il quale alcuni credono che il mondo più volte si sia convertito in caos; e in quell'istante questa vecchia roccia, qui e altrove, crollò.",
+      "riga_fonte": 259,
+      "versi": {
+        "da": 37,
+        "a": 45
+      },
+      "terzine": {
+        "da": 13,
+        "a": 15,
+        "indici": [
+          13,
+          14,
+          15
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 13-15 (vv. 37-45): similarità 0.36; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Cristo risorto)",
+        "(l'Inferno)"
+      ]
+    },
+    {
+      "n": 11,
+      "testo": "Ma spingi lo sguardo a valle, poiché si avvicina il fiume di sangue (Flegetonte) nel quale bolle chi nuoce agli altri per violenza».",
+      "riga_fonte": 261,
+      "versi": {
+        "da": 46,
+        "a": 48
+      },
+      "terzine": {
+        "da": 16,
+        "a": 16,
+        "indici": [
+          16
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 16-16 (vv. 46-48): similarità 0.25; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Flegetonte)"
+      ]
+    },
+    {
+      "n": 12,
+      "testo": "Oh cupidigia cieca e ira folle, che ci spingi così tanto nella nostra breve vita e poi in quella eterna ci immergi così atrocemente!",
+      "riga_fonte": 263,
+      "versi": {
+        "da": 49,
+        "a": 51
+      },
+      "terzine": {
+        "da": 17,
+        "a": 17,
+        "indici": [
+          17
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 17-17 (vv. 49-51): similarità 0.41; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 13,
+      "testo": "Io vidi un ampio fossato a forma semicircolare, poiché circonda tutta la zona piana, proprio come mi aveva detto la mia guida;",
+      "riga_fonte": 265,
+      "versi": {
+        "da": 52,
+        "a": 54
+      },
+      "terzine": {
+        "da": 18,
+        "a": 18,
+        "indici": [
+          18
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 18-18 (vv. 52-54): similarità 0.19; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 14,
+      "testo": "e tra la base della roccia e il fossato correvano in fila dei centauri, armati di arco e frecce, proprio come erano soliti nel mondo andare a caccia.",
+      "riga_fonte": 267,
+      "versi": {
+        "da": 55,
+        "a": 57
+      },
+      "terzine": {
+        "da": 19,
+        "a": 19,
+        "indici": [
+          19
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 19-19 (vv. 55-57): similarità 0.32; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 15,
+      "testo": "Vedendoci scendere, ciascuno di loro si fermò e dalla schiera ne uscirono tre, con gli archi e le frecce che prima avevano scelto;",
+      "riga_fonte": 269,
+      "versi": {
+        "da": 58,
+        "a": 60
+      },
+      "terzine": {
+        "da": 20,
+        "a": 20,
+        "indici": [
+          20
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 20-20 (vv. 58-60): similarità 0.37; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 16,
+      "testo": "e uno gridò da lontano: «A quale pena venite voi che scendete la china? Ditecelo da lì, altrimenti scaglio una freccia».",
+      "riga_fonte": 271,
+      "versi": {
+        "da": 61,
+        "a": 63
+      },
+      "terzine": {
+        "da": 21,
+        "a": 21,
+        "indici": [
+          21
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 21-21 (vv. 61-63): similarità 0.25; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 17,
+      "testo": "Il mio maestro gli disse: «Daremo la risposta a Chirone, quando saremo vicini a lui: il tuo desiderio fu sempre così impulsivo e a tuo danno».",
+      "riga_fonte": 273,
+      "versi": {
+        "da": 64,
+        "a": 66
+      },
+      "terzine": {
+        "da": 22,
+        "a": 22,
+        "indici": [
+          22
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 22-22 (vv. 64-66): similarità 0.32; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 18,
+      "testo": "Poi Virgilio mi prese per un braccio e disse: «Quello è Nesso, che morì per la bella Deianira e si vendicò da se stesso.",
+      "riga_fonte": 275,
+      "versi": {
+        "da": 67,
+        "a": 69
+      },
+      "terzine": {
+        "da": 23,
+        "a": 23,
+        "indici": [
+          23
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 23-23 (vv. 67-69): similarità 0.53; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 19,
+      "testo": "E quello al centro, che si guarda il petto, è il grande Chirone, che fu precettore di Achille; l'altro è Folo, che fu così pieno d'ira.",
+      "riga_fonte": 277,
+      "versi": {
+        "da": 70,
+        "a": 72
+      },
+      "terzine": {
+        "da": 24,
+        "a": 24,
+        "indici": [
+          24
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 24-24 (vv. 70-72): similarità 0.29; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 20,
+      "testo": "Intorno al fiume vanno a migliaia, colpendo con frecce ogni anima che esca dal sangue più di quanto la sua colpa le ha assegnato».",
+      "riga_fonte": 279,
+      "versi": {
+        "da": 73,
+        "a": 75
+      },
+      "terzine": {
+        "da": 25,
+        "a": 25,
+        "indici": [
+          25
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 25-25 (vv. 73-75): similarità 0.27; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 21,
+      "testo": "Noi ci avvicinammo a quelle agili belve: Chirone prese una freccia e con la cocca spinse la barba indietro sulle mascelle.",
+      "riga_fonte": 281,
+      "versi": {
+        "da": 76,
+        "a": 78
+      },
+      "terzine": {
+        "da": 26,
+        "a": 26,
+        "indici": [
+          26
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 26-26 (vv. 76-78): similarità 0.41; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 22,
+      "testo": "Dopo essersi scoperto la grande bocca, disse ai compagni: «Vi siete accorti che quello dietro (Dante) muove quello che tocca?",
+      "riga_fonte": 283,
+      "versi": {
+        "da": 79,
+        "a": 81
+      },
+      "terzine": {
+        "da": 27,
+        "a": 27,
+        "indici": [
+          27
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 27-27 (vv. 79-81): similarità 0.46; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Dante)"
+      ]
+    },
+    {
+      "n": 23,
+      "testo": "I piedi dei morti, di solito, non fanno così». E il mio buon maestro, che era già vicino al suo petto dove le due nature (umana e equina) sono unite, rispose: «Certo, Dante è vivo e io devo mostrare solo a lui la valle oscura; la necessità lo spinge qui, non il piacere.",
+      "riga_fonte": 285,
+      "versi": {
+        "da": 82,
+        "a": 87
+      },
+      "terzine": {
+        "da": 28,
+        "a": 29,
+        "indici": [
+          28,
+          29
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 28-29 (vv. 82-87): similarità 0.36; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(umana e equina)"
+      ]
+    },
+    {
+      "n": 24,
+      "testo": "Una persona (Beatrice) che lasciò il suo scanno in Paradiso mi affidò questo nuovo compito: lui non è un ladrone, né io un malfattore.",
+      "riga_fonte": 287,
+      "versi": {
+        "da": 88,
+        "a": 90
+      },
+      "terzine": {
+        "da": 30,
+        "a": 30,
+        "indici": [
+          30
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 30-30 (vv. 88-90): similarità 0.09; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Beatrice)"
+      ]
+    },
+    {
+      "n": 25,
+      "testo": "Ma per quella potenza per cui io muovo i miei passi per un cammino così arduo, dacci uno dei tuoi centauri a cui possiamo stare vicini, perché ci mostri il punto in cui si guada il fiume e perché porti Dante sulla groppa, visto che lui non è uno spirito che può volare a mezz'aria».",
+      "riga_fonte": 289,
+      "versi": {
+        "da": 91,
+        "a": 96
+      },
+      "terzine": {
+        "da": 31,
+        "a": 32,
+        "indici": [
+          31,
+          32
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 31-32 (vv. 91-96): similarità 0.23; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 26,
+      "testo": "Chirone si voltò alla sua destra e disse a Nesso: «Torna indietro, e guidali, e fa' spostare quelli che vi ostacolano».",
+      "riga_fonte": 291,
+      "versi": {
+        "da": 97,
+        "a": 99
+      },
+      "terzine": {
+        "da": 33,
+        "a": 33,
+        "indici": [
+          33
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 33-33 (vv. 97-99): similarità 0.44; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 27,
+      "testo": "Allora ci muovemmo seguendo quella guida fidata, lungo l'argine del fiume di sangue dove i dannati emettevano alte grida.",
+      "riga_fonte": 293,
+      "versi": {
+        "da": 100,
+        "a": 102
+      },
+      "terzine": {
+        "da": 34,
+        "a": 34,
+        "indici": [
+          34
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 34-34 (vv. 100-102): similarità 0.19; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 28,
+      "testo": "Io vidi anime immerse fino alle ciglia; e il gran centauro disse: «Sono tiranni, che offesero gli altri nella persona e negli averi.",
+      "riga_fonte": 295,
+      "versi": {
+        "da": 103,
+        "a": 105
+      },
+      "terzine": {
+        "da": 35,
+        "a": 35,
+        "indici": [
+          35
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 35-35 (vv. 103-105): similarità 0.30; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 29,
+      "testo": "Qui ci si pente dei danni inferti spietatamente; qui c'è Alessandro, e il feroce Dionisio che diede anni dolorosi alla Sicilia.",
+      "riga_fonte": 297,
+      "versi": {
+        "da": 106,
+        "a": 108
+      },
+      "terzine": {
+        "da": 36,
+        "a": 36,
+        "indici": [
+          36
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 36-36 (vv. 106-108): similarità 0.49; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 30,
+      "testo": "E quel dannato che ha capelli così neri è Ezzelino (da Romano); l'altro che invece è biondo è Òbizzo d'Este, il quale veramente fu ucciso dal figliastro nel mondo terreno». Allora mi rivolsi al poeta, e lui disse: «Questi sia la tua prima guida, io sarò la seconda».",
+      "riga_fonte": 299,
+      "versi": {
+        "da": 109,
+        "a": 114
+      },
+      "terzine": {
+        "da": 37,
+        "a": 38,
+        "indici": [
+          37,
+          38
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 37-38 (vv. 109-114): similarità 0.30; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(da Romano)"
+      ]
+    },
+    {
+      "n": 31,
+      "testo": "Poco dopo il centauro si fermò presso dei dannati che sembravano uscire dal bulicame (sangue bollente) fino alla gola.",
+      "riga_fonte": 301,
+      "versi": {
+        "da": 115,
+        "a": 117
+      },
+      "terzine": {
+        "da": 39,
+        "a": 39,
+        "indici": [
+          39
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 39-39 (vv. 115-117): similarità 0.26; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(sangue bollente)"
+      ]
+    },
+    {
+      "n": 32,
+      "testo": "Ci mostrò un'ombra isolata da un lato, dicendo: «Quello (Guido di Montfort) trafisse in chiesa il cuore che ancora oggi si venera sul Tamigi (Enrico, nipote del re d'Inghilterra)».",
+      "riga_fonte": 303,
+      "versi": {
+        "da": 118,
+        "a": 120
+      },
+      "terzine": {
+        "da": 40,
+        "a": 40,
+        "indici": [
+          40
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 40-40 (vv. 118-120): similarità 0.13; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Guido di Montfort)",
+        "(Enrico, nipote del re d'Inghilterra)"
+      ]
+    },
+    {
+      "n": 33,
+      "testo": "Poi vidi dannati che tenevano fuori dal fiume la testa e tutto il petto; e di questi ne riconobbi alquanti.",
+      "riga_fonte": 305,
+      "versi": {
+        "da": 121,
+        "a": 123
+      },
+      "terzine": {
+        "da": 41,
+        "a": 41,
+        "indici": [
+          41
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 41-41 (vv. 121-123): similarità 0.30; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 34,
+      "testo": "In quel punto il sangue diventava sempre più basso, così che cuoceva solo i piedi dei dannati; e noi guadammo il fiume da quella parte.",
+      "riga_fonte": 307,
+      "versi": {
+        "da": 124,
+        "a": 126
+      },
+      "terzine": {
+        "da": 42,
+        "a": 42,
+        "indici": [
+          42
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 42-42 (vv. 124-126): similarità 0.23; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 35,
+      "testo": "Il centauro disse: «Così come tu vedi, da questa parte, che il bulicame (liquido bollente) man mano si abbassa, voglio che tu creda che che dall'altra parte il fiume abbassa progressivamente il fondale, finché raggiunge il punto dove i tiranni gemono.",
+      "riga_fonte": 309,
+      "versi": {
+        "da": 127,
+        "a": 132
+      },
+      "terzine": {
+        "da": 43,
+        "a": 44,
+        "indici": [
+          43,
+          44
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 43-44 (vv. 127-132): similarità 0.31; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(liquido bollente)"
+      ]
+    },
+    {
+      "n": 36,
+      "testo": "La divina giustizia da quel lato punisce Attila, che fu flagello sulla Terra, e Pirro e Sesto (Pompeo); e in eterno spreme fuori le lacrime, schiuse dal bollore, di Rinieri da Corneto, di Rinieri dei Pazzi, che fecero tanta guerra alle strade (come ladroni)». Poi si voltò e ripassò il pantano (fiume).",
+      "riga_fonte": 311,
+      "versi": {
+        "da": 133,
+        "a": 139
+      },
+      "terzine": {
+        "da": 45,
+        "a": 47,
+        "indici": [
+          45,
+          46,
+          47
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 45-47 (vv. 133-139): similarità 0.48; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Pompeo)",
+        "(come ladroni)",
+        "(fiume)"
+      ]
+    }
+  ],
+  "terzina_to_paragrafo": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    10,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    23,
+    24,
+    25,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    35,
+    36,
+    36,
+    36
+  ],
+  "copertura": {
+    "versi_coperti": "1-139",
+    "buchi": [],
+    "sovrapposizioni": []
+  }
+}

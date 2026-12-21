@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"... Pàrtiti, bestia, ché questi non vene",
+        "ammaestrato dalla tua sorella,",
+        "ma vassi per veder le vostre pene...\""
+      ],
+      "testo": "\"... Pàrtiti, bestia, ché questi non vene\nammaestrato dalla tua sorella,\nma vassi per veder le vostre pene...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "delete",
+          "epigrafe": "\"...",
+          "testo_verso": ""
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "bestia,",
+          "testo_verso": "bestia:"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "dalla",
+          "testo_verso": "da la"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "pene...\"",
+          "testo_verso": "pene»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "...e tra 'l piè de la ripa ed essa, in traccia",
+        "corrien centauri, armati di saette,",
+        "come solien nel mondo andare a caccia..."
+      ],
+      "testo": "...e tra 'l piè de la ripa ed essa, in traccia\ncorrien centauri, armati di saette,\ncome solien nel mondo andare a caccia...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "...e",
+          "testo_verso": "e"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "caccia...",
+          "testo_verso": "caccia."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Io vidi gente sotto infino al ciglio;",
+        "e 'l gran centauro disse: \"E' son tiranni",
+        "che dier nel sangue e ne l'aver di piglio...\""
+      ],
+      "testo": "Io vidi gente sotto infino al ciglio;\ne 'l gran centauro disse: \"E' son tiranni\nche dier nel sangue e ne l'aver di piglio...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "\"E'",
+          "testo_verso": "«E’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "l'aver",
+          "testo_verso": "l’aver"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "piglio...\"",
+          "testo_verso": "piglio."
+        }
+      ]
+    }
+  ]
+}

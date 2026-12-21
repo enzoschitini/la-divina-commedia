@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      346,
+      354
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9127500.jpg?281",
+      "didascalia": "G. Stradano, Le Malebolge (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XVIII",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image principale",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        346,
+        348
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-le-malebolge-1587.jpg",
+        "width": 281,
+        "height": 352,
+        "size_bytes": 37809,
+        "sha256": "de11587a2eee06e134da49a54c2d7d52b5860730dc66b81c385e86b99569508a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448852.jpg",
+      "didascalia": "G. Doré, I seduttori",
+      "alt": "Picture",
+      "sezione": "La I Bolgia: ruffiani e seduttori (19-39)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        349,
+        351
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "La I Bolgia: ruffiani e seduttori"
+      },
+      "sezione_pagina": "La I Bolgia: ruffiani e seduttori",
+      "aggiunti": {
+        "file": "02_dore-seduttori.jpg",
+        "width": 277,
+        "height": 201,
+        "size_bytes": 32427,
+        "sha256": "c0261078acda47463a17958c35fbb4fdb1d485b9191cc56c3d0865456cdcefe1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448885.jpg",
+      "didascalia": "G. Doré, Gli adulatori della II Bolgia",
+      "alt": "Picture",
+      "sezione": "I seduttori: Giasone (67-99)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        352,
+        354
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "I seduttori: Giasone"
+      },
+      "sezione_pagina": "I seduttori: Giasone",
+      "aggiunti": {
+        "file": "03_dore-gli-adulatori-della-ii-bolgia.jpg",
+        "width": 236,
+        "height": 304,
+        "size_bytes": 33528,
+        "sha256": "1306451d0ae74b6239e408bdd8ff66fe4282dad99bc51a7baecc8397970c8144",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

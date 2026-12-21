@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      323,
+      338
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4055757.jpg?270",
+      "didascalia": "Chirone con Achille (affresco a Napoli)",
+      "alt": null,
+      "sezione": "intestazione, subito sotto il titolo (accanto alle citazioni)",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA PRINCIPALE (og:image, prima della lista)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        323,
+        326
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_chirone-con-achille-affresco-napoli.jpg",
+        "width": 269,
+        "height": 280,
+        "size_bytes": 25759,
+        "sha256": "6f659ad6072295adb2fd4f5f646d0fbd246c3049ace46d575be9655c44f69b8b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448080.jpg",
+      "didascalia": "G. Doré, Il Minotauro",
+      "alt": null,
+      "sezione": "Il Minotauro (1-30)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        327,
+        330
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Il Minotauro"
+      },
+      "sezione_pagina": "Il Minotauro",
+      "aggiunti": {
+        "file": "02_dore-il-minotauro.jpg",
+        "width": 203,
+        "height": 252,
+        "size_bytes": 26706,
+        "sha256": "35400064b8829f2f684fa2ee821f9774543ff3a6a24d33f170f084b85da02977",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/550097.jpg?200",
+      "didascalia": "Il Flegetonte (an. fior., 1400 ca.)",
+      "alt": null,
+      "sezione": "Il Flegetonte e i centauri (49-75)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        331,
+        334
+      ],
+      "riga_didascalia_nel_testo": 41,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Il Flegetonte e i centauri"
+      },
+      "sezione_pagina": "Il Flegetonte e i centauri",
+      "aggiunti": {
+        "file": "03_il-flegetonte-an-fior-1400-ca.jpg",
+        "width": 200,
+        "height": 288,
+        "size_bytes": 31438,
+        "sha256": "3630b785cd7303109bc490b4b2d008c8ce33fa569093c533e91fc2317b03ef7c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/446982.jpg?250",
+      "didascalia": "Il centauro Nesso (min. ferrarese, XV sec.)",
+      "alt": null,
+      "sezione": "Nesso mostra a Dante i violenti (100-139)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        335,
+        338
+      ],
+      "riga_didascalia_nel_testo": 51,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Nesso mostra a Dante i violenti"
+      },
+      "sezione_pagina": "Nesso mostra a Dante i violenti",
+      "aggiunti": {
+        "file": "04_il-centauro-nesso-min-ferrarese-xv-sec.jpg",
+        "width": 250,
+        "height": 186,
+        "size_bytes": 23843,
+        "sha256": "76afa8f3ed36975aa7d10cca93f3e94419fab298820616c1870a64c17b83c1cd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

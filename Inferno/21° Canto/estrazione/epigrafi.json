@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      4,
+      14
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "...e vidi dietro a noi un diavol nero",
+        "correndo su per lo scoglio venire.",
+        "Ahi quant'elli era ne l'aspetto fero! ..."
+      ],
+      "testo": "...e vidi dietro a noi un diavol nero\ncorrendo su per lo scoglio venire.\nAhi quant'elli era ne l'aspetto fero! ...",
+      "righe_fonte": [
+        4,
+        6
+      ],
+      "versi_riferimento": {
+        "da": 29,
+        "a": 31
+      },
+      "terzina": 10,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 29,
+          "tipo": "replace",
+          "epigrafe": "...e",
+          "testo_verso": "e"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "quant'elli",
+          "testo_verso": "quant’elli"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "l'aspetto",
+          "testo_verso": "l’aspetto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 31,
+          "tipo": "delete",
+          "epigrafe": "...",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Allor li fu l'orgoglio sì caduto,",
+        "ch'e' si lasciò cascar l'uncino a' piedi,",
+        "e disse a li altri: \"Omai non sia feruto\"..."
+      ],
+      "testo": "Allor li fu l'orgoglio sì caduto,\nch'e' si lasciò cascar l'uncino a' piedi,\ne disse a li altri: \"Omai non sia feruto\"...",
+      "righe_fonte": [
+        8,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 85,
+        "a": 87
+      },
+      "terzina": 29,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 85,
+          "tipo": "replace",
+          "epigrafe": "l'orgoglio",
+          "testo_verso": "l’orgoglio"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 86,
+          "tipo": "replace",
+          "epigrafe": "ch'e'",
+          "testo_verso": "ch’e’"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 86,
+          "tipo": "replace",
+          "epigrafe": "l'uncino a'",
+          "testo_verso": "l’uncino a’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 87,
+          "tipo": "replace",
+          "epigrafe": "\"Omai",
+          "testo_verso": "«Omai"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 87,
+          "tipo": "replace",
+          "epigrafe": "feruto\"...",
+          "testo_verso": "feruto»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Ed elli a me: \"Non vo' che tu paventi;",
+        "lasciali digrignar pur a lor senno,",
+        "ch'e' fanno ciò per li lessi dolenti..."
+      ],
+      "testo": "Ed elli a me: \"Non vo' che tu paventi;\nlasciali digrignar pur a lor senno,\nch'e' fanno ciò per li lessi dolenti...",
+      "righe_fonte": [
+        12,
+        14
+      ],
+      "versi_riferimento": {
+        "da": 133,
+        "a": 135
+      },
+      "terzina": 45,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 133,
+          "tipo": "replace",
+          "epigrafe": "\"Non vo'",
+          "testo_verso": "«Non vo’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 135,
+          "tipo": "replace",
+          "epigrafe": "ch'e'",
+          "testo_verso": "ch’e’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 135,
+          "tipo": "replace",
+          "epigrafe": "dolenti...",
+          "testo_verso": "dolenti»."
+        }
+      ]
+    }
+  ]
+}

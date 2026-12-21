@@ -1,0 +1,111 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      311,
+      316
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [
+    3,
+    36,
+    51
+  ],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2041273.jpg?248",
+      "didascalia": "W. Blake, Struttura morale dell'Inferno",
+      "alt": "Picture",
+      "sezione": "testata della pagina, sotto il titolo",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; copertina principale (ogImage)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        311,
+        312
+      ],
+      "posizione_originale": "sezione \"testata della pagina, sotto il titolo\" | [og:image; copertina principale (ogImage)]",
+      "riga_didascalia_nel_testo": 4,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-struttura-morale-dell-inferno.jpg",
+        "width": 247,
+        "height": 348,
+        "size_bytes": 22386,
+        "sha256": "9ed5da2b67a94697fc9291f0c7fda37d955d64c0927a08636d4408583acbb3ae",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448004.jpg",
+      "didascalia": "G. Doré, La tomba di papa Anastasio",
+      "alt": "Picture",
+      "sezione": "La suddivisione morale del basso Inferno (13-66)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        313,
+        314
+      ],
+      "posizione_originale": "sezione \"La suddivisione morale del basso Inferno (13-66)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 2,
+        "titolo": "La suddivisione morale del basso Inferno"
+      },
+      "sezione_pagina": "La suddivisione morale del basso Inferno",
+      "aggiunti": {
+        "file": "02_dore-la-tomba-di-papa-anastasio.jpg",
+        "width": 225,
+        "height": 284,
+        "size_bytes": 37935,
+        "sha256": "d759d67bda5a0289b82c6585551db871332f002219ed5dfd6fdbfd4c6b56ab31",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304355904.jpg",
+      "didascalia": "R. Sanzio, Aristotele",
+      "alt": "Picture",
+      "sezione": "La natura del peccato degli usurai (91-115)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        315,
+        316
+      ],
+      "posizione_originale": "sezione \"La natura del peccato degli usurai (91-115)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 52,
+      "episodio": {
+        "indice": 4,
+        "titolo": "La natura del peccato degli usurai"
+      },
+      "sezione_pagina": "La natura del peccato degli usurai",
+      "aggiunti": {
+        "file": "03_sanzio-aristotele.jpg",
+        "width": 173,
+        "height": 251,
+        "size_bytes": 30479,
+        "sha256": "26238e6791b62c79d68173d59b350bc517921ef24beaf1170f9c1a98515baff9",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

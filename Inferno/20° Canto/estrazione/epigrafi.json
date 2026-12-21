@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      14
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Come 'l viso mi scese in lor più basso,",
+        "mirabilmente apparve esser travolto",
+        "ciascun tra 'l mento e 'l principio del casso..."
+      ],
+      "testo": "Come 'l viso mi scese in lor più basso,\nmirabilmente apparve esser travolto\nciascun tra 'l mento e 'l principio del casso...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 10,
+        "a": 12
+      },
+      "terzina": 4,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 10,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "casso...",
+          "testo_verso": "casso;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Manto fu, che cercò per terre molte;",
+        "poscia si puose là dove nacqu'io;",
+        "onde un poco mi piace che m'ascolte...\""
+      ],
+      "testo": "\"...Manto fu, che cercò per terre molte;\nposcia si puose là dove nacqu'io;\nonde un poco mi piace che m'ascolte...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "\"...Manto",
+          "testo_verso": "Manto"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 56,
+          "tipo": "replace",
+          "epigrafe": "nacqu'io;",
+          "testo_verso": "nacqu’io;"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "m'ascolte...\"",
+          "testo_verso": "m’ascolte."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"... Euripilo ebbe nome, e così 'l canta",
+        "l'alta mia tragedìa in alcun loco;",
+        "ben lo sai tu che la sai tutta quanta...\""
+      ],
+      "testo": "\"... Euripilo ebbe nome, e così 'l canta\nl'alta mia tragedìa in alcun loco;\nben lo sai tu che la sai tutta quanta...\"",
+      "righe_fonte": [
+        12,
+        14
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "delete",
+          "epigrafe": "\"...",
+          "testo_verso": ""
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "l'alta",
+          "testo_verso": "l’alta"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "loco;",
+          "testo_verso": "loco:"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "quanta...\"",
+          "testo_verso": "quanta."
+        }
+      ]
+    }
+  ]
+}

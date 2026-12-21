@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      4,
+      13
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Lo duca mio di subito mi prese,",
+        "come la madre ch'al romore è desta",
+        "e vede presso a sé le fiamme accese..."
+      ],
+      "testo": "Lo duca mio di subito mi prese,\ncome la madre ch'al romore è desta\ne vede presso a sé le fiamme accese...",
+      "righe_fonte": [
+        4,
+        6
+      ],
+      "versi_riferimento": {
+        "da": 37,
+        "a": 39
+      },
+      "terzina": 13,
+      "verifica": {
+        "similarita": 0.987,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 37,
+          "tipo": "replace",
+          "epigrafe": "subito",
+          "testo_verso": "sùbito"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 38,
+          "tipo": "replace",
+          "epigrafe": "ch'al",
+          "testo_verso": "ch’al"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 39,
+          "tipo": "replace",
+          "epigrafe": "accese...",
+          "testo_verso": "accese,"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "E un che 'ntese la parola tosca,",
+        "di retro a noi gridò: \"Tenete i piedi,",
+        "voi che correte sì per l'aura fosca! ...\""
+      ],
+      "testo": "E un che 'ntese la parola tosca,\ndi retro a noi gridò: \"Tenete i piedi,\nvoi che correte sì per l'aura fosca! ...\"",
+      "righe_fonte": [
+        8,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 76,
+        "a": 78
+      },
+      "terzina": 26,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 76,
+          "tipo": "replace",
+          "epigrafe": "'ntese",
+          "testo_verso": "’ntese"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 77,
+          "tipo": "replace",
+          "epigrafe": "\"Tenete",
+          "testo_verso": "«Tenete"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 78,
+          "tipo": "replace",
+          "epigrafe": "l'aura",
+          "testo_verso": "l’aura"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 78,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Io cominciai: \"O frati, i vostri mali...\";",
+        "ma più non dissi, ch'a l'occhio mi corse",
+        "un, crucifisso in terra con tre pali..."
+      ],
+      "testo": "Io cominciai: \"O frati, i vostri mali...\";\nma più non dissi, ch'a l'occhio mi corse\nun, crucifisso in terra con tre pali...",
+      "righe_fonte": [
+        11,
+        13
+      ],
+      "versi_riferimento": {
+        "da": 109,
+        "a": 111
+      },
+      "terzina": 37,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 109,
+          "tipo": "replace",
+          "epigrafe": "\"O",
+          "testo_verso": "«O"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 109,
+          "tipo": "replace",
+          "epigrafe": "mali...\";",
+          "testo_verso": "mali...»;"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 110,
+          "tipo": "replace",
+          "epigrafe": "ch'a l'occhio",
+          "testo_verso": "ch’a l’occhio"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 111,
+          "tipo": "replace",
+          "epigrafe": "pali...",
+          "testo_verso": "pali."
+        }
+      ]
+    }
+  ]
+}

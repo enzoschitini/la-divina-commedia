@@ -1,0 +1,120 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 87,
+      "colonna": 169,
+      "sezione": "Note e passi controversi",
+      "categoria": "sospetto_refuso",
+      "originale": "giorni",
+      "contesto": "che il nutrimento per tutti i giorni della tua vita»), dove il lav",
+      "correzione_suggerita": "gironi",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 346,
+      "dettaglio": "'XXVII' -> Paradiso XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 349,
+      "dettaglio": "'VIII' -> Inferno VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe '\"Lo' contro Testo (v. 10) '«Lo'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 's'ausi' contro Testo (v. 11) 's’ausi'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 8,
+      "dettaglio": "epigrafe 'triste' contro Testo (v. 12) 'tristo'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 8,
+      "dettaglio": "epigrafe 'riguardo\" ...' contro Testo (v. 12) 'riguardo».'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 12,
+      "dettaglio": "epigrafe '\"...' contro Testo (v. 52) ''"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 12,
+      "dettaglio": "epigrafe 'ond'ogne' contro Testo (v. 52) 'ond’ogne'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'l'omo' contro Testo (v. 53) 'l’omo'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe ''n' contro Testo (v. 53) '’n'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'imborsa...\"' contro Testo (v. 54) 'imborsa.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 18,
+      "dettaglio": "epigrafe '\"...' contro Testo (v. 112) ''"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 18,
+      "dettaglio": "epigrafe 'oramai' contro Testo (v. 112) 'oramai,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 18,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 112) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 19,
+      "dettaglio": "epigrafe 'l'orizzonta,' contro Testo (v. 113) 'l’orizzonta,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 20,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 114) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 20,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 114) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 20,
+      "dettaglio": "epigrafe 'giace... \"' contro Testo (v. 114) 'giace,'"
+    },
+    {
+      "tipo": "nota_senza_riferimento_ai_versi",
+      "riga_fonte": 81,
+      "dettaglio": "nessun 'v./vv. N' né '(N)' trovato"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

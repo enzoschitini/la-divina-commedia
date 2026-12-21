@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      346,
+      354
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/441033.jpg?306",
+      "didascalia": "Gli usurai (min. ferrarese, XV sec.)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XVII",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image principale",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        346,
+        348
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_gli-usurai-min-ferrarese-xv-sec.jpg",
+        "width": 306,
+        "height": 288,
+        "size_bytes": 42591,
+        "sha256": "53388e789f6fcb7dd334932c2d1fbfa8f77ddd9c5ac2ee4fb50a3975de238102",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448734.jpg",
+      "didascalia": "G. Doré, Gerione",
+      "alt": "Picture",
+      "sezione": "Dante va a osservare gli usurai (34-75)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        349,
+        351
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Dante va a osservare gli usurai"
+      },
+      "sezione_pagina": "Dante va a osservare gli usurai",
+      "aggiunti": {
+        "file": "02_dore-gerione.jpg",
+        "width": 230,
+        "height": 222,
+        "size_bytes": 28978,
+        "sha256": "1f709cd28b5a88c315004b22bc725147491ed1f2cc84f194e54dd012367713f4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448763.jpg",
+      "didascalia": "G. Doré, Il volo di Gerione",
+      "alt": "Picture",
+      "sezione": "Discesa alle Malebolge in groppa a Gerione (76-133)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        352,
+        354
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Discesa alle Malebolge in groppa a Gerione"
+      },
+      "sezione_pagina": "Discesa alle Malebolge in groppa a Gerione",
+      "aggiunti": {
+        "file": "03_dore-il-volo-di-gerione.jpg",
+        "width": 199,
+        "height": 266,
+        "size_bytes": 30259,
+        "sha256": "c08f8a47c2a9024dbc19284f3870e5107e7ab5ea687ce318652f9da88f6a1046",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

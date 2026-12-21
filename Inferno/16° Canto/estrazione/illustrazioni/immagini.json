@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      350,
+      358
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1266706.jpg?266",
+      "didascalia": "G. Stradano, I tre fiorentini sodomiti (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XVI",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image principale",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        350,
+        352
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-tre-fiorentini-sodomiti-1587.jpg",
+        "width": 265,
+        "height": 336,
+        "size_bytes": 30008,
+        "sha256": "3aee8828a57448a65a8d34beda6ee23f1ebc2211a7a88c80b80285ed76feea85",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3845486.jpg?256",
+      "didascalia": "Anonimo fiorentino, I tre sodomiti (1330)",
+      "alt": "Picture",
+      "sezione": "Colloquio coi tre sodomiti fiorentini (28-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        353,
+        355
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Colloquio coi tre sodomiti fiorentini"
+      },
+      "sezione_pagina": "Colloquio coi tre sodomiti fiorentini",
+      "aggiunti": {
+        "file": "02_anonimo-fiorentino-tre-sodomiti-1330.jpg",
+        "width": 256,
+        "height": 225,
+        "size_bytes": 18924,
+        "sha256": "64583a0889918afed68d2385c122635a5823f7b932474d1a153b948979035e56",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9855506.jpg?214",
+      "didascalia": "A. Vellutello, Gerione (1534)",
+      "alt": "Picture",
+      "sezione": "La corda di Dante e l'arrivo di Gerione (91-136)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        356,
+        358
+      ],
+      "riga_didascalia_nel_testo": 41,
+      "episodio": {
+        "indice": 4,
+        "titolo": "La corda di Dante e l'arrivo di Gerione"
+      },
+      "sezione_pagina": "La corda di Dante e l'arrivo di Gerione",
+      "aggiunti": {
+        "file": "03_vellutello-gerione-1534.jpg",
+        "width": 214,
+        "height": 261,
+        "size_bytes": 31374,
+        "sha256": "ec63b3db217e464fe1ef927ecff20ab42a399412f582654b371a532ac76bac82",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

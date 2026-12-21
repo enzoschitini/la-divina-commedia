@@ -1,0 +1,196 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Link interni",
+    "righe": [
+      340,
+      349
+    ]
+  },
+  "regola": "Solo dati della fonte: testo e URL dei link interni; cantica/canto ricavati dall'URL. Nessuna classificazione persona/luogo: la fonte non la fornisce. 'occorrenze_righe' = righe di content.txt (prima di RISORSE) in cui compare il testo del link (parola intera, senza distinguere maiuscole; 'A / B' cerca entrambi; se il testo non compare si prova lo slug dell'URL).",
+  "voci": [
+    {
+      "testo": "Malebranche",
+      "url": "https://divinacommedia.weebly.com/malebranche.html",
+      "slug": "malebranche",
+      "riga_fonte": 340,
+      "termini_cercati": [
+        "Malebranche"
+      ],
+      "occorrenze_righe": [
+        17,
+        22,
+        30,
+        35,
+        43,
+        45,
+        47,
+        49,
+        203,
+        292,
+        302
+      ],
+      "n_occorrenze": 11,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Virgilio",
+      "url": "https://divinacommedia.weebly.com/virgilio.html",
+      "slug": "virgilio",
+      "riga_fonte": 341,
+      "termini_cercati": [
+        "Virgilio"
+      ],
+      "occorrenze_righe": [
+        17,
+        21,
+        22,
+        27,
+        30,
+        35,
+        38,
+        43,
+        49,
+        291
+      ],
+      "n_occorrenze": 10,
+      "tipo": "voce"
+    },
+    {
+      "testo": "VIII Cerchio",
+      "url": "https://divinacommedia.weebly.com/malebolge.html",
+      "slug": "malebolge",
+      "riga_fonte": 342,
+      "termini_cercati": [
+        "VIII Cerchio"
+      ],
+      "occorrenze_righe": [
+        17
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "barattieri",
+      "url": "https://divinacommedia.weebly.com/barattieri.html",
+      "slug": "barattieri",
+      "riga_fonte": 343,
+      "termini_cercati": [
+        "barattieri"
+      ],
+      "occorrenze_righe": [
+        3,
+        17,
+        29,
+        35,
+        43,
+        47
+      ],
+      "n_occorrenze": 6,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Malacoda",
+      "url": "https://divinacommedia.weebly.com/malacoda.html",
+      "slug": "malacoda",
+      "riga_fonte": 344,
+      "termini_cercati": [
+        "Malacoda"
+      ],
+      "occorrenze_righe": [
+        27,
+        43,
+        58
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Nino Visconti",
+      "url": "https://divinacommedia.weebly.com/nino-visconti.html",
+      "slug": "nino-visconti",
+      "riga_fonte": 345,
+      "termini_cercati": [
+        "Nino Visconti"
+      ],
+      "occorrenze_righe": [
+        30,
+        296
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "falsari",
+      "url": "https://divinacommedia.weebly.com/falsari.html",
+      "slug": "falsari",
+      "riga_fonte": 349,
+      "termini_cercati": [
+        "falsari"
+      ],
+      "occorrenze_righe": [
+        49
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    }
+  ],
+  "rimandi_a_canti": [
+    {
+      "testo": "precedente",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-xxi.html",
+      "slug": "inferno-canto-xxi",
+      "riga_fonte": 346,
+      "termini_cercati": [
+        "precedente"
+      ],
+      "occorrenze_righe": [
+        43,
+        49,
+        52
+      ],
+      "n_occorrenze": 3,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "XXI",
+      "canto_numero": 21,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "Canto XXIII",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-xxiii.html",
+      "slug": "inferno-canto-xxiii",
+      "riga_fonte": 347,
+      "termini_cercati": [
+        "Canto XXIII"
+      ],
+      "occorrenze_righe": [
+        43
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "XXIII",
+      "canto_numero": 23,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "Canto XXX",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-xxx.html",
+      "slug": "inferno-canto-xxx",
+      "riga_fonte": 348,
+      "termini_cercati": [
+        "Canto XXX"
+      ],
+      "occorrenze_righe": [
+        49
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "XXX",
+      "canto_numero": 30,
+      "testo_ambiguo": true
+    }
+  ]
+}

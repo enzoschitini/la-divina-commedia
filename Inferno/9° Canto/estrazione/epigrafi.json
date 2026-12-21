@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      6,
+      22
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"Vegna Medusa: sì 'l farem di smalto\",",
+        "dicevan tutte riguardando in giuso;",
+        "\"mal non vengiammo in Teseo l'assalto\"..."
+      ],
+      "testo": "\"Vegna Medusa: sì 'l farem di smalto\",\ndicevan tutte riguardando in giuso;\n\"mal non vengiammo in Teseo l'assalto\"...",
+      "righe_fonte": [
+        6,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 52,
+        "a": 54
+      },
+      "terzina": 18,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "\"Vegna",
+          "testo_verso": "«Vegna"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "smalto\",",
+          "testo_verso": "smalto»,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "\"mal",
+          "testo_verso": "«mal"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "l'assalto\"...",
+          "testo_verso": "l’assalto»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ahi quanto mi parea pien di disdegno!",
+        "Venne a la porta e con una verghetta",
+        "l'aperse, che non v'ebbe alcun ritegno..."
+      ],
+      "testo": "Ahi quanto mi parea pien di disdegno!\nVenne a la porta e con una verghetta\nl'aperse, che non v'ebbe alcun ritegno...",
+      "righe_fonte": [
+        12,
+        16
+      ],
+      "versi_riferimento": {
+        "da": 88,
+        "a": 90
+      },
+      "terzina": 30,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 89,
+          "tipo": "replace",
+          "epigrafe": "porta",
+          "testo_verso": "porta,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 90,
+          "tipo": "replace",
+          "epigrafe": "l'aperse,",
+          "testo_verso": "l’aperse,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 90,
+          "tipo": "replace",
+          "epigrafe": "v'ebbe",
+          "testo_verso": "v’ebbe"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 90,
+          "tipo": "replace",
+          "epigrafe": "ritegno...",
+          "testo_verso": "ritegno."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "E io: \"Maestro, quai son quelle genti",
+        "che, seppellite dentro da quell'arche,",
+        "si fan sentir coi sospiri dolenti?\" ..."
+      ],
+      "testo": "E io: \"Maestro, quai son quelle genti\nche, seppellite dentro da quell'arche,\nsi fan sentir coi sospiri dolenti?\" ...",
+      "righe_fonte": [
+        18,
+        22
+      ],
+      "versi_riferimento": {
+        "da": 124,
+        "a": 126
+      },
+      "terzina": 42,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 124,
+          "tipo": "replace",
+          "epigrafe": "\"Maestro,",
+          "testo_verso": "«Maestro,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 125,
+          "tipo": "replace",
+          "epigrafe": "quell'arche,",
+          "testo_verso": "quell’arche,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "dolenti?\" ...",
+          "testo_verso": "dolenti?»."
+        }
+      ]
+    }
+  ]
+}

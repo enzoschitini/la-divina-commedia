@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      349,
+      364
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4573990.jpg?268",
+      "didascalia": "G. Stradano, La selva dei suicidi (1587)",
+      "alt": null,
+      "sezione": "intestazione, subito sotto il titolo (accanto alle citazioni)",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA PRINCIPALE (og:image, prima della lista)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        349,
+        352
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-la-selva-dei-suicidi-1587.jpg",
+        "width": 267,
+        "height": 339,
+        "size_bytes": 41206,
+        "sha256": "3ad9e8cd832339e9e8cc022b48126fcf0e574dad0da225120160299d7e162278",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448430.jpg",
+      "didascalia": "G. Doré, Dante e Virgilio nella selva",
+      "alt": null,
+      "sezione": "La selva dei suicidi (1-21)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        353,
+        356
+      ],
+      "riga_didascalia_nel_testo": 25,
+      "episodio": {
+        "indice": 1,
+        "titolo": "La selva dei suicidi"
+      },
+      "sezione_pagina": "La selva dei suicidi",
+      "aggiunti": {
+        "file": "02_dore-dante-virgilio-nella-selva.jpg",
+        "width": 234,
+        "height": 170,
+        "size_bytes": 21978,
+        "sha256": "26ddcd367b22bcefa187ba603c789da37aef7c08a9620a4c902bcd8298eec6b5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/146657.jpg?268",
+      "didascalia": "W. Blake, I suicidi",
+      "alt": null,
+      "sezione": "Racconto di Pier della Vigna (55-78)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        357,
+        360
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Racconto di Pier della Vigna"
+      },
+      "sezione_pagina": "Racconto di Pier della Vigna",
+      "aggiunti": {
+        "file": "03_blake-suicidi.jpg",
+        "width": 267,
+        "height": 188,
+        "size_bytes": 23527,
+        "sha256": "954c46a8f89de0c4faad81959f31aacc3165a985a38664b779cb35345fb755de",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448404.jpg",
+      "didascalia": "G. Doré, Scialacquatori",
+      "alt": null,
+      "sezione": "Apparizione degli scialacquatori (109-129)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        361,
+        364
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Apparizione degli scialacquatori"
+      },
+      "sezione_pagina": "Apparizione degli scialacquatori",
+      "aggiunti": {
+        "file": "04_dore-scialacquatori.jpg",
+        "width": 264,
+        "height": 190,
+        "size_bytes": 32881,
+        "sha256": "e1121b2dd6b271ec564f190b243adfce3da7cf8924ccb34b66c80c0d901424bd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

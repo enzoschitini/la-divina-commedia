@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      328,
+      333
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7475225.jpg?227",
+      "didascalia": "G. Stradano, I barattieri (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXII",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA CANDIDATA (og:image principale)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        328,
+        329
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-barattieri-1587.jpg",
+        "width": 226,
+        "height": 289,
+        "size_bytes": 25176,
+        "sha256": "c761bf1e519ec8b3e9c3bfbe3838119502c86c60a0280577c201b94c93b902ba",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1160638.jpg?309",
+      "didascalia": "Anonimo pisano, miniatura del 1345 ca.",
+      "alt": "Picture",
+      "sezione": "Ciampòlo di Navarra (31-63)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        330,
+        331
+      ],
+      "riga_didascalia_nel_testo": 25,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Ciampòlo di Navarra"
+      },
+      "sezione_pagina": "Ciampòlo di Navarra",
+      "aggiunti": {
+        "file": "02_anonimo-pisano-miniatura-del-1345-ca.jpg",
+        "width": 309,
+        "height": 98,
+        "size_bytes": 11578,
+        "sha256": "9482d0cf6fffd240ad050bdafa1b37c079b1a7844e0f552f739a5dd1a717ad33",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309449556.jpg",
+      "didascalia": "G. Doré, Ciampòlo di Navarra",
+      "alt": "Picture",
+      "sezione": "L'inganno di Ciampòlo (94-132)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        332,
+        333
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 4,
+        "titolo": "L'inganno di Ciampòlo"
+      },
+      "sezione_pagina": "L'inganno di Ciampòlo",
+      "aggiunti": {
+        "file": "03_dore-ciampolo-di-navarra.jpg",
+        "width": 281,
+        "height": 212,
+        "size_bytes": 30355,
+        "sha256": "dda47e6bdb4806f054e830aee972db8ec0654ff8e0f8c6ad7aaa15d05785dd02",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

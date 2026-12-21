@@ -1,0 +1,141 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      384,
+      391
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [
+    3,
+    32,
+    45,
+    77
+  ],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/524716.jpg?296",
+      "didascalia": "Amos Cassioli, Paolo e Francesca (1870)",
+      "alt": "Picture",
+      "sezione": "testata della pagina, sotto il titolo",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; copertina principale (ogImage)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        384,
+        385
+      ],
+      "posizione_originale": "sezione \"testata della pagina, sotto il titolo\" | [og:image; copertina principale (ogImage)]",
+      "riga_didascalia_nel_testo": 4,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_amos-cassioli-paolo-francesca-1870.jpg",
+        "width": 296,
+        "height": 266,
+        "size_bytes": 49951,
+        "sha256": "e4e6a134ee373e32e31aba869ed3f1541a6e5bfb29a6d853850881e18aa12da6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309446950.jpg",
+      "didascalia": "G. Doré, I lussuriosi",
+      "alt": "Picture",
+      "sezione": "Ingresso nel II Cerchio. Minosse (1-24)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        386,
+        387
+      ],
+      "posizione_originale": "sezione \"Ingresso nel II Cerchio. Minosse (1-24)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Ingresso nel II Cerchio. Minosse"
+      },
+      "sezione_pagina": "Ingresso nel II Cerchio. Minosse",
+      "aggiunti": {
+        "file": "02_dore-lussuriosi.jpg",
+        "width": 259,
+        "height": 282,
+        "size_bytes": 35200,
+        "sha256": "65991c428807adad8e8fe1082b51df07959ed22f8d99061196298da1013eb29f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309446916.jpg",
+      "didascalia": "G. Doré, Paolo e Francesca",
+      "alt": "Picture",
+      "sezione": "Incontro con Paolo e Francesca (73-108)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        388,
+        389
+      ],
+      "posizione_originale": "sezione \"Incontro con Paolo e Francesca (73-108)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 46,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Incontro con Paolo e Francesca"
+      },
+      "sezione_pagina": "Incontro con Paolo e Francesca",
+      "aggiunti": {
+        "file": "03_dore-paolo-francesca.jpg",
+        "width": 177,
+        "height": 261,
+        "size_bytes": 22699,
+        "sha256": "af1ee2854ed0d1ea8ec43f8d21ce9d57373f742f88e5afd7687bd203d587a8cb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7237925.jpg?285",
+      "didascalia": "G. Doré, Minosse",
+      "alt": "Picture",
+      "sezione": "Note e passi controversi",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        391
+      ],
+      "posizione_originale": "sezione \"Note e passi controversi\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 78,
+      "episodio": null,
+      "sezione_pagina": "Note e passi controversi",
+      "aggiunti": {
+        "file": "04_dore-minosse.jpg",
+        "width": 284,
+        "height": 228,
+        "size_bytes": 31046,
+        "sha256": "a97427530e5c5c53bd6ee6974a2d55d59013e438f3c7bbd213e1d21215256f8e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

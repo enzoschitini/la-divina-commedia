@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      400,
+      406
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2974675.jpg",
+      "didascalia": "G. Stradano, Le metamorfosi dei ladri",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXV",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA candidata, og:image n.1",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        400,
+        401
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-le-metamorfosi-dei-ladri.jpg",
+        "width": 250,
+        "height": 315,
+        "size_bytes": 70796,
+        "sha256": "60a4b5c967b0c363da667978f8c20b3b0ab56a78e2d114448e9ea00e55a98915",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450008.jpg",
+      "didascalia": "G. Doré, Le metamorfosi dei ladri",
+      "alt": "Picture",
+      "sezione": "I tre ladri fiorentini. Metamorfosi di Agnello Brunelleschi (34-78)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "COPERTINA candidata, og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        402,
+        403
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "I tre ladri fiorentini. Metamorfosi di Agnello Brunelleschi"
+      },
+      "sezione_pagina": "I tre ladri fiorentini. Metamorfosi di Agnello Brunelleschi",
+      "aggiunti": {
+        "file": "02_dore-le-metamorfosi-dei-ladri.jpg",
+        "width": 276,
+        "height": 336,
+        "size_bytes": 48144,
+        "sha256": "d36c473671492fe58acfc1087f20d580b9e7dc4a265048964d84bc20663c1e2e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8792170.jpg?299",
+      "didascalia": "P. Della Quercia, I ladri",
+      "alt": "Picture",
+      "sezione": "Fine della metamorfosi e presentazione dei ladri (136-151)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "COPERTINA candidata, og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        404,
+        405
+      ],
+      "riga_didascalia_nel_testo": 41,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Fine della metamorfosi e presentazione dei ladri"
+      },
+      "sezione_pagina": "Fine della metamorfosi e presentazione dei ladri",
+      "aggiunti": {
+        "file": "03_della-quercia-ladri.jpg",
+        "width": 297,
+        "height": 158,
+        "size_bytes": 29538,
+        "sha256": "34d09d30c59a0eb47605fe9abbc87add4ea0f47faca84c67d755dfc01e7c5c7b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

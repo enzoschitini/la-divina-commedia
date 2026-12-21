@@ -1,0 +1,403 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Link interni",
+    "righe": [
+      400,
+      421
+    ]
+  },
+  "regola": "Solo dati della fonte: testo e URL dei link interni; cantica/canto ricavati dall'URL. Nessuna classificazione persona/luogo: la fonte non la fornisce. 'occorrenze_righe' = righe di content.txt (prima di RISORSE) in cui compare il testo del link (parola intera, senza distinguere maiuscole; 'A / B' cerca entrambi; se il testo non compare si prova lo slug dell'URL).",
+  "voci": [
+    {
+      "testo": "II Cerchio",
+      "url": "https://divinacommedia.weebly.com/ii-cerchio.html",
+      "slug": "ii-cerchio",
+      "riga_fonte": 400,
+      "termini_cercati": [
+        "II Cerchio"
+      ],
+      "occorrenze_righe": [
+        26,
+        30,
+        35,
+        67
+      ],
+      "n_occorrenze": 4,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Minosse",
+      "url": "https://divinacommedia.weebly.com/minosse.html",
+      "slug": "minosse",
+      "riga_fonte": 401,
+      "termini_cercati": [
+        "Minosse"
+      ],
+      "occorrenze_righe": [
+        26,
+        30,
+        35,
+        39,
+        67,
+        78,
+        80,
+        82,
+        301,
+        307
+      ],
+      "n_occorrenze": 10,
+      "tipo": "voce"
+    },
+    {
+      "testo": "lussuriosi",
+      "url": "https://divinacommedia.weebly.com/lussuriosi-dannati.html",
+      "slug": "lussuriosi-dannati",
+      "riga_fonte": 402,
+      "termini_cercati": [
+        "lussuriosi"
+      ],
+      "occorrenze_righe": [
+        26,
+        33,
+        37,
+        39,
+        41,
+        69,
+        84
+      ],
+      "n_occorrenze": 7,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Paolo e Francesca",
+      "url": "https://divinacommedia.weebly.com/paolo-e-francesca.html",
+      "slug": "paolo-e-francesca",
+      "riga_fonte": 403,
+      "termini_cercati": [
+        "Paolo e Francesca"
+      ],
+      "occorrenze_righe": [
+        4,
+        26,
+        43,
+        46
+      ],
+      "n_occorrenze": 4,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Limbo",
+      "url": "https://divinacommedia.weebly.com/limbo.html",
+      "slug": "limbo",
+      "riga_fonte": 404,
+      "termini_cercati": [
+        "Limbo"
+      ],
+      "occorrenze_righe": [
+        35
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Virgilio",
+      "url": "https://divinacommedia.weebly.com/virgilio.html",
+      "slug": "virgilio",
+      "riga_fonte": 405,
+      "termini_cercati": [
+        "Virgilio"
+      ],
+      "occorrenze_righe": [
+        35,
+        41,
+        48,
+        52,
+        67,
+        69,
+        80,
+        100,
+        307,
+        327,
+        361
+      ],
+      "n_occorrenze": 11,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Ravenna",
+      "url": "https://divinacommedia.weebly.com/ravenna.html",
+      "slug": "ravenna",
+      "riga_fonte": 406,
+      "termini_cercati": [
+        "Ravenna"
+      ],
+      "occorrenze_righe": [
+        48,
+        69,
+        353
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Francesca",
+      "url": "https://divinacommedia.weebly.com/paolo-e-francesca.html",
+      "slug": "paolo-e-francesca",
+      "riga_fonte": 407,
+      "termini_cercati": [
+        "Francesca"
+      ],
+      "occorrenze_righe": [
+        4,
+        26,
+        43,
+        46,
+        50,
+        52,
+        54,
+        67,
+        69,
+        71,
+        90,
+        92,
+        100,
+        102,
+        261,
+        365
+      ],
+      "n_occorrenze": 16,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Paolo",
+      "url": "https://divinacommedia.weebly.com/paolo-e-francesca.html",
+      "slug": "paolo-e-francesca",
+      "riga_fonte": 408,
+      "termini_cercati": [
+        "Paolo"
+      ],
+      "occorrenze_righe": [
+        4,
+        26,
+        43,
+        46,
+        54,
+        69,
+        71,
+        90
+      ],
+      "n_occorrenze": 8,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Lancillotto",
+      "url": "https://divinacommedia.weebly.com/lancillotto-e-ginevra.html",
+      "slug": "lancillotto-e-ginevra",
+      "riga_fonte": 409,
+      "termini_cercati": [
+        "Lancillotto"
+      ],
+      "occorrenze_righe": [
+        54,
+        69,
+        71,
+        102,
+        373
+      ],
+      "n_occorrenze": 5,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Ginevra",
+      "url": "https://divinacommedia.weebly.com/lancillotto-e-ginevra.html",
+      "slug": "lancillotto-e-ginevra",
+      "riga_fonte": 410,
+      "termini_cercati": [
+        "Ginevra"
+      ],
+      "occorrenze_righe": [
+        54,
+        69,
+        71,
+        102,
+        373,
+        377
+      ],
+      "n_occorrenze": 6,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Guido da Montefeltro",
+      "url": "https://divinacommedia.weebly.com/guido-da-montefeltro.html",
+      "slug": "guido-da-montefeltro",
+      "riga_fonte": 411,
+      "termini_cercati": [
+        "Guido da Montefeltro"
+      ],
+      "occorrenze_righe": [
+        67
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Gianciotto",
+      "url": "https://divinacommedia.weebly.com/gianciotto.html",
+      "slug": "gianciotto",
+      "riga_fonte": 413,
+      "termini_cercati": [
+        "Gianciotto"
+      ],
+      "occorrenze_righe": [
+        69
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Guinizelli",
+      "url": "https://divinacommedia.weebly.com/guinizelli.html",
+      "slug": "guinizelli",
+      "riga_fonte": 414,
+      "termini_cercati": [
+        "Guinizelli"
+      ],
+      "occorrenze_righe": [
+        71,
+        73,
+        98
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Cappellano",
+      "url": "https://divinacommedia.weebly.com/cappellano.html",
+      "slug": "cappellano",
+      "riga_fonte": 415,
+      "termini_cercati": [
+        "Cappellano"
+      ],
+      "occorrenze_righe": [
+        71,
+        98
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Arnaut Daniel",
+      "url": "https://divinacommedia.weebly.com/arnaut.html",
+      "slug": "arnaut",
+      "riga_fonte": 417,
+      "termini_cercati": [
+        "Arnaut Daniel"
+      ],
+      "occorrenze_righe": [
+        73
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Caronte",
+      "url": "https://divinacommedia.weebly.com/caronte.html",
+      "slug": "caronte",
+      "riga_fonte": 418,
+      "termini_cercati": [
+        "Caronte"
+      ],
+      "occorrenze_righe": [
+        80
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Venere",
+      "url": "https://divinacommedia.weebly.com/venere.html",
+      "slug": "venere",
+      "riga_fonte": 420,
+      "termini_cercati": [
+        "Venere"
+      ],
+      "occorrenze_righe": [
+        86
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Boezio",
+      "url": "https://divinacommedia.weebly.com/boezio.html",
+      "slug": "boezio",
+      "riga_fonte": 421,
+      "termini_cercati": [
+        "Boezio"
+      ],
+      "occorrenze_righe": [
+        100
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    }
+  ],
+  "rimandi_a_canti": [
+    {
+      "testo": "XXVII",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-xxvii.html",
+      "slug": "inferno-canto-xxvii",
+      "riga_fonte": 412,
+      "termini_cercati": [
+        "XXVII"
+      ],
+      "occorrenze_righe": [
+        67
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "XXVII",
+      "canto_numero": 27,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "Canto XXVI",
+      "url": "https://divinacommedia.weebly.com/purgatorio-canto-xxvi.html",
+      "slug": "purgatorio-canto-xxvi",
+      "riga_fonte": 416,
+      "termini_cercati": [
+        "Canto XXVI"
+      ],
+      "occorrenze_righe": [
+        73
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Purgatorio",
+      "canto_romano": "XXVI",
+      "canto_numero": 26,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "III",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-iii.html",
+      "slug": "inferno-canto-iii",
+      "riga_fonte": 419,
+      "termini_cercati": [
+        "III"
+      ],
+      "occorrenze_righe": [
+        80,
+        104
+      ],
+      "n_occorrenze": 2,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "III",
+      "canto_numero": 3,
+      "testo_ambiguo": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=3ninSQbbvcM",
+        "embed_url": "https://www.youtube.com/embed/3ninSQbbvcM",
+        "titolo_youtube": null,
+        "sezione": "Il racconto di Guido: la disputa per la sua anima (112-136)",
+        "righe_fonte": [
+          369,
+          369
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video con il riassunto del Canto, tratto dal canale YouTube \" La Divina Commedia in HD\""
+          ],
+          "righe_fonte": [
+            49,
+            49
+          ],
+          "testo_in_risorse": "Qui è possibile vedere un breve video con il riassunto del Canto, tratto dal canale YouTube \" La Divina Commedia in HD\"",
+          "riga_testo_in_risorse": 369,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA",
+          "riga_fonte": 399
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Il racconto di Guido: la disputa per la sua anima",
+        "da": 112,
+        "a": 136,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "3ninSQbbvcM"
+      },
+      "aggiunti": {
+        "author_name": "La Divina Commedia in HD",
+        "author_url": "https://www.youtube.com/@LaDivinaCommediainHD",
+        "title_oembed": "La Divina Commedia in HD - INFERNO, canto XXVII [27]",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    }
+  ],
+  "descrizioni_non_associate": []
+}

@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      330,
+      341
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7878849.jpg?382",
+      "didascalia": "W. Blake, Capaneo",
+      "alt": null,
+      "sezione": "intestazione, subito sotto il titolo (accanto alle citazioni)",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA PRINCIPALE (og:image, prima della lista)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        330,
+        333
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-capaneo.jpg",
+        "width": 382,
+        "height": 262,
+        "size_bytes": 31600,
+        "sha256": "c6b5f56a0027a968fa30a65f5f9278ccf6760553d063ed5c84e64f102eb9adc6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448502.jpg",
+      "didascalia": "G. Doré, I bestemmiatori",
+      "alt": null,
+      "sezione": "Apparizione di Capaneo (43-75)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        334,
+        337
+      ],
+      "riga_didascalia_nel_testo": 35,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Apparizione di Capaneo"
+      },
+      "sezione_pagina": "Apparizione di Capaneo",
+      "aggiunti": {
+        "file": "02_dore-bestemmiatori.jpg",
+        "width": 310,
+        "height": 195,
+        "size_bytes": 32731,
+        "sha256": "c16c14e333ef7139d7dd3e0366a7f68adb5a9b7093af558f7d5e5fa149d1e016",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3727076.jpg?263",
+      "didascalia": "Il veglio di Creta (sulla destra), ms. XIV sec.",
+      "alt": null,
+      "sezione": "Origine dei fiumi infernali. Il vecchio di Creta (94-120)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        338,
+        341
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Origine dei fiumi infernali. Il vecchio di Creta"
+      },
+      "sezione_pagina": "Origine dei fiumi infernali. Il vecchio di Creta",
+      "aggiunti": {
+        "file": "03_il-veglio-di-creta-sulla-destra-ms-xiv-sec.jpg",
+        "width": 261,
+        "height": 160,
+        "size_bytes": 25976,
+        "sha256": "b9b9abeecb13ee992b0b4d5ab13178fdc2ad809099dbc0f31e17af440bf92d21",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

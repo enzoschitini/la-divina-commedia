@@ -1,0 +1,264 @@
+{
+  "fonte": "C:\\Users\\schit\\_repositories\\la-divina-commedia\\Inferno\\10° Canto\\content.txt",
+  "fonte_sha256": "9c39243e39220b151658ddc8614266ee7f8cd71d966feed8f7b1d7657b9d7d7f",
+  "esito": "OK_CON_AVVISI",
+  "n_controlli": 29,
+  "n_gravi": 0,
+  "n_avvisi": 1,
+  "versi": 136,
+  "terzine": 45,
+  "verso_senza_numero": [],
+  "paragrafi_parafrasi": 42,
+  "mappa_parafrasi": "stimata (euristica)",
+  "note": 10,
+  "epigrafi": 3,
+  "episodi": [
+    [
+      "I sepolcri degli epicurei",
+      1,
+      21
+    ],
+    [
+      "Incontro con Farinata",
+      22,
+      51
+    ],
+    [
+      "Apparizione di Cavalcante",
+      52,
+      72
+    ],
+    [
+      "Prosegue il colloquio con Farinata",
+      73,
+      93
+    ],
+    [
+      "Spiegazione di Farinata sulla preveggenza dei dannati",
+      94,
+      123
+    ],
+    [
+      "Virgilio conforta Dante",
+      124,
+      136
+    ]
+  ],
+  "approfondimenti": [],
+  "immagini": 4,
+  "immagini_scaricate_ora": [
+    "01_blake-farinata-cavalcante.jpg",
+    "02_il-vi-cerchio-min-ferrarese-xv-sec.jpg",
+    "03_dore-la-tomba-di-farinata.jpg",
+    "04_giraldi-farinata-cavalcante.jpg"
+  ],
+  "errori_download": [],
+  "video": 2,
+  "link_interni": 20,
+  "link_esterni": 2,
+  "refusi": 0,
+  "refusi_da_verificare": 0,
+  "anomalie_formali": 13,
+  "osservazioni_di_contenuto": 0,
+  "formato_rilevato": {
+    "intestazioni": [
+      "hash",
+      "nuda"
+    ],
+    "titolo_con_hash": false,
+    "terzine_con_righe_vuote": true,
+    "riga_picture": true,
+    "sezioni_assenti": [],
+    "ordine_blocchi_risorse": [
+      "Immagini",
+      "Video",
+      "Link interni",
+      "Link esterni",
+      "Metadati"
+    ]
+  },
+  "avvisi_estrazione": [],
+  "opzioni": {
+    "scarica_immagini": true,
+    "oembed": true,
+    "euristica_refusi": true,
+    "override_mappa": false,
+    "refusi_noti": false
+  },
+  "controlli": [
+    {
+      "controllo": "136 versi identici alla fonte (riga per riga)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "136 versi ricostruiti, 136 righe di fonte"
+    },
+    {
+      "controllo": "versi consecutivi 1-136, terzine che li coprono tutti senza buchi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "numeri di verso della fonte coerenti con la posizione e a fine terzina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "errati=[] su_non_fine=[]"
+    },
+    {
+      "controllo": "numeri di verso mancanti nella fonte (segnalati, non inventati)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "versi: []"
+    },
+    {
+      "controllo": "terzine: tutte di 3 versi, l'ultima di 1-4 versi (il verso finale isolato o accorpato)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "terzine anomale: []; ultima di 4 versi"
+    },
+    {
+      "controllo": "testo.md identico alla fonte (nessun numero aggiunto)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi: 42 paragrafi identici alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi.md identica alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: copertura 1-136 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: ogni paragrafo marcato 'stimata', confini di terzina",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa terzine: ogni terzina in un solo paragrafo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: nessun paragrafo a confidenza bassa",
+      "esito": "FALLITO",
+      "gravita": "avviso",
+      "dettaglio": "paragrafi: [1, 2, 6, 7, 10, 15, 23, 24, 30, 31, 36, 39, 42]"
+    },
+    {
+      "controllo": "10 note identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "note: tutte con riferimento ai versi esistenti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza riferimento: []; fuori range: []"
+    },
+    {
+      "controllo": "epigrafi: 3, righe identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "epigrafi: ognuna trova una finestra di versi simile (>= 0.6)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "similarità: [0.993, 1.0, 1.0]"
+    },
+    {
+      "controllo": "episodi: testo narrativo = paragrafi identici della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "episodi: coprono 1-136 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "6 episodi"
+    },
+    {
+      "controllo": "episodi: nessuna didascalia o descrizione video rimasta nel testo narrativo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "episodi: []"
+    },
+    {
+      "controllo": "video: descrizioni riga per riga = righe della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "video: ogni video ha una descrizione e un episodio",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "video senza descrizione/episodio: []"
+    },
+    {
+      "controllo": "video: id YouTube ricavato per tutti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: dati della fonte presenti, dati calcolati solo in 'aggiunti'",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: didascalia ritrovata nel testo della pagina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "mancanti: []"
+    },
+    {
+      "controllo": "immagini: file scaricati per tutte (--scarica-immagini)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza file: []"
+    },
+    {
+      "controllo": "link: ogni link interno ed esterno ha testo e URL",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "titolo della fonte coerente con la cartella (Inferno/10° Canto)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "titolo: Inferno, Canto X"
+    },
+    {
+      "controllo": "tutti i JSON sono validi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "13 file; errori: []"
+    },
+    {
+      "controllo": "fonte non modificata (hash invariato)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    }
+  ]
+}
