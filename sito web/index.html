@@ -515,6 +515,23 @@ button.jb:hover i { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 55%, 
 .tr.ipo .tr-when > span { font-style: italic; }
 .tr-tag { justify-self: end; font-size: .72rem; color: var(--mute); white-space: nowrap; }
 .tr-tag.on { color: var(--kc); font-weight: 650; }
+/* punto nel viaggio: separato dall'ultimo canto aperto */
+.trw { display: flex; align-items: stretch; gap: .2rem; }
+.trw .tr { flex: 1; min-width: 0; width: auto; }
+.tr-set { flex: none; width: 2.5rem; display: grid; place-items: center; border-radius: 10px; color: var(--mute); opacity: .5; transition: opacity .2s, color .2s, background .2s; }
+.tr-set .i { width: 1.15rem; height: 1.15rem; }
+.tr-set:hover, .tr-set:focus-visible { opacity: 1; color: var(--kc); background: color-mix(in srgb, var(--kc) 12%, transparent); }
+.tr-set.on { opacity: 1; color: var(--kc); }
+.tr-set.on .i { fill: currentColor; fill-opacity: .25; }
+.tm-pos, .h-pos { font-family: var(--sans); border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: 1rem 1.2rem; }
+.tm-pos { margin-top: 1.1rem; display: grid; gap: .8rem; }
+.tp-l { display: block; font-size: .76rem; letter-spacing: .04em; text-transform: uppercase; color: var(--mute); margin-bottom: .2rem; }
+.tp-id { font-family: var(--serif-display); font-style: italic; font-size: 1.25rem; color: var(--kc, var(--accent)); margin-right: .6rem; }
+.tm-pos small, .h-pos small { display: block; color: var(--ink2); font-size: .84rem; line-height: 1.5; margin-top: .25rem; }
+.tp-b, .hp-b { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tp-b .btn, .hp-b .btn { padding: .5rem 1rem; font-size: .88rem; }
+.h-pos { display: grid; gap: 1rem; max-width: 46rem; margin: 1.2rem var(--gut) 0; }
+.hp-w b { font-weight: 600; font-size: 1.05rem; }
 .tm-note { margin-top: 2rem; font-size: .84rem; color: var(--mute); line-height: 1.55; max-width: 44rem; }
 .when-soon { max-width: 38rem; margin: 2rem auto 0; text-align: left; padding: 1.2rem 1.3rem; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
 .when-soon .jbar { margin-top: 1rem; }
@@ -996,6 +1013,7 @@ const ICON = {
   left: '<svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>',
   right: '<svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>',
   clock: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+  pin: '<svg class="i" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>',
   note: '<svg class="i" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 13h8M8 17h5"/></svg>',
   mark: '<svg class="i" viewBox="0 0 24 24"><path d="M6.5 3h11v18l-5.5-4.2L6.5 21z"/></svg>',
   check: '<svg class="i" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
@@ -1140,6 +1158,12 @@ const isDone = e => !!e && (e.done === true || (e.max || 0) >= 95);
 const started = e => !!e && ((e.t || 0) > 1 || !!e.mark || e.done === true);
 const pctOf = e => e ? (e.done === true ? 100 : clamp(e.p || 0, 0, 100)) : 0;
 const resumeVerse = e => e ? (e.mark ? e.mark.v : (e.t > 1 ? e.v : 0)) : 0;
+/* Il punto nel viaggio (dove sono davvero) e' distinto dall'ultimo canto aperto (cronologia di lettura).
+   Automatico: il canto piu' avanzato che ho davvero letto (>= 20%, segnalibro o letto): dare un'occhiata a un canto
+   precedente o appena aperto non lo sposta. Manuale (prefs.pos): resta dove l'ho messo finche' non torno all'automatico. */
+const posManual = () => prefs.pos && CRON_OF[prefs.pos] ? prefs.pos : null;
+function posAuto() { let b = -1; LIVE_KEYS.forEach(k => { const e = pe(k); if (e && (isDone(e) || e.mark || (e.max || 0) >= 20)) b = Math.max(b, ORDER.indexOf(k)); }); return b >= 0 ? ORDER[b] : FIRST_LIVE; }
+const posKey = () => posManual() || posAuto();
 function recordPos(k, t) {
   const c = ctxOf(k), tz = c.T[t - 1]; if (!tz) return;
   if (resumeHold && k === key()) { if (t < resumeHold.t) return; resumeHold = null; }
@@ -1209,7 +1233,7 @@ function renderCanto() {
   /* percorso */
   const stops = E.map((e, i) => '<li class="stop" data-s="' + i + '" data-e="' + e.n + '"><i class="dot"></i><button data-act="ep" data-arg="' + e.n + '"><span class="st">' + esc(e.titolo) + '</span><span class="sr">' + rng(e.da, e.a) + '</span></button><span class="sm" hidden></span></li>').join('') +
     '<li class="stop" data-s="' + E.length + '"><i class="dot"></i><button data-act="endcanto"><span class="st">Fine del canto</span><span class="sr">v. ' + D.n_versi + '</span></button></li>';
-  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button>' + (VOCI.length ? '<button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button>' : '') + (D.immagini.length ? '<button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button>' : '') + (D.video.length ? '<button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button>' : '') + (D.interpretazione.length ? '<button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button>' : '') + '<button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button><button data-act="readtoggle" data-arg="' + k + '" class="rd-t">' + ICON.check + '<span>Segna come letto</span></button></div>';
+  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button>' + (VOCI.length ? '<button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button>' : '') + (D.immagini.length ? '<button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button>' : '') + (D.video.length ? '<button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button>' : '') + (D.interpretazione.length ? '<button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button>' : '') + '<button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button><button data-act="setpos" data-arg="' + k + '" class="pos-t" aria-pressed="' + (posKey() === k) + '">' + ICON.pin + '<span>' + (posKey() === k ? 'Il tuo punto nel viaggio' : 'Sono arrivato qui') + '</span></button><button data-act="readtoggle" data-arg="' + k + '" class="rd-t">' + ICON.check + '<span>Segna come letto</span></button></div>';
   const railHTML = '<h2>Il sentiero</h2><ol class="path" id="path"><span class="fill" id="pFill"></span><span class="walker" id="walker"></span>' + stops + '</ol>' + more;
 
   if (c0) h += '<section class="when" aria-label="Dove e quando siamo"><div class="when-in">' + whenCard(c0) + whenProg(c0, true) + '</div></section>';
@@ -1446,6 +1470,11 @@ function renderHome() {
   const sugg = personaMap().slice(0, 6).map(x => x.v.nome);
   h += '<button class="h-search" data-act="search" aria-label="Cerca nel sito">' + '<svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Cerca un verso, un personaggio, un luogo\u2026</span><kbd>/</kbd></button>' +
     '<div class="h-sugg">' + sugg.map(s => '<button class="chip" data-act="hsq" data-arg="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</div>';
+  /* il punto nel viaggio: distinto da "continua a leggere" (che e' solo cio' che ho aperto di recente) */
+  const pk = posKey(), pcn = CRON_OF[pk], pman = !!posManual();
+  h += '<section class="h-sec" aria-labelledby="h-pos">' + secHead('h-pos', 'Il tuo punto nel viaggio', pman ? 'impostato a mano' : 'segue la tua lettura', 'Dove sei nel cammino di Dante. Non cambia quando apri un canto per dare un\u2019occhiata.') +
+    '<div class="h-pos k-' + pcn.k + '"><div class="hp-w"><span class="tp-id">' + SHORT[pcn.k] + ' ' + pcn.romano + '</span><b>' + esc(pcn.luogo) + '</b><small>' + esc(pcn.giorno) + ', ' + esc(pcn.data) + '</small></div>' + whenProg(pcn, false) +
+    '<div class="hp-b"><button class="btn pri" data-act="canto" data-arg="' + pk + '">Apri il canto</button><button class="btn" data-act="time">' + ICON.pin + 'Cambia punto</button>' + (pman ? '<button class="btn" data-act="autopos">Segui la lettura</button>' : '') + '</div></div></section>';
   /* continua a leggere */
   if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), 'Riprendi da dove ti sei fermato: la barra sotto la locandina mostra quanto hai letto.') +
     carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: 'Riprendi', meta: 'v. ' + resumeVerse(e) + ' \u00b7 ' + pctOf(e) + '%' }); }).join('')) + '</section>';
@@ -2054,29 +2083,49 @@ function openMap() { mapTab = cur.cantica; renderMap(); showModal('mMap'); }
 function renderTime() {
   let h = '<div class="tm-top"><div><h2>Il viaggio nel tempo</h2><p>Sette giorni, dalla notte del 7 aprile al 14 aprile 1300, in cento canti. Ogni barra è un giorno ed è larga quanto i canti che contiene: scegline uno per saltarci, oppure scegli un canto dall\'elenco.</p></div>' +
     '<button class="ib" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
-    '<div class="tm-bar" id="tmBar"></div>' +
+    '<div class="tm-pos" id="tmPos"></div><div class="tm-bar" id="tmBar"></div>' +
     '<div class="tm-legend"><span><i class="sw"></i>orario non segnato come ipotetico</span><span><i class="sw d"></i>orario ipotetico</span><span><strong>7:00</strong> orario esplicito nel testo</span></div>';
   DAYS.forEach(d => {
     h += '<section class="td" id="td-' + d.n + '"><header class="td-h"><span class="dn">Giorno ' + d.n + '</span><h3>' + esc(d.nome) + ', ' + esc(d.data) + '</h3><small>' + d.items.length + ' canti' + (d.nota ? '. ' + esc(d.nota) : '') + '</small></header>';
     d.items.forEach(c => {
       const cl = cerc(c);
-      h += '<button class="tr k-' + c.k + (c.ipotetico ? ' ipo' : '') + '" data-act="canto" data-arg="' + c.key + '"><span class="tr-id">' + SHORT[c.k] + ' ' + c.romano + '</span>' +
+      h += '<div class="trw k-' + c.k + '"><button class="tr k-' + c.k + (c.ipotetico ? ' ipo' : '') + '" data-act="canto" data-arg="' + c.key + '"><span class="tr-id">' + SHORT[c.k] + ' ' + c.romano + '</span>' +
         '<span class="tr-where">' + esc(c.luogo) + (cl ? '<small>' + esc(cl) + '</small>' : '') + '</span>' +
-        '<span class="tr-when"><span>' + momento(c) + '</span><small>' + esc(c.giorno) + ', ' + esc(c.data) + '</small></span><span class="tr-tag"></span></button>';
+        '<span class="tr-when"><span>' + momento(c) + '</span><small>' + esc(c.giorno) + ', ' + esc(c.data) + '</small></span><span class="tr-tag"></span></button>' +
+        '<button class="tr-set" data-act="setpos" data-arg="' + c.key + '" aria-label="Imposta ' + SHORT[c.k] + ' ' + c.romano + ' come il mio punto nel viaggio" title="Il mio punto nel viaggio">' + ICON.pin + '</button></div>';
     });
     h += '</section>';
   });
   h += '<p class="tm-note">' + esc(CR.note.ipotetico) + ' ' + esc(CR.note.esplicito) + ' ' + esc(CR.note.cerchio) + ' La divisione in sette giorni è un conteggio editoriale; la notte nella selva, tra il 7 e l\'8 aprile, è compresa nel primo giorno.</p>';
   $('#timeBox').innerHTML = h;
 }
-function openTime() {
+function paintTime() {
   if (!$('#timeBox').children.length) renderTime();
-  const c = CRON_OF[key()];
+  const pk = posKey(), man = !!posManual(), ck = isHome ? null : key(), c = CRON_OF[pk], cl = cerc(c);
   $('#tmBar').innerHTML = jbar(c.i, true);
-  $$('#timeBox .tr').forEach(b => { const k = b.dataset.arg, cur = k === key(); b.classList.toggle('cur', cur); const t = $('.tr-tag', b); t.className = 'tr-tag' + (cur ? ' on' : ''); t.textContent = cur ? 'sei qui' : (isLiveKey(k) ? 'disponibile' : 'in arrivo'); if (cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  $('#tmPos').className = 'tm-pos k-' + c.k;
+  $('#tmPos').innerHTML = '<div><span class="tp-l">Il tuo punto nel viaggio</span><span class="tp-id">' + SHORT[c.k] + ' ' + c.romano + '</span><b>' + esc(c.luogo) + '</b>' +
+    '<small>' + esc(c.giorno) + ', ' + esc(c.data) + (cl ? ' \u00b7 ' + esc(cl) : '') + '. ' + (man ? 'Impostato a mano: resta fermo finch\u00e9 non lo cambi.' : 'Segue la tua lettura: avanza solo quando leggi un canto pi\u00f9 avanti, non quando ne apri uno per dare un\u2019occhiata.') + ' Per cambiarlo, tocca la puntina accanto a un canto.</small></div>' +
+    '<div class="tp-b"><button class="btn" data-act="canto" data-arg="' + pk + '">Apri il canto</button>' + (man ? '<button class="btn" data-act="autopos">Segui la lettura</button>' : '') + '</div>';
+  $$('#timeBox .trw').forEach(w => {
+    const b = $('.tr', w), s = $('.tr-set', w), k = b.dataset.arg, here = k === pk, open = k === ck;
+    b.classList.toggle('cur', here); s.classList.toggle('on', here); s.setAttribute('aria-pressed', here);
+    const t = $('.tr-tag', b); t.className = 'tr-tag' + (here ? ' on' : ''); t.textContent = here ? 'sei qui' : (open ? 'aperto ora' : (isLiveKey(k) ? 'disponibile' : 'in arrivo'));
+    if (here) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+  });
+}
+function openTime() {
+  paintTime();
   showModal('mTime');
   setTimeout(() => { const el = $('#timeBox .tr.cur'), b = $('#timeBox'); if (el) b.scrollTop = Math.max(0, el.offsetTop - 170); }, 50);
 }
+/* dopo un cambio del punto: aggiorna cronologia, home e pulsanti del canto */
+function posRefresh() {
+  if ($('#timeBox').children.length) paintTime();
+  refreshPosBtns();
+  if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); }
+}
+function refreshPosBtns() { $$('.pos-t').forEach(b => { const on = posKey() === key(); b.setAttribute('aria-pressed', on); const sp = $('span', b); if (sp) sp.textContent = on ? 'Il tuo punto nel viaggio' : 'Sono arrivato qui'; }); }
 
 /* ============================================================
    Ricerca
@@ -2255,7 +2304,7 @@ function runAct(act, arg, el) {
     case 'readtoggle': toggleRead(arg || key()); break;
     case 'settings': renderSettings(); showModal('mSet'); break;
     case 'autoresume': prefs.autoresume = !prefs.autoresume; applyPrefs(); renderSettings(); break;
-    case 'resetprog': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } PROG = { v: 1, cantos: {} }; saveProg(true); APROG = {}; saveAprog(true); hideResume(); renderSettings(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); } toast('Progressi azzerati'); break;
+    case 'resetprog': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } PROG = { v: 1, cantos: {} }; delete prefs.pos; savePrefs(); saveProg(true); APROG = {}; saveAprog(true); hideResume(); renderSettings(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); } toast('Progressi azzerati'); break;
     case 'daygo': { openTime(); setTimeout(() => runAct('timeday', arg), 120); break; }
     case 'lgtab': { $$('#lgWrap .car').forEach(c => { c.hidden = c.dataset.k !== arg; if (!c.hidden) carState(c); }); $$('#lgTabs .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.arg === arg)); break; }
     case 'start': { if (!isLive()) break; const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
@@ -2299,6 +2348,8 @@ function runAct(act, arg, el) {
       s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 130, behavior: behavior() }); }); break; }
     case 'rsgo': showView('testo'); runAct('ep', arg); break;
     case 'time': hideModal(); openTime(); break;
+    case 'setpos': { const k = arg || key(); if (!CRON_OF[k]) break; prefs.pos = k; savePrefs(); posRefresh(); toast('Il tuo punto nel viaggio: ' + shortK(k)); break; }
+    case 'autopos': delete prefs.pos; savePrefs(); posRefresh(); toast('Il punto nel viaggio torna a seguire la tua lettura'); break;
     case 'timeday': { const d = $('#td-' + arg), b = $('#timeBox'); d && b.scrollTo({ top: d.offsetTop - 6, behavior: behavior() }); break; }
     case 'endcanto': { const s = $('#endcanto'); s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 160, behavior: behavior() }); if (document.body.classList.contains('sheet-open')) runAct('sheet'); break; }
     case 'filter': $$('.filters .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.arg === arg)); $$('#cards .pcard').forEach(c => { c.style.display = (arg === 'all' || c.dataset.cat === arg) ? '' : 'none'; }); break;
