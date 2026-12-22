@@ -74,7 +74,10 @@ def parse_riassunto(txt):
             st['para'] = []
     for r in righe:
         if r.strip() == '---': continue
+        if r.startswith('### '): break   # sezioni di approfondimento dopo la chiusa (es. Canto VIII): non fanno parte del riassunto
         mt = re.match(r'^(\d+)\. \*\*(.+)\*\*\s*$', r)
+        mt2 = None if mt else re.match(r'^\*\*(\d+)\. (.+)\*\*\s*$', r)   # forma alternativa: **1. Titolo**
+        mt = mt or mt2
         if mt:
             flush(); st['fase'] = 'tappa'; st['ul'] = None
             st['cur'] = {'n': int(mt.group(1)), 'titolo': mt.group(2), 'blocchi': []}; st['tappe'].append(st['cur']); continue
@@ -110,22 +113,33 @@ def genera(cfg, elenco_tutti):
 
     # --- commento scritto a mano (formato canto-md): "Il senso del canto" e "Riassunto", copiati verbatim
     md_path = os.path.join(base, nome + ', Canto ' + rom + '.md')
+    if not os.path.exists(md_path):   # eccezione del Canto V: commento con altro nome (unico .md della cartella)
+        alt = [x for x in os.listdir(base) if x.lower().endswith('.md')]
+        if len(alt) == 1: md_path = os.path.join(base, alt[0])
     with open(md_path, encoding='utf8') as f: md_raw = f.read()
     def sezione(titolo):
         m = re.search(r'^## ' + re.escape(titolo) + r'\s*$', md_raw, re.M); assert m, titolo
         rest = md_raw[m.end():]; n = re.search(r'^## ', rest, re.M)
         return rest[:n.start()] if n else rest
-    senso = [b.strip() for b in re.split(r'\n\s*\n', sezione('Il senso del canto')) if b.strip()]
-    riassunto = parse_riassunto(sezione('Riassunto'))
+    da_md = bool(re.search(r'^## Riassunto\s*$', md_raw, re.M))
+    if da_md:
+        senso = [b.strip() for b in re.split(r'\n\s*\n', sezione('Il senso del canto')) if b.strip()] \
+            if re.search(r'^## Il senso del canto\s*$', md_raw, re.M) else []   # Canti IX, X, XI: il commento non ha la sezione
+        riassunto = parse_riassunto(sezione('Riassunto'))
+    else:   # commento senza "Il senso del canto"/"Riassunto" (Canto V): niente senso, introduzione = sintesi verbatim dell'estrazione
+        senso = []
+        riassunto = {'intro': [arg['sintesi']], 'tappe': [], 'chiusa': []}
     ne = len(epi)
     mappa = cfg.get('riassunto_episodi') or (list(range(1, ne + 1)) if len(riassunto['tappe']) == ne else None)
-    assert mappa and len(mappa) == len(riassunto['tappe']), (key, 'serve "riassunto_episodi" in canti.json: una voce per tappa del riassunto (%d tappe, %d episodi)' % (len(riassunto['tappe']), ne))
+    if not riassunto['tappe']: mappa = []
+    assert mappa is not None and len(mappa) == len(riassunto['tappe']), (key, 'serve "riassunto_episodi" in canti.json: una voce per tappa del riassunto (%d tappe, %d episodi)' % (len(riassunto['tappe']), ne))
     assert riassunto['intro'], (key, 'riassunto senza introduzione')
     if not riassunto['chiusa']: print('nota', key, ': riassunto senza paragrafo di chiusura', file=sys.stderr)
     for t in riassunto['tappe']: t['episodio'] = mappa[t['n'] - 1]
     _norm = lambda x: re.sub(r'\s+', ' ', x)
     _all = _norm(md_raw)
-    for b in senso + riassunto['intro'] + riassunto['chiusa']: assert _norm(b) in _all, b[:60]
+    if da_md:   # verbatim dal commento (il Canto V usa la sintesi dell'estrazione, non il commento)
+        for b in senso + riassunto['intro'] + riassunto['chiusa']: assert _norm(b) in _all, b[:60]
     for t in riassunto['tappe']:
         assert _norm(t['titolo']) in _all
         for b in t['blocchi']:

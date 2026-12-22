@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>La Divina Commedia — Il viaggio, canto per canto</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ee5a2e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21V8M12 8c-3-1-5-3.5-5-6.5M12 8c3-1 5-3.5 5-6.5M12 14c-2.5-.5-4.5-2-5.5-4M12 14c2.5-.5 4.5-2 5.5-4M6 21h12'/%3E%3C/svg%3E">
 <meta name="description" content="Prototipo di sito di studio della Divina Commedia: testo, parafrasi, episodi, personaggi, immagini e video, canto per canto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -743,6 +744,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 
 /* ---------- Approfondimenti e mappe ---------- */
 .nav-x .lbl-long { display: none; }
+@media (max-width: 559px) { .nav-x { display: none; } }   /* su schermi stretti Approfondimenti e Mappa restano raggiungibili dalla home e dalle scorciatoie (a, m) */
 @media (min-width: 1180px) { .nav-x .lbl-long { display: inline; } }
 .ap { --aa: var(--accent2); width: clamp(15.5rem, 27vw, 20rem); min-height: 13rem; padding: 1.1rem 1.15rem 1rem; border-radius: 16px; position: relative; overflow: hidden; isolation: isolate; display: grid; align-content: start; gap: .5rem; text-align: left; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--aa); transition: transform .3s var(--ease), border-color .3s, box-shadow .3s; }
 .ap::before { content: ""; position: absolute; z-index: -1; width: 170px; height: 170px; right: -60px; top: -70px; border-radius: 50%; background: radial-gradient(color-mix(in srgb, var(--aa) 30%, transparent), transparent 70%); transition: transform .5s var(--ease); }
@@ -752,6 +754,8 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .ap b { font-family: var(--serif-display); font-weight: 400; font-size: 1.42rem; line-height: 1.12; }
 .ap p { font-size: .88rem; line-height: 1.5; color: var(--ink2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .ap .ft { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: .6rem; font-family: var(--sans); font-size: .78rem; color: var(--mute); }
+html[data-theme="light"] .ap .k { color: color-mix(in srgb, var(--aa) 70%, var(--ink)); }
+html[data-theme="light"] .ap .ft { color: var(--ink2); }
 .ap .pb { height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .ap .pb i { display: block; height: 100%; background: var(--aa); }
 .mp-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 1rem; padding: 1.2rem var(--gut) 0; }
@@ -824,7 +828,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .mapv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; margin-bottom: .8rem; font-family: var(--sans); }
 .mapv-bar h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.1; margin-right: auto; }
 .mapv-bar .btn { padding: .45rem .95rem; font-size: .86rem; text-decoration: none; }
-.mapv-frame { width: 100%; height: 80vh; min-height: 600px; border: 0; display: block; border-radius: 16px; background: #111; box-shadow: 0 0 0 1px var(--line); }
+.mapv-frame { width: 100%; height: calc(100vh - var(--head-h) - 8rem); height: calc(100svh - var(--head-h) - 8rem); min-height: 420px; border: 0; display: block; border-radius: 16px; background: #111; box-shadow: 0 0 0 1px var(--line); }
 .mapv-note { margin-top: .7rem; font-family: var(--sans); font-size: .82rem; color: var(--mute); }
 @media (max-width: 999px) {
   .apr-shell { grid-template-columns: minmax(0, 1fr); padding-top: 1.4rem; }
@@ -832,7 +836,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   .apr-toc { display: none; position: fixed; top: calc(var(--head-h) + 3rem); left: .6rem; right: .6rem; z-index: 35; max-height: 62vh; padding: .9rem; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.45); }
   .apr.toc-open .apr-toc { display: block; }
 }
-@media (max-width: 560px) { .apr-bar .lbl-long { display: none; } .apr-bar .mn { display: none; } .cq { padding: 1rem; } .mapv { padding-inline: .6rem; } .mapv-frame { height: 78vh; border-radius: 12px; } }
+@media (max-width: 560px) { .apr-bar .lbl-long { display: none; } .apr-bar .mn { display: none; } .cq { padding: 1rem; } .mapv { padding-inline: .6rem; } .mapv-frame { border-radius: 12px; } }
 @media print { .apr-bar, .apr-toc, .cq-tools { display: none !important; } }
 </style>
 </head>
@@ -1024,7 +1028,15 @@ const sentences = t => t.split(/(?<=[.!?»])\s+(?=[A-ZÈÉÀÒÙ«])/);
 function buildCtx(k) {
   const d = window.CANTI[k], c = { key: k, D: d, T: d.terzine, P: d.paragrafi, E: d.episodi, N: d.note, deco: new Map() };
   c.VERSO = {}; c.T.forEach(t => t.versi.forEach(v => { c.VERSO[v[0]] = { t: t, txt: v[1] }; }));
-  c.N.forEach(n => { n.vs = parseRif(n.rif); n.first = n.vs[0]; });
+  c.N.forEach(n => { n.vs = parseRif(n.rif || ''); n.first = n.vs[0]; });
+  /* Alcune note della fonte non indicano i versi (es. Inferno IV nota 8): le ancoro al verso della nota precedente
+     (le note seguono l'ordine dei versi), in mancanza della successiva, e lo dico nell'etichetta. */
+  c.N.forEach((n, i) => {
+    if (n.first !== undefined) return;
+    let a; for (let j = i - 1; j >= 0 && a === undefined; j--) a = c.N[j].first;
+    for (let j = i + 1; j < c.N.length && a === undefined; j++) a = c.N[j].first;
+    n.vs = a === undefined ? [] : [a]; n.first = a; n.rif = 'senza riferimento ai versi';
+  });
   c.NOTE_AT = {}; c.N.forEach(n => { (c.NOTE_AT[n.first] = c.NOTE_AT[n.first] || []).push(n); });
   c.EPIG_OF = {}; d.epigrafi.forEach(e => { const a = c.VERSO[e.da], b = c.VERSO[e.a]; if (a && b) for (let tn = a.t.n; tn <= b.t.n; tn++) c.EPIG_OF[tn] = e; });
   c.VOCI = d.voci; c.VOCE = {};
@@ -1515,12 +1527,12 @@ function apprCard(a, i) {
 function homeApprMap() {
   if (!APPR.length) return '';
   let h = '<section class="h-sec" aria-labelledby="h-appr">' + secHead('h-appr', 'Approfondimenti', APPR.length + ' letture', 'Per capire il poema prima, durante e dopo la lettura dei canti. Il progresso si ricorda in questo browser.') + carousel('Approfondimenti', APPR.map(apprCard).join('')) + '</section>';
-  h += '<section class="h-sec" aria-labelledby="h-map">' + secHead('h-map', 'Mappa dell\'Inferno', '2 mappe', 'Due modi di vedere la discesa: un racconto a schermo intero e la pianta dei cerchi.') +
+  h += '<section class="h-sec" aria-labelledby="h-map">' + secHead('h-map', 'Mappa dell\'Inferno', '2 mappe', 'Due modi di vedere la discesa: un racconto a schermo intero e la linea del tempo dei canti.') +
     '<div class="mp-grid">' +
     '<a class="mq main" href="mappe/cammino-inferno.html" target="_blank" rel="noopener" aria-label="Il cammino dell\'Inferno: si apre in una nuova scheda"><svg class="mq-art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="mpg" cx="80%" cy="90%" r="70%"><stop offset="0" stop-color="#ff7a3a" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a3a" stop-opacity="0"/></radialGradient></defs><rect width="400" height="260" fill="url(#mpg)"/><path d="M-10 40 C80 20 90 100 180 90 S290 40 330 110 S250 200 330 230 S420 200 420 200" fill="none" stroke="#f0b45a" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round" opacity=".35"/><circle cx="180" cy="90" r="5" fill="#f0b45a"/><circle cx="330" cy="110" r="5" fill="#ee5a2e"/><circle cx="330" cy="230" r="5" fill="#ee5a2e" opacity=".7"/></svg>' +
     '<span class="k">In evidenza</span><b>Il cammino dell\'Inferno</b><p>Un racconto a scorrimento, dalla selva fino al fondo: scorri e segui Dante cerchio dopo cerchio.</p><span class="chip">' + ICON.ext + 'Apri in una nuova scheda</span></a>' +
     '<a class="mq" href="#/mappa/cerchi" aria-label="I cerchi dell\'Inferno: si apre qui nel sito"><svg class="mq-art" viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="var(--accent)" stroke-opacity=".4"><ellipse cx="220" cy="90" rx="110" ry="46"/><ellipse cx="220" cy="100" rx="90" ry="38"/><ellipse cx="220" cy="110" rx="70" ry="30"/><ellipse cx="220" cy="120" rx="52" ry="22"/><ellipse cx="220" cy="130" rx="36" ry="15"/><ellipse cx="220" cy="140" rx="22" ry="9"/></svg>' +
-    '<span class="k">Mappa interattiva</span><b>I cerchi dell\'Inferno</b><p>La pianta dei nove cerchi e dei luoghi, da consultare qui nella pagina.</p><span class="chip acc">' + ICON.right + 'Apri la mappa</span></a>' +
+    '<span class="k">Linea del tempo</span><b>I cerchi dell\'Inferno</b><p>Ventisette tappe dalla selva alle bolge dell\'ottavo cerchio: tocca un canto per leggerne il riassunto, qui nella pagina.</p><span class="chip acc">' + ICON.right + 'Apri la mappa</span></a>' +
     '</div></section>';
   return h;
 }
@@ -1581,19 +1593,20 @@ function renderCerchi() {
   return '<div class="mapv"><div class="mapv-bar"><button class="ib" data-act="home" aria-label="Torna alla home" title="Torna alla home ( Esc )">' + ICON.left + '<span class="lbl-long">Home</span></button><h1>I cerchi dell\'Inferno</h1>' +
     '<a class="btn" href="mappe/cerchi-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Apri a schermo intero</a>' +
     '<a class="btn" href="mappe/cammino-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Il cammino dell\'Inferno</a></div>' +
-    '<iframe class="mapv-frame" src="mappe/cerchi-inferno.html" title="I cerchi dell\'Inferno, mappa interattiva" loading="lazy"></iframe>' +
+    '<iframe class="mapv-frame" src="mappe/cerchi-inferno.html" title="I cerchi dell\'Inferno, linea del tempo dei canti" loading="lazy"></iframe>' +
     '<p class="mapv-note">La mappa \u00e8 una pagina a s\u00e9: se il riquadro \u00e8 stretto, aprila a schermo intero.</p></div>';
 }
 const subTitle = () => inAppr() ? apTitle(APPR_OF[subpage.id]) : 'I cerchi dell\'Inferno';
 function renderSub() { return inAppr() ? renderAppr(APPR_OF[subpage.id], subpage.sec) : renderCerchi(); }
 function initSub() {
   if (!inAppr()) { window.scrollTo({ top: 0, behavior: 'instant' }); return; }
-  window.scrollTo({ top: 0, behavior: 'instant' });
+  window.scrollTo({ top: 0, behavior: 'instant' }); aprArmed = false;
   if (subpage.sec) setTimeout(() => aprScrollTo('a-' + subpage.sec), 60);
   aprScroll();
 }
 function aprScrollTo(id) { const el = document.getElementById(id); if (!el) return; $('#apr') && $('#apr').classList.remove('toc-open'); const b = $('.apr-tocbtn'); b && b.setAttribute('aria-expanded', 'false'); window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--head-h')) || 56) - 62, behavior: behavior() }); }
 let aprTick = false;
+let aprArmed = false;   /* il progresso salvato resta intatto finche' l'utente non ha scrollato davvero */
 function aprScroll() {
   if (aprTick || !inAppr() || !$('#apr')) return; aprTick = true;
   requestAnimationFrame(() => {
@@ -1601,8 +1614,8 @@ function aprScroll() {
     const max = document.documentElement.scrollHeight - innerHeight, p = max > 0 ? clamp(scrollY / max, 0, 1) : 0;
     $('#progress').style.transform = 'scaleX(' + p.toFixed(4) + ')';
     const id = subpage.id, a = APPR_OF[id];
-    if (p < .02) delete APROG[id]; else APROG[id] = { p: +p.toFixed(4), at: Date.now() };
-    saveAprog();
+    if (p >= .02) aprArmed = true;
+    if (aprArmed) { if (p < .02) delete APROG[id]; else APROG[id] = { p: +p.toFixed(4), at: Date.now() }; saveAprog(); }
     /* voce attiva dell'indice */
     const btns = $$('#aprToc button'); let on = -1;
     btns.forEach((b, i) => { const el = document.getElementById(b.dataset.arg); if (el && el.getBoundingClientRect().top <= 150 && !el.closest('[hidden]')) on = i; });
@@ -1705,9 +1718,13 @@ function route() {
     if (!isHome || !subpage || subpage.type !== p.type || subpage.id !== p.id || !$('#app').children.length) {
       if (isHome && !subpage) homeY = scrollY;
       closeDrawer(true); sel = null; stack = []; subpage = p; isHome = true; mount();
+    } else if (p.type === 'appr') {   /* stessa lettura, sezione diversa: scorri */
+      subpage.sec = p.sec;
+      if (p.sec) aprScrollTo('a-' + p.sec); else window.scrollTo({ top: 0, behavior: behavior() });
     }
     return;
   }
+  if (ma) { try { history.replaceState(null, '', '#/'); } catch (e) {} }   /* lettura inesistente: hash corretto verso la home */
   const m = location.hash.match(/^#\/(inferno|purgatorio|paradiso)\/(\d+)(?:\/t(\d+))?/);
   if (m) {
     const k = m[1] + '-' + m[2];
@@ -1866,7 +1883,7 @@ function setView(v) {
   let ep = null; if (viaR) { const ref = scrollY + innerHeight * .4; LAY.eps.forEach(e => { if (e.top <= ref) ep = e.el; }); }
   const a = viaR ? null : anchorTerz(); const off = a ? hostOf(a.el).getBoundingClientRect().top : 0;
   const run = () => { prefs.view = v; applyPrefs(); layout(); if (ep) window.scrollTo({ top: ep.getBoundingClientRect().top + scrollY - 130, behavior: 'instant' }); else if (a) window.scrollTo({ top: hostOf(a.el).getBoundingClientRect().top + scrollY - off, behavior: 'instant' }); onScroll(); };
-  if (document.startViewTransition && !RM.matches && isLive()) document.startViewTransition(run); else run();
+  if (document.startViewTransition && !RM.matches && isLive()) { const vt = document.startViewTransition(run); [vt.ready, vt.finished, vt.updateCallbackDone].forEach(q => q && q.catch && q.catch(() => {})); } else run();
 }
 
 /* Evidenziazione incrociata testo <-> parafrasi */
@@ -2087,7 +2104,7 @@ function buildIndex() {
     if (a.tipo === 'citazioni') a.citazioni.forEach(c => IDX.push({ k: 'Citazioni celebri', l: CANTICHE[c.cantica].nome + ' ' + c.numero, x: c.titolo + ' \u2014 ' + c.terzina.join(' ') + ' ' + c.spiegazione.map(plain).join(' '), act: 'apr', arg: a.id + '/cq-' + c.id, w: 3 }));
     else a.sezioni.forEach(s => IDX.push({ k: 'Approfondimenti da leggere', l: APPR_SHORT[a.id] || 'Lettura', x: (s.titolo ? plain(s.titolo) + ' \u2014 ' : '') + s.blocchi.map(b => plain(b.t === 'p' || b.t === 'h' ? b.x : b.t === 'q' ? b.righe.join(' ') : b.voci.join(' '))).join(' '), act: 'apr', arg: a.id + '/' + s.id, w: 2 }));
   });
-  IDX.push({ k: 'Mappe', l: 'Mappa', x: 'I cerchi dell\'Inferno \u2014 mappa dei cerchi, qui nel sito', act: 'cerchi', arg: '', w: 3 }, { k: 'Mappe', l: 'Mappa', x: 'Il cammino dell\'Inferno \u2014 racconto a schermo intero, in una nuova scheda', act: 'cammino', arg: '', w: 3 });
+  IDX.push({ k: 'Mappe', l: 'Mappa', x: 'I cerchi dell\'Inferno \u2014 linea del tempo dei canti I\u2013XXVII, qui nel sito', act: 'cerchi', arg: '', w: 3 }, { k: 'Mappe', l: 'Mappa', x: 'Il cammino dell\'Inferno \u2014 racconto a schermo intero, in una nuova scheda', act: 'cammino', arg: '', w: 3 });
   CRON.forEach(c => IDX.push({ k: 'Viaggio nel tempo', l: SHORT[c.k] + ' ' + c.romano, x: c.luogo + ' \u2014 ' + c.giorno + ', ' + plain(c.momento) + ' \u2014 ' + c.data, act: 'canto', arg: c.key, w: 2 }));
   IDX.forEach(i => { i.n = nrm(i.x); });
 }

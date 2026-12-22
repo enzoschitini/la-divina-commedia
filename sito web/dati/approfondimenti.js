@@ -368,7 +368,7 @@ window.APPROFONDIMENTI = [
     "collegamento": {
      "canto": "inferno-1",
      "da": 1,
-     "a": 4
+     "a": 3
     }
    },
    {
@@ -395,7 +395,7 @@ window.APPROFONDIMENTI = [
     "collegamento": {
      "canto": "inferno-3",
      "da": 1,
-     "a": 10
+     "a": 9
     }
    },
    {
@@ -415,8 +415,8 @@ window.APPROFONDIMENTI = [
     ],
     "collegamento": {
      "canto": "inferno-3",
-     "da": 93,
-     "a": 97
+     "da": 94,
+     "a": 96
     }
    },
    {
@@ -439,8 +439,8 @@ window.APPROFONDIMENTI = [
     ],
     "collegamento": {
      "canto": "inferno-3",
-     "da": 45,
-     "a": 52
+     "da": 46,
+     "a": 51
     }
    },
    {
@@ -535,8 +535,8 @@ window.APPROFONDIMENTI = [
     ],
     "collegamento": {
      "canto": "inferno-1",
-     "da": 62,
-     "a": 64
+     "da": 63,
+     "a": 63
     }
    },
    {
@@ -591,7 +591,7 @@ window.APPROFONDIMENTI = [
     "collegamento": {
      "canto": "purgatorio-1",
      "da": 1,
-     "a": 4
+     "a": 3
     }
    },
    {
@@ -607,8 +607,8 @@ window.APPROFONDIMENTI = [
     ],
     "collegamento": {
      "canto": "purgatorio-1",
-     "da": 12,
-     "a": 14
+     "da": 13,
+     "a": 13
     }
    },
    {
@@ -624,7 +624,7 @@ window.APPROFONDIMENTI = [
     ],
     "collegamento": {
      "canto": "purgatorio-1",
-     "da": 70,
+     "da": 71,
      "a": 72
     }
    },
@@ -686,7 +686,7 @@ window.APPROFONDIMENTI = [
     "collegamento": {
      "canto": "paradiso-1",
      "da": 1,
-     "a": 4
+     "a": 3
     }
    },
    {
@@ -706,8 +706,8 @@ window.APPROFONDIMENTI = [
     ],
     "collegamento": {
      "canto": "paradiso-1",
-     "da": 69,
-     "a": 73
+     "da": 70,
+     "a": 72
     }
    },
    {
