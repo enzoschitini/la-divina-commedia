@@ -1,0 +1,65 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=ik5WnAf-jF0",
+        "embed_url": "https://www.youtube.com/embed/ik5WnAf-jF0",
+        "titolo_youtube": null,
+        "sezione": "Altri fiumi dell'Oltretomba (121-142)",
+        "righe_fonte": [
+          344,
+          348
+        ],
+        "canale_dichiarato_nelle_risorse": {
+          "nome": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA"
+        },
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video",
+            "con il riassunto del Canto,",
+            "tratto dal canale YouTube",
+            "\"La Divina Commedia in HD\""
+          ],
+          "righe_fonte": [
+            54,
+            57
+          ],
+          "testo_in_risorse": "video con il riassunto del Canto, tratto dal canale YouTube \"La Divina Commedia in HD\"",
+          "riga_testo_in_risorse": 344,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA",
+          "riga_fonte": 380
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Altri fiumi dell'Oltretomba",
+        "da": 121,
+        "a": 142,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "ik5WnAf-jF0"
+      },
+      "aggiunti": {
+        "author_name": "La Divina Commedia in HD",
+        "author_url": "https://www.youtube.com/@LaDivinaCommediainHD",
+        "title_oembed": "La Divina Commedia in HD - INFERNO, canto XIV [14]",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    }
+  ],
+  "descrizioni_non_associate": []
+}

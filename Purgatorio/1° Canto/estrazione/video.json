@@ -1,0 +1,115 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=xz4ThSulT4s",
+        "embed_url": "https://www.youtube.com/embed/xz4ThSulT4s?wmode=opaque",
+        "titolo_youtube": null,
+        "sezione": "Virgilio lava il viso di Dante e lo cinge con un giunco (112-136)",
+        "righe_fonte": [
+          386,
+          388
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve",
+            "video sul ruolo degli angeli",
+            "nel «Purgatorio»",
+            "tratto dal canale YouTube",
+            "Video Letteratura"
+          ],
+          "righe_fonte": [
+            49,
+            53
+          ],
+          "testo_in_risorse": null,
+          "riga_testo_in_risorse": null,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "Video Letteratura",
+          "url": "https://www.youtube.com/c/VideoLetteratura",
+          "riga_fonte": 459
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Virgilio lava il viso di Dante e lo cinge con un giunco",
+        "da": 112,
+        "a": 136,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "xz4ThSulT4s"
+      },
+      "aggiunti": {
+        "author_name": "Video Letteratura",
+        "author_url": "https://www.youtube.com/@VideoLetteratura",
+        "title_oembed": "Gli angeli nel «Purgatorio» dantesco",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    },
+    {
+      "n": 2,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=okCXTDO5yvs",
+        "embed_url": "https://www.youtube.com/embed/okCXTDO5yvs?wmode=opaque",
+        "titolo_youtube": null,
+        "sezione": "Virgilio lava il viso di Dante e lo cinge con un giunco (112-136)",
+        "righe_fonte": [
+          389,
+          391
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video",
+            "con il riassunto del Canto,",
+            "tratto dal canale YouTube",
+            "\"La Divina Commedia in HD\""
+          ],
+          "righe_fonte": [
+            55,
+            58
+          ],
+          "testo_in_risorse": null,
+          "riga_testo_in_risorse": null,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA",
+          "riga_fonte": 460
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Virgilio lava il viso di Dante e lo cinge con un giunco",
+        "da": 112,
+        "a": 136,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "okCXTDO5yvs"
+      },
+      "aggiunti": {
+        "author_name": "La Divina Commedia in HD",
+        "author_url": "https://www.youtube.com/@LaDivinaCommediainHD",
+        "title_oembed": "La Divina Commedia in HD - PURGATORIO, canto I e II [1-2]",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    }
+  ],
+  "descrizioni_non_associate": []
+}

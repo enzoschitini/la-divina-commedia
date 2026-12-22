@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      388,
+      395
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [
+    3,
+    32,
+    39,
+    52
+  ],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6597882.jpg?397",
+      "didascalia": "W. Blake, Farinata e Cavalcante",
+      "alt": "Picture",
+      "sezione": "testata della pagina, sotto il titolo",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; copertina principale (ogImage)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        388,
+        389
+      ],
+      "posizione_originale": "sezione \"testata della pagina, sotto il titolo\" | [og:image; copertina principale (ogImage)]",
+      "riga_didascalia_nel_testo": 4,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-farinata-cavalcante.jpg",
+        "width": 396,
+        "height": 280,
+        "size_bytes": 36988,
+        "sha256": "9b88bc7df4a2bda585811a01c94311843b8952be6436a6290f30419a4d948a8f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3893515.jpg",
+      "didascalia": "Il VI Cerchio (min. ferrarese, XV sec.)",
+      "alt": "Picture",
+      "sezione": "I sepolcri degli epicurei (1-21)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        391
+      ],
+      "posizione_originale": "sezione \"I sepolcri degli epicurei (1-21)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 1,
+        "titolo": "I sepolcri degli epicurei"
+      },
+      "sezione_pagina": "I sepolcri degli epicurei",
+      "aggiunti": {
+        "file": "02_il-vi-cerchio-min-ferrarese-xv-sec.jpg",
+        "width": 250,
+        "height": 177,
+        "size_bytes": 23196,
+        "sha256": "e2fe35355f7faacedf59469b216b1b37980e2c757b4d324563450cb981ba213f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309447623.jpg",
+      "didascalia": "G. Doré, La tomba di Farinata",
+      "alt": "Picture",
+      "sezione": "Incontro con Farinata (22-51)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        392,
+        393
+      ],
+      "posizione_originale": "sezione \"Incontro con Farinata (22-51)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con Farinata"
+      },
+      "sezione_pagina": "Incontro con Farinata",
+      "aggiunti": {
+        "file": "03_dore-la-tomba-di-farinata.jpg",
+        "width": 226,
+        "height": 276,
+        "size_bytes": 34427,
+        "sha256": "d9a4021dd4e702e2a9652a9254920b08df9d11243585d9478ce5c7d3cb950496",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8868101.jpg?195",
+      "didascalia": "G. Giraldi, Farinata e Cavalcante",
+      "alt": "Picture",
+      "sezione": "Prosegue il colloquio con Farinata (73-93)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        394,
+        395
+      ],
+      "posizione_originale": "sezione \"Prosegue il colloquio con Farinata (73-93)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 53,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Prosegue il colloquio con Farinata"
+      },
+      "sezione_pagina": "Prosegue il colloquio con Farinata",
+      "aggiunti": {
+        "file": "04_giraldi-farinata-cavalcante.jpg",
+        "width": 195,
+        "height": 290,
+        "size_bytes": 30070,
+        "sha256": "b0e6b3588a2a63bc4cb46068a56a72696d42572fcc71cd2476a640a0923b8759",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+/* Generato da genera-dati.py: i canti con dati reali. index.html carica i file elencati qui. */
+window.ELENCO_CANTI = [
+ {
+  "key": "inferno-1",
+  "file": "dati/inferno-01.js",
+  "titolo": "La selva oscura"
+ },
+ {
+  "key": "inferno-2",
+  "file": "dati/inferno-02.js",
+  "titolo": "I dubbi di Dante"
+ },
+ {
+  "key": "inferno-3",
+  "file": "dati/inferno-03.js",
+  "titolo": "La porta dell'Inferno"
+ },
+ {
+  "key": "inferno-4",
+  "file": "dati/inferno-04.js",
+  "titolo": "Il Limbo degli spiriti magni"
+ },
+ {
+  "key": "inferno-5",
+  "file": "dati/inferno-05.js",
+  "titolo": "Paolo e Francesca"
+ },
+ {
+  "key": "inferno-6",
+  "file": "dati/inferno-06.js",
+  "titolo": "Ciacco e il fango dei golosi"
+ },
+ {
+  "key": "inferno-7",
+  "file": "dati/inferno-07.js",
+  "titolo": "Pluto, avari e prodighi"
+ },
+ {
+  "key": "inferno-8",
+  "file": "dati/inferno-08.js",
+  "titolo": "Flegiàs e Filippo Argenti"
+ },
+ {
+  "key": "inferno-9",
+  "file": "dati/inferno-09.js",
+  "titolo": "Le Furie e il messo celeste"
+ },
+ {
+  "key": "inferno-10",
+  "file": "dati/inferno-10.js",
+  "titolo": "Farinata e Cavalcante"
+ },
+ {
+  "key": "inferno-11",
+  "file": "dati/inferno-11.js",
+  "titolo": "La mappa del male"
+ },
+ {
+  "key": "inferno-12",
+  "file": "dati/inferno-12.js",
+  "titolo": "Il fiume di sangue"
+ },
+ {
+  "key": "inferno-13",
+  "file": "dati/inferno-13.js",
+  "titolo": "La selva dei suicidi"
+ },
+ {
+  "key": "inferno-14",
+  "file": "dati/inferno-14.js",
+  "titolo": "Capaneo e il Veglio di Creta"
+ },
+ {
+  "key": "inferno-15",
+  "file": "dati/inferno-15.js",
+  "titolo": "Brunetto Latini e l'esilio"
+ },
+ {
+  "key": "inferno-16",
+  "file": "dati/inferno-16.js",
+  "titolo": "I tre nobili fiorentini"
+ },
+ {
+  "key": "inferno-17",
+  "file": "dati/inferno-17.js",
+  "titolo": "Gerione e gli usurai"
+ },
+ {
+  "key": "inferno-18",
+  "file": "dati/inferno-18.js",
+  "titolo": "Ruffiani e adulatori"
+ },
+ {
+  "key": "inferno-19",
+  "file": "dati/inferno-19.js",
+  "titolo": "I papi nelle buche di fuoco"
+ },
+ {
+  "key": "inferno-20",
+  "file": "dati/inferno-20.js",
+  "titolo": "Gli indovini dal capo rovesciato"
+ },
+ {
+  "key": "inferno-21",
+  "file": "dati/inferno-21.js",
+  "titolo": "I Malebranche"
+ },
+ {
+  "key": "inferno-22",
+  "file": "dati/inferno-22.js",
+  "titolo": "I barattieri e la zuffa dei diavoli"
+ },
+ {
+  "key": "inferno-23",
+  "file": "dati/inferno-23.js",
+  "titolo": "Gli ipocriti"
+ },
+ {
+  "key": "inferno-24",
+  "file": "dati/inferno-24.js",
+  "titolo": "I ladri e Vanni Fucci"
+ },
+ {
+  "key": "inferno-25",
+  "file": "dati/inferno-25.js",
+  "titolo": "I ladri e le metamorfosi"
+ },
+ {
+  "key": "inferno-26",
+  "file": "dati/inferno-26.js",
+  "titolo": "Ulisse e il folle volo"
+ },
+ {
+  "key": "inferno-27",
+  "file": "dati/inferno-27.js",
+  "titolo": "Guido da Montefeltro"
+ },
+ {
+  "key": "purgatorio-1",
+  "file": "dati/purgatorio-01.js",
+  "titolo": "Il custode della libertà"
+ },
+ {
+  "key": "paradiso-1",
+  "file": "dati/paradiso-01.js",
+  "titolo": "Trasumanar"
+ }
+];

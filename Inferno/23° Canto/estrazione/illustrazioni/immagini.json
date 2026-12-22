@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      332,
+      341
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1621402.jpg",
+      "didascalia": "G. Stradano, Gli ipocriti (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXIII",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA CANDIDATA (og:image principale)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        332,
+        333
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-gli-ipocriti-1587.jpg",
+        "width": 250,
+        "height": 318,
+        "size_bytes": 31643,
+        "sha256": "9efa6ab0dac70000649eaa7821a25f1888518a45bbbcae23841ec249e04e2511",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309449630.jpg",
+      "didascalia": "G. Doré, Fuga dei due poeti",
+      "alt": "Picture",
+      "sezione": "Fuga di Dante e Virgilio nella VI Bolgia (1-57)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        334,
+        335
+      ],
+      "riga_didascalia_nel_testo": 21,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Fuga di Dante e Virgilio nella VI Bolgia"
+      },
+      "sezione_pagina": "Fuga di Dante e Virgilio nella VI Bolgia",
+      "aggiunti": {
+        "file": "02_dore-fuga-dei-due-poeti.jpg",
+        "width": 205,
+        "height": 278,
+        "size_bytes": 25078,
+        "sha256": "b12fbb470b67a74af21b80fd1e68cc93a7044a212d21557e9002cea0559c2e28",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9677413.jpg?272",
+      "didascalia": "Gli ipocriti, miniatura del XV sec.",
+      "alt": "Picture",
+      "sezione": "Gli ipocriti (58-72)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        336,
+        337
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Gli ipocriti"
+      },
+      "sezione_pagina": "Gli ipocriti",
+      "aggiunti": {
+        "file": "03_gli-ipocriti-miniatura-del-xv-sec.jpg",
+        "width": 272,
+        "height": 193,
+        "size_bytes": 24477,
+        "sha256": "a039e3c13c97778358c7bb5494da0ae75fc0fe1b7503d0d33c1573031e5647f1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309449675.jpg",
+      "didascalia": "G. Doré, Gli ipocriti",
+      "alt": "Picture",
+      "sezione": "Caifas e il suocero Anna (109-126)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        338,
+        339
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Caifas e il suocero Anna"
+      },
+      "sezione_pagina": "Caifas e il suocero Anna",
+      "aggiunti": {
+        "file": "04_dore-gli-ipocriti.jpg",
+        "width": 277,
+        "height": 171,
+        "size_bytes": 21541,
+        "sha256": "dc027c8231937c46af1e14c5cc2e773c844cc3e80b7e2deaf9e4af98b93a21c4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309449730.jpg",
+      "didascalia": "G. Doré, Caifas",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        340,
+        341
+      ],
+      "riga_didascalia_nel_testo": 48,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "05_dore-caifas.jpg",
+        "width": 185,
+        "height": 294,
+        "size_bytes": 26092,
+        "sha256": "88e9d18a66f21be8bdbd4dc663b1c6ecf25de021809cc1f7ae93c7fe990ac3f9",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Link interni",
+    "righe": [
+      404,
+      423
+    ]
+  },
+  "regola": "Solo dati della fonte: testo e URL dei link interni; cantica/canto ricavati dall'URL. Nessuna classificazione persona/luogo: la fonte non la fornisce. 'occorrenze_righe' = righe di content.txt (prima di RISORSE) in cui compare il testo del link (parola intera, senza distinguere maiuscole; 'A / B' cerca entrambi; se il testo non compare si prova lo slug dell'URL).",
+  "voci": [
+    {
+      "testo": "Dite",
+      "url": "https://divinacommedia.weebly.com/vi-cerchio.html",
+      "slug": "vi-cerchio",
+      "riga_fonte": 404,
+      "termini_cercati": [
+        "Dite"
+      ],
+      "occorrenze_righe": [
+        26,
+        35
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "eresiarchi",
+      "url": "https://divinacommedia.weebly.com/eresiarchi.html",
+      "slug": "eresiarchi",
+      "riga_fonte": 405,
+      "termini_cercati": [
+        "eresiarchi"
+      ],
+      "occorrenze_righe": [
+        26
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Farinata Degli Uberti",
+      "url": "https://divinacommedia.weebly.com/farinata.html",
+      "slug": "farinata",
+      "riga_fonte": 406,
+      "termini_cercati": [
+        "Farinata Degli Uberti"
+      ],
+      "occorrenze_righe": [
+        26,
+        35,
+        78
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Firenze",
+      "url": "https://divinacommedia.weebly.com/firenze.html",
+      "slug": "firenze",
+      "riga_fonte": 407,
+      "termini_cercati": [
+        "Firenze"
+      ],
+      "occorrenze_righe": [
+        26,
+        44,
+        55,
+        78,
+        80,
+        82,
+        84,
+        86,
+        329,
+        347,
+        357
+      ],
+      "n_occorrenze": 11,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Cavalcante dei Cavalcanti",
+      "url": "https://divinacommedia.weebly.com/cavalcante.html",
+      "slug": "cavalcante",
+      "riga_fonte": 408,
+      "termini_cercati": [
+        "Cavalcante dei Cavalcanti"
+      ],
+      "occorrenze_righe": [
+        26,
+        48
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Virgilio",
+      "url": "https://divinacommedia.weebly.com/virgilio.html",
+      "slug": "virgilio",
+      "riga_fonte": 409,
+      "termini_cercati": [
+        "Virgilio"
+      ],
+      "occorrenze_righe": [
+        26,
+        35,
+        42,
+        48,
+        61,
+        63,
+        65,
+        78,
+        86,
+        88,
+        92,
+        98,
+        325,
+        337,
+        373,
+        379
+      ],
+      "n_occorrenze": 16,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Beatrice",
+      "url": "https://divinacommedia.weebly.com/beatrice.html",
+      "slug": "beatrice",
+      "riga_fonte": 410,
+      "termini_cercati": [
+        "Beatrice"
+      ],
+      "occorrenze_righe": [
+        26,
+        65,
+        86,
+        90,
+        92,
+        106,
+        337,
+        381
+      ],
+      "n_occorrenze": 8,
+      "tipo": "voce"
+    },
+    {
+      "testo": "VII Cerchio",
+      "url": "https://divinacommedia.weebly.com/vii-cerchio.html",
+      "slug": "vii-cerchio",
+      "riga_fonte": 411,
+      "termini_cercati": [
+        "VII Cerchio"
+      ],
+      "occorrenze_righe": [
+        26,
+        114
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Iosafat",
+      "url": "https://divinacommedia.weebly.com/iosafat.html",
+      "slug": "iosafat",
+      "riga_fonte": 412,
+      "termini_cercati": [
+        "Iosafat"
+      ],
+      "occorrenze_righe": [
+        35,
+        96
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Epicuro",
+      "url": "https://divinacommedia.weebly.com/eresiarchi.html",
+      "slug": "eresiarchi",
+      "riga_fonte": 413,
+      "termini_cercati": [
+        "Epicuro"
+      ],
+      "occorrenze_righe": [
+        35,
+        92,
+        135,
+        309
+      ],
+      "n_occorrenze": 4,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Guido",
+      "url": "https://divinacommedia.weebly.com/guido-cavalcanti.html",
+      "slug": "guido-cavalcanti",
+      "riga_fonte": 414,
+      "termini_cercati": [
+        "Guido"
+      ],
+      "occorrenze_righe": [
+        48,
+        59,
+        73,
+        86,
+        88,
+        106,
+        200,
+        337,
+        341
+      ],
+      "n_occorrenze": 9,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Montaperti",
+      "url": "https://divinacommedia.weebly.com/montaperti.html",
+      "slug": "montaperti",
+      "riga_fonte": 415,
+      "termini_cercati": [
+        "Montaperti"
+      ],
+      "occorrenze_righe": [
+        55,
+        80,
+        84,
+        112,
+        353
+      ],
+      "n_occorrenze": 5,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Federico II di Svevia",
+      "url": "https://divinacommedia.weebly.com/eresiarchi.html",
+      "slug": "eresiarchi",
+      "riga_fonte": 416,
+      "termini_cercati": [
+        "Federico II di Svevia"
+      ],
+      "occorrenze_righe": [
+        61,
+        375
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Ottaviano degli Ubaldini",
+      "url": "https://divinacommedia.weebly.com/eresiarchi.html",
+      "slug": "eresiarchi",
+      "riga_fonte": 417,
+      "termini_cercati": [
+        "Ottaviano degli Ubaldini"
+      ],
+      "occorrenze_righe": [
+        61,
+        92,
+        375
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Ciacco",
+      "url": "https://divinacommedia.weebly.com/ciacco.html",
+      "slug": "ciacco",
+      "riga_fonte": 419,
+      "termini_cercati": [
+        "Ciacco"
+      ],
+      "occorrenze_righe": [
+        78,
+        88,
+        98
+      ],
+      "n_occorrenze": 3,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Benevento",
+      "url": "https://divinacommedia.weebly.com/benevento.html",
+      "slug": "benevento",
+      "riga_fonte": 420,
+      "termini_cercati": [
+        "Benevento"
+      ],
+      "occorrenze_righe": [
+        82
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Guido Cavalcanti",
+      "url": "https://divinacommedia.weebly.com/guido-cavalcanti.html",
+      "slug": "guido-cavalcanti",
+      "riga_fonte": 421,
+      "termini_cercati": [
+        "Guido Cavalcanti"
+      ],
+      "occorrenze_righe": [
+        73,
+        86
+      ],
+      "n_occorrenze": 2,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Gerusalemme",
+      "url": "https://divinacommedia.weebly.com/gerusalemme.html",
+      "slug": "gerusalemme",
+      "riga_fonte": 422,
+      "termini_cercati": [
+        "Gerusalemme"
+      ],
+      "occorrenze_righe": [
+        96
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Proserpina",
+      "url": "https://divinacommedia.weebly.com/proserpina.html",
+      "slug": "proserpina",
+      "riga_fonte": 423,
+      "termini_cercati": [
+        "Proserpina"
+      ],
+      "occorrenze_righe": [
+        110
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    }
+  ],
+  "rimandi_a_canti": [
+    {
+      "testo": "Canto VI",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-vi.html",
+      "slug": "inferno-canto-vi",
+      "riga_fonte": 418,
+      "termini_cercati": [
+        "Canto VI"
+      ],
+      "occorrenze_righe": [
+        78
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "VI",
+      "canto_numero": 6,
+      "testo_ambiguo": true
+    }
+  ]
+}

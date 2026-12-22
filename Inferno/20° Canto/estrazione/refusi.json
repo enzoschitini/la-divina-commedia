@@ -1,0 +1,110 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 310,
+      "colonna": 20,
+      "sezione": "Parafrasi",
+      "categoria": "sospetto_refuso",
+      "originale": "guardia",
+      "contesto": "Perciò ti metto in guardia, se mai tu sentissi altre ver",
+      "correzione_suggerita": "guarda",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 81,
+      "dettaglio": "Testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 255,
+      "dettaglio": "Parafrasi"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 365,
+      "dettaglio": "'XXV' -> Inferno XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 367,
+      "dettaglio": "'XXII / Canto XXII' -> Purgatorio XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 369,
+      "dettaglio": "'II' -> Paradiso II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 10) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 12) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 12) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'casso...' contro Testo (v. 12) 'casso;'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"...Manto' contro Testo (v. 55) 'Manto'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'nacqu'io;' contro Testo (v. 56) 'nacqu’io;'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'm'ascolte...\"' contro Testo (v. 57) 'm’ascolte.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 12,
+      "dettaglio": "epigrafe '\"...' contro Testo (v. 112) ''"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 12,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 112) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'l'alta' contro Testo (v. 113) 'l’alta'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'loco;' contro Testo (v. 113) 'loco:'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'quanta...\"' contro Testo (v. 114) 'quanta.'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      350,
+      374
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4786384.jpg",
+      "didascalia": "Dante e Beatrice in Paradiso (min. XIV sec.)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        350,
+        354
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dante-beatrice-in-paradiso-min-xiv-sec.jpg",
+        "width": 250,
+        "height": 319,
+        "size_bytes": 40949,
+        "sha256": "37d5e8fe7fca173d1d0a1997e868933975082df4f7ac15416dcb150c90d1fab5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6567745.jpg?164",
+      "didascalia": "Apollo Citaredo (II sec. d.C.)",
+      "alt": "Picture",
+      "sezione": "Proemio della Cantica (1-36)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        355,
+        359
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Proemio della Cantica"
+      },
+      "sezione_pagina": "Proemio della Cantica",
+      "aggiunti": {
+        "file": "02_apollo-citaredo-ii-sec.jpg",
+        "width": 164,
+        "height": 249,
+        "size_bytes": 10071,
+        "sha256": "9a4933157bc3a8c76bbfecf00a583e8542784454f689729d108d4585bf3243df",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9587536.jpg?175",
+      "didascalia": "A. Vellutello, Ascesa di Dante",
+      "alt": "Picture",
+      "sezione": "Trasumanazione di Dante (64-81)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        360,
+        364
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Trasumanazione di Dante"
+      },
+      "sezione_pagina": "Trasumanazione di Dante",
+      "aggiunti": {
+        "file": "03_vellutello-ascesa-di-dante.jpg",
+        "width": 174,
+        "height": 296,
+        "size_bytes": 31506,
+        "sha256": "7c3cc481f6d237dfe75de07a727b2e15a81985d0fdeef7a89a2bf4760d223b74",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4463212.jpg",
+      "didascalia": "J. Flaxman, Dante e Beatrice",
+      "alt": "Picture",
+      "sezione": "Secondo dubbio di Dante: l'ordine dell'Universo (94-142)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        365,
+        369
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Secondo dubbio di Dante: l'ordine dell'Universo"
+      },
+      "sezione_pagina": "Secondo dubbio di Dante: l'ordine dell'Universo",
+      "aggiunti": {
+        "file": "04_flaxman-dante-beatrice.jpg",
+        "width": 250,
+        "height": 171,
+        "size_bytes": 17050,
+        "sha256": "b93551523fbb3fcda1eb4cda0de00f9a45c5ecc97d60c07173fa74cfd88a467a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3720936.jpg?153",
+      "didascalia": "S. Dalì, Dante in Paradiso",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 53,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "05_dali-dante-in-paradiso.jpg",
+        "width": 152,
+        "height": 209,
+        "size_bytes": 5416,
+        "sha256": "2e74aafec529a0130c26a6b28735db2fa521ad9487fe9c10b6cf70385730a3c4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

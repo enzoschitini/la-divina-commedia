@@ -1,0 +1,109 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Luogo è in inferno detto Malebolge,",
+        "tutto di pietra di color ferrigno,",
+        "come la cerchia che dintorno il volge..."
+      ],
+      "testo": "Luogo è in inferno detto Malebolge,\ntutto di pietra di color ferrigno,\ncome la cerchia che dintorno il volge...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 1,
+        "a": 3
+      },
+      "terzina": 1,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 3,
+          "tipo": "replace",
+          "epigrafe": "volge...",
+          "testo_verso": "volge."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Di qua, di là, su per lo sasso tetro",
+        "vidi demon cornuti con gran ferze,",
+        "che li battien crudelmente di retro..."
+      ],
+      "testo": "Di qua, di là, su per lo sasso tetro\nvidi demon cornuti con gran ferze,\nche li battien crudelmente di retro...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 34,
+        "a": 36
+      },
+      "terzina": 12,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 36,
+          "tipo": "replace",
+          "epigrafe": "retro...",
+          "testo_verso": "retro."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Quivi venimmo; e quindi giù nel fosso",
+        "vidi gente attuffata in uno sterco",
+        "che da li uman privadi parea mosso..."
+      ],
+      "testo": "Quivi venimmo; e quindi giù nel fosso\nvidi gente attuffata in uno sterco\nche da li uman privadi parea mosso...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "mosso...",
+          "testo_verso": "mosso."
+        }
+      ]
+    }
+  ]
+}

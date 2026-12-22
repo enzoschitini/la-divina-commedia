@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Lo mio maestro disse: \"Questi è Caco,",
+        "che, sotto 'l sasso di monte Aventino,",
+        "di sangue fece spesse volte laco... \""
+      ],
+      "testo": "Lo mio maestro disse: \"Questi è Caco,\nche, sotto 'l sasso di monte Aventino,\ndi sangue fece spesse volte laco... \"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 25,
+        "a": 27
+      },
+      "terzina": 9,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 25,
+          "tipo": "replace",
+          "epigrafe": "\"Questi",
+          "testo_verso": "«Questi"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "che,",
+          "testo_verso": "che"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "Aventino,",
+          "testo_verso": "Aventino"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 27,
+          "tipo": "replace",
+          "epigrafe": "laco... \"",
+          "testo_verso": "laco."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Poi s'appiccar, come di calda cera",
+        "fossero stati, e mischiar lor colore,",
+        "né l'un né l'altro già parea qual era..."
+      ],
+      "testo": "Poi s'appiccar, come di calda cera\nfossero stati, e mischiar lor colore,\nné l'un né l'altro già parea qual era...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 61,
+        "a": 63
+      },
+      "terzina": 21,
+      "verifica": {
+        "similarita": 0.977,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "s'appiccar,",
+          "testo_verso": "s’appiccar,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "l'un",
+          "testo_verso": "l’un"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "l'altro",
+          "testo_verso": "l’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "qual era...",
+          "testo_verso": "quel ch’era:"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Taccia Lucano omai, là dove tocca",
+        "del misero Sabello e di Nasidio,",
+        "e attenda a udir quel ch'or si scocca..."
+      ],
+      "testo": "Taccia Lucano omai, là dove tocca\ndel misero Sabello e di Nasidio,\ne attenda a udir quel ch'or si scocca...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 94,
+        "a": 96
+      },
+      "terzina": 32,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "omai,",
+          "testo_verso": "ormai"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "ch'or",
+          "testo_verso": "ch’or"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "scocca...",
+          "testo_verso": "scocca."
+        }
+      ]
+    }
+  ]
+}

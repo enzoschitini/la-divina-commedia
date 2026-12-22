@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      4,
+      14
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Noi andavam con li diece demoni.",
+        "Ahi fiera compagnia! ma ne la chiesa",
+        "coi santi, e in taverna coi ghiottoni..."
+      ],
+      "testo": "Noi andavam con li diece demoni.\nAhi fiera compagnia! ma ne la chiesa\ncoi santi, e in taverna coi ghiottoni...",
+      "righe_fonte": [
+        4,
+        6
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "ghiottoni...",
+          "testo_verso": "ghiottoni."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Tra male gatte era venuto 'l sorco;",
+        "ma Barbariccia il chiuse con le braccia",
+        "e disse: \"State in là, mentr'io lo 'nforco\"..."
+      ],
+      "testo": "Tra male gatte era venuto 'l sorco;\nma Barbariccia il chiuse con le braccia\ne disse: \"State in là, mentr'io lo 'nforco\"...",
+      "righe_fonte": [
+        8,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 58,
+        "a": 60
+      },
+      "terzina": 20,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 58,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 59,
+          "tipo": "replace",
+          "epigrafe": "braccia",
+          "testo_verso": "braccia,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 60,
+          "tipo": "replace",
+          "epigrafe": "\"State",
+          "testo_verso": "«State"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 60,
+          "tipo": "replace",
+          "epigrafe": "mentr'io",
+          "testo_verso": "mentr’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 60,
+          "tipo": "replace",
+          "epigrafe": "'nforco\"...",
+          "testo_verso": "’nforco»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Ma l'altro fu bene sparvier grifagno",
+        "ad artigliar ben lui, e amendue",
+        "cadder nel mezzo del bogliente stagno..."
+      ],
+      "testo": "Ma l'altro fu bene sparvier grifagno\nad artigliar ben lui, e amendue\ncadder nel mezzo del bogliente stagno...",
+      "righe_fonte": [
+        12,
+        14
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "l'altro",
+          "testo_verso": "l’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "stagno...",
+          "testo_verso": "stagno."
+        }
+      ]
+    }
+  ]
+}

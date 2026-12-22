@@ -1,0 +1,132 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      320,
+      335
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3444213.jpg",
+      "didascalia": "G. Stradano, Avari e prodighi (1587)",
+      "alt": null,
+      "sezione": "intestazione, subito sotto il titolo (accanto alle citazioni)",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA PRINCIPALE (og:image, prima della lista)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        320,
+        323
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-avari-prodighi-1587.jpg",
+        "width": 250,
+        "height": 319,
+        "size_bytes": 26586,
+        "sha256": "0df7b68fad5e82bb9b02442ba42bb30f30acf80e55ab19821f07e770fba8ccb0",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8609856.jpg",
+      "didascalia": "G. Doré, Avari e prodighi",
+      "alt": null,
+      "sezione": "Gli avari e i prodighi (16-66)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        324,
+        327
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Gli avari e i prodighi"
+      },
+      "sezione_pagina": "Gli avari e i prodighi",
+      "aggiunti": {
+        "file": "02_dore-avari-prodighi.jpg",
+        "width": 250,
+        "height": 198,
+        "size_bytes": 32452,
+        "sha256": "faf839dec2588cec9e59c6d0d61012182279ab4e322d4a9aa3e05481bfdd21ae",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9603856.jpg?212",
+      "didascalia": "La dea Fortuna (incisione del '500)",
+      "alt": null,
+      "sezione": "La teoria della Fortuna (67-99)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        328,
+        331
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "La teoria della Fortuna"
+      },
+      "sezione_pagina": "La teoria della Fortuna",
+      "aggiunti": {
+        "file": "03_la-dea-fortuna-incisione-del-500.jpg",
+        "width": 211,
+        "height": 321,
+        "size_bytes": 30870,
+        "sha256": "462fb1b909fa1e65c90233129fb86a297c52afe93a26b6c3d8590449ce6bf0cb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9017118.jpg?213",
+      "didascalia": "S. di Tito, Ritratto di N. Machiavelli",
+      "alt": null,
+      "sezione": "La fortuna nel pensiero rinascimentale: Machiavelli",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        332,
+        335
+      ],
+      "riga_didascalia_nel_testo": 65,
+      "episodio": null,
+      "sezione_pagina": "La fortuna nel pensiero rinascimentale: Machiavelli",
+      "aggiunti": {
+        "file": "04_di-tito-ritratto-di-machiavelli.jpg",
+        "width": 213,
+        "height": 236,
+        "size_bytes": 9945,
+        "sha256": "4454037c0e008f306442d57073bd4d1a3f512449829be6d3f12363e682734ca1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

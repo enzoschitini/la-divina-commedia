@@ -1,0 +1,111 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      349,
+      354
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [
+    3,
+    36,
+    49
+  ],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5609291.jpg?388",
+      "didascalia": "E. Delacroix, Il pasaggio dello Stige (1822)",
+      "alt": "Picture",
+      "sezione": "testata della pagina, sotto il titolo",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; copertina principale (ogImage)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        349,
+        350
+      ],
+      "posizione_originale": "sezione \"testata della pagina, sotto il titolo\" | [og:image; copertina principale (ogImage)]",
+      "riga_didascalia_nel_testo": 4,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_delacroix-il-pasaggio-dello-stige-1822.jpg",
+        "width": 388,
+        "height": 291,
+        "size_bytes": 25815,
+        "sha256": "453c78e823609422a26f2e87682d4dd7aa5cde0374b4b0cc76e7326644f7896b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309447368.jpg",
+      "didascalia": "G. Doré, Filippo Argenti",
+      "alt": "Picture",
+      "sezione": "Incontro con Filippo Argenti (31-63)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        351,
+        352
+      ],
+      "posizione_originale": "sezione \"Incontro con Filippo Argenti (31-63)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con Filippo Argenti"
+      },
+      "sezione_pagina": "Incontro con Filippo Argenti",
+      "aggiunti": {
+        "file": "02_dore-filippo-argenti.jpg",
+        "width": 238,
+        "height": 251,
+        "size_bytes": 30635,
+        "sha256": "888d85ec2d614e35cdd6cff8af6a51b497ab0b2377f9120fd1ceb6d71ef2613a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5027051.jpg?359",
+      "didascalia": "P. della Quercia, Città di Dite (XV sec.)",
+      "alt": "Picture",
+      "sezione": "L'opposizione dei diavoli di Dite (82-130)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        353,
+        354
+      ],
+      "posizione_originale": "sezione \"L'opposizione dei diavoli di Dite (82-130)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 4,
+        "titolo": "L'opposizione dei diavoli di Dite"
+      },
+      "sezione_pagina": "L'opposizione dei diavoli di Dite",
+      "aggiunti": {
+        "file": "03_della-quercia-citta-di-dite-xv-sec.jpg",
+        "width": 359,
+        "height": 186,
+        "size_bytes": 29779,
+        "sha256": "7eee4e6aa35d0bca8facbc9cf47cc29daff0614e5b5649ec7ea8b55f80e0c5ab",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

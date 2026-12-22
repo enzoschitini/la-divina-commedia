@@ -1,0 +1,119 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 53,
+      "colonna": 1344,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "sospetto_refuso",
+      "originale": "esserne",
+      "contesto": "po, accusando la sua città di esserne il centro malefico: Folchetto",
+      "correzione_suggerita": "essere",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 2,
+      "riga_fonte": 71,
+      "colonna": 86,
+      "sezione": "Note e passi controversi",
+      "categoria": "sospetto_refuso",
+      "originale": "scoscio",
+      "contesto": "», mentre alcuni mss. leggono scoscio (lo scosciarsi, l'aprir le ga",
+      "correzione_suggerita": "scroscio",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 75,
+      "dettaglio": "Testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 257,
+      "dettaglio": "Parafrasi"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 367,
+      "dettaglio": "'Canto precedente / Canto XVI' -> Inferno XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '\"Ecco' contro Testo (v. 1) '«Ecco'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'monti' contro Testo (v. 2) 'monti,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'l'armi!' contro Testo (v. 2) 'l’armi!'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 3) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'appuzza!\"...' contro Testo (v. 3) 'appuzza!».'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe 'd'una' contro Testo (v. 64) 'd’una'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe '\"Che' contro Testo (v. 66) '«Che'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'fossa?\"...' contro Testo (v. 66) 'fossa?'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '...là v'era 'l' contro Testo (v. 103) 'là ’v’era ’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'e,' contro Testo (v. 104) 'e'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'anguilla' contro Testo (v. 104) 'anguilla,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'l'aere' contro Testo (v. 105) 'l’aere'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'raccolse...' contro Testo (v. 105) 'raccolse.'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

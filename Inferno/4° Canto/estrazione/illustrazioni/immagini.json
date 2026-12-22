@@ -1,0 +1,132 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      393,
+      400
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5993092.jpg?252",
+      "didascalia": "G. Stradano, Il Limbo (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto IV",
+      "og_image": {
+        "n": 1,
+        "marcatore": "og:image n.1 (COPERTINA CANDIDATA PRINCIPALE)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        393,
+        394
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-il-limbo-1587.jpg",
+        "width": 251,
+        "height": 328,
+        "size_bytes": 34992,
+        "sha256": "c1b366d090ce87d6c1c3962908daeb01849c4f5c16962a7299e17b4cce924166",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309013663.jpg",
+      "didascalia": "G. Doré, Il Limbo",
+      "alt": "Picture",
+      "sezione": "Ingresso nel Limbo (25-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        395,
+        396
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Ingresso nel Limbo"
+      },
+      "sezione_pagina": "Ingresso nel Limbo",
+      "aggiunti": {
+        "file": "02_dore-il-limbo.jpg",
+        "width": 259,
+        "height": 204,
+        "size_bytes": 41447,
+        "sha256": "63e23a6c3d54c68d115b1711bf80afce53ad4148f43171aa348a21fa6220e451",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309013469.jpg",
+      "didascalia": "G. Doré, I poeti del Limbo",
+      "alt": "Picture",
+      "sezione": "Incontro con i poeti antichi (64-105)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        397,
+        398
+      ],
+      "riga_didascalia_nel_testo": 35,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Incontro con i poeti antichi"
+      },
+      "sezione_pagina": "Incontro con i poeti antichi",
+      "aggiunti": {
+        "file": "03_dore-poeti-del-limbo.jpg",
+        "width": 265,
+        "height": 231,
+        "size_bytes": 30686,
+        "sha256": "633d857a464bda73df338ea2e81faee18be6bd35caf32c603f629ee98f4febe7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309871224.jpg",
+      "didascalia": "Papa Benedetto XVI (2007)",
+      "alt": "Picture",
+      "sezione": "La speranza per i bambini morti senza battesimo",
+      "og_image": {
+        "n": 4,
+        "marcatore": "og:image n.4 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        399,
+        400
+      ],
+      "riga_didascalia_nel_testo": 59,
+      "episodio": null,
+      "sezione_pagina": "La speranza per i bambini morti senza battesimo",
+      "aggiunti": {
+        "file": "04_papa-benedetto-xvi-2007.jpg",
+        "width": 194,
+        "height": 176,
+        "size_bytes": 26856,
+        "sha256": "20400883ea68d86272b41ad7b7849c6368a1c0c69b0f2ef294398b69e2ea72df",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

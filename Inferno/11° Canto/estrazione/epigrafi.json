@@ -1,0 +1,200 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      6,
+      22
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"Lo nostro scender conviene esser tardo,",
+        "sì che s'ausi un poco in prima il senso",
+        "al triste fiato; e poi no i fia riguardo\" ..."
+      ],
+      "testo": "\"Lo nostro scender conviene esser tardo,\nsì che s'ausi un poco in prima il senso\nal triste fiato; e poi no i fia riguardo\" ...",
+      "righe_fonte": [
+        6,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 10,
+        "a": 12
+      },
+      "terzina": 4,
+      "verifica": {
+        "similarita": 0.989,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 10,
+          "tipo": "replace",
+          "epigrafe": "\"Lo",
+          "testo_verso": "«Lo"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 11,
+          "tipo": "replace",
+          "epigrafe": "s'ausi",
+          "testo_verso": "s’ausi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "triste",
+          "testo_verso": "tristo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "riguardo\" ...",
+          "testo_verso": "riguardo»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"... La frode, ond'ogne coscienza è morsa,",
+        "può l'omo usare in colui che 'n lui fida",
+        "e in quel che fidanza non imborsa...\""
+      ],
+      "testo": "\"... La frode, ond'ogne coscienza è morsa,\npuò l'omo usare in colui che 'n lui fida\ne in quel che fidanza non imborsa...\"",
+      "righe_fonte": [
+        12,
+        16
+      ],
+      "versi_riferimento": {
+        "da": 52,
+        "a": 54
+      },
+      "terzina": 18,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "delete",
+          "epigrafe": "\"...",
+          "testo_verso": ""
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "ond'ogne",
+          "testo_verso": "ond’ogne"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 53,
+          "tipo": "replace",
+          "epigrafe": "l'omo",
+          "testo_verso": "l’omo"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 53,
+          "tipo": "replace",
+          "epigrafe": "'n",
+          "testo_verso": "’n"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "imborsa...\"",
+          "testo_verso": "imborsa."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"... Ma seguimi oramai che 'l gir mi piace;",
+        "ché i Pesci guizzan su per l'orizzonta,",
+        "e 'l Carro tutto sovra 'l Coro giace... \""
+      ],
+      "testo": "\"... Ma seguimi oramai che 'l gir mi piace;\nché i Pesci guizzan su per l'orizzonta,\ne 'l Carro tutto sovra 'l Coro giace... \"",
+      "righe_fonte": [
+        18,
+        22
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "delete",
+          "epigrafe": "\"...",
+          "testo_verso": ""
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "oramai",
+          "testo_verso": "oramai,"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "l'orizzonta,",
+          "testo_verso": "l’orizzonta,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "giace... \"",
+          "testo_verso": "giace,"
+        }
+      ]
+    }
+  ]
+}

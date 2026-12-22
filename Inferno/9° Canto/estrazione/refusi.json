@@ -1,0 +1,90 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [],
+  "anomalie_formali": [
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 362,
+      "dettaglio": "'precedente' -> Inferno VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 371,
+      "dettaglio": "'Canto seguente' -> Inferno X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe '\"Vegna' contro Testo (v. 52) '«Vegna'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 52) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'smalto\",' contro Testo (v. 52) 'smalto»,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 8,
+      "dettaglio": "epigrafe '\"mal' contro Testo (v. 54) '«mal'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 8,
+      "dettaglio": "epigrafe 'l'assalto\"...' contro Testo (v. 54) 'l’assalto».'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'porta' contro Testo (v. 89) 'porta,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'l'aperse,' contro Testo (v. 90) 'l’aperse,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'v'ebbe' contro Testo (v. 90) 'v’ebbe'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'ritegno...' contro Testo (v. 90) 'ritegno.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 18,
+      "dettaglio": "epigrafe '\"Maestro,' contro Testo (v. 124) '«Maestro,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 19,
+      "dettaglio": "epigrafe 'quell'arche,' contro Testo (v. 125) 'quell’arche,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 20,
+      "dettaglio": "epigrafe 'dolenti?\" ...' contro Testo (v. 126) 'dolenti?».'"
+    },
+    {
+      "tipo": "nota_senza_riferimento_ai_versi",
+      "riga_fonte": 81,
+      "dettaglio": "nessun 'v./vv. N' né '(N)' trovato"
+    },
+    {
+      "tipo": "spazi_anomali",
+      "riga_fonte": 324,
+      "dettaglio": "spazi doppi o spazio prima della punteggiatura"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

@@ -1,0 +1,117 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 61,
+      "testo": "La favola d'Isopo citata ai vv. 4-9 è un racconto appartenente al Liber Esopi, attribuito a un Galtierus Anglicus molto noto nel Medioevo, in cui si narra di un topo che chiese a una rana di aiutarlo ad attraversare un corso d'acqua; la rana accettò ma legò una sua zampa a quella del topo col proposito di farlo annegare, salvo che poi il topo fu ghermito da un nibbio che trascinò via anche la rana. Non sembra esserci una gran somiglianza tra la favola e l'episodio del Canto precedente, a parte il fatto che l'inganno di Ciampòlo ricorda quello della rana e che l'imbroglio finisce in un danno (non per il dannato ma per i diavoli).",
+      "riferimento_nel_testo": "vv. 4-9",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 4,
+          "a": 9
+        }
+      ],
+      "versi": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 63,
+      "testo": "Il piombato vetro (v. 25) è lo specchio, cui Virgilio si paragona per dire che legge perfettamente nella mente di Dante.",
+      "riferimento_nel_testo": "v. 25",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        25
+      ],
+      "versi": [
+        25
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 65,
+      "testo": "Il molin terragno (v. 47) è un mulino di terra, che a differenza di quelli costruiti sui fiumi erano fatti girare da canali e condotti in cui l'acqua scorreva molto veloce.",
+      "riferimento_nel_testo": "v. 47",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        47
+      ],
+      "versi": [
+        47
+      ]
+    },
+    {
+      "n": 4,
+      "riga_fonte": 67,
+      "testo": "Il v. 63 allude certamente all'abbazia di Cluny in Francia, anche se alcuni mss. leggono in Colonia come riferimento ai monaci tedeschi, che indossavano cappe molto ampie.",
+      "riferimento_nel_testo": "v. 63",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        63
+      ],
+      "versi": [
+        63
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 69,
+      "testo": "Il v. 66 allude alla credenza per cui Federico II di Svevia puniva i colpevoli di lesa maestà rivestendoli di una cappa di piombo e ponendoli poi in una caldaia sul fuoco (si tratta quasi certamente di una diceria messa in circolazione dai Guelfi).",
+      "riferimento_nel_testo": "v. 66",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        66
+      ],
+      "versi": [
+        66
+      ]
+    },
+    {
+      "n": 6,
+      "riga_fonte": 71,
+      "testo": "Frate Catalano riconosce Dante come fiorentino dalla parola tosca, dall'accento, e poi lo apostrofa con l'espressione O Tosco..., in modo analogo a Farinata Degli Uberti (X, 22-27): la cosa non è forse casuale, dal momento che Catalano e Loderingo condannarono molti Ghibellini della stessa parte politica di Farinata e fecero abbattere le case degli Uberti vicino al palazzo della Signoria, come lo stesso dannato ricorda con l'accenno al Gardingo (v. 108).",
+      "riferimento_nel_testo": "v. 108",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        108
+      ],
+      "versi": [
+        108
+      ]
+    },
+    {
+      "n": 7,
+      "riga_fonte": 73,
+      "testo": "La mala sementa che l'azione di Caifas e degli altri sacerdoti ha causato al popolo ebraico allude alla distruzione del Tempio da parte dei Romani e alla diaspora, considerate dalla Chiesa medievale come la giusta punizione per il deicidio.",
+      "riferimento_nel_testo": null,
+      "tipo_riferimento": "assente",
+      "riferimenti": [],
+      "versi": []
+    },
+    {
+      "n": 8,
+      "riga_fonte": 75,
+      "testo": "Al v. 144 Catalano cita Giovanni, VIII, 44: quia mendax est et pater eius [mendacii] («perché è mendace e padre della menzogna»).",
+      "riferimento_nel_testo": "v. 144",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        144
+      ],
+      "versi": [
+        144
+      ]
+    }
+  ]
+}

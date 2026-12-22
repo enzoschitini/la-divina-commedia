@@ -1,0 +1,59 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=Tmn_yMFa6y4",
+        "embed_url": "https://www.youtube.com/embed/Tmn_yMFa6y4",
+        "titolo_youtube": null,
+        "sezione": null,
+        "righe_fonte": [
+          361,
+          361
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video con l'analisi del Canto, tratto dal canale YouTube Video Letteratura"
+          ],
+          "righe_fonte": [
+            47,
+            47
+          ],
+          "testo_in_risorse": null,
+          "riga_testo_in_risorse": null,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "Video Letteratura",
+          "url": "https://www.youtube.com/c/VideoLetteratura",
+          "riga_fonte": 390
+        }
+      },
+      "episodio": {
+        "indice": 5,
+        "titolo": "Dante e Virgilio tornano sul ponte della Bolgia",
+        "da": 118,
+        "a": 133,
+        "sezione_in_risorse_coincide": null
+      },
+      "derivati": {
+        "id_youtube": "Tmn_yMFa6y4"
+      },
+      "aggiunti": {
+        "author_name": "Video Letteratura",
+        "author_url": "https://www.youtube.com/@VideoLetteratura",
+        "title_oembed": "I papi simoniaci - Inferno, Canto 19",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    }
+  ],
+  "descrizioni_non_associate": []
+}

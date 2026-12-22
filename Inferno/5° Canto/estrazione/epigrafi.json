@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      6,
+      22
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Stavvi Minòs, orribilmente, e ringhia:",
+        "essamina le colpe ne l'intrata;",
+        "giudica e manda secondo ch'avvinghia..."
+      ],
+      "testo": "Stavvi Minòs, orribilmente, e ringhia:\nessamina le colpe ne l'intrata;\ngiudica e manda secondo ch'avvinghia...",
+      "righe_fonte": [
+        6,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 4,
+        "a": 6
+      },
+      "terzina": 2,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 4,
+          "tipo": "replace",
+          "epigrafe": "Minòs,",
+          "testo_verso": "Minòs"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 5,
+          "tipo": "replace",
+          "epigrafe": "l'intrata;",
+          "testo_verso": "l’intrata;"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 6,
+          "tipo": "replace",
+          "epigrafe": "ch'avvinghia...",
+          "testo_verso": "ch’avvinghia."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Poscia ch'i' ebbi il mio dottore udito",
+        "nomar le donne antiche e' cavalieri,",
+        "pietà mi giunse, e fui quasi smarrito..."
+      ],
+      "testo": "Poscia ch'i' ebbi il mio dottore udito\nnomar le donne antiche e' cavalieri,\npietà mi giunse, e fui quasi smarrito...",
+      "righe_fonte": [
+        12,
+        16
+      ],
+      "versi_riferimento": {
+        "da": 70,
+        "a": 72
+      },
+      "terzina": 24,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 70,
+          "tipo": "replace",
+          "epigrafe": "ch'i'",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 71,
+          "tipo": "replace",
+          "epigrafe": "e'",
+          "testo_verso": "e ’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "smarrito...",
+          "testo_verso": "smarrito."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"... Siede la terra dove nata fui",
+        "su la marina dove il Po discende,",
+        "per aver pace co' seguaci sui...\""
+      ],
+      "testo": "\"... Siede la terra dove nata fui\nsu la marina dove il Po discende,\nper aver pace co' seguaci sui...\"",
+      "righe_fonte": [
+        18,
+        22
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 0.993,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 97,
+          "tipo": "delete",
+          "epigrafe": "\"...",
+          "testo_verso": ""
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 98,
+          "tipo": "replace",
+          "epigrafe": "il",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 98,
+          "tipo": "replace",
+          "epigrafe": "discende,",
+          "testo_verso": "discende"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "co'",
+          "testo_verso": "co’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "sui...\"",
+          "testo_verso": "sui."
+        }
+      ]
+    }
+  ]
+}

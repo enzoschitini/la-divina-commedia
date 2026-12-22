@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      338,
+      349
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8634030.jpg?257",
+      "didascalia": "G. Stradano, Gli indovini (1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XX",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image principale",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        338,
+        340
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-gli-indovini-1587.jpg",
+        "width": 257,
+        "height": 321,
+        "size_bytes": 29182,
+        "sha256": "c02ee60e6a72fc0d4c4ab136734dd04ceefc31e4b5cdb1444ba4070143898856",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1054204.jpg",
+      "didascalia": "Gli indovini (miniatura del XIV sec.)",
+      "alt": "Picture",
+      "sezione": "Virgilio mostra alcuni antichi indovini (31-57)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        341,
+        343
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Virgilio mostra alcuni antichi indovini"
+      },
+      "sezione_pagina": "Virgilio mostra alcuni antichi indovini",
+      "aggiunti": {
+        "file": "02_gli-indovini-miniatura-del-xiv-sec.jpg",
+        "width": 250,
+        "height": 173,
+        "size_bytes": 17862,
+        "sha256": "2e7195a78099baef376f0ee550b5dc8c4584d127396d402494ccfeba16056ab2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1636343.jpg?278",
+      "didascalia": "La città di Mantova sul fiume Mincio",
+      "alt": "Picture",
+      "sezione": "Le mitiche origini di Mantova (58-99)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        344,
+        346
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Le mitiche origini di Mantova"
+      },
+      "sezione_pagina": "Le mitiche origini di Mantova",
+      "aggiunti": {
+        "file": "03_la-citta-di-mantova-sul-fiume-mincio.jpg",
+        "width": 277,
+        "height": 208,
+        "size_bytes": 18716,
+        "sha256": "784fd806eb21d58796cc6423ad5954ea735f85fa41ca59122c598aa1dd30d1bf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3762221.jpg?313",
+      "didascalia": "P. Della Quercia, La IV Bolgia",
+      "alt": "Picture",
+      "sezione": "Virgilio indica altri indovini (100-130)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "og:image n.4",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        347,
+        349
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Virgilio indica altri indovini"
+      },
+      "sezione_pagina": "Virgilio indica altri indovini",
+      "aggiunti": {
+        "file": "04_della-quercia-la-iv-bolgia.jpg",
+        "width": 313,
+        "height": 162,
+        "size_bytes": 46258,
+        "sha256": "f9d68c1f856c38fe072c453ee36f57a668dce6909908417087b931eec4a420d7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

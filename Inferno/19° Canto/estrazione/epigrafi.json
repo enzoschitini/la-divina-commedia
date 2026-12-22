@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Io vidi per le coste e per lo fondo",
+        "piena la pietra livida di fóri,",
+        "d'un largo tutti e ciascuno era tondo..."
+      ],
+      "testo": "Io vidi per le coste e per lo fondo\npiena la pietra livida di fóri,\nd'un largo tutti e ciascuno era tondo...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "d'un",
+          "testo_verso": "d’un"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "ciascuno",
+          "testo_verso": "ciascun"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "tondo...",
+          "testo_verso": "tondo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ed el gridò: \"Se' tu già costì ritto,",
+        "se' tu già costì ritto, Bonifazio?",
+        "Di parecchi anni mi mentì lo scritto\"..."
+      ],
+      "testo": "Ed el gridò: \"Se' tu già costì ritto,\nse' tu già costì ritto, Bonifazio?\nDi parecchi anni mi mentì lo scritto\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 52,
+        "a": 54
+      },
+      "terzina": 18,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "\"Se'",
+          "testo_verso": "«Se’"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 53,
+          "tipo": "replace",
+          "epigrafe": "se'",
+          "testo_verso": "se’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "scritto\"...",
+          "testo_verso": "scritto."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Fatto v'avete dio d'oro e d'argento;",
+        "e che altro è da voi a l'idolatre,",
+        "se non ch'elli uno e voi ne orate cento?..."
+      ],
+      "testo": "Fatto v'avete dio d'oro e d'argento;\ne che altro è da voi a l'idolatre,\nse non ch'elli uno e voi ne orate cento?...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "v'avete dio d'oro",
+          "testo_verso": "v’avete Dio d’oro"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "d'argento;",
+          "testo_verso": "d’argento;"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "l'idolatre,",
+          "testo_verso": "l’idolatre,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "ch'elli uno",
+          "testo_verso": "ch’elli uno,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "cento?...",
+          "testo_verso": "cento?"
+        }
+      ]
+    }
+  ]
+}

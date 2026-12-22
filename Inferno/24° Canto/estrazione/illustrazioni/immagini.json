@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      335,
+      340
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9730433.jpg?387",
+      "didascalia": "W. Blake, La Bolgia dei ladri",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXIV",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA CANDIDATA (og:image principale)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        335,
+        336
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-la-bolgia-dei-ladri.jpg",
+        "width": 386,
+        "height": 271,
+        "size_bytes": 22923,
+        "sha256": "18106ce0a9a2503d8d50d1d0a06c3a1353323ef6fb0a2a2a34794177830e400c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4862043.jpg?262",
+      "didascalia": "A. Vellutello, I ladri circondati dagli ipocriti",
+      "alt": "Picture",
+      "sezione": "Ascesa sull'argine della VII Bolgia (22-60)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        337,
+        338
+      ],
+      "riga_didascalia_nel_testo": 25,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Ascesa sull'argine della VII Bolgia"
+      },
+      "sezione_pagina": "Ascesa sull'argine della VII Bolgia",
+      "aggiunti": {
+        "file": "02_vellutello-ladri-circondati-dagli-ipocriti.jpg",
+        "width": 262,
+        "height": 323,
+        "size_bytes": 51952,
+        "sha256": "4f1ee327cc916e19e9b20df49c6ed33e1d20401787191ba8fe5f4ba80b42b79e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8652516.jpg?285",
+      "didascalia": "G. Doré, I ladri",
+      "alt": "Picture",
+      "sezione": "Apparizione di Vanni Fucci (97-126)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        339,
+        340
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Apparizione di Vanni Fucci"
+      },
+      "sezione_pagina": "Apparizione di Vanni Fucci",
+      "aggiunti": {
+        "file": "03_dore-ladri.jpg",
+        "width": 284,
+        "height": 242,
+        "size_bytes": 18764,
+        "sha256": "cc565237fab973a47bb9854f8aeba375d980eca9e17073ea30b5c7e2f251c644",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "fonte": "C:\\Users\\schit\\_repositories\\la-divina-commedia\\Inferno\\21° Canto\\content.txt",
+  "fonte_sha256": "779d0ede25df26da8e895a311ded2c5d70b342ce7652670166c4433d69ac7d69",
+  "esito": "OK_CON_AVVISI",
+  "n_controlli": 29,
+  "n_gravi": 0,
+  "n_avvisi": 1,
+  "versi": 139,
+  "terzine": 46,
+  "verso_senza_numero": [],
+  "paragrafi_parafrasi": 41,
+  "mappa_parafrasi": "stimata (euristica)",
+  "note": 13,
+  "epigrafi": 3,
+  "episodi": [
+    [
+      "I barattieri della V Bolgia",
+      1,
+      21
+    ],
+    [
+      "Arrivo di un peccatore; i Malebranche",
+      22,
+      57
+    ],
+    [
+      "Virgilio va a parlamentare coi diavoli",
+      58,
+      87
+    ],
+    [
+      "Dante si mostra ai Malebranche; bugie di Malacoda",
+      88,
+      126
+    ],
+    [
+      "Dante e Virgilio partono coi diavoli",
+      127,
+      139
+    ]
+  ],
+  "approfondimenti": [
+    "La cronologia del viaggio dantesco"
+  ],
+  "immagini": 5,
+  "immagini_scaricate_ora": [
+    "01_koch-barattieri-1800-1805.jpg",
+    "02_della-quercia-barattieri-xv-sec.jpg",
+    "03_dore-malebranche.jpg",
+    "04_dore-dante-malebranche.jpg",
+    "05_di-buonaiuto-affreschi-di-maria-novella.jpg"
+  ],
+  "errori_download": [],
+  "video": 1,
+  "link_interni": 22,
+  "link_esterni": 1,
+  "refusi": 0,
+  "refusi_da_verificare": 0,
+  "anomalie_formali": 30,
+  "osservazioni_di_contenuto": 0,
+  "formato_rilevato": {
+    "intestazioni": [
+      "hash",
+      "nuda"
+    ],
+    "titolo_con_hash": false,
+    "terzine_con_righe_vuote": true,
+    "riga_picture": false,
+    "sezioni_assenti": [],
+    "ordine_blocchi_risorse": [
+      "Metadati",
+      "Immagini",
+      "Video",
+      "Link interni",
+      "Link esterni"
+    ]
+  },
+  "avvisi_estrazione": [],
+  "opzioni": {
+    "scarica_immagini": true,
+    "oembed": true,
+    "euristica_refusi": true,
+    "override_mappa": false,
+    "refusi_noti": false
+  },
+  "controlli": [
+    {
+      "controllo": "139 versi identici alla fonte (riga per riga)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "139 versi ricostruiti, 139 righe di fonte"
+    },
+    {
+      "controllo": "versi consecutivi 1-139, terzine che li coprono tutti senza buchi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "numeri di verso della fonte coerenti con la posizione e a fine terzina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "errati=[] su_non_fine=[]"
+    },
+    {
+      "controllo": "numeri di verso mancanti nella fonte (segnalati, non inventati)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "versi: []"
+    },
+    {
+      "controllo": "terzine: tutte di 3 versi, l'ultima di 1-4 versi (il verso finale isolato o accorpato)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "terzine anomale: []; ultima di 4 versi"
+    },
+    {
+      "controllo": "testo.md identico alla fonte (nessun numero aggiunto)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi: 41 paragrafi identici alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi.md identica alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: copertura 1-139 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: ogni paragrafo marcato 'stimata', confini di terzina",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa terzine: ogni terzina in un solo paragrafo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: nessun paragrafo a confidenza bassa",
+      "esito": "FALLITO",
+      "gravita": "avviso",
+      "dettaglio": "paragrafi: [2, 3, 9, 10, 12, 19, 21, 25, 28, 32, 34, 37, 38, 40]"
+    },
+    {
+      "controllo": "13 note identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "note: tutte con riferimento ai versi esistenti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza riferimento: []; fuori range: []"
+    },
+    {
+      "controllo": "epigrafi: 3, righe identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "epigrafi: ognuna trova una finestra di versi simile (>= 0.6)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "similarità: [1.0, 1.0, 1.0]"
+    },
+    {
+      "controllo": "episodi: testo narrativo = paragrafi identici della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "episodi: coprono 1-139 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "5 episodi"
+    },
+    {
+      "controllo": "episodi: nessuna didascalia o descrizione video rimasta nel testo narrativo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "episodi: []"
+    },
+    {
+      "controllo": "video: descrizioni riga per riga = righe della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "video: ogni video ha una descrizione e un episodio",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "video senza descrizione/episodio: []"
+    },
+    {
+      "controllo": "video: id YouTube ricavato per tutti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: dati della fonte presenti, dati calcolati solo in 'aggiunti'",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: didascalia ritrovata nel testo della pagina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "mancanti: []"
+    },
+    {
+      "controllo": "immagini: file scaricati per tutte (--scarica-immagini)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza file: []"
+    },
+    {
+      "controllo": "link: ogni link interno ed esterno ha testo e URL",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "titolo della fonte coerente con la cartella (Inferno/21° Canto)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "titolo: Inferno, Canto XXI"
+    },
+    {
+      "controllo": "tutti i JSON sono validi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "13 file; errori: []"
+    },
+    {
+      "controllo": "fonte non modificata (hash invariato)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    }
+  ]
+}

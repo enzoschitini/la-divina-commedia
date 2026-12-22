@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      365,
+      374
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9849244.jpg?406",
+      "didascalia": "Michelangelo, particolare del Giudizio Universale",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto III",
+      "og_image": {
+        "n": 1,
+        "marcatore": "og:image n.1 (COPERTINA CANDIDATA PRINCIPALE)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        365,
+        366
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_michelangelo-particolare-del-giudizio-universale.jpg",
+        "width": 406,
+        "height": 274,
+        "size_bytes": 58028,
+        "sha256": "4efb8d69bc181717e301a53cc439305bd9c2e28369a643ac1331968ff4b47e88",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6524416.jpg?161",
+      "didascalia": "Ritratto di Celestino V",
+      "alt": "Picture",
+      "sezione": "Gli ignavi. Celestino V (22-69)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        367,
+        368
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Gli ignavi. Celestino V"
+      },
+      "sezione_pagina": "Gli ignavi. Celestino V",
+      "aggiunti": {
+        "file": "02_ritratto-di-celestino.jpg",
+        "width": 161,
+        "height": 217,
+        "size_bytes": 12756,
+        "sha256": "f6f293ed101fd28579dad87c144ee033c578523ba431346c1ba76c285241f846",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309446066.jpg",
+      "didascalia": "G. Doré, Il nocchiero Caronte",
+      "alt": "Picture",
+      "sezione": "Il fiume Acheronte. Caronte (70-105)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        369,
+        370
+      ],
+      "riga_didascalia_nel_testo": 35,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Il fiume Acheronte. Caronte"
+      },
+      "sezione_pagina": "Il fiume Acheronte. Caronte",
+      "aggiunti": {
+        "file": "03_dore-il-nocchiero-caronte.jpg",
+        "width": 176,
+        "height": 213,
+        "size_bytes": 22185,
+        "sha256": "00c954afc5a42ed7e8fa7ceec1185a4229997bbbf422690678e83ddea209aacb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309446097.jpg",
+      "didascalia": "G. Doré, Caronte e i dannati",
+      "alt": "Picture",
+      "sezione": "Caronte porta via i dannati (106-129)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "og:image n.4 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        371,
+        372
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Caronte porta via i dannati"
+      },
+      "sezione_pagina": "Caronte porta via i dannati",
+      "aggiunti": {
+        "file": "04_dore-caronte-dannati.jpg",
+        "width": 266,
+        "height": 183,
+        "size_bytes": 26872,
+        "sha256": "274305a64f4793ac50db329ad6f6de284466bed581f4525f11875e13d352f24c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9970862.jpg?245",
+      "didascalia": "Gli ignavi (min. ferrarese, XV sec.)",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 5,
+        "marcatore": "og:image n.5 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        373,
+        374
+      ],
+      "riga_didascalia_nel_testo": 63,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "05_gli-ignavi-min-ferrarese-xv-sec.jpg",
+        "width": 245,
+        "height": 207,
+        "size_bytes": 26065,
+        "sha256": "ee8687ab396922fedd19aa07096ad9cca555aede98299f39178f126ce51408ed",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

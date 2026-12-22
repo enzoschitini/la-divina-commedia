@@ -1,0 +1,130 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      362,
+      369
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' sono quelli della fonte, senza ritocchi (alt 'Picture' compreso; la 'sezione' della prima immagine è 'Inferno, Canto I'; i marcatori og:image e le candidate copertina sono come nella fonte). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati.",
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5406356.jpg",
+      "didascalia": "Dante e le tre fiere (G. Stradano, 1587)",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto I",
+      "og_image": {
+        "n": 1,
+        "marcatore": "og:image n.1 (COPERTINA CANDIDATA PRINCIPALE)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        362,
+        363
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "aggiunti": {
+        "file": "01_dante-e-le-tre-fiere-stradano-1587.jpg",
+        "width": 250,
+        "height": 315,
+        "size_bytes": 43776,
+        "sha256": "bf31010a7ef9c9f55a3c347c91a23f01b526da50ea26faf75a3099355f0fa8bd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304356354.jpg",
+      "didascalia": "W. Blake, Dante nella selva",
+      "alt": "Picture",
+      "sezione": "Compaiono le tre fiere (31-60)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "og:image n.2 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        364,
+        365
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Compaiono le tre fiere"
+      },
+      "aggiunti": {
+        "file": "02_dante-nella-selva-blake.jpg",
+        "width": 303,
+        "height": 217,
+        "size_bytes": 55264,
+        "sha256": "b3a8427493faa96e61ab15ca5f863f17d169ceb62b1f09b649aed0bc8ca89fc6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309809560.jpg",
+      "didascalia": "G. Doré, Dante e la lonza",
+      "alt": "Picture",
+      "sezione": "Profezia del veltro (91-111)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "og:image n.3 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        366,
+        367
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Profezia del veltro"
+      },
+      "aggiunti": {
+        "file": "03_dante-e-la-lonza-dore.jpg",
+        "width": 208,
+        "height": 170,
+        "size_bytes": 21334,
+        "sha256": "92ded6deadc1f4f676eb23ee804dcfe1ae50077ad660ef718d83a5291b5c9faa",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309445881.jpg",
+      "didascalia": "P. Della Quercia, Dante e Virgilio",
+      "alt": "Picture",
+      "sezione": "Il viaggio di Dante (112-136)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "og:image n.4 (copertina candidata)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        368,
+        369
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Il viaggio di Dante"
+      },
+      "aggiunti": {
+        "file": "04_dante-e-virgilio-della-quercia.jpg",
+        "width": 231,
+        "height": 240,
+        "size_bytes": 60208,
+        "sha256": "24b0b92fd92192d74d3471850d4938b3c96f23995261590a8d730d8e95ea2215",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

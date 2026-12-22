@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      362,
+      370
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4516727.jpg",
+      "didascalia": "W. Blake, La Bolgia di Ulisse",
+      "alt": "Picture",
+      "sezione": "Inferno, Canto XXVI",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA candidata, og:image n.1",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        362,
+        363
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-la-bolgia-di-ulisse.jpg",
+        "width": 250,
+        "height": 358,
+        "size_bytes": 57816,
+        "sha256": "933b70fcdd7c776afa17705dca7515604d6165334aab8d05b188d8608fb487b7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450088.jpg",
+      "didascalia": "G. Doré, La VIII Bolgia",
+      "alt": "Picture",
+      "sezione": "La Bolgia dei consiglieri fraudolenti (13-48)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "COPERTINA candidata, og:image n.2",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        364,
+        365
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "La Bolgia dei consiglieri fraudolenti"
+      },
+      "sezione_pagina": "La Bolgia dei consiglieri fraudolenti",
+      "aggiunti": {
+        "file": "02_dore-la-viii-bolgia.jpg",
+        "width": 203,
+        "height": 288,
+        "size_bytes": 25635,
+        "sha256": "105caa57af3e5254171dcc37341bf0a5f15331d328abfa5c4ec774e1cb9bb5de",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1149672.jpg?295",
+      "didascalia": "Bruegel il Vecchio, Ulisse e Calipso",
+      "alt": "Picture",
+      "sezione": "Il racconto di Ulisse: viaggio alle colonne d'Ercole (76-111)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "COPERTINA candidata, og:image n.3",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        366,
+        367
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Il racconto di Ulisse: viaggio alle colonne d'Ercole"
+      },
+      "sezione_pagina": "Il racconto di Ulisse: viaggio alle colonne d'Ercole",
+      "aggiunti": {
+        "file": "03_bruegel-il-vecchio-ulisse-calipso.jpg",
+        "width": 294,
+        "height": 215,
+        "size_bytes": 12731,
+        "sha256": "dc928e29d5abe85047ce9a0793dd4e59ae4dfe0d86103fd9bbd56da56a62959e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7000543.jpg?228",
+      "didascalia": "Anon. fior., Naufragio di Ulisse (1390)",
+      "alt": "Picture",
+      "sezione": "Il racconto di Ulisse: viaggio nell'emisfero sud (112-142)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "COPERTINA candidata, og:image n.4",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        368,
+        369
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Il racconto di Ulisse: viaggio nell'emisfero sud"
+      },
+      "sezione_pagina": "Il racconto di Ulisse: viaggio nell'emisfero sud",
+      "aggiunti": {
+        "file": "04_anon-fior-naufragio-di-ulisse-1390.jpg",
+        "width": 228,
+        "height": 342,
+        "size_bytes": 33326,
+        "sha256": "b8f244a37b00398dc5f1121879928e9e7530c046dd3ff22fdce815a49633e07d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

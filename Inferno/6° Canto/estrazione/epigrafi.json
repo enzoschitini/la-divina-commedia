@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Cerbero, fiera crudele e diversa,",
+        "con tre gola caninamente latra",
+        "sovra la gente che quivi è sommersa..."
+      ],
+      "testo": "Cerbero, fiera crudele e diversa,\ncon tre gola caninamente latra\nsovra la gente che quivi è sommersa...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 14,
+          "tipo": "replace",
+          "epigrafe": "gola",
+          "testo_verso": "gole"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "sommersa...",
+          "testo_verso": "sommersa."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Voi cittadini mi chiamaste Ciacco:",
+        "per la dannosa colpa de la gola,",
+        "come tu vedi, a la pioggia mi fiacco...\""
+      ],
+      "testo": "\"...Voi cittadini mi chiamaste Ciacco:\nper la dannosa colpa de la gola,\ncome tu vedi, a la pioggia mi fiacco...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 52,
+        "a": 54
+      },
+      "terzina": 18,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "\"...Voi",
+          "testo_verso": "Voi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "fiacco...\"",
+          "testo_verso": "fiacco."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "E 'l duca a me: \"Più non si desta",
+        "di qua dal suon de l'angelica tromba,",
+        "quando verrà la nimica podesta...\""
+      ],
+      "testo": "E 'l duca a me: \"Più non si desta\ndi qua dal suon de l'angelica tromba,\nquando verrà la nimica podesta...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 94,
+        "a": 96
+      },
+      "terzina": 32,
+      "verifica": {
+        "similarita": 0.969,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "insert",
+          "epigrafe": "",
+          "testo_verso": "disse"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "\"Più",
+          "testo_verso": "«Più"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 95,
+          "tipo": "replace",
+          "epigrafe": "l'angelica",
+          "testo_verso": "l’angelica"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "podesta...\"",
+          "testo_verso": "podesta:"
+        }
+      ]
+    }
+  ]
+}

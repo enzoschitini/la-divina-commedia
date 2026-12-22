@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      302,
+      313
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5601531.jpg?346",
+      "didascalia": "F. Scaramuzza, Brunetto Latini (1859)",
+      "alt": null,
+      "sezione": "intestazione, subito sotto il titolo (accanto alle citazioni)",
+      "og_image": {
+        "n": null,
+        "marcatore": "COPERTINA PRINCIPALE (og:image, prima della lista)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        302,
+        305
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_scaramuzza-brunetto-latini-1859.jpg",
+        "width": 346,
+        "height": 296,
+        "size_bytes": 23761,
+        "sha256": "310b24000f76f80e787c89c1062a62e0827be83b5227a87693bf577bf1af86ca",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1469150.jpg?292",
+      "didascalia": "G. da Pisa, I sodomiti (miniatura del 1350 ca.)",
+      "alt": null,
+      "sezione": "Colloquio con Brunetto Latini (22-54)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        306,
+        309
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Colloquio con Brunetto Latini"
+      },
+      "sezione_pagina": "Colloquio con Brunetto Latini",
+      "aggiunti": {
+        "file": "02_da-pisa-sodomiti-miniatura-del-1350-ca.jpg",
+        "width": 291,
+        "height": 205,
+        "size_bytes": 24402,
+        "sha256": "f537452b2d377a6e41b7459dac7224e1a7e9280b22d03a702ae5291753650727",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309448585.jpg",
+      "didascalia": "G. Doré, Dante e Brunetto Latini",
+      "alt": null,
+      "sezione": "Profezia dell'esilio di Dante (55-99)",
+      "og_image": {
+        "n": null,
+        "marcatore": "candidata copertina (og:image)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        310,
+        313
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Profezia dell'esilio di Dante"
+      },
+      "sezione_pagina": "Profezia dell'esilio di Dante",
+      "aggiunti": {
+        "file": "03_dore-dante-brunetto-latini.jpg",
+        "width": 235,
+        "height": 185,
+        "size_bytes": 22840,
+        "sha256": "02a8bf88034fa34d07ec669587343716c675f2a4236a4246fe6612f92cc0d90c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

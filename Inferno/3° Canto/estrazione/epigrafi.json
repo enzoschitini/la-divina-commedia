@@ -1,0 +1,137 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Dinanzi a me non fuor cose create",
+        "se non etterne, e io etterno duro.",
+        "Lasciate ogni speranza, voi ch'intrate\"..."
+      ],
+      "testo": "\"...Dinanzi a me non fuor cose create\nse non etterne, e io etterno duro.\nLasciate ogni speranza, voi ch'intrate\"...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 7,
+        "a": 9
+      },
+      "terzina": 3,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 7,
+          "tipo": "replace",
+          "epigrafe": "\"...Dinanzi",
+          "testo_verso": "Dinanzi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 9,
+          "tipo": "replace",
+          "epigrafe": "ogni",
+          "testo_verso": "ogne"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 9,
+          "tipo": "replace",
+          "epigrafe": "ch'intrate\"...",
+          "testo_verso": "ch’intrate\"."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ed ecco verso noi venir per nave",
+        "un vecchio, bianco per antico pelo,",
+        "gridando: \"Guai a voi, anime prave! ...\""
+      ],
+      "testo": "Ed ecco verso noi venir per nave\nun vecchio, bianco per antico pelo,\ngridando: \"Guai a voi, anime prave! ...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 82,
+        "a": 84
+      },
+      "terzina": 28,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "replace",
+          "epigrafe": "\"Guai",
+          "testo_verso": "«Guai"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Così sen vanno su per l'onda bruna,",
+        "e avanti che sien di là discese,",
+        "anche di qua nuova schiera s'auna..."
+      ],
+      "testo": "Così sen vanno su per l'onda bruna,\ne avanti che sien di là discese,\nanche di qua nuova schiera s'auna...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 118,
+        "a": 120
+      },
+      "terzina": 40,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 118,
+          "tipo": "replace",
+          "epigrafe": "l'onda",
+          "testo_verso": "l’onda"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "replace",
+          "epigrafe": "s'auna...",
+          "testo_verso": "s’auna."
+        }
+      ]
+    }
+  ]
+}

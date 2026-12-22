@@ -1,0 +1,288 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Link interni",
+    "righe": [
+      348,
+      361
+    ]
+  },
+  "regola": "Solo dati della fonte: testo e URL dei link interni; cantica/canto ricavati dall'URL. Nessuna classificazione persona/luogo: la fonte non la fornisce. 'occorrenze_righe' = righe di content.txt (prima di RISORSE) in cui compare il testo del link (parola intera, senza distinguere maiuscole; 'A / B' cerca entrambi; se il testo non compare si prova lo slug dell'URL).",
+  "voci": [
+    {
+      "testo": "Virgilio",
+      "url": "https://divinacommedia.weebly.com/virgilio.html",
+      "slug": "virgilio",
+      "riga_fonte": 348,
+      "termini_cercati": [
+        "Virgilio"
+      ],
+      "occorrenze_righe": [
+        16,
+        20,
+        23,
+        25,
+        30,
+        34,
+        39,
+        43,
+        52,
+        56,
+        58,
+        63,
+        242,
+        289,
+        314,
+        320
+      ],
+      "n_occorrenze": 16,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Malebranche",
+      "url": "https://divinacommedia.weebly.com/malebranche.html",
+      "slug": "malebranche",
+      "riga_fonte": 349,
+      "termini_cercati": [
+        "Malebranche"
+      ],
+      "occorrenze_righe": [
+        16,
+        23,
+        25,
+        43,
+        50,
+        52,
+        58,
+        107,
+        282,
+        286,
+        315
+      ],
+      "n_occorrenze": 11,
+      "tipo": "voce"
+    },
+    {
+      "testo": "VIII Cerchio",
+      "url": "https://divinacommedia.weebly.com/malebolge.html",
+      "slug": "malebolge",
+      "riga_fonte": 350,
+      "termini_cercati": [
+        "VIII Cerchio"
+      ],
+      "occorrenze_righe": [
+        16
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "ipocriti",
+      "url": "https://divinacommedia.weebly.com/ipocriti.html",
+      "slug": "ipocriti",
+      "riga_fonte": 351,
+      "termini_cercati": [
+        "ipocriti"
+      ],
+      "occorrenze_righe": [
+        3,
+        16,
+        27,
+        28,
+        30,
+        37,
+        50,
+        52,
+        54,
+        58,
+        199,
+        305
+      ],
+      "n_occorrenze": 12,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Malacoda",
+      "url": "https://divinacommedia.weebly.com/malacoda.html",
+      "slug": "malacoda",
+      "riga_fonte": 352,
+      "termini_cercati": [
+        "Malacoda"
+      ],
+      "occorrenze_righe": [
+        16,
+        41,
+        43,
+        50,
+        318
+      ],
+      "n_occorrenze": 5,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Firenze",
+      "url": "https://divinacommedia.weebly.com/firenze.html",
+      "slug": "firenze",
+      "riga_fonte": 353,
+      "termini_cercati": [
+        "Firenze"
+      ],
+      "occorrenze_righe": [
+        34,
+        54,
+        306,
+        309
+      ],
+      "n_occorrenze": 4,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Bologna",
+      "url": "https://divinacommedia.weebly.com/bologna.html",
+      "slug": "bologna",
+      "riga_fonte": 354,
+      "termini_cercati": [
+        "Bologna"
+      ],
+      "occorrenze_righe": [
+        43,
+        54,
+        58,
+        266,
+        309,
+        319
+      ],
+      "n_occorrenze": 6,
+      "tipo": "voce"
+    },
+    {
+      "testo": "ladri",
+      "url": "https://divinacommedia.weebly.com/ladri.html",
+      "slug": "ladri",
+      "riga_fonte": 357,
+      "termini_cercati": [
+        "ladri"
+      ],
+      "occorrenze_righe": [
+        50
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    },
+    {
+      "testo": "Farinata Degli Uberti",
+      "url": "https://divinacommedia.weebly.com/farinata.html",
+      "slug": "farinata",
+      "riga_fonte": 360,
+      "termini_cercati": [
+        "Farinata Degli Uberti"
+      ],
+      "occorrenze_righe": [
+        71
+      ],
+      "n_occorrenze": 1,
+      "tipo": "voce"
+    }
+  ],
+  "rimandi_a_canti": [
+    {
+      "testo": "XXIV",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-xxiv.html",
+      "slug": "inferno-canto-xxiv",
+      "riga_fonte": 355,
+      "termini_cercati": [
+        "XXIV"
+      ],
+      "occorrenze_righe": [
+        50
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "XXIV",
+      "canto_numero": 24,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "XXV",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-xxv.html",
+      "slug": "inferno-canto-xxv",
+      "riga_fonte": 356,
+      "termini_cercati": [
+        "XXV"
+      ],
+      "occorrenze_righe": [
+        50
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "XXV",
+      "canto_numero": 25,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "VI",
+      "url": "https://divinacommedia.weebly.com/paradiso-canto-vi.html",
+      "slug": "paradiso-canto-vi",
+      "riga_fonte": 358,
+      "termini_cercati": [
+        "VI"
+      ],
+      "occorrenze_righe": [
+        16,
+        20,
+        23,
+        25,
+        43,
+        50,
+        52,
+        56,
+        247,
+        315
+      ],
+      "n_occorrenze": 10,
+      "tipo": "rimando_a_canto",
+      "cantica": "Paradiso",
+      "canto_romano": "VI",
+      "canto_numero": 6,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "VII",
+      "url": "https://divinacommedia.weebly.com/paradiso-canto-vii.html",
+      "slug": "paradiso-canto-vii",
+      "riga_fonte": 359,
+      "termini_cercati": [
+        "VII"
+      ],
+      "occorrenze_righe": [
+        56
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Paradiso",
+      "canto_romano": "VII",
+      "canto_numero": 7,
+      "testo_ambiguo": true
+    },
+    {
+      "testo": "X",
+      "url": "https://divinacommedia.weebly.com/inferno-canto-x.html",
+      "slug": "inferno-canto-x",
+      "riga_fonte": 361,
+      "termini_cercati": [
+        "X"
+      ],
+      "occorrenze_righe": [
+        71
+      ],
+      "n_occorrenze": 1,
+      "tipo": "rimando_a_canto",
+      "cantica": "Inferno",
+      "canto_romano": "X",
+      "canto_numero": 10,
+      "testo_ambiguo": true
+    }
+  ]
+}

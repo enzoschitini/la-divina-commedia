@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Poi si rivolse a quella 'nfiata labbia",
+        "e disse: \"Taci, maladetto lupo!",
+        "Consuma dentro te con la tua rabbia...\""
+      ],
+      "testo": "Poi si rivolse a quella 'nfiata labbia\ne disse: \"Taci, maladetto lupo!\nConsuma dentro te con la tua rabbia...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 7,
+        "a": 9
+      },
+      "terzina": 3,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 7,
+          "tipo": "replace",
+          "epigrafe": "'nfiata labbia",
+          "testo_verso": "’nfiata labbia,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 8,
+          "tipo": "replace",
+          "epigrafe": "\"Taci,",
+          "testo_verso": "«Taci,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 9,
+          "tipo": "replace",
+          "epigrafe": "Consuma",
+          "testo_verso": "consuma"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 9,
+          "tipo": "replace",
+          "epigrafe": "rabbia...\"",
+          "testo_verso": "rabbia."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...In etterno verranno a li due cozzi:",
+        "questi resurgeranno del sepulcro",
+        "col pugno chiuso, e questi coi crin mozzi...\""
+      ],
+      "testo": "\"...In etterno verranno a li due cozzi:\nquesti resurgeranno del sepulcro\ncol pugno chiuso, e questi coi crin mozzi...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "\"...In",
+          "testo_verso": "In"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "mozzi...\"",
+          "testo_verso": "mozzi."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "L'acqua era buia assai più che persa;",
+        "e noi, in compagnia de l'onde bige,",
+        "intrammo giù per una via diversa..."
+      ],
+      "testo": "L'acqua era buia assai più che persa;\ne noi, in compagnia de l'onde bige,\nintrammo giù per una via diversa...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "L'acqua",
+          "testo_verso": "L’acqua"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "l'onde",
+          "testo_verso": "l’onde"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "diversa...",
+          "testo_verso": "diversa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "fonte_sha256": "a9afe2d9ad3f364dcc3e566e24a697eaed92c98403cb858b0430684124d7d536",
+  "versi": 136,
+  "terzine": 46,
+  "verso_senza_numero": [
+    135
+  ],
+  "paragrafi_parafrasi": 37,
+  "note": 22,
+  "epigrafi": 3,
+  "episodi": [
+    [
+      "Dante si smarrisce nella selva",
+      1,
+      30
+    ],
+    [
+      "Compaiono le tre fiere",
+      31,
+      60
+    ],
+    [
+      "Presentazione di Virgilio",
+      61,
+      90
+    ],
+    [
+      "Profezia del veltro",
+      91,
+      111
+    ],
+    [
+      "Il viaggio di Dante",
+      112,
+      136
+    ]
+  ],
+  "immagini": 4,
+  "video": 2,
+  "link_interni": 31,
+  "link_esterni": 2,
+  "refusi": 4,
+  "anomalie_formali": 17,
+  "controlli": [
+    {
+      "controllo": "136 versi identici alla fonte (riga per riga, numeri di fine terzina compresi)",
+      "esito": "OK",
+      "dettaglio": "136 versi ricostruiti, 136 righe di fonte"
+    },
+    {
+      "controllo": "verso 135 senza numero (flag, non inventato)",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "numeri di verso della fonte coerenti con la posizione",
+      "esito": "OK",
+      "dettaglio": "errati=[] su_non_fine=[]"
+    },
+    {
+      "controllo": "46 terzine (45 da 3 versi + 1 da 1 verso), versi consecutivi 1-136",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "testo.md identico alla fonte (nessun numero aggiunto)",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi: 37 paragrafi identici alla fonte",
+      "esito": "OK",
+      "dettaglio": "37 paragrafi"
+    },
+    {
+      "controllo": "parafrasi.md identica alla fonte",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: copertura 1-136 senza buchi ne sovrapposizioni",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: ogni paragrafo ha mappa 'stimata' e confini di terzina",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa terzine: 1-46 una sola volta",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "22 note identiche alla fonte con riferimenti ai versi",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "note: 'vv. 44, 46, 48' -> [44,46,48]; 'vv. 76, 78' -> [76,78]; 'vv. 37-40' -> 37..40",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "epigrafi: 3, righe identiche alla fonte, versi 4-6 / 49-51 / 91-93",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "epigrafi: differenza 'dura,' / 'dura' rilevata",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "episodi: testo narrativo identico a paragrafi della fonte",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "episodi coprono 1-136 senza buchi",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "video: descrizioni riga per riga = righe 47-52 e 54-57 della fonte",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "video collegati all'episodio 5 'Il viaggio di Dante'",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: alt 'Picture', marcatori og:image e sezione originali; 'aggiunti' separati",
+      "esito": "OK",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "tutti i JSON sono validi",
+      "esito": "OK",
+      "dettaglio": "14 file; errori: []"
+    }
+  ]
+}

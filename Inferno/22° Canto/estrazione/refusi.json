@@ -1,0 +1,120 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [],
+  "anomalie_formali": [
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 16,
+      "dettaglio": "Argomento del Canto"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 21,
+      "dettaglio": "Dante e Virgilio camminano coi diavoli (1-30)"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 24,
+      "dettaglio": "Ciampòlo di Navarra (31-63)"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 29,
+      "dettaglio": "Altri barattieri: frate Gomìta e Michel Zanche (64-93)"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 32,
+      "dettaglio": "L'inganno di Ciampòlo (94-132)"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 37,
+      "dettaglio": "La zuffa dei demoni (133-151)"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 42,
+      "dettaglio": "Interpretazione complessiva"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 51,
+      "dettaglio": "Note e passi controversi"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 70,
+      "dettaglio": "Testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 272,
+      "dettaglio": "Parafrasi"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 346,
+      "dettaglio": "'precedente' -> Inferno XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 347,
+      "dettaglio": "'Canto XXIII' -> Inferno XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 348,
+      "dettaglio": "'Canto XXX' -> Inferno XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'ghiottoni...' contro Testo (v. 15) 'ghiottoni.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 8,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 58) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe 'braccia' contro Testo (v. 59) 'braccia,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe '\"State' contro Testo (v. 60) '«State'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'mentr'io' contro Testo (v. 60) 'mentr’io'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe ''nforco\"...' contro Testo (v. 60) '’nforco».'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 12,
+      "dettaglio": "epigrafe 'l'altro' contro Testo (v. 139) 'l’altro'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'stagno...' contro Testo (v. 141) 'stagno.'"
+    },
+    {
+      "tipo": "spazi_anomali",
+      "riga_fonte": 273,
+      "dettaglio": "spazi doppi o spazio prima della punteggiatura"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

@@ -1,0 +1,253 @@
+{
+  "fonte": "C:\\Users\\schit\\_repositories\\la-divina-commedia\\Inferno\\9° Canto\\content.txt",
+  "fonte_sha256": "4296dae216a7bc17b9e4f2d94ba021c4e45306a56572fe8ed40d2e79c24aa192",
+  "esito": "OK_CON_AVVISI",
+  "n_controlli": 29,
+  "n_gravi": 0,
+  "n_avvisi": 2,
+  "versi": 133,
+  "terzine": 44,
+  "verso_senza_numero": [],
+  "paragrafi_parafrasi": 35,
+  "mappa_parafrasi": "stimata (euristica)",
+  "note": 7,
+  "epigrafi": 3,
+  "episodi": [
+    [
+      "I dubbi di Dante",
+      1,
+      33
+    ],
+    [
+      "Apparizione delle tre Furie",
+      34,
+      66
+    ],
+    [
+      "Arrivo del messo celeste",
+      67,
+      105
+    ],
+    [
+      "Ingresso nella città di Dite",
+      106,
+      133
+    ]
+  ],
+  "approfondimenti": [],
+  "immagini": 3,
+  "immagini_scaricate_ora": [
+    "01_stradano-demoni-di-dite-1587.jpg",
+    "02_caravaggio-testa-di-medusa.jpg",
+    "03_dore-il-messo-celeste.jpg"
+  ],
+  "errori_download": [],
+  "video": 1,
+  "link_interni": 25,
+  "link_esterni": 1,
+  "refusi": 0,
+  "refusi_da_verificare": 0,
+  "anomalie_formali": 16,
+  "osservazioni_di_contenuto": 0,
+  "formato_rilevato": {
+    "intestazioni": [
+      "hash",
+      "nuda"
+    ],
+    "titolo_con_hash": false,
+    "terzine_con_righe_vuote": true,
+    "riga_picture": true,
+    "sezioni_assenti": [],
+    "ordine_blocchi_risorse": [
+      "Immagini",
+      "Video",
+      "Link interni",
+      "Link esterni",
+      "Metadati"
+    ]
+  },
+  "avvisi_estrazione": [],
+  "opzioni": {
+    "scarica_immagini": true,
+    "oembed": true,
+    "euristica_refusi": true,
+    "override_mappa": false,
+    "refusi_noti": false
+  },
+  "controlli": [
+    {
+      "controllo": "133 versi identici alla fonte (riga per riga)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "133 versi ricostruiti, 133 righe di fonte"
+    },
+    {
+      "controllo": "versi consecutivi 1-133, terzine che li coprono tutti senza buchi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "numeri di verso della fonte coerenti con la posizione e a fine terzina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "errati=[] su_non_fine=[]"
+    },
+    {
+      "controllo": "numeri di verso mancanti nella fonte (segnalati, non inventati)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "versi: []"
+    },
+    {
+      "controllo": "terzine: tutte di 3 versi, l'ultima di 1-4 versi (il verso finale isolato o accorpato)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "terzine anomale: []; ultima di 4 versi"
+    },
+    {
+      "controllo": "testo.md identico alla fonte (nessun numero aggiunto)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi: 35 paragrafi identici alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi.md identica alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: copertura 1-133 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: ogni paragrafo marcato 'stimata', confini di terzina",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa terzine: ogni terzina in un solo paragrafo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: nessun paragrafo a confidenza bassa",
+      "esito": "FALLITO",
+      "gravita": "avviso",
+      "dettaglio": "paragrafi: [1, 2, 3, 6, 7, 8, 20, 24, 26, 28, 31]"
+    },
+    {
+      "controllo": "7 note identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "note: tutte con riferimento ai versi esistenti",
+      "esito": "FALLITO",
+      "gravita": "avviso",
+      "dettaglio": "senza riferimento: [81]; fuori range: []"
+    },
+    {
+      "controllo": "epigrafi: 3, righe identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "epigrafi: ognuna trova una finestra di versi simile (>= 0.6)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "similarità: [1.0, 1.0, 1.0]"
+    },
+    {
+      "controllo": "episodi: testo narrativo = paragrafi identici della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "episodi: coprono 1-133 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "4 episodi"
+    },
+    {
+      "controllo": "episodi: nessuna didascalia o descrizione video rimasta nel testo narrativo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "episodi: []"
+    },
+    {
+      "controllo": "video: descrizioni riga per riga = righe della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "video: ogni video ha una descrizione e un episodio",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "video senza descrizione/episodio: []"
+    },
+    {
+      "controllo": "video: id YouTube ricavato per tutti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: dati della fonte presenti, dati calcolati solo in 'aggiunti'",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: didascalia ritrovata nel testo della pagina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "mancanti: []"
+    },
+    {
+      "controllo": "immagini: file scaricati per tutte (--scarica-immagini)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza file: []"
+    },
+    {
+      "controllo": "link: ogni link interno ed esterno ha testo e URL",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "titolo della fonte coerente con la cartella (Inferno/9° Canto)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "titolo: Inferno, Canto IX"
+    },
+    {
+      "controllo": "tutti i JSON sono validi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "13 file; errori: []"
+    },
+    {
+      "controllo": "fonte non modificata (hash invariato)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    }
+  ]
+}

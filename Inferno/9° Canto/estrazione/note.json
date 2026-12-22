@@ -1,0 +1,100 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 71,
+      "testo": "Al v. 7 punga è metatesi per pugna, per ragioni di rima. Al v. 11, invece, dienne è forma rara per mi diede.",
+      "riferimento_nel_testo": "v. 7",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        7
+      ],
+      "versi": [
+        7
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 73,
+      "testo": "I vv. 17-18 indicano il Limbo (primo grado), dove le anime hanno come unica pena la speranza cionca («monca», «troncata»).",
+      "riferimento_nel_testo": "vv. 17-18",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 17,
+          "a": 18
+        }
+      ],
+      "versi": [
+        17,
+        18
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 75,
+      "testo": "La regina de l'etterno pianto (v. 44) è Proserpina, la sposa mitologica di Plutone e regina degli Inferi, di cui le Furie sono dette meschine, serve (è parola di origine araba, da miskin, povero).",
+      "riferimento_nel_testo": "v. 44",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        44
+      ],
+      "versi": [
+        44
+      ]
+    },
+    {
+      "n": 4,
+      "riga_fonte": 77,
+      "testo": "Il suono assordante che precede l'arrivo del messo (v. 64 ss.) è tratto prob. da un passo biblico, Act. Ap., II, 2 (et factus est repente de caelo sonus tamquam advenientis spiritus vehementis, «all'improvviso scese dal cielo un suono come di vento che soffia impetuoso»), così come l'immagine del vento che abbatte gli alberida Ezech., I, 4 (et ecce ventus turbinis veniebat ab aquilone, «ed ecco un vento tempestoso avanzare da settentrione»). La similitudine dei dannati che fuggono come rane di fronte alla biscia proviene invece da Ovidio, Met., VI, 370-381.",
+      "riferimento_nel_testo": "v. 64",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        64
+      ],
+      "versi": [
+        64
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 79,
+      "testo": "La verghetta che il messo ha in mano (v. 89) potrebbe essere lo scettro brandito da molti angeli nell'iconografia medievale, ma anche il caduceo di Mercurio.",
+      "riferimento_nel_testo": "v. 89",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        89
+      ],
+      "versi": [
+        89
+      ]
+    },
+    {
+      "n": 6,
+      "riga_fonte": 81,
+      "testo": "Dante descrive le tombe di Dite con due similitudini, paragonandole al cimitero Des Alyscamps di Arles, sul Rodano, e alla necropoli di Pola, sul golfo del Quarnaro.",
+      "riferimento_nel_testo": null,
+      "tipo_riferimento": "assente",
+      "riferimenti": [],
+      "versi": []
+    },
+    {
+      "n": 7,
+      "riga_fonte": 83,
+      "testo": "Al v. 133 li alti spaldi sono gli spalti della città di Dite.",
+      "riferimento_nel_testo": "v. 133",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        133
+      ],
+      "versi": [
+        133
+      ]
+    }
+  ]
+}

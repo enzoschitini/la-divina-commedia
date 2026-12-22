@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "...vidi presso di me un veglio solo,",
+        "degno di tanta reverenza in vista,",
+        "che più non dee a padre alcun figliuolo..."
+      ],
+      "testo": "...vidi presso di me un veglio solo,\ndegno di tanta reverenza in vista,\nche più non dee a padre alcun figliuolo...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "...vidi",
+          "testo_verso": "vidi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "figliuolo...",
+          "testo_verso": "figliuolo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Va dunque, e fa che tu costui ricinghe",
+        "d'un giunco schietto e che li lavi 'l viso,",
+        "sì ch'ogne sucidume quindi stinghe...\""
+      ],
+      "testo": "\"...Va dunque, e fa che tu costui ricinghe\nd'un giunco schietto e che li lavi 'l viso,\nsì ch'ogne sucidume quindi stinghe...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 94,
+        "a": 96
+      },
+      "terzina": 32,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "\"...Va",
+          "testo_verso": "Va"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 95,
+          "tipo": "replace",
+          "epigrafe": "d'un",
+          "testo_verso": "d’un"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 95,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "ch'ogne",
+          "testo_verso": "ch’ogne"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "stinghe...\"",
+          "testo_verso": "stinghe;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "L'alba vinceva l'ora mattutina",
+        "che fuggia innanzi, sì che di lontano",
+        "conobbi il tremolar de la marina..."
+      ],
+      "testo": "L'alba vinceva l'ora mattutina\nche fuggia innanzi, sì che di lontano\nconobbi il tremolar de la marina...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 115,
+        "a": 117
+      },
+      "terzina": 39,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 115,
+          "tipo": "replace",
+          "epigrafe": "L'alba",
+          "testo_verso": "L’alba"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 115,
+          "tipo": "replace",
+          "epigrafe": "l'ora",
+          "testo_verso": "l’ora"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 117,
+          "tipo": "replace",
+          "epigrafe": "marina...",
+          "testo_verso": "marina."
+        }
+      ]
+    }
+  ]
+}

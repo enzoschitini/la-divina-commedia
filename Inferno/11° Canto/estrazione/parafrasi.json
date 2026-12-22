@@ -1,0 +1,722 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Parafrasi",
+    "righe": [
+      248,
+      306
+    ]
+  },
+  "regola": "I paragrafi (una riga della fonte ciascuno) sono identici alla fonte. La mappa verso -> paragrafo NON è presente nella fonte: è sempre 'stimata'.",
+  "metodo_mappa": "La fonte ha 30 paragrafi di parafrasi contro 38 terzine, senza indicazione dei versi. Metodo: allineamento ordinato e contiguo paragrafi -> terzine, scelto per massima somma di similarità lessicale (stemmi di 5 lettere, pesi idf, glosse tra parentesi comprese), con prior un paragrafo per terzina; i confini coincidono sempre con confini di terzina. Va verificato a mano se serve certezza (campo 'confidenza'). 23 paragrafi = 1 terzina, 6 = 2 terzine, 1 = 3 o più terzine.",
+  "n_paragrafi": 30,
+  "paragrafi": [
+    {
+      "n": 1,
+      "testo": "Sull'orlo di un'alta riva dove c'erano molte rocce ammucchiate in cerchio, giungemmo in prossimità del Cerchio successivo;",
+      "riga_fonte": 248,
+      "versi": {
+        "da": 1,
+        "a": 3
+      },
+      "terzine": {
+        "da": 1,
+        "a": 1,
+        "indici": [
+          1
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 1-1 (vv. 1-3): similarità 0.03; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 2,
+      "testo": "e qui, per l'orribile eccesso del puzzo che l'abisso infernale emana, ci riparammo dietro al coperchio di una grande tomba, dove lessi una scritta che diceva: \"Custodisco papa Anastasio, che fu sviato dalla retta strada da Fotino\".",
+      "riga_fonte": 250,
+      "versi": {
+        "da": 4,
+        "a": 9
+      },
+      "terzine": {
+        "da": 2,
+        "a": 3,
+        "indici": [
+          2,
+          3
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 2-3 (vv. 4-9): similarità 0.34; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 3,
+      "testo": "«È preferibile attendere un poco prima di scendere, così che il nostro olfatto si abitui al cattivo odore, poi non servirà più alcun riguardo».",
+      "riga_fonte": 252,
+      "versi": {
+        "da": 10,
+        "a": 12
+      },
+      "terzine": {
+        "da": 4,
+        "a": 4,
+        "indici": [
+          4
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 4-4 (vv. 10-12): similarità 0.31; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 4,
+      "testo": "Così disse Virgilio; e io dissi a lui: «Trova il modo di non far passare il tempo inutilmente». E lui: «Penso proprio a questo».",
+      "riga_fonte": 254,
+      "versi": {
+        "da": 13,
+        "a": 15
+      },
+      "terzine": {
+        "da": 5,
+        "a": 5,
+        "indici": [
+          5
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 5-5 (vv. 13-15): similarità 0.41; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 5,
+      "testo": "Poi iniziò a dire: «Figlio mio, al di sotto di questi sassi ci sono tre Cerchi, uno di sotto all'altro come gli altri che hai visto.",
+      "riga_fonte": 256,
+      "versi": {
+        "da": 16,
+        "a": 18
+      },
+      "terzine": {
+        "da": 6,
+        "a": 6,
+        "indici": [
+          6
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 6-6 (vv. 16-18): similarità 0.25; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 6,
+      "testo": "Sono tutti pieni di spiriti dannati; ma affinché in seguito ti basti vederli, ascolta in che modo e per quale ragione stanno insieme.",
+      "riga_fonte": 258,
+      "versi": {
+        "da": 19,
+        "a": 21
+      },
+      "terzine": {
+        "da": 7,
+        "a": 7,
+        "indici": [
+          7
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 7-7 (vv. 19-21): similarità 0.14; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 7,
+      "testo": "Il fine di ogni malizia che attira l'odio del Cielo è l'ingiuria, e tale scopo si ottiene con la violenza o con la frode.",
+      "riga_fonte": 260,
+      "versi": {
+        "da": 22,
+        "a": 24
+      },
+      "terzine": {
+        "da": 8,
+        "a": 8,
+        "indici": [
+          8
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 8-8 (vv. 22-24): similarità 0.33; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 8,
+      "testo": "E poiché la frode è un peccato proprio dell'uomo (in quanto si fonda sulla ragione), è più sgradita a Dio e i fraudolenti stanno più in basso e sono puniti maggiormente.",
+      "riga_fonte": 262,
+      "versi": {
+        "da": 25,
+        "a": 27
+      },
+      "terzine": {
+        "da": 9,
+        "a": 9,
+        "indici": [
+          9
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 9-9 (vv. 25-27): similarità 0.14; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(in quanto si fonda sulla ragione)"
+      ]
+    },
+    {
+      "n": 9,
+      "testo": "Il primo Cerchio (il VII) è riservato ai violenti; e poiché si può far violenza a tre diversi bersagli, esso è suddiviso in tre gironi.",
+      "riga_fonte": 264,
+      "versi": {
+        "da": 28,
+        "a": 30
+      },
+      "terzine": {
+        "da": 10,
+        "a": 10,
+        "indici": [
+          10
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 10-10 (vv. 28-30): similarità 0.30; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(il VII)"
+      ]
+    },
+    {
+      "n": 10,
+      "testo": "Si può usare violenza a Dio, a se stessi, al prossimo, nelle persone e nelle loro cose, come ti spiegherò razionalmente.",
+      "riga_fonte": 266,
+      "versi": {
+        "da": 31,
+        "a": 33
+      },
+      "terzine": {
+        "da": 11,
+        "a": 11,
+        "indici": [
+          11
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 11-11 (vv. 31-33): similarità 0.29; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 11,
+      "testo": "Si possono dare al prossimo morte per forza, ferite dolorose, e nei suoi beni rovine, incendi e rapine;",
+      "riga_fonte": 268,
+      "versi": {
+        "da": 34,
+        "a": 36
+      },
+      "terzine": {
+        "da": 12,
+        "a": 12,
+        "indici": [
+          12
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 12-12 (vv. 34-36): similarità 0.28; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 12,
+      "testo": "dunque gli assassini e chi ferisce proditoriamente, distruttori e predoni, sono tutti tormentati in diverse schiere nel primo girone.",
+      "riga_fonte": 270,
+      "versi": {
+        "da": 37,
+        "a": 39
+      },
+      "terzine": {
+        "da": 13,
+        "a": 13,
+        "indici": [
+          13
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 13-13 (vv. 37-39): similarità 0.48; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 13,
+      "testo": "L'uomo può essere violento contro se stesso e nel suo patrimonio; e perciò nel secondo girone si pente invano chiunque si è suicidato e chi sperpera e dissipa il suo denaro, e rimpiange sulla Terra i suoi beni quando avrebbe dovuto vivere lieto.",
+      "riga_fonte": 272,
+      "versi": {
+        "da": 40,
+        "a": 45
+      },
+      "terzine": {
+        "da": 14,
+        "a": 15,
+        "indici": [
+          14,
+          15
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 14-15 (vv. 40-45): similarità 0.12; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 14,
+      "testo": "Si può essere violenti contro Dio, negandolo in cuore e bestemmiandone il nome, oppure disprezzando la natura e la sua bontà (operosità);",
+      "riga_fonte": 274,
+      "versi": {
+        "da": 46,
+        "a": 48
+      },
+      "terzine": {
+        "da": 16,
+        "a": 16,
+        "indici": [
+          16
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 16-16 (vv. 46-48): similarità 0.30; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(operosità)"
+      ]
+    },
+    {
+      "n": 15,
+      "testo": "perciò il terzo girone punisce i sodomiti e gli usurai, nonché quelli che parlano disprezzando in cuore Dio.",
+      "riga_fonte": 276,
+      "versi": {
+        "da": 49,
+        "a": 51
+      },
+      "terzine": {
+        "da": 17,
+        "a": 17,
+        "indici": [
+          17
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 17-17 (vv. 49-51): similarità 0.08; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 16,
+      "testo": "La frode, da cui ogni coscienza è rimorsa, può essere esercitata dall'uomo verso chi si fida e chi non si fida.",
+      "riga_fonte": 278,
+      "versi": {
+        "da": 52,
+        "a": 54
+      },
+      "terzine": {
+        "da": 18,
+        "a": 18,
+        "indici": [
+          18
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 18-18 (vv. 52-54): similarità 0.31; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 17,
+      "testo": "Questo secondo modo sembra violare solo il vincolo d'amore che la natura stringe (tra tutti gli uomini); perciò nel secondo Cerchio (l'VIII) sono puniti ipocriti, adulatori, maghi, falsari, ladri, simoniaci, ruffiani, barattieri e altri simili peccatori.",
+      "riga_fonte": 280,
+      "versi": {
+        "da": 55,
+        "a": 60
+      },
+      "terzine": {
+        "da": 19,
+        "a": 20,
+        "indici": [
+          19,
+          20
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 19-20 (vv. 55-60): similarità 0.33; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(tra tutti gli uomini)",
+        "(l'VIII)"
+      ]
+    },
+    {
+      "n": 18,
+      "testo": "Nell'altro modo si dimentica invece quell'amore naturale e anche il vincolo speciale di fedeltà che si crea tra le persone;",
+      "riga_fonte": 282,
+      "versi": {
+        "da": 61,
+        "a": 63
+      },
+      "terzine": {
+        "da": 21,
+        "a": 21,
+        "indici": [
+          21
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 21-21 (vv. 61-63): similarità 0.17; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 19,
+      "testo": "perciò nel Cerchio meno ampio (il IX), là dove ha sede Lucifero, è punito eternamente chi ha commesso tradimento».",
+      "riga_fonte": 284,
+      "versi": {
+        "da": 64,
+        "a": 66
+      },
+      "terzine": {
+        "da": 22,
+        "a": 22,
+        "indici": [
+          22
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 22-22 (vv. 64-66): similarità 0.04; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(il IX)"
+      ]
+    },
+    {
+      "n": 20,
+      "testo": "E io: «Maestro, il tuo ragionamento è molto chiaro e distingue assai bene questo baratro e i dannati che vi sono puniti.",
+      "riga_fonte": 286,
+      "versi": {
+        "da": 67,
+        "a": 69
+      },
+      "terzine": {
+        "da": 23,
+        "a": 23,
+        "indici": [
+          23
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 23-23 (vv. 67-69): similarità 0.52; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 21,
+      "testo": "Ma dimmi: quelli della palude fangosa (Stige), gli altri che sono trascinati dalla bufera (lussuriosi), quelli che sono battuti dalla pioggia (golosi) e che si rivolgono parole ingiuriose (avari e prodighi), perché non sono puniti dentro la città di Dite se Dio li ha in odio? E in caso contrario, perché sono all'Inferno?»",
+      "riga_fonte": 288,
+      "versi": {
+        "da": 70,
+        "a": 75
+      },
+      "terzine": {
+        "da": 24,
+        "a": 25,
+        "indici": [
+          24,
+          25
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 24-25 (vv. 70-75): similarità 0.26; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Stige)",
+        "(lussuriosi)",
+        "(golosi)",
+        "(avari e prodighi)"
+      ]
+    },
+    {
+      "n": 22,
+      "testo": "E lui mi disse: «Perché il tuo ingegno devia tanto dal cammino che solitamente percorre, oppure dove altro guarda la tua mente?",
+      "riga_fonte": 290,
+      "versi": {
+        "da": 76,
+        "a": 78
+      },
+      "terzine": {
+        "da": 26,
+        "a": 26,
+        "indici": [
+          26
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 26-26 (vv. 76-78): similarità 0.35; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 23,
+      "testo": "Non ti ricordi quelle parole con cui l'Etica di Aristotele tratta i tre peccati che il Cielo condanna, eccesso, malizia e matta bestialità? e come l'eccesso offende meno Dio e quindi è condannato in modo meno duro?",
+      "riga_fonte": 292,
+      "versi": {
+        "da": 79,
+        "a": 84
+      },
+      "terzine": {
+        "da": 27,
+        "a": 28,
+        "indici": [
+          27,
+          28
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 27-28 (vv. 79-84): similarità 0.37; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 24,
+      "testo": "Se rifletti bene su questa affermazione e ripensi a quei dannati che sono puniti fuori da questa città, vedrai bene perché sono separati da questi peccatori (gli eresiarchi) e perché sono meno puniti dalla giustizia divina».",
+      "riga_fonte": 294,
+      "versi": {
+        "da": 85,
+        "a": 90
+      },
+      "terzine": {
+        "da": 29,
+        "a": 30,
+        "indici": [
+          29,
+          30
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 29-30 (vv. 85-90): similarità 0.13; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(gli eresiarchi)"
+      ]
+    },
+    {
+      "n": 25,
+      "testo": "Io dissi: «O sole che risani ogni sguardo turbato, tu mi soddisfai a tal punto, quando risolvi un mio dubbio, che il dubitare mi dà piacere come la sapienza.",
+      "riga_fonte": 296,
+      "versi": {
+        "da": 91,
+        "a": 93
+      },
+      "terzine": {
+        "da": 31,
+        "a": 31,
+        "indici": [
+          31
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 31-31 (vv. 91-93): similarità 0.23; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 26,
+      "testo": "Torna ancora indietro un poco, là dove hai detto che l'usura offende la bontà divina, e risolvimi questa incertezza».",
+      "riga_fonte": 298,
+      "versi": {
+        "da": 94,
+        "a": 96
+      },
+      "terzine": {
+        "da": 32,
+        "a": 32,
+        "indici": [
+          32
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 32-32 (vv. 94-96): similarità 0.37; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 27,
+      "testo": "Mi disse: «La filosofia (aristotelica), per chi la comprende, spiega in più libri che la natura prende il suo corso dal divino intelletto e dalla sua operosità; e se tu leggi bene la Fisica, troverai quasi all'inizio che la vostra operosità segue quella di Dio come può, come il discepolo segue il maestro; così che questa vostra operosità è quasi discendente da Dio.",
+      "riga_fonte": 300,
+      "versi": {
+        "da": 97,
+        "a": 105
+      },
+      "terzine": {
+        "da": 33,
+        "a": 35,
+        "indici": [
+          33,
+          34,
+          35
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 33-35 (vv. 97-105): similarità 0.41; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(aristotelica)"
+      ]
+    },
+    {
+      "n": 28,
+      "testo": "E se tu pensi a quanto dice il libro della Genesi, vedrai che gli uomini debbono ricavare il sostentamento e progredire da queste due operosità;",
+      "riga_fonte": 302,
+      "versi": {
+        "da": 106,
+        "a": 108
+      },
+      "terzine": {
+        "da": 36,
+        "a": 36,
+        "indici": [
+          36
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 36-36 (vv. 106-108): similarità 0.20; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 29,
+      "testo": "e poiché l'usuraio percorre un'altra strada, egli disprezza la natura in quanto tale e riguardo all'operosità, dal momento che ripone in altro (e non nel lavoro) la sua speranza.",
+      "riga_fonte": 304,
+      "versi": {
+        "da": 109,
+        "a": 111
+      },
+      "terzine": {
+        "da": 37,
+        "a": 37,
+        "indici": [
+          37
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 37-37 (vv. 109-111): similarità 0.21; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(e non nel lavoro)"
+      ]
+    },
+    {
+      "n": 30,
+      "testo": "Ma ormai seguimi, poiché penso che dobbiamo andare; infatti i Pesci guizzano sull'orizzonte, e il Carro giace tutto sopra il Coro (il Maestrale), e dobbiamo percorrere altra strada prima del passaggio al Cerchio sottostante».",
+      "riga_fonte": 306,
+      "versi": {
+        "da": 112,
+        "a": 115
+      },
+      "terzine": {
+        "da": 38,
+        "a": 38,
+        "indici": [
+          38
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 38-38 (vv. 112-115): similarità 0.33; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(il Maestrale)"
+      ]
+    }
+  ],
+  "terzina_to_paragrafo": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    13,
+    14,
+    15,
+    16,
+    17,
+    17,
+    18,
+    19,
+    20,
+    21,
+    21,
+    22,
+    23,
+    23,
+    24,
+    24,
+    25,
+    26,
+    27,
+    27,
+    27,
+    28,
+    29,
+    30
+  ],
+  "copertura": {
+    "versi_coperti": "1-115",
+    "buchi": [],
+    "sovrapposizioni": []
+  }
+}

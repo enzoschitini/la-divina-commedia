@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "O buono Appollo, a l'ultimo lavoro",
+        "fammi del tuo valor sì fatto vaso,",
+        "come dimandi a dar l'amato alloro..."
+      ],
+      "testo": "O buono Appollo, a l'ultimo lavoro\nfammi del tuo valor sì fatto vaso,\ncome dimandi a dar l'amato alloro...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 13,
+          "tipo": "replace",
+          "epigrafe": "l'ultimo",
+          "testo_verso": "l’ultimo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "l'amato alloro...",
+          "testo_verso": "l’amato alloro."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Trasumanar significar 'per verba'",
+        "non si poria; però l'essemplo basti",
+        "a cui esperienza grazia serba..."
+      ],
+      "testo": "Trasumanar significar 'per verba'\nnon si poria; però l'essemplo basti\na cui esperienza grazia serba...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 70,
+        "a": 72
+      },
+      "terzina": 24,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 70,
+          "tipo": "replace",
+          "epigrafe": "'per verba'",
+          "testo_verso": "per verba"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 71,
+          "tipo": "replace",
+          "epigrafe": "l'essemplo",
+          "testo_verso": "l’essemplo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "serba...",
+          "testo_verso": "serba."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Non dei più ammirar, se bene stimo,",
+        "lo tuo salir, se non come d'un rivo",
+        "se d'alto monte scende giuso ad imo...\""
+      ],
+      "testo": "\"...Non dei più ammirar, se bene stimo,\nlo tuo salir, se non come d'un rivo\nse d'alto monte scende giuso ad imo...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 136,
+        "a": 138
+      },
+      "terzina": 46,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 136,
+          "tipo": "replace",
+          "epigrafe": "\"...Non",
+          "testo_verso": "Non"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 137,
+          "tipo": "replace",
+          "epigrafe": "d'un",
+          "testo_verso": "d’un"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 138,
+          "tipo": "replace",
+          "epigrafe": "d'alto",
+          "testo_verso": "d’alto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 138,
+          "tipo": "replace",
+          "epigrafe": "imo...\"",
+          "testo_verso": "imo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      339,
+      344
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [
+    3,
+    36,
+    43
+  ],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7687200.jpg",
+      "didascalia": "G. Stradano, I demoni di Dite (1587)",
+      "alt": "Picture",
+      "sezione": "testata della pagina, sotto il titolo",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; copertina principale (ogImage)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        339,
+        340
+      ],
+      "posizione_originale": "sezione \"testata della pagina, sotto il titolo\" | [og:image; copertina principale (ogImage)]",
+      "riga_didascalia_nel_testo": 4,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-demoni-di-dite-1587.jpg",
+        "width": 250,
+        "height": 345,
+        "size_bytes": 32452,
+        "sha256": "f28c130dc5664fdcfbf852c4e7ee08084c7d2bb32d43d3d7430222877dccd2bb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9941386.jpg?188",
+      "didascalia": "Caravaggio, Testa di Medusa",
+      "alt": "Picture",
+      "sezione": "Apparizione delle tre Furie (34-66)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        341,
+        342
+      ],
+      "posizione_originale": "sezione \"Apparizione delle tre Furie (34-66)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Apparizione delle tre Furie"
+      },
+      "sezione_pagina": "Apparizione delle tre Furie",
+      "aggiunti": {
+        "file": "02_caravaggio-testa-di-medusa.jpg",
+        "width": 188,
+        "height": 191,
+        "size_bytes": 8551,
+        "sha256": "5020d28ef3d5eb0d17b3aeac5eae474cb99ffeb3df226580a1285a27d0d4c39b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309447442.jpg",
+      "didascalia": "G. Doré, Il messo celeste",
+      "alt": "Picture",
+      "sezione": "Arrivo del messo celeste (67-105)",
+      "og_image": {
+        "n": null,
+        "marcatore": "og:image; candidata copertina",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        343,
+        344
+      ],
+      "posizione_originale": "sezione \"Arrivo del messo celeste (67-105)\" | [og:image; candidata copertina]",
+      "riga_didascalia_nel_testo": 44,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Arrivo del messo celeste"
+      },
+      "sezione_pagina": "Arrivo del messo celeste",
+      "aggiunti": {
+        "file": "03_dore-il-messo-celeste.jpg",
+        "width": 314,
+        "height": 203,
+        "size_bytes": 35051,
+        "sha256": "51e031048bac0bf42a5725499bc04c9465a051b439e4702b235fd941952ba540",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

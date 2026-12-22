@@ -1,0 +1,833 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Parafrasi",
+    "righe": [
+      279,
+      351
+    ]
+  },
+  "regola": "I paragrafi sono identici alla fonte. La mappa verso -> paragrafo NON è presente nella fonte: è sempre 'stimata'.",
+  "metodo_mappa": "La fonte ha 37 paragrafi di parafrasi contro 46 terzine, senza indicazione dei versi. Ogni paragrafo parafrasa i versi in ordine: i paragrafi sono consecutivi, il contenuto (e le glosse tra parentesi, es. '(l'Ariete)', '(Enea)', '(Troia)', '(Dio)') consente di individuare dove inizia e dove finisce ogni paragrafo; i confini coincidono sempre con i confini di terzina. 28 paragrafi = 1 terzina, 7 = 2 terzine, 1 = 3 terzine, 1 = verso finale isolato (v. 136).",
+  "n_paragrafi": 37,
+  "paragrafi": [
+    {
+      "n": 1,
+      "testo": "A metà del percorso della vita umana (all'età di 35 anni), mi ritrovai per una oscura foresta, poiché avevo smarrito la giusta strada.",
+      "riga_fonte": 279,
+      "versi": {
+        "da": 1,
+        "a": 3
+      },
+      "terzine": {
+        "da": 1,
+        "a": 1,
+        "indici": [
+          1
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 1-3.",
+      "glosse_tra_parentesi": [
+        "(all'età di 35 anni)"
+      ]
+    },
+    {
+      "n": 2,
+      "testo": "Ahimè, è difficile descrivere com'era quella foresta, selvaggia, inestricabile e tremenda, tale che al solo pensiero fa tornare la paura.",
+      "riga_fonte": 281,
+      "versi": {
+        "da": 4,
+        "a": 6
+      },
+      "terzine": {
+        "da": 2,
+        "a": 2,
+        "indici": [
+          2
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 4-6.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 3,
+      "testo": "È così spaventosa che la morte lo è poco di più: ma per descrivere il bene che vi trovai dentro, dirò quali altre cose ho visto in essa.",
+      "riga_fonte": 283,
+      "versi": {
+        "da": 7,
+        "a": 9
+      },
+      "terzine": {
+        "da": 3,
+        "a": 3,
+        "indici": [
+          3
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 7-9.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 4,
+      "testo": "Non sono in grado di spiegare come vi sia entrato, tanto ero pieno di sonno nel momento in cui lasciai la giusta strada.",
+      "riga_fonte": 285,
+      "versi": {
+        "da": 10,
+        "a": 12
+      },
+      "terzine": {
+        "da": 4,
+        "a": 4,
+        "indici": [
+          4
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 10-12.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 5,
+      "testo": "Ma dopo che fui arrivato ai piedi di un colle, là dove finiva quella valle che mi aveva rattristato il cuore di paura, alzai lo sguardo e vidi la sua vetta già illuminata dai raggi del sole, che conduce ogni uomo sulla giusta strada.",
+      "riga_fonte": 287,
+      "versi": {
+        "da": 13,
+        "a": 18
+      },
+      "terzine": {
+        "da": 5,
+        "a": 6,
+        "indici": [
+          5,
+          6
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un solo paragrafo parafrasa due terzine (vv. 13-18): inizia con 'Ma dopo che fui arrivato ai piedi di un colle' (v. 13) e finisce con 'che conduce ogni uomo sulla giusta strada' (v. 18).",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 6,
+      "testo": "Allora si placò un poco la paura che avevo avuto nel profondo del cuore, quella notte che trascorsi con tanta angoscia.",
+      "riga_fonte": 289,
+      "versi": {
+        "da": 19,
+        "a": 21
+      },
+      "terzine": {
+        "da": 7,
+        "a": 7,
+        "indici": [
+          7
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 19-21.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 7,
+      "testo": "E come il naufrago che col respiro affannoso, gettato dal mare sulla riva, si volta e guarda alle acque pericolose da cui è scampato, così il mio animo, che ancora era in fuga, si voltò indietro ad osservare il passaggio che non lasciò mai passar vivo nessun uomo.",
+      "riga_fonte": 291,
+      "versi": {
+        "da": 22,
+        "a": 27
+      },
+      "terzine": {
+        "da": 8,
+        "a": 9,
+        "indici": [
+          8,
+          9
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Due terzine in un paragrafo (vv. 22-27): similitudine del naufrago (vv. 22-24) e 'così il mio animo' (vv. 25-27), unica frase.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 8,
+      "testo": "Dopo che ebbi riposato un poco il corpo stanco, ripresi a camminare lungo il pendio deserto del colle, in modo tale che il piede più saldo era sempre quello più basso.",
+      "riga_fonte": 293,
+      "versi": {
+        "da": 28,
+        "a": 30
+      },
+      "terzine": {
+        "da": 10,
+        "a": 10,
+        "indici": [
+          10
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 28-30.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 9,
+      "testo": "Ed ecco che apparve, quasi all'inizio della salita, una lonza snella e molto agile, ricoperta di pelo maculato; e non si allontanava di fronte a me, anzi, impediva a tal punto il mio cammino che io pensai più volte di tornare indietro.",
+      "riga_fonte": 295,
+      "versi": {
+        "da": 31,
+        "a": 36
+      },
+      "terzine": {
+        "da": 11,
+        "a": 12,
+        "indici": [
+          11,
+          12
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Due terzine in un paragrafo (vv. 31-36): la lonza (vv. 31-33) e 'non si allontanava... tornare indietro' (vv. 34-36), unica frase.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 10,
+      "testo": "Erano le prime ore del mattino, e il sole stava sorgendo insieme a quella costellazione (l'Ariete) che era con lui il giorno della Creazione, quando l'amore divino mosse per la prima volta quelle belle cose; così l'ora del giorno e la stagione primaverile mi davano buoni motivi per sperare bene a proposito di quella belva dalla pelle chiazzata; ma non al punto che non mi desse paura la vista, che mi apparve subito dopo, di un leone.",
+      "riga_fonte": 297,
+      "versi": {
+        "da": 37,
+        "a": 45
+      },
+      "terzine": {
+        "da": 13,
+        "a": 15,
+        "indici": [
+          13,
+          14,
+          15
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Tre terzine in un paragrafo (vv. 37-45): ora/costellazione/Creazione (vv. 37-42, con la glossa '(l'Ariete)') e la vista del leone (vv. 43-45); ultima parola 'leone' = ultimo verso 45.",
+      "glosse_tra_parentesi": [
+        "(l'Ariete)"
+      ]
+    },
+    {
+      "n": 11,
+      "testo": "Questi sembrava venire contro di me, con la testa alta e con fame rabbiosa, al punto che persino l'aria sembrava tremare.",
+      "riga_fonte": 299,
+      "versi": {
+        "da": 46,
+        "a": 48
+      },
+      "terzine": {
+        "da": 16,
+        "a": 16,
+        "indici": [
+          16
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 46-48.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 12,
+      "testo": "Ed ecco apparire una lupa, che nella sua magrezza sembrava piena di tutti i desideri e spinse molte persone a vivere miseramente; questa mi procurò una tale angoscia, col terrore che mi ispirava il suo aspetto, che persi la speranza di raggiungere la sommità del colle.",
+      "riga_fonte": 301,
+      "versi": {
+        "da": 49,
+        "a": 54
+      },
+      "terzine": {
+        "da": 17,
+        "a": 18,
+        "indici": [
+          17,
+          18
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Due terzine in un paragrafo (vv. 49-54): la lupa (vv. 49-51) e l'angoscia che gli toglie la speranza dell'altezza (vv. 52-54); inizia con 'Ed ecco apparire una lupa'.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 13,
+      "testo": "E come colui che acquista volentieri, e poi arriva il tempo in cui perde ogni cosa, per cui piange e si rattrista in ogni pensiero, così mi rese la belva senza pace, che venendo contro di me mi sospingeva poco a poco verso il basso, dove non c'era il sole.",
+      "riga_fonte": 303,
+      "versi": {
+        "da": 55,
+        "a": 60
+      },
+      "terzine": {
+        "da": 19,
+        "a": 20,
+        "indici": [
+          19,
+          20
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Due terzine in un paragrafo (vv. 55-60): similitudine di chi acquista e perde (vv. 55-57) e 'così mi rese la belva' (vv. 58-60), unica frase.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 14,
+      "testo": "Mentre io scivolavo a valle, verso la foresta, apparve davanti ai miei occhi qualcuno che non riuscivo a vedere bene per la penombra.",
+      "riga_fonte": 305,
+      "versi": {
+        "da": 61,
+        "a": 63
+      },
+      "terzine": {
+        "da": 21,
+        "a": 21,
+        "indici": [
+          21
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 61-63.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 15,
+      "testo": "Quando vidi costui nel luogo deserto, gli gridai: «Abbi pietà di me, chiunque tu sia, un'anima o un uomo in carne e ossa!»",
+      "riga_fonte": 307,
+      "versi": {
+        "da": 64,
+        "a": 66
+      },
+      "terzine": {
+        "da": 22,
+        "a": 22,
+        "indici": [
+          22
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 64-66.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 16,
+      "testo": "Mi rispose: «No, non sono un uomo, lo sono già stato, e i miei genitori furono della Lombardia, entrambi nativi di Mantova.",
+      "riga_fonte": 309,
+      "versi": {
+        "da": 67,
+        "a": 69
+      },
+      "terzine": {
+        "da": 23,
+        "a": 23,
+        "indici": [
+          23
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 67-69.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 17,
+      "testo": "Nacqui sotto il governo di Giulio Cesare, anche se negli ultimi anni, e vissi a Roma sotto il governo del buon imperatore Augusto, al tempo degli dei pagani.",
+      "riga_fonte": 311,
+      "versi": {
+        "da": 70,
+        "a": 72
+      },
+      "terzine": {
+        "da": 24,
+        "a": 24,
+        "indici": [
+          24
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 70-72.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 18,
+      "testo": "Fui poeta, e cantai di quel giusto figlio di Anchise (Enea) che fuggì da Troia dopo che il superbo Ilio (Troia) fu bruciato.",
+      "riga_fonte": 313,
+      "versi": {
+        "da": 73,
+        "a": 75
+      },
+      "terzine": {
+        "da": 25,
+        "a": 25,
+        "indici": [
+          25
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 73-75.",
+      "glosse_tra_parentesi": [
+        "(Enea)",
+        "(Troia)"
+      ]
+    },
+    {
+      "n": 19,
+      "testo": "Ma tu, perché ritorni al male della foresta? Perché non scali il colle gioioso, che è principio e causa di ogni felicità?»",
+      "riga_fonte": 315,
+      "versi": {
+        "da": 76,
+        "a": 78
+      },
+      "terzine": {
+        "da": 26,
+        "a": 26,
+        "indici": [
+          26
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 76-78.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 20,
+      "testo": "«Allora tu sei quel Virgilio e quella sorgente che spande un così largo fiume di parole?» gli risposi vergognandomi.",
+      "riga_fonte": 317,
+      "versi": {
+        "da": 79,
+        "a": 81
+      },
+      "terzine": {
+        "da": 27,
+        "a": 27,
+        "indici": [
+          27
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 79-81.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 21,
+      "testo": "«O tu che sei luce e guida degli altri poeti, mi siano di aiuto il lungo impegno e il grande amore che mi hanno spinto a leggere la tua opera!",
+      "riga_fonte": 319,
+      "versi": {
+        "da": 82,
+        "a": 84
+      },
+      "terzine": {
+        "da": 28,
+        "a": 28,
+        "indici": [
+          28
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 82-84.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 22,
+      "testo": "Tu sei il mio maestro e il mio modello; tu sei il solo da cui io trassi il bello stile che mi ha reso celebre.",
+      "riga_fonte": 321,
+      "versi": {
+        "da": 85,
+        "a": 87
+      },
+      "terzine": {
+        "da": 29,
+        "a": 29,
+        "indici": [
+          29
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 85-87.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 23,
+      "testo": "Vedi la belva che mi ha fatto voltare; aiutami da lei, famoso sapiente, poiché essa fa tremare ogni goccia del mio sangue».",
+      "riga_fonte": 323,
+      "versi": {
+        "da": 88,
+        "a": 90
+      },
+      "terzine": {
+        "da": 30,
+        "a": 30,
+        "indici": [
+          30
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 88-90.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 24,
+      "testo": "«Tu devi compiere un altro viaggio,» mi rispose dopo avermi visto piangere, «se vuoi salvarti da questo luogo selvaggio.",
+      "riga_fonte": 325,
+      "versi": {
+        "da": 91,
+        "a": 93
+      },
+      "terzine": {
+        "da": 31,
+        "a": 31,
+        "indici": [
+          31
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 91-93.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 25,
+      "testo": "Infatti, la belva che ti fa urlare non lascia passare nessuno per la sua strada, ma lo impedisce al punto di ucciderlo.",
+      "riga_fonte": 327,
+      "versi": {
+        "da": 94,
+        "a": 96
+      },
+      "terzine": {
+        "da": 32,
+        "a": 32,
+        "indici": [
+          32
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 94-96.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 26,
+      "testo": "E ha un'indole così malvagia e malefica che non può mai soddisfare la sua bramosia, e dopo ogni pasto ha più fame di prima.",
+      "riga_fonte": 329,
+      "versi": {
+        "da": 97,
+        "a": 99
+      },
+      "terzine": {
+        "da": 33,
+        "a": 33,
+        "indici": [
+          33
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 97-99.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 27,
+      "testo": "Sono molti gli animali a cui si accoppia, e saranno sempre di più, finché arriverà il cane da caccia (veltro) che la farà morire con dolore.",
+      "riga_fonte": 331,
+      "versi": {
+        "da": 100,
+        "a": 102
+      },
+      "terzine": {
+        "da": 34,
+        "a": 34,
+        "indici": [
+          34
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 100-102.",
+      "glosse_tra_parentesi": [
+        "(veltro)"
+      ]
+    },
+    {
+      "n": 28,
+      "testo": "Costui non baderà alle ricchezze materiali, ma solo a quelle spirituali e la sua nascita avverrà tra feltro e feltro.",
+      "riga_fonte": 333,
+      "versi": {
+        "da": 103,
+        "a": 105
+      },
+      "terzine": {
+        "da": 35,
+        "a": 35,
+        "indici": [
+          35
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 103-105.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 29,
+      "testo": "Sarà la salvezza di quell'umile Italia, per cui morirono in battaglia Eurialo e Niso, Turno, la vergine Camilla.",
+      "riga_fonte": 335,
+      "versi": {
+        "da": 106,
+        "a": 108
+      },
+      "terzine": {
+        "da": 36,
+        "a": 36,
+        "indici": [
+          36
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 106-108.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 30,
+      "testo": "Costui le darà la caccia per ogni città, finché l'avrà rimessa nell'Inferno da dove l'invidia (del demonio) la fece uscire per la prima volta.",
+      "riga_fonte": 337,
+      "versi": {
+        "da": 109,
+        "a": 111
+      },
+      "terzine": {
+        "da": 37,
+        "a": 37,
+        "indici": [
+          37
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 109-111.",
+      "glosse_tra_parentesi": [
+        "(del demonio)"
+      ]
+    },
+    {
+      "n": 31,
+      "testo": "Perciò io penso e giudico per il tuo bene che tu debba seguirmi, e io ti farò da guida; e ti porterò via di qui per guidarti in un luogo dell'Oltretomba, dove udirai le grida disperate e vedrai le antiche anime dei dannati, ciascuno dei quali invoca la morte definitiva.",
+      "riga_fonte": 339,
+      "versi": {
+        "da": 112,
+        "a": 117
+      },
+      "terzine": {
+        "da": 38,
+        "a": 39,
+        "indici": [
+          38,
+          39
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Due terzine in un paragrafo (vv. 112-117): 'Perciò io penso... che tu mi segui' (vv. 112-114) e 'dove udirai le grida disperate... invoca la morte definitiva' (vv. 115-117); la glossa del v. 117 è 'morte definitiva' (la seconda morte).",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 32,
+      "testo": "E poi vedrai coloro che sono contenti di subire pene (i penitenti del Purgatorio), perché sperano un giorno di raggiungere i beati del Paradiso.",
+      "riga_fonte": 341,
+      "versi": {
+        "da": 118,
+        "a": 120
+      },
+      "terzine": {
+        "da": 40,
+        "a": 40,
+        "indici": [
+          40
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 118-120.",
+      "glosse_tra_parentesi": [
+        "(i penitenti del Purgatorio)"
+      ]
+    },
+    {
+      "n": 33,
+      "testo": "E se poi tu vorrai salire a visitare questi ultimi, allora ci sarà un'anima più degna di me per farti da guida: quando me ne andrò, ti lascerò con lei.",
+      "riga_fonte": 343,
+      "versi": {
+        "da": 121,
+        "a": 123
+      },
+      "terzine": {
+        "da": 41,
+        "a": 41,
+        "indici": [
+          41
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 121-123.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 34,
+      "testo": "Infatti, quell'imperatore (Dio) che regna lassù, non vuole che io entri nella sua città, in quanto fui ribelle alla sua legge (fui pagano).",
+      "riga_fonte": 345,
+      "versi": {
+        "da": 124,
+        "a": 126
+      },
+      "terzine": {
+        "da": 42,
+        "a": 42,
+        "indici": [
+          42
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 124-126.",
+      "glosse_tra_parentesi": [
+        "(Dio)",
+        "(fui pagano)"
+      ]
+    },
+    {
+      "n": 35,
+      "testo": "Dio ha autorità in tutto l'Universo e in Paradiso governa; qui c'è la sua città e il suo alto trono; oh, felice colui che sceglie per risiedere in quel luogo!»",
+      "riga_fonte": 347,
+      "versi": {
+        "da": 127,
+        "a": 129
+      },
+      "terzine": {
+        "da": 43,
+        "a": 43,
+        "indici": [
+          43
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Un paragrafo = una terzina: ordine sequenziale e contenuto che parafrasa i versi 127-129.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 36,
+      "testo": "E io gli dissi: «Poeta, in nome di quel Dio che non hai conosciuto e affinché io fugga questo male e altri peggiori, ti chiedo di condurmi là dove hai detto, così che io veda la porta di San Pietro e coloro che descrivi tanto miseri».",
+      "riga_fonte": 349,
+      "versi": {
+        "da": 130,
+        "a": 135
+      },
+      "terzine": {
+        "da": 44,
+        "a": 45,
+        "indici": [
+          44,
+          45
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Due terzine in un paragrafo (vv. 130-135): 'E io gli dissi: «Poeta, in nome di quel Dio...' (vv. 130-132) e 'ti chiedo di condurmi là dove hai detto... coloro che descrivi tanto miseri' (vv. 133-135, v. 135 senza numero nella fonte).",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 37,
+      "testo": "Allora si mise in cammino, e io lo seguii.",
+      "riga_fonte": 351,
+      "versi": {
+        "da": 136,
+        "a": 136
+      },
+      "terzine": {
+        "da": 46,
+        "a": 46,
+        "indici": [
+          46
+        ]
+      },
+      "mappa": "stimata",
+      "confidenza": "alta",
+      "criterio": "Verso finale isolato (terzina 46, un solo verso): 'Allora si mise in cammino, e io lo seguii.'",
+      "glosse_tra_parentesi": []
+    }
+  ],
+  "terzina_to_paragrafo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5,
+    6,
+    7,
+    7,
+    8,
+    9,
+    9,
+    10,
+    10,
+    10,
+    11,
+    12,
+    12,
+    13,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    36,
+    37
+  ],
+  "copertura": {
+    "versi_coperti": "1-136",
+    "buchi": [],
+    "sovrapposizioni": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      4,
+      14
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Le braccia aperse, dopo alcun consiglio",
+        "eletto seco riguardando prima",
+        "ben la ruina, e diedemi di piglio..."
+      ],
+      "testo": "Le braccia aperse, dopo alcun consiglio\neletto seco riguardando prima\nben la ruina, e diedemi di piglio...",
+      "righe_fonte": [
+        4,
+        6
+      ],
+      "versi_riferimento": {
+        "da": 22,
+        "a": 24
+      },
+      "terzina": 8,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 24,
+          "tipo": "replace",
+          "epigrafe": "piglio...",
+          "testo_verso": "piglio."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "...e vidivi entro terribile stipa",
+        "di serpenti, e di sì diversa mena",
+        "che la memoria il sangue ancor mi scipa..."
+      ],
+      "testo": "...e vidivi entro terribile stipa\ndi serpenti, e di sì diversa mena\nche la memoria il sangue ancor mi scipa...",
+      "righe_fonte": [
+        8,
+        10
+      ],
+      "versi_riferimento": {
+        "da": 82,
+        "a": 84
+      },
+      "terzina": 28,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 82,
+          "tipo": "replace",
+          "epigrafe": "...e",
+          "testo_verso": "e"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "replace",
+          "epigrafe": "scipa...",
+          "testo_verso": "scipa."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Vita bestial mi piacque e non umana,",
+        "sì come a mul ch'io fui; son Vanni Fucci",
+        "bestia, e Pistoia mi fu degna tana\"..."
+      ],
+      "testo": "\"...Vita bestial mi piacque e non umana,\nsì come a mul ch'io fui; son Vanni Fucci\nbestia, e Pistoia mi fu degna tana\"...",
+      "righe_fonte": [
+        12,
+        14
+      ],
+      "versi_riferimento": {
+        "da": 124,
+        "a": 126
+      },
+      "terzina": 42,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 124,
+          "tipo": "replace",
+          "epigrafe": "\"...Vita",
+          "testo_verso": "Vita"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 125,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’i’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "tana\"...",
+          "testo_verso": "tana»."
+        }
+      ]
+    }
+  ]
+}

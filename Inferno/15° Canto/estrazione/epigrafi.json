@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "E quelli: \"O figliuol mio, non ti dispiaccia",
+        "se Brunetto Latino un poco teco",
+        "ritorna 'ndietro e lascia andar la traccia...\""
+      ],
+      "testo": "E quelli: \"O figliuol mio, non ti dispiaccia\nse Brunetto Latino un poco teco\nritorna 'ndietro e lascia andar la traccia...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "\"O",
+          "testo_verso": "«O"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "'ndietro",
+          "testo_verso": "’n dietro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "traccia...\"",
+          "testo_verso": "traccia»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ed elli a me: \"Se tu segui tua stella",
+        "non puoi fallire a glorioso porto,",
+        "se ben m'accorsi ne la vita bella...\""
+      ],
+      "testo": "Ed elli a me: \"Se tu segui tua stella\nnon puoi fallire a glorioso porto,\nse ben m'accorsi ne la vita bella...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "\"Se",
+          "testo_verso": "«Se"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "stella",
+          "testo_verso": "stella,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "m'accorsi",
+          "testo_verso": "m’accorsi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "bella...\"",
+          "testo_verso": "bella;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Non è nuova a li orecchi miei tale arra:",
+        "però giri Fortuna la sua rota",
+        "come le piace, e 'l villan la sua marra...\""
+      ],
+      "testo": "\"...Non è nuova a li orecchi miei tale arra:\nperò giri Fortuna la sua rota\ncome le piace, e 'l villan la sua marra...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 94,
+        "a": 96
+      },
+      "terzina": 32,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "\"...Non",
+          "testo_verso": "Non"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "tale",
+          "testo_verso": "tal"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "marra...\"",
+          "testo_verso": "marra»."
+        }
+      ]
+    }
+  ]
+}

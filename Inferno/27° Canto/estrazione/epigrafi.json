@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...perch'io sia giunto forse alquanto tardo,",
+        "non t'incresca restare a parlar meco;",
+        "vedi che non incresce a me, e ardo! ...\""
+      ],
+      "testo": "\"...perch'io sia giunto forse alquanto tardo,\nnon t'incresca restare a parlar meco;\nvedi che non incresce a me, e ardo! ...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 22,
+        "a": 24
+      },
+      "terzina": 8,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 22,
+          "tipo": "replace",
+          "epigrafe": "\"...perch'io",
+          "testo_verso": "perch’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 23,
+          "tipo": "replace",
+          "epigrafe": "t'incresca",
+          "testo_verso": "t’incresca"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 24,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Ora chi se', ti priego che ne conte;",
+        "non esser duro più ch'altri sia stato,",
+        "se 'l nome tuo nel mondo tegna fronte\"..."
+      ],
+      "testo": "\"...Ora chi se', ti priego che ne conte;\nnon esser duro più ch'altri sia stato,\nse 'l nome tuo nel mondo tegna fronte\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "\"...Ora",
+          "testo_verso": "Ora"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "se',",
+          "testo_verso": "se’,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 56,
+          "tipo": "replace",
+          "epigrafe": "ch'altri",
+          "testo_verso": "ch’altri"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "fronte\"...",
+          "testo_verso": "fronte»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Oh me dolente! come mi riscossi",
+        "quando mi prese dicendomi: 'Forse",
+        "tu non pensavi ch'io loico fossi!' ...\""
+      ],
+      "testo": "\"...Oh me dolente! come mi riscossi\nquando mi prese dicendomi: 'Forse\ntu non pensavi ch'io loico fossi!' ...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 121,
+        "a": 123
+      },
+      "terzina": 41,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 121,
+          "tipo": "replace",
+          "epigrafe": "\"...Oh",
+          "testo_verso": "Oh"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 122,
+          "tipo": "replace",
+          "epigrafe": "'Forse",
+          "testo_verso": "\"Forse"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 123,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 123,
+          "tipo": "replace",
+          "epigrafe": "fossi!' ...\"",
+          "testo_verso": "fossi!\"."
+        }
+      ]
+    }
+  ]
+}
