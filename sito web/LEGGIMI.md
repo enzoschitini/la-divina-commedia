@@ -26,7 +26,9 @@ Il sito (`index.html`) è una pagina statica: si apre con il doppio clic, senza 
 
 ## Progressi di lettura
 
-Segnalibri, posizione, percentuali e canti letti si salvano solo nel browser (`localStorage`, chiave `dc-progress`, versione 1). Dalle impostazioni (icona a ingranaggio) si può attivare la ripresa automatica o azzerare i progressi.
+Segnalibri, posizione, percentuali e canti letti si salvano nel browser (`localStorage`, chiave `dc-progress`, versione 1) e, se si sceglie un profilo ("Chi sei?", icona in alto a destra, senza password), si sincronizzano su Supabase (progetto `divina-commedia-sito`, tabella `profiles`, un documento JSON per utente) per seguire la lettura tra PC e telefono. Senza profilo il sito funziona come prima, solo in locale. URL e chiave pubblica del progetto sono in `index.html` (blocco «Profili e sincronizzazione»); l'accesso è aperto per scelta: chiunque abbia il link vede ed edita i profili. Dalle impostazioni (icona a ingranaggio) si può attivare la ripresa automatica o azzerare i progressi.
+
+Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LOCKS` in `index.html`: serve solo a evitare clic involontari) e, nelle impostazioni, offre «Esporta backup» (scarica i progressi in un file JSON) e «Importa backup» (ripristina da quel file, sostituendo i progressi attuali).
 
 ## Approfondimenti e mappe
 
