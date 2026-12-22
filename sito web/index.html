@@ -423,6 +423,35 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 .lb .x { position: absolute; z-index: 3; top: 1rem; right: 1rem; color: #fff; }
 .toast { position: fixed; z-index: 100; left: 50%; bottom: 1.4rem; transform: translate(-50%, 30px); padding: .65rem 1.1rem; border-radius: 99px; background: var(--ink); color: var(--bg); font-family: var(--sans); font-size: .88rem; opacity: 0; pointer-events: none; transition: all .35s var(--ease); }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
+/* Profili (scelta utente senza password) */
+.av { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: #1a0d08; font-family: var(--sans); font-weight: 700; font-size: .8rem; line-height: 1; }
+#userBtn { position: relative; }
+#userBtn[data-s="offline"]::after, #userBtn[data-s="busy"]::after { content: ""; position: absolute; right: 5px; top: 5px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent2); box-shadow: 0 0 0 2px var(--bg); }
+#userBtn[data-s="busy"]::after { animation: ping 1.4s ease-out infinite; }
+.who { position: fixed; inset: 0; z-index: 90; background: var(--bg); overflow: auto; display: grid; place-items: center; padding: 2.2rem 1rem; }
+.who[hidden] { display: none; }
+.who-in { width: min(560px, 100%); text-align: center; }
+.who-in h2 { font-family: var(--serif-display); font-style: italic; font-weight: 400; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+.who-sub { margin-top: .6rem; color: var(--ink2); font-size: .95rem; }
+.who-msg { margin: 1.4rem 0; color: var(--ink2); font-family: var(--sans); }
+.who-note { margin-top: .8rem; padding: .6rem .9rem; border-left: 2px solid var(--accent2); text-align: left; font-family: var(--sans); font-size: .82rem; color: var(--ink2); background: var(--panel); border-radius: 0 10px 10px 0; }
+.who-grid { list-style: none; margin: 1.6rem 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: .9rem; }
+.who-grid button { width: 100%; display: grid; justify-items: center; gap: .6rem; padding: 1.1rem .5rem; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); font-family: var(--sans); transition: transform .2s var(--ease), border-color .25s; }
+.who-grid button:hover { border-color: var(--accent); transform: translateY(-2px); }
+.who-grid button b { font-weight: 600; font-size: .95rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.who-grid .av { width: 64px; height: 64px; font-size: 1.7rem; }
+.who-grid .plus .av { background: transparent; border: 1px dashed var(--mute); color: var(--ink2); }
+.who-form { margin: 1.4rem auto; display: grid; gap: .9rem; justify-items: center; font-family: var(--sans); }
+.who-form input[type="text"] { width: min(320px, 100%); padding: .75rem 1rem; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font: inherit; font-size: 1.05rem; text-align: center; }
+.who-form input[type="text"]:focus { border-color: var(--accent); outline: none; }
+.who-sw { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
+.who-sw button { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; box-shadow: 0 0 0 1px var(--line); }
+.who-sw button[aria-pressed="true"] { border-color: var(--ink); }
+.who-imp { display: flex; gap: .5rem; align-items: center; font-size: .85rem; color: var(--ink2); text-align: left; }
+.who-err { min-height: 1.2em; color: var(--accent2); font-size: .85rem; }
+.who-act { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+.who-guest { margin-top: 1.4rem; font-family: var(--sans); font-size: .85rem; color: var(--mute); text-decoration: underline; text-underline-offset: 3px; }
+.who-guest:hover { color: var(--ink); }
 .tip { position: fixed; z-index: 90; max-width: 17rem; padding: .6rem .8rem; border-radius: 10px; background: var(--ink); color: var(--bg); font-family: var(--sans); font-size: .82rem; line-height: 1.4; box-shadow: 0 10px 30px rgba(0,0,0,.35); pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .18s, transform .18s var(--ease); }
 .tip.on { opacity: 1; transform: none; }
 .tip b { display: block; font-family: var(--serif-display); font-weight: 400; font-size: 1.05rem; }
@@ -787,6 +816,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .resume .rz-b { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; } .resume .btn { padding: .5rem 1rem; font-size: .88rem; }
 .set { padding: 0 0 .6rem; } .set .tm-top { padding: 1.2rem 1.3rem 0; }
 .set-row { display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: .95rem 1.3rem; border-top: 1px solid var(--line); margin-top: .9rem; }
+.set-btns { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
 .set-row b { display: block; font-family: var(--sans); } .set-row small { display: block; color: var(--mute); font-size: .82rem; max-width: 27rem; margin-top: .15rem; font-family: var(--sans); }
 .set-sec { padding: .9rem 1.3rem .3rem; border-top: 1px solid var(--line); } .set-sec h3 { font-family: var(--sans); font-size: .86rem; color: var(--mute); margin-bottom: .5rem; }
 .set-list { display: grid; gap: .2rem; } .set-list button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; padding: .55rem .7rem; border-radius: 9px; font-family: var(--sans); font-size: .92rem; text-align: left; } .set-list button:hover { background: var(--panel2); } .set-list span { color: var(--ink2); }
@@ -914,6 +944,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     <button class="ib nav-x" data-act="gosec" data-arg="h-map" aria-label="Mappa dell'Inferno" title="Mappa dell'Inferno ( m )"><svg class="i" viewBox="0 0 24 24"><path d="M9 4 3 6.5v13L9 17m0-13 6 2.5M9 4v13m6-10.5L21 4v13l-6 2.5m0-13v13"/></svg><span class="lbl-long">Mappa</span></button>
     <button class="ib" data-act="time" aria-label="Il viaggio nel tempo" title="Il viaggio nel tempo ( v )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></button>
     <button class="ib" data-act="search" aria-label="Cerca" title="Cerca ( / )"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>/</kbd></button>
+    <button class="ib" data-act="user" id="userBtn" aria-label="Profilo e sincronizzazione" title="Profilo e sincronizzazione"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
     <button class="ib" data-act="settings" aria-label="Impostazioni e progressi" title="Impostazioni e progressi"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
     <button class="ib" data-act="theme" aria-label="Cambia tema chiaro/scuro" title="Tema ( t )" id="themeBtn"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
     <button class="ib" data-act="help" aria-label="Scorciatoie da tastiera" title="Scorciatoie ( ? )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></button>
@@ -1005,6 +1036,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 </div>
 <div class="resume" id="resume" role="region" aria-label="Riprendi la lettura" hidden></div>
 <div class="tip" id="tip" role="tooltip"></div>
+<div class="who" id="who" role="dialog" aria-modal="true" aria-label="Scelta del profilo" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:2rem">Questa pagina richiede JavaScript per mostrare il canto.</p></noscript>
 
@@ -1173,7 +1205,7 @@ function whenProg(c, btn) {
 const DEF = { theme: document.documentElement.dataset.theme || 'dark', size: 20, view: 'testo', names: true, autoresume: false };
 let prefs = Object.assign({}, DEF);
 try { prefs = Object.assign(prefs, JSON.parse(localStorage.getItem('dc-prefs') || '{}')); } catch (e) {}
-const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(prefs)); } catch (e) {} };
+const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(prefs)); } catch (e) {} try { syncSoon(); } catch (e) {} };
 
 /* ============================================================
    Progressi di lettura (solo localStorage, struttura versionata)
@@ -1185,7 +1217,7 @@ const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(
 const PKEY = 'dc-progress';
 function loadProg() { try { const o = JSON.parse(localStorage.getItem(PKEY) || 'null'); if (o && o.v === 1 && o.cantos && typeof o.cantos === 'object') return o; } catch (e) {} return { v: 1, cantos: {} }; }
 let PROG = loadProg(), progTimer = null;
-function saveProg(now) { clearTimeout(progTimer); const f = () => { try { localStorage.setItem(PKEY, JSON.stringify(PROG)); } catch (e) {} }; if (now) f(); else progTimer = setTimeout(f, 350); }
+function saveProg(now) { clearTimeout(progTimer); const f = () => { try { localStorage.setItem(PKEY, JSON.stringify(PROG)); } catch (e) {} try { syncSoon(); } catch (e) {} }; if (now) f(); else progTimer = setTimeout(f, 350); }
 window.addEventListener('pagehide', () => saveProg(true));
 document.addEventListener('visibilitychange', () => { if (document.hidden) saveProg(true); });
 const pe = k => PROG.cantos[k] || null;
@@ -1592,7 +1624,7 @@ const APPR_SHORT = { premesse: 'Premesse', 'senso-e-morale': 'Senso e morale', c
 const AKEY = 'dc-appr';   /* { "<id>": { p: 0..1 (avanzamento), at } } */
 let APROG = {}; try { APROG = JSON.parse(localStorage.getItem(AKEY) || '{}') || {}; } catch (e) {}
 let aprTimer = null;
-function saveAprog(now) { clearTimeout(aprTimer); const f = () => { try { localStorage.setItem(AKEY, JSON.stringify(APROG)); } catch (e) {} }; if (now) f(); else aprTimer = setTimeout(f, 400); }
+function saveAprog(now) { clearTimeout(aprTimer); const f = () => { try { localStorage.setItem(AKEY, JSON.stringify(APROG)); } catch (e) {} try { syncSoon(); } catch (e) {} }; if (now) f(); else aprTimer = setTimeout(f, 400); }
 window.addEventListener('pagehide', () => saveAprog(true));
 let subpage = null;       // null = home; { type: 'appr', id, sec } oppure { type: 'cerchi' } (isHome resta true)
 const inAppr = () => !!subpage && subpage.type === 'appr';
@@ -2352,10 +2384,15 @@ function resumeAt() {
 /* Impostazioni: ripresa automatica e azzeramento dei progressi */
 function renderSettings() {
   const ks = Object.keys(PROG.cantos).filter(k => isLiveKey(k) && (started(pe(k)) || (pe(k).extra || []).length));
-  let h = '<div class="set"><div class="tm-top"><div><h2>Impostazioni</h2><p>La lettura viene ricordata solo in questo browser: nessun account, nessun server.</p></div><button class="ib" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
+  let h = '<div class="set"><div class="tm-top"><div><h2>Impostazioni</h2><p>' + (hasUser() ? 'La lettura è salvata nel tuo profilo e ti segue su ogni dispositivo.' : 'La lettura viene ricordata solo in questo browser.') + '</p></div><button class="ib" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
+    (hasUser()
+      ? '<div class="set-row"><div><b>Profilo: ' + esc(USER.name) + '</b><small id="syncTxt">' + statusText() + '</small></div><button class="btn" data-act="user">Cambia utente</button></div>'
+      : '<div class="set-row"><div><b>Salva su tutti i dispositivi</b><small>Scegli o crea un profilo, senza password: i progressi ti seguono dal PC al telefono.</small></div><button class="btn pri" data-act="user">Scegli utente</button></div>') +
     '<div class="set-row"><div><b>Riprendi automaticamente</b><small>Aprendo un canto ti porta subito al segnalibro o all\'ultimo verso letto, senza chiedere.</small></div><button class="chip" role="switch" aria-checked="' + prefs.autoresume + '" aria-pressed="' + prefs.autoresume + '" data-act="autoresume">' + (prefs.autoresume ? 'Attiva' : 'Disattiva') + '</button></div>' +
     '<div class="set-sec"><h3>I tuoi progressi</h3>' + (ks.length ? '<ul class="set-list">' + ks.map(k => { const e = pe(k); return '<li><button data-act="resume" data-arg="' + k + '"><b>' + esc(nomeCanto(k)) + '</b><span>' + (isDone(e) ? 'Letto' : pctOf(e) + '% \u00b7 verso ' + resumeVerse(e)) + (e.mark ? ' \u00b7 con segnalibro' : '') + '</span></button></li>'; }).join('') + '</ul>' : '<p class="set-none">Ancora nessun canto iniziato.</p>') + '</div>' +
-    '<div class="set-row"><div><b>Azzera progressi</b><small>Cancella posizioni, percentuali, segnalibri e canti letti. Non si può annullare.</small></div><button class="btn" data-act="resetprog">Azzera progressi</button></div></div>';
+    '<div class="set-row"><div><b>Azzera progressi</b><small>Cancella posizioni, percentuali, segnalibri e canti letti. Non si può annullare.</small></div><button class="btn" data-act="resetprog">Azzera progressi</button></div>' +
+    (hasUser() && lockOf(USER.name) ? '<div class="set-row"><div><b>Backup del profilo</b><small>Scarica i progressi in un file JSON, oppure ripristinali da un backup salvato.</small></div><div class="set-btns"><button class="btn" data-act="bakexp">Esporta backup</button><button class="btn" data-act="bakimp">Importa backup</button></div></div>' : '') +
+    (hasUser() ? '<div class="set-row"><div><b>Elimina profilo</b><small>Cancella «' + esc(USER.name) + '» e i suoi progressi dal server. Non si può annullare.</small></div><button class="btn" data-act="userdel">Elimina profilo</button></div>' : '') + '</div>';
   $('#setBox').innerHTML = h;
 }
 
@@ -2390,8 +2427,12 @@ function runAct(act, arg, el) {
     case 'markx': toggleMark(+arg || curTerz(), true); break;
     case 'readtoggle': toggleRead(arg || key()); break;
     case 'settings': renderSettings(); showModal('mSet'); break;
+    case 'user': hideModal(); openWho(); loadWho(); break;
+    case 'userdel': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } deleteUser(); break;
+    case 'bakexp': exportBackup(); break;
+    case 'bakimp': importBackup(); break;
     case 'autoresume': prefs.autoresume = !prefs.autoresume; applyPrefs(); renderSettings(); break;
-    case 'resetprog': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } PROG = { v: 1, cantos: {} }; delete prefs.pos; savePrefs(); saveProg(true); APROG = {}; saveAprog(true); hideResume(); renderSettings(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); } toast('Progressi azzerati'); break;
+    case 'resetprog': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } PROG = { v: 1, cantos: {} }; delete prefs.pos; savePrefs(); saveProg(true); APROG = {}; saveAprog(true); syncSoon(true); hideResume(); renderSettings(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); } toast('Progressi azzerati'); break;
     case 'daygo': { openTime(); setTimeout(() => runAct('timeday', arg), 120); break; }
     case 'lgtab': { $$('#lgWrap .car').forEach(c => { c.hidden = c.dataset.k !== arg; if (!c.hidden) carState(c); }); $$('#lgTabs .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.arg === arg)); break; }
     case 'start': { if (!isLive()) break; const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
@@ -2514,11 +2555,247 @@ window.addEventListener('popstate', route);
 window.addEventListener('hashchange', route);
 
 /* ============================================================
+   Profili e sincronizzazione (Supabase, senza login)
+   Un profilo = nome + colore + documento { progress, aprog, pos, autoresume } nella tabella `profiles`.
+   Il localStorage resta la copia di lavoro (il sito funziona anche offline); ogni modifica sale al server
+   con un piccolo ritardo. Tema, dimensione del testo e vista restano per-dispositivo.
+   dc-user = { id, name, color } | { guest: true } | assente (prima visita)
+   dc-sync = { at: updated_at dell'ultima versione nota del server, dirty: modifiche locali non ancora inviate }
+   ============================================================ */
+const SB = { url: 'https://lnrtohbxikxpgrzucfot.supabase.co/rest/v1/', key: 'sb_publishable_1xYyJza0z9HIImOVzh15Wg_EEkViy_b' };
+const UKEY = 'dc-user', SKEY = 'dc-sync', AV = ['#ee5a2e', '#e3a847', '#78c4a5', '#96abff', '#c77dd8', '#e0607e', '#7bc86c', '#4fb3c7'];
+/* Perfili con PIN: solo una trava contro i clic involontari (il PIN e' nel codice, non e' sicurezza vera). Chiave = nome in minuscolo. */
+const LOCKS = { 'enzo schitini': '12345' };
+const lockOf = n => LOCKS[String(n || '').trim().toLowerCase()] || null;
+const lsGet = (k, d) => { try { const o = JSON.parse(localStorage.getItem(k) || 'null'); return o == null ? d : o; } catch (e) { return d; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+let USER = lsGet(UKEY, null), SYNC = lsGet(SKEY, { at: null, dirty: false });
+let syncTimer = null, syncBusy = false, syncStatus = 'idle', applying = false, forceNext = false, lastSent = '';
+function hasUser() { return !!(USER && USER.id); }
+async function sb(path, o) {
+  o = o || {};
+  const r = await fetch(SB.url + path, { method: o.method || 'GET', keepalive: !!o.keepalive, body: o.body ? JSON.stringify(o.body) : undefined,
+    headers: Object.assign({ apikey: SB.key, 'Content-Type': 'application/json' }, o.prefer ? { Prefer: o.prefer } : {}) });
+  if (!r.ok) { const e = new Error('http ' + r.status); e.status = r.status; try { e.body = await r.json(); } catch (x) {} throw e; }
+  return r.status === 204 ? null : r.json();
+}
+const docNow = () => ({ v: 1, progress: PROG, aprog: APROG, pos: prefs.pos || null, autoresume: !!prefs.autoresume });
+const docEmpty = () => ({ v: 1, progress: { v: 1, cantos: {} }, aprog: {}, pos: null, autoresume: false });
+function cleanDoc(d) {
+  const o = docEmpty(); if (!d || typeof d !== 'object') return o;
+  if (d.progress && d.progress.v === 1 && d.progress.cantos && typeof d.progress.cantos === 'object') o.progress = d.progress;
+  if (d.aprog && typeof d.aprog === 'object') o.aprog = d.aprog;
+  if (typeof d.pos === 'string') o.pos = d.pos;
+  o.autoresume = !!d.autoresume; return o;
+}
+/* conflitto (due dispositivi hanno scritto): per ogni canto/approfondimento vince la modifica piu' recente */
+function mergeDocs(a, b) {
+  const o = cleanDoc(b), pick = (x, y) => ((x && x.at) || 0) >= ((y && y.at) || 0) ? x : y;
+  Object.keys(a.progress.cantos).forEach(k => { o.progress.cantos[k] = pick(a.progress.cantos[k], o.progress.cantos[k]); });
+  Object.keys(a.aprog).forEach(k => { o.aprog[k] = pick(a.aprog[k], o.aprog[k]); });
+  return o;
+}
+function storeDoc(d) {   /* scrive nel localStorage (prima di un reload) */
+  d = cleanDoc(d); lsSet(PKEY, d.progress); lsSet(AKEY, d.aprog);
+  const p = lsGet('dc-prefs', {}); if (d.pos) p.pos = d.pos; else delete p.pos; p.autoresume = d.autoresume; lsSet('dc-prefs', p);
+  return d;
+}
+function applyDoc(d) {   /* applica a memoria e interfaccia senza ricaricare */
+  d = storeDoc(d); applying = true;
+  PROG = d.progress; APROG = d.aprog; if (d.pos) prefs.pos = d.pos; else delete prefs.pos; prefs.autoresume = d.autoresume;
+  applying = false; lastSent = JSON.stringify(d);
+  hideResume(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); }
+}
+function statusText() { return !hasUser() ? 'Solo in questo browser' : syncStatus === 'busy' ? 'Sincronizzo\u2026' : syncStatus === 'offline' ? 'Offline: salvo qui e sincronizzo appena possibile' : SYNC.dirty ? 'Modifiche da sincronizzare' : 'Sincronizzato'; }
+function setStatus(s) { syncStatus = s; const b = $('#userBtn'); if (b) b.dataset.s = s; const t = $('#syncTxt'); if (t) t.textContent = statusText(); }
+function renderAv() {
+  const b = $('#userBtn'); if (!b) return;
+  if (hasUser()) { b.innerHTML = '<span class="av" style="background:' + AV[USER.color % 8] + '">' + esc(USER.name.charAt(0).toUpperCase()) + '</span>'; b.title = 'Profilo: ' + USER.name; }
+}
+function saveSync(at, dirty) { SYNC = { at: at === undefined ? SYNC.at : at, dirty: dirty }; lsSet(SKEY, SYNC); }
+function syncSoon(force) {
+  if (applying || !hasUser()) return;
+  if (!force && JSON.stringify(docNow()) === lastSent) return;
+  saveSync(undefined, true); if (force) forceNext = true;
+  clearTimeout(syncTimer); syncTimer = setTimeout(() => { const f = forceNext; forceNext = false; push({ force: f }); }, force ? 200 : 1500);
+  setStatus(syncStatus === 'offline' ? 'offline' : 'idle');
+}
+async function push(o) {
+  o = o || {}; if (!hasUser()) return false;
+  if (syncBusy) { clearTimeout(syncTimer); syncTimer = setTimeout(() => push(o), 800); return false; }
+  clearTimeout(syncTimer); syncBusy = true; setStatus('busy');
+  try {
+    const d = docNow(), sent = JSON.stringify(d);
+    const q = 'profiles?id=eq.' + encodeURIComponent(USER.id) + (o.force || !SYNC.at ? '' : '&updated_at=eq.' + encodeURIComponent(SYNC.at)) + '&select=updated_at';
+    const rows = await sb(q, { method: 'PATCH', prefer: 'return=representation', body: { data: d }, keepalive: o.keepalive });
+    if (!rows.length) {   /* qualcuno ha scritto prima di noi (o il profilo non esiste piu') */
+      syncBusy = false; if ((o.depth || 0) >= 3) { setStatus('offline'); return false; } return await pull(o.depth || 0);
+    }
+    lastSent = sent; const still = JSON.stringify(docNow()) !== sent; saveSync(rows[0].updated_at, still);
+    setStatus('ok'); if (still) syncSoon(); return true;
+  } catch (e) { setStatus('offline'); return false; } finally { syncBusy = false; }
+}
+async function pull(depth) {
+  if (!hasUser()) return false;
+  try {
+    const rows = await sb('profiles?id=eq.' + encodeURIComponent(USER.id) + '&select=data,updated_at');
+    if (!rows.length) { lostUser(); return false; }
+    const r = rows[0];
+    if (r.updated_at === SYNC.at) { if (SYNC.dirty) return await push({ depth: depth || 0 }); setStatus('ok'); return true; }
+    if (SYNC.dirty) { applyDoc(mergeDocs(docNow(), r.data)); saveSync(r.updated_at, true); return await push({ depth: (depth || 0) + 1 }); }
+    applyDoc(r.data); saveSync(r.updated_at, false); setStatus('ok'); return true;
+  } catch (e) { setStatus('offline'); return false; }
+}
+/* Backup JSON (solo profili con PIN): esporta il documento sincronizzato, oppure lo ripristina sostituendo i progressi attuali */
+function exportBackup() {
+  if (!hasUser()) return;
+  const out = { app: 'dc-backup', v: 1, name: USER.name, exportedAt: new Date().toISOString(), data: docNow() };
+  const a = document.createElement('a'), url = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' }));
+  a.href = url; a.download = 'divina-commedia-backup-' + USER.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-' + out.exportedAt.slice(0, 10) + '.json';
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+  toast('Backup scaricato');
+}
+function importBackup() {
+  if (!hasUser()) return;
+  const inp = document.createElement('input'); inp.type = 'file'; inp.accept = 'application/json,.json';
+  inp.addEventListener('change', () => {
+    const f = inp.files && inp.files[0]; if (!f) return;
+    const rd = new FileReader();
+    rd.onerror = () => toast('Impossibile leggere il file');
+    rd.onload = () => {
+      let o; try { o = JSON.parse(rd.result); } catch (e) { toast('File non valido'); return; }
+      const raw = o && o.app === 'dc-backup' ? o.data : o;
+      if (!raw || !raw.progress || raw.progress.v !== 1 || !raw.progress.cantos || typeof raw.progress.cantos !== 'object') { toast('Non è un backup della Divina Commedia'); return; }
+      const d = cleanDoc(raw), n = Object.keys(d.progress.cantos).length;
+      if (!confirm('Ripristinare il backup' + (o.exportedAt ? ' del ' + String(o.exportedAt).slice(0, 10) : '') + ' (' + n + ' canti)?\nI progressi attuali di «' + USER.name + '» saranno sostituiti.')) return;
+      applyDoc(d); syncSoon(true); renderSettings(); toast('Backup ripristinato');
+    };
+    rd.readAsText(f);
+  });
+  inp.click();
+}
+function lostUser() {
+  toast('Questo profilo non esiste più'); USER = null; localStorage.removeItem(UKEY); localStorage.removeItem(SKEY);
+  const b = $('#userBtn'); if (b) b.dataset.s = ''; openWho(); loadWho();
+}
+async function deleteUser() {
+  try { await sb('profiles?id=eq.' + encodeURIComponent(USER.id), { method: 'DELETE' }); }
+  catch (e) { toast('Non riesco a eliminare il profilo: server non raggiungibile'); return; }
+  storeDoc(docEmpty()); localStorage.removeItem(UKEY); localStorage.removeItem(SKEY); location.reload();
+}
+window.addEventListener('pagehide', () => { if (hasUser() && SYNC.dirty) push({ keepalive: true }); });
+document.addEventListener('visibilitychange', () => { if (!hasUser()) return; if (document.hidden) { if (SYNC.dirty) push({ keepalive: true }); } else pull(); });
+window.addEventListener('online', () => pull());
+setInterval(() => { if (!document.hidden && hasUser() && !syncBusy) pull(); }, 60000);
+
+/* --- scelta del profilo ("Chi sei?") --- */
+const who = $('#who');
+let whoSt = { list: null, err: false, mk: false, color: 0, name: '', pin: null };
+const localHasData = () => Object.keys(PROG.cantos).length > 0 || Object.keys(APROG).length > 0;
+function openWho() {
+  hideModal(); who.hidden = false; whoSt.mk = false; whoSt.pin = null;
+  ['#chrome', '#app', '#drawer'].forEach(s => { const x = $(s); x && x.setAttribute('inert', ''); });
+  renderWho();
+}
+function closeWho() {
+  who.hidden = true;
+  ['#chrome', '#app', '#drawer'].forEach(s => { const x = $(s); x && x.removeAttribute('inert'); });
+}
+async function loadWho() {
+  whoSt.err = false; whoSt.list = null; renderWho();
+  try { whoSt.list = await sb('profiles?select=id,name,color&order=name'); } catch (e) { whoSt.err = true; }
+  renderWho();
+}
+function renderWho() {
+  const first = USER === null, withData = !hasUser() && localHasData();
+  let h = '<div class="who-in"><h2>Chi sei?</h2><p class="who-sub">Scegli il tuo profilo: la lettura ti segue su ogni dispositivo. Nessuna password.</p>';
+  if (whoSt.err) h += '<p class="who-msg">Non riesco a raggiungere il server. Controlla la connessione.</p><div class="who-act"><button class="btn" data-w="retry">Riprova</button></div>';
+  else if (!whoSt.list) h += '<p class="who-msg">Carico i profili\u2026</p>';
+  else if (whoSt.pin) {
+    h += '<form class="who-form" id="whoPin" autocomplete="off"><p class="who-sub">Profilo protetto: inserisci il PIN di <b>' + esc(whoSt.pin.name) + '</b></p>' +
+      '<input type="password" inputmode="numeric" autocomplete="off" id="whoPinIn" maxlength="12" placeholder="PIN" aria-label="PIN del profilo">' +
+      '<div class="who-err" id="whoErr" role="alert"></div><div class="who-act"><button type="submit" class="btn pri">Entra</button><button type="button" class="btn" data-w="cancel">Annulla</button></div></form>';
+  }
+  else if (!whoSt.mk) {
+    const lock = '<svg class="i" viewBox="0 0 24 24" style="width:14px;height:14px;vertical-align:-2px;margin-left:.3rem"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+    h += '<ul class="who-grid">' + whoSt.list.map(p => '<li><button data-w="pick" data-id="' + esc(p.id) + '" data-name="' + esc(p.name) + '"><span class="av" style="background:' + AV[p.color % 8] + '">' + esc(p.name.charAt(0).toUpperCase()) + '</span><b>' + esc(p.name) + (lockOf(p.name) ? lock : '') + '</b></button></li>').join('') +
+      '<li><button class="plus" data-w="new"><span class="av">+</span><b>Nuovo utente</b></button></li></ul>';
+    if (withData) h += '<p class="who-note">In questo browser ci sono già dei progressi. Un profilo vuoto li riceve; se scegli un profilo che ha già progressi, questi sostituiscono quelli del browser. Per tenerli in un profilo nuovo, crea un nuovo utente e spunta «Porta qui i progressi».</p>';
+  }
+  if (whoSt.mk) {
+    h += '<form class="who-form" id="whoForm" autocomplete="off"><input type="text" id="whoName" maxlength="24" placeholder="Il tuo nome" aria-label="Nome del nuovo utente" value="' + esc(whoSt.name) + '"><div class="who-sw" role="group" aria-label="Colore">' +
+      AV.map((c, i) => '<button type="button" data-w="color" data-i="' + i + '" style="background:' + c + '" aria-label="Colore ' + (i + 1) + '" aria-pressed="' + (i === whoSt.color) + '"></button>').join('') + '</div>' +
+      (withData ? '<label class="who-imp"><input type="checkbox" id="whoImp" checked> Porta qui i progressi già salvati in questo browser</label>' : '') +
+      '<div class="who-err" id="whoErr" role="alert"></div><div class="who-act"><button type="submit" class="btn pri">Crea e entra</button><button type="button" class="btn" data-w="cancel">Annulla</button></div></form>';
+  }
+  if (!whoSt.mk && !whoSt.pin) h += '<div><button class="who-guest" data-w="guest">' + (hasUser() ? 'Esci dal profilo e usa solo questo browser' : 'Continua senza profilo (solo in questo browser)') + '</button></div>';
+  if (!first && !whoSt.mk && !whoSt.pin) h += '<div class="who-act"><button class="btn" data-w="close">Chiudi</button></div>';
+  who.innerHTML = h + '</div>';
+  const f = who.querySelector('#whoPinIn, #whoName, [data-w="pick"], [data-w="new"], [data-w="retry"]'); if (f) f.focus({ preventScroll: true });
+}
+function enterUser(r) {   /* installa il profilo nel browser e ricarica con i suoi dati */
+  storeDoc(r.data); lsSet(UKEY, { id: r.id, name: r.name, color: r.color }); lsSet(SKEY, { at: r.updated_at, dirty: false }); location.reload();
+}
+async function chooseUser(id) {
+  if (hasUser() && USER.id === id) { closeWho(); return; }
+  if (hasUser() && SYNC.dirty && !(await push({}))) { toast('Offline: prima sincronizza le modifiche del profilo attuale'); return; }
+  try {
+    const rows = await sb('profiles?id=eq.' + encodeURIComponent(id) + '&select=id,name,color,data,updated_at');
+    if (!rows.length) { loadWho(); return; }
+    const r = rows[0], rd = cleanDoc(r.data), empty = !Object.keys(rd.progress.cantos).length && !Object.keys(rd.aprog).length;
+    if (!hasUser() && localHasData() && empty) {   /* profilo vuoto + progressi gia' nel browser: il profilo li adotta */
+      storeDoc(docNow()); lsSet(UKEY, { id: r.id, name: r.name, color: r.color }); lsSet(SKEY, { at: r.updated_at, dirty: true }); location.reload(); return;
+    }
+    enterUser(r);
+  } catch (e) { toast('Server non raggiungibile'); }
+}
+async function createUser() {
+  const name = ($('#whoName').value || '').trim(), err = m => { $('#whoErr').textContent = m; };
+  whoSt.name = name; if (!name) { err('Scrivi un nome.'); return; }
+  if (hasUser() && SYNC.dirty && !(await push({}))) { err('Offline: sincronizza prima il profilo attuale.'); return; }
+  const imp = !!($('#whoImp') && $('#whoImp').checked);
+  try {
+    const rows = await sb('profiles?select=id,name,color,data,updated_at', { method: 'POST', prefer: 'return=representation', body: { name, color: whoSt.color, data: imp ? docNow() : docEmpty() } });
+    enterUser(rows[0]);
+  } catch (e) { err(e.status === 409 ? 'Esiste già un utente con questo nome.' : (e.body && /troppi/.test(e.body.message || '')) ? 'Ci sono troppi profili.' : 'Non riesco a creare il profilo.'); }
+}
+async function useGuest() {
+  if (hasUser()) {
+    if (SYNC.dirty && !(await push({}))) { toast('Offline: prima sincronizza le modifiche del profilo'); return; }
+    storeDoc(docEmpty()); lsSet(UKEY, { guest: true }); localStorage.removeItem(SKEY); location.reload(); return;
+  }
+  USER = { guest: true }; lsSet(UKEY, USER); closeWho();
+}
+who.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-w]'); if (!b) return;
+  switch (b.dataset.w) {
+    case 'retry': loadWho(); break;
+    case 'pick': if (lockOf(b.dataset.name) && !(hasUser() && USER.id === b.dataset.id)) { whoSt.pin = { id: b.dataset.id, name: b.dataset.name }; renderWho(); } else chooseUser(b.dataset.id); break;
+    case 'new': whoSt.mk = true; whoSt.name = ''; renderWho(); break;
+    case 'cancel': whoSt.mk = false; whoSt.pin = null; renderWho(); break;
+    case 'color': whoSt.color = +b.dataset.i; $$('.who-sw button', who).forEach(x => x.setAttribute('aria-pressed', x === b)); break;
+    case 'guest': useGuest(); break;
+    case 'close': closeWho(); break;
+  }
+});
+who.addEventListener('submit', ev => {
+  ev.preventDefault();
+  if (ev.target.id !== 'whoPin') { createUser(); return; }
+  const p = whoSt.pin, v = $('#whoPinIn').value.trim();
+  if (v === lockOf(p.name)) { whoSt.pin = null; chooseUser(p.id); }
+  else { $('#whoErr').textContent = 'PIN errato.'; $('#whoPinIn').value = ''; $('#whoPinIn').focus(); }
+});
+who.addEventListener('keydown', ev => { if (ev.key === 'Escape' && USER !== null) { ev.stopPropagation(); closeWho(); } });
+
+/* ============================================================
    Avvio
    ============================================================ */
 applyPrefs();
 route();
 if (!$('#app').children.length) mount();
+renderAv();
+if (USER === null) { openWho(); loadWho(); }
+else if (hasUser()) { lastSent = SYNC.dirty ? '' : JSON.stringify(docNow()); pull(); }
 })();
 </script>
 </body>
