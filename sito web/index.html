@@ -642,6 +642,36 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .md .pl svg { width: 20px; height: 20px; fill: currentColor; stroke: none; margin-left: 2px; }
 .md:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0,0,0,.4); }
 .md:hover img { transform: scale(1.06); }
+/* gallerie immagini e video */
+.gal-f { display: flex; gap: .4rem; overflow-x: auto; padding: .9rem var(--gut) .2rem; scrollbar-width: none; }
+.gal-f::-webkit-scrollbar { display: none; }
+.gal-f .chip { flex: none; white-space: nowrap; }
+.gal-f .chip span { opacity: .65; margin-left: .35rem; }
+.gal-f .chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+.gal { list-style: none; margin: 0; padding: 1.1rem var(--gut) 0; }
+.gal li[hidden] { display: none; }
+.gal-img { column-width: 15rem; column-gap: .8rem; }
+.gal-img li { break-inside: avoid; margin-bottom: .8rem; }
+.gi { position: relative; display: block; width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--panel2); color: #fff; text-align: left; transition: box-shadow .3s, transform .3s var(--ease); }
+.gi img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease); }
+.gi::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 50%, rgba(0,0,0,.85)); opacity: 0; transition: opacity .3s; }
+.gi .c { position: absolute; z-index: 1; left: .8rem; right: .8rem; bottom: .7rem; font-family: var(--sans); font-size: .8rem; line-height: 1.35; text-shadow: 0 1px 6px #000; opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; }
+.gi .k { position: absolute; z-index: 1; top: .6rem; left: .6rem; padding: .08rem .55rem; border-radius: 99px; font-family: var(--sans); font-size: .66rem; background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.2); }
+.gi:hover, .gi:focus-visible { box-shadow: 0 14px 34px rgba(0,0,0,.4); transform: translateY(-3px); }
+.gi:hover img { transform: scale(1.04); }
+.gi:hover::after, .gi:focus-visible::after, .gi:hover .c, .gi:focus-visible .c { opacity: 1; transform: none; }
+@media (hover: none) { .gi::after, .gi .c { opacity: 1; transform: none; } }
+.gal-vid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1.3rem .9rem; }
+.gv { display: block; width: 100%; text-align: left; }
+.gv .th { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--panel2); transition: box-shadow .3s, transform .3s var(--ease); }
+.gv .th img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+.gv .pl { position: absolute; inset: 0; margin: auto; width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 30%, transparent); transition: transform .3s var(--ease); }
+.gv .pl svg { width: 22px; height: 22px; fill: currentColor; stroke: none; margin-left: 2px; }
+.gv .k { position: absolute; top: .6rem; left: .6rem; padding: .08rem .55rem; border-radius: 99px; font-family: var(--sans); font-size: .66rem; color: #fff; background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.2); }
+.gv b { display: block; margin-top: .6rem; font-family: var(--sans); font-weight: 600; font-size: .92rem; line-height: 1.35; }
+.gv:hover .th, .gv:focus-visible .th { box-shadow: 0 14px 34px rgba(0,0,0,.4); transform: translateY(-3px); }
+.gv:hover img { transform: scale(1.05); } .gv:hover .pl { transform: scale(1.1); }
+.gal-more { display: flex; justify-content: center; padding: 1.4rem var(--gut) 0; }
 .h-tabs { display: flex; gap: .4rem; flex-wrap: wrap; padding: .9rem var(--gut) 0; }
 .h-tabs .chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
 .h-foot { max-width: 46rem; margin: 3rem auto 0; padding: 1.4rem var(--gut) 0; border-top: 1px solid var(--line); font-family: var(--sans); font-size: .82rem; color: var(--mute); line-height: 1.6; }
@@ -1454,6 +1484,23 @@ function personaMap() {
   const pm = {}; LIVE_KEYS.forEach(k => ctxOf(k).VOCI.forEach(v => { (pm[v.slug] = pm[v.slug] || { v: v, ks: [] }).ks.push(k); }));
   return Object.keys(pm).map(s => pm[s]).sort((a, b) => b.ks.length - a.ks.length || a.v.nome.localeCompare(b.v.nome, 'it'));
 }
+const GAL_N = { img: 18, vid: 12 };
+function galSection(kind, id, title, sub, items, unit) {
+  const ks = []; items.forEach(x => { if (ks.indexOf(x.k) < 0) ks.push(x.k); });
+  const chips = '<div class="gal-f" role="group" aria-label="Filtra per canto"><button class="chip" data-act="galf" data-arg="' + kind + ':all" aria-pressed="true">Tutti<span>' + items.length + '</span></button>' +
+    ks.map(k => '<button class="chip" data-act="galf" data-arg="' + kind + ':' + k + '" aria-pressed="false">' + shortK(k) + '<span>' + items.filter(x => x.k === k).length + '</span></button>').join('') + '</div>';
+  const n = GAL_N[kind];
+  return '<section class="h-sec" aria-labelledby="' + id + '">' + secHead(id, title, items.length + unit, sub) + chips +
+    '<ul class="gal gal-' + kind + '" id="gal-' + kind + '" data-f="all" data-n="' + n + '">' + items.map((x, i) => i < n ? x.html : x.html.replace('<li ', '<li hidden ')).join('') + '</ul>' +
+    '<div class="gal-more"><button class="btn" data-act="galmore" data-arg="' + kind + '"' + (items.length > n ? '' : ' hidden') + '>Mostra altre (' + Math.max(0, items.length - n) + ')</button></div></section>';
+}
+function galPaint(kind) {
+  const ul = $('#gal-' + kind); if (!ul) return;
+  const f = ul.dataset.f, n = +ul.dataset.n, sec = ul.parentNode; let shown = 0, total = 0;
+  ul.querySelectorAll('li').forEach(li => { const m = f === 'all' || li.dataset.k === f; if (m) total++; const vis = m && shown < n; if (vis) shown++; li.hidden = !vis; });
+  const b = sec.querySelector('.gal-more .btn'); b.hidden = shown >= total; b.textContent = 'Mostra altre (' + (total - shown) + ')';
+  sec.querySelectorAll('.gal-f .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.arg === kind + ':' + f));
+}
 function renderHome() {
   const cont = continueList(), hk = cont[0] || FIRST_LIVE, hc = ctxOf(hk), hd = hc.D, hp = pe(hk), c1 = CRON_OF[hk];
   const him = hd.immagini[0], hv1 = hc.T[0].versi.map(v => v[1]), hrv = cont[0] ? resumeVerse(hp) : 0;
@@ -1478,22 +1525,18 @@ function renderHome() {
   /* continua a leggere */
   if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), 'Riprendi da dove ti sei fermato: la barra sotto la locandina mostra quanto hai letto.') +
     carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: 'Riprendi', meta: 'v. ' + resumeVerse(e) + ' \u00b7 ' + pctOf(e) + '%' }); }).join('')) + '</section>';
-  /* le tre cantiche: due file di locandine che scorrono insieme */
-  Object.keys(CANTICHE).forEach(k => {
-    const cs = CRON.filter(c => c.k === k), half = Math.ceil(cs.length / 2);
-    h += '<section class="h-sec cat k-' + k + '" data-k="' + k + '" aria-labelledby="cat-' + k + '">' + secHead('cat-' + k, CANTICHE[k].nome, CANTICHE[k].canti + ' canti', CANTICHE[k].tag) +
-      carouselTwo(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0, i < half ? 1 : 2))) + '</section>';
-  });
-  /* personaggi */
-  const pers = personaMap();
-  h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le voci che la pagina d\'origine collega ai canti disponibili. Tocca un volto per vedere dove compare.') +
-    carousel('Personaggi', pers.map(x => { const v = x.v; return '<li><button class="pr ' + catCls(v) + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + x.ks[0] + ':' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + x.ks.map(shortK).join(', ') + '</small></button></li>'; }).join('')) + '</section>';
   /* viaggio */
   h += '<section class="h-sec" aria-labelledby="h-via">' + secHead('h-via', 'Il viaggio giorno per giorno', '7 giorni', 'Dalla notte nella selva del 7 aprile al 14 aprile 1300, in cento canti.', '<button class="chip" data-act="time">' + ICON.clock + 'Apri la cronologia</button>') +
     carousel('I sette giorni del viaggio', DAYS.map(d => {
       const a = d.items[0], b = d.items[d.items.length - 1];
       return '<li><button class="dy" style="--h1:' + hueOf(a) + ';--h2:' + hueOf(b) + '" data-act="daygo" data-arg="' + d.n + '"><span class="dn" aria-hidden="true">' + d.n + '</span><small>Giorno ' + d.n + '</small><b>' + esc(d.nome) + '</b><small>' + esc(d.data) + '</small><span class="rg">' + SHORT[a.k] + ' ' + a.romano + ' \u2013 ' + (a.k === b.k ? '' : SHORT[b.k] + ' ') + b.romano + ', ' + d.items.length + ' canti</span></button></li>';
     }).join('')) + '</section>';
+  /* le tre cantiche: due file di locandine che scorrono insieme */
+  Object.keys(CANTICHE).forEach(k => {
+    const cs = CRON.filter(c => c.k === k), half = Math.ceil(cs.length / 2);
+    h += '<section class="h-sec cat k-' + k + '" data-k="' + k + '" aria-labelledby="cat-' + k + '">' + secHead('cat-' + k, CANTICHE[k].nome, CANTICHE[k].canti + ' canti', CANTICHE[k].tag) +
+      carouselTwo(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0, i < half ? 1 : 2))) + '</section>';
+  });
   /* riassunti */
   const ghosts = CRON.filter(c => !isLiveKey(c.key)).slice(0, 8).map(c => '<li><div class="rc ghost" role="group" aria-label="Riassunto di ' + CANTICHE[c.k].nome + ' ' + c.romano + ': in arrivo"><span class="rn">' + CANTICHE[c.k].nome + ' ' + c.romano + '</span><i style="width:94%"></i><i style="width:72%"></i><i style="width:84%"></i><span class="chip">In arrivo</span></div></li>').join('');
   const rcs = LIVE_KEYS.map(k => { const d = window.CANTI[k]; return '<li><button class="rc" data-act="rsopen" data-arg="' + k + '"><span class="rn">' + nomeCanto(k) + '</span><p>' + esc(plain(d.riassunto.intro[0])) + '</p><span class="chip acc">' + ICON.note + 'Leggi il riassunto</span></button></li>'; }).join('');
@@ -1503,14 +1546,18 @@ function renderHome() {
     '<div class="h-tabs" id="lgTabs" role="group" aria-label="Scegli il regno">' + Object.keys(CANTICHE).map(k => '<button class="chip" data-act="lgtab" data-arg="' + k + '" aria-pressed="' + (k === 'inferno') + '">' + CANTICHE[k].nome + '</button>').join('') + '</div>' +
     '<div id="lgWrap">' + Object.keys(LUOGHI).map(k => carousel('Luoghi: ' + CANTICHE[k].nome, LUOGHI[k].map((d, i) => luogoPoster(k, d, i === 0)).join(''), ' data-k="' + k + '"' + (k === 'inferno' ? '' : ' hidden'))).join('') + '</div></section>';
   h += homeApprMap();
-  /* immagini e video dei canti disponibili */
-  let imgs = '', nimg = 0, vds = '', nvid = 0;
+  /* personaggi */
+  const pers = personaMap();
+  h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le voci che la pagina d\'origine collega ai canti disponibili. Tocca un volto per vedere dove compare.') +
+    carousel('Personaggi', pers.map(x => { const v = x.v; return '<li><button class="pr ' + catCls(v) + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + x.ks[0] + ':' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + x.ks.map(shortK).join(', ') + '</small></button></li>'; }).join('')) + '</section>';
+  /* immagini e video dei canti disponibili: due gallerie con filtro per canto */
+  const gimg = [], gvid = [];
   LIVE_KEYS.forEach(k => { const d = window.CANTI[k];
-    d.immagini.forEach(m => { nimg++; imgs += '<li><button class="md" data-act="img" data-arg="' + k + ':' + m.n + '" aria-label="Apri l\'immagine: ' + esc(m.didascalia) + '"><img src="' + m.file + '" alt="" loading="lazy" decoding="async"><span class="k">' + shortK(k) + ' \u00b7 Immagine</span><span class="c">' + esc(m.didascalia) + '</span></button></li>'; });
-    d.video.forEach(v => { nvid++; const tt = v.titolo || ('Video della tappa «' + d.episodi[v.episodio - 1].titolo + '»'); vds += '<li><button class="md" data-act="video" data-arg="' + k + ':' + v.n + '" aria-label="Guarda il video: ' + esc(tt) + '"><img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="k">' + shortK(k) + ' \u00b7 Video</span><span class="pl">' + ICON.play + '</span><span class="c">' + esc(tt) + '</span></button></li>'; });
+    d.immagini.forEach(m => gimg.push({ k: k, html: '<li data-k="' + k + '"><button class="gi" data-act="img" data-arg="' + k + ':' + m.n + '" aria-label="Apri l\'immagine: ' + esc(m.didascalia) + '"><img src="' + m.file + '" alt="" loading="lazy" decoding="async"' + (m.w && m.h ? ' width="' + m.w + '" height="' + m.h + '"' : '') + '><span class="k">' + shortK(k) + '</span><span class="c">' + esc(m.didascalia) + '</span></button></li>' }));
+    d.video.forEach(v => { const tt = v.titolo || ('Video della tappa \u00ab' + d.episodi[v.episodio - 1].titolo + '\u00bb'); gvid.push({ k: k, html: '<li data-k="' + k + '"><button class="gv" data-act="video" data-arg="' + k + ':' + v.n + '" aria-label="Guarda il video: ' + esc(tt) + '"><span class="th"><img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="k">' + shortK(k) + '</span><span class="pl">' + ICON.play + '</span></span><b>' + esc(tt) + '</b></button></li>' }); });
   });
-  h += '<section class="h-sec" aria-labelledby="h-img">' + secHead('h-img', 'Immagini', nimg + ' illustrazioni', 'Le illustrazioni dei canti disponibili. Tocca un\'immagine per ingrandirla.') + carousel('Immagini', imgs) + '</section>';
-  h += '<section class="h-sec" aria-labelledby="h-vid">' + secHead('h-vid', 'Video', nvid + ' video', 'Lezioni e letture per ripassare con la voce e le immagini.') + carousel('Video', vds) + '</section>';
+  h += galSection('img', 'h-img', 'Immagini', 'Le illustrazioni dei canti disponibili. Tocca un\'immagine per ingrandirla.', gimg, ' illustrazioni');
+  h += galSection('vid', 'h-vid', 'Video', 'Lezioni e letture per ripassare con la voce e le immagini.', gvid, ' video');
   h += '<p class="h-foot">Prototipo dell\'interfaccia. Testo, parafrasi e riassunto reali sono disponibili per ' + LIVE_KEYS.length + ' canti (' + LIVE_KEYS.map(nomeCanto).join(', ') + '): gli altri ' + (100 - LIVE_KEYS.length) + ' sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova. I tuoi progressi di lettura restano solo in questo browser.</p></div>';
   return h;
 }
@@ -2348,6 +2395,8 @@ function runAct(act, arg, el) {
       s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 130, behavior: behavior() }); }); break; }
     case 'rsgo': showView('testo'); runAct('ep', arg); break;
     case 'time': hideModal(); openTime(); break;
+    case 'galf': { const i = String(arg).indexOf(':'), kind = String(arg).slice(0, i), f = String(arg).slice(i + 1), ul = $('#gal-' + kind); if (!ul) break; ul.dataset.f = f; ul.dataset.n = GAL_N[kind]; galPaint(kind); break; }
+    case 'galmore': { const ul = $('#gal-' + arg); if (!ul) break; ul.dataset.n = +ul.dataset.n + GAL_N[arg] * 2; galPaint(arg); break; }
     case 'setpos': { const k = arg || key(); if (!CRON_OF[k]) break; prefs.pos = k; savePrefs(); posRefresh(); toast('Il tuo punto nel viaggio: ' + shortK(k)); break; }
     case 'autopos': delete prefs.pos; savePrefs(); posRefresh(); toast('Il punto nel viaggio torna a seguire la tua lettura'); break;
     case 'timeday': { const d = $('#td-' + arg), b = $('#timeBox'); d && b.scrollTo({ top: d.offsetTop - 6, behavior: behavior() }); break; }
