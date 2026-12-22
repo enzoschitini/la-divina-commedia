@@ -245,7 +245,7 @@ button.chip:hover, a.chip:hover { border-color: var(--accent); color: var(--ink)
 .terz.sel { background: color-mix(in srgb, var(--accent) 9%, transparent); }
 .terz.sel .vs { border-color: var(--accent); }
 .terz.sel .tn { background: var(--accent); color: var(--on-accent); }
-.terz.cur .tn { color: var(--accent); }
+.terz.cur:not(.sel) .tn { color: var(--accent); }   /* se e' anche selezionata il cerchio e' pieno: il numero resta del colore del testo sul pieno */
 .v { position: relative; display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); align-items: baseline; margin-left: -.4rem; padding-right: .3rem; border-radius: 6px; transition: background .4s; }
 .v .vn { font-family: var(--sans); font-size: .66em; color: var(--mute); font-variant-numeric: tabular-nums; opacity: .75; user-select: none; text-align: right; padding-right: .5rem; }
 .v.m5 .vn { color: var(--accent2); font-weight: 650; opacity: 1; }
@@ -378,6 +378,11 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 .s-input { display: flex; align-items: center; gap: .7rem; padding: .95rem 1.1rem; border-bottom: 1px solid var(--line); color: var(--mute); }
 .s-input input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; font: inherit; font-size: 1.12rem; color: var(--ink); }
 .s-res { overflow-y: auto; padding: .5rem; flex: 1; }
+.s-filt { display: flex; gap: .4rem; overflow-x: auto; padding: .1rem .6rem .6rem; scrollbar-width: none; }
+.s-filt::-webkit-scrollbar { display: none; }
+.s-filt .chip { flex: none; white-space: nowrap; }
+.s-filt .chip span { opacity: .65; margin-left: .35rem; }
+.s-filt .chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
 .s-group { padding: .7rem .6rem .25rem; font-size: .76rem; font-weight: 650; color: var(--mute); }
 .s-item { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: .6rem; width: 100%; text-align: left; padding: .5rem .6rem; border-radius: 10px; font-size: .94rem; line-height: 1.4; }
 .s-item .l { color: var(--accent2); font-weight: 600; font-size: .8rem; padding-top: .1rem; }
@@ -950,6 +955,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
   <div class="box">
     <div class="s-input"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="sInput" type="search" placeholder="Cerca versi, parafrasi, note, personaggi… oppure un numero di verso" autocomplete="off" spellcheck="false" aria-controls="sRes" role="combobox" aria-expanded="true"></div>
+    <div class="s-filt" id="sFilt" role="group" aria-label="Filtra i risultati per tipo" hidden></div>
     <div class="s-res" id="sRes" role="listbox"></div>
     <div class="s-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> per scorrere</span><span><kbd>Invio</kbd> per aprire</span><span><kbd>Esc</kbd> per chiudere</span></div>
   </div>
@@ -1937,6 +1943,7 @@ function selectTerz(n, opt) {
   $$('.row.sel').forEach(r => r.classList.remove('sel')); const rw = el.closest('.row'); rw && rw.classList.add('sel');
   if (opt.verse) { const ve = $('.v[data-v="' + opt.verse + '"]'); if (ve) { ve.classList.add('focus'); if (opt.flash) { ve.classList.remove('flash'); void ve.offsetWidth; ve.classList.add('flash'); } } }
   if (opt.scroll) scrollToEl(el);
+  else if (opt.open && !opt.nocenter) { const ve = opt.verse && $('.v[data-v="' + opt.verse + '"]'); centerClicked(ve && ve.offsetParent !== null ? ve : hostOf(el)); }
   try { history.replaceState(null, '', '#/' + cur.cantica + '/' + cur.canto + '/t' + n); } catch (e) {}
   if (opt.open) openDrawer({ type: 'terz', n: n, v: opt.verse }, { reset: opt.reset !== false });
   else if (document.body.classList.contains('drawer-open') && opt.follow) openDrawer({ type: 'terz', n: n, v: opt.verse }, { reset: true });
@@ -1947,6 +1954,29 @@ function scrollToEl(el, where) {
   const target = b.top + scrollY - (drawerOpen ? 130 : room * (where || .32)) ;
   window.scrollTo({ top: Math.max(0, target), behavior: behavior() });
 }
+/* Clic su un punto del testo: il punto resta fermo mentre il pannello dei dettagli restringe la colonna
+   (il testo si riadatta), poi la pagina lo porta al centro dell'area visibile (sopra il pannello, se e' un foglio). */
+function centerClicked(el) {
+  if (!el) return;
+  const wide = innerWidth >= 1100, wasOpen = document.body.classList.contains('drawer-open'), mid = () => { const b = el.getBoundingClientRect(); return b.top + b.height / 2; };
+  const y0 = mid(), t0 = performance.now(), id = ++centerId;
+  const finish = () => {
+    if (id !== centerId) return;
+    layout();
+    const dr = $('#drawer'), cs = getComputedStyle(document.documentElement);
+    const top = wide ? dr.getBoundingClientRect().top : (parseFloat(cs.getPropertyValue('--head-h')) || 56) + (parseFloat(cs.getPropertyValue('--tool-h')) || 0);
+    const bottom = wide ? innerHeight : innerHeight - dr.getBoundingClientRect().height;
+    window.scrollTo({ top: Math.max(0, scrollY + mid() - (top + Math.max(bottom, top + 80)) / 2), behavior: behavior() });
+  };
+  if (!wide || wasOpen) { finish(); return; }
+  const hold = () => {
+    if (id !== centerId) return;
+    const d = mid() - y0; if (Math.abs(d) > 1) window.scrollTo({ top: scrollY + d, behavior: 'instant' });
+    if (performance.now() - t0 < 480) requestAnimationFrame(hold); else finish();
+  };
+  requestAnimationFrame(hold);
+}
+let centerId = 0;
 function gotoVerse(v, opts) {
   const t = terzOf(v); if (!t) return;
   selectTerz(t.n, Object.assign({ verse: v, scroll: true, flash: true }, opts || {}));
@@ -2204,24 +2234,34 @@ function buildIndex() {
   CRON.forEach(c => IDX.push({ k: 'Viaggio nel tempo', l: SHORT[c.k] + ' ' + c.romano, x: c.luogo + ' \u2014 ' + c.giorno + ', ' + plain(c.momento) + ' \u2014 ' + c.data, act: 'canto', arg: c.key, w: 2 }));
   IDX.forEach(i => { i.n = nrm(i.x); });
 }
-let sList = [], sSel = 0;
+let sList = [], sSel = 0, sFilter = null;
+/* ordine fisso dei gruppi: prima il testo del canto (versi, parafrasi), poi il resto. Prima i gruppi
+   comparivano in ordine di punteggio e la Parafrasi finiva sepolta sotto decine di altre righe. */
+const GORD = ['Vai a', 'Personaggi e luoghi', 'Versi', 'Parafrasi', 'Tappe', 'Riassunto', 'Il senso del canto', 'Note', 'Interpretazione', 'Citazioni celebri', 'Approfondimenti', 'Approfondimenti da leggere', 'Viaggio nel tempo', 'Mappe'];
+const gOrd = k => { const i = GORD.indexOf(k); return i < 0 ? 99 : i; };
 function search(q) {
   if (!IDX) buildIndex();
   const box = $('#sRes'); q = q.trim();
-  if (!q) { box.innerHTML = '<div class="s-empty">Prova con un nome o una parola: <span class="chips" style="margin-top:.6rem">' + personaMap().slice(0, 6).map(x => x.v.nome).map(s => '<button class="chip" data-act="sq" data-arg="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</span>' + (isLive() ? '<p style="margin-top:.8rem;color:var(--mute);font-size:.84rem">Oppure scrivi un numero (da 1 a ' + D.n_versi + ') per andare a quel verso di ' + esc(nomeCanto(key())) + '.</p>' : '') + '<p style="margin-top:.6rem;color:var(--mute);font-size:.84rem">La ricerca copre i ' + LIVE_KEYS.length + ' canti disponibili.</p></div>'; sList = []; return; }
+  const fb = $('#sFilt'); if (!q) { fb.hidden = true; box.innerHTML = '<div class="s-empty">Prova con un nome o una parola: <span class="chips" style="margin-top:.6rem">' + personaMap().slice(0, 6).map(x => x.v.nome).map(s => '<button class="chip" data-act="sq" data-arg="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</span>' + (isLive() ? '<p style="margin-top:.8rem;color:var(--mute);font-size:.84rem">Oppure scrivi un numero (da 1 a ' + D.n_versi + ') per andare a quel verso di ' + esc(nomeCanto(key())) + '.</p>' : '') + '<p style="margin-top:.6rem;color:var(--mute);font-size:.84rem">La ricerca copre i ' + LIVE_KEYS.length + ' canti disponibili.</p></div>'; sList = []; return; }
   const out = []; const num = /^\d+$/.test(q) ? +q : null;
   if (num && isLive() && VERSO[num]) out.push({ k: 'Vai a', l: 'v. ' + num, x: VERSO[num].txt, act: 'goverse', arg: num, hl: false, c: key() });
   const nq = nrm(q).split(/\s+/).filter(Boolean);
   const res = [];
   IDX.forEach(it => { let sc = 0; for (const tk of nq) { const p = it.n.indexOf(tk); if (p < 0) return; sc += (p === 0 ? 3 : 1) + it.w; } if (it.c && it.c === key() && !isHome) sc += 2; res.push({ it: it, sc: sc }); });
   res.sort((a, b) => b.sc - a.sc);
-  const per = {}; res.forEach(r => { const k = r.it.k; per[k] = (per[k] || 0) + 1; if (per[k] <= 8) out.push(Object.assign({ hl: true }, r.it)); });
-  const gi = {}; out.forEach(it => { if (!(it.k in gi)) gi[it.k] = Object.keys(gi).length; }); out.sort((a, b) => gi[a.k] - gi[b.k]);   /* un solo titolo per gruppo */
+  const per = {}; res.forEach(r => { per[r.it.k] = (per[r.it.k] || 0) + 1; });
+  if (sFilter && !per[sFilter]) sFilter = null;
+  const LIM = sFilter ? 80 : 8, seen = {};
+  if (sFilter) out.length = 0;
+  res.forEach(r => { const k = r.it.k; if (sFilter && k !== sFilter) return; seen[k] = (seen[k] || 0) + 1; if (seen[k] <= LIM) out.push(Object.assign({ hl: true }, r.it)); });
+  out.sort((a, b) => gOrd(a.k) - gOrd(b.k));   /* un solo titolo per gruppo; sort stabile: l'ordine per punteggio resta dentro il gruppo */
   sList = out;
+  const kinds = Object.keys(per).sort((a, b) => gOrd(a) - gOrd(b));
+  if (kinds.length > 1 || sFilter) { fb.hidden = false; fb.innerHTML = '<button class="chip" data-act="sfilt" data-arg="" aria-pressed="' + !sFilter + '">Tutto</button>' + kinds.map(k => '<button class="chip" data-act="sfilt" data-arg="' + esc(k) + '" aria-pressed="' + (sFilter === k) + '">' + esc(k) + '<span>' + per[k] + '</span></button>').join(''); } else fb.hidden = true;
   if (!out.length) { box.innerHTML = '<div class="s-empty">Nessun risultato per «' + esc(q) + '». Prova con una sola parola o senza accenti.</div>'; return; }
   let h = '', lastK = '';
   out.forEach((it, i) => {
-    if (it.k !== lastK) { h += '<div class="s-group" role="presentation">' + it.k + (per[it.k] > 8 ? ' (' + per[it.k] + ')' : '') + '</div>'; lastK = it.k; }
+    if (it.k !== lastK) { h += '<div class="s-group" role="presentation">' + it.k + (per[it.k] > LIM ? ' (' + LIM + ' di ' + per[it.k] + ')' : (per[it.k] > 1 ? ' (' + per[it.k] + ')' : '')) + '</div>'; lastK = it.k; }
     h += '<button class="s-item" role="option" id="so' + i + '" data-i="' + i + '" aria-selected="' + (i === 0) + '"><span class="l">' + esc(it.l) + '</span><span class="x">' + snippet(it.x, nq, it.hl) + '</span></button>';
   });
   box.innerHTML = h; sSel = 0;
@@ -2359,7 +2399,8 @@ function runAct(act, arg, el) {
     case 'maptab': mapTab = arg; renderMap(); break;
     case 'canto': hideModal(); noResumeOnce = false; go(arg); break;
     case 'prevcanto': case 'nextcanto': { if (isHome) break; const i = ORDER.indexOf(key()) + (act === 'nextcanto' ? 1 : -1); if (ORDER[i]) go(ORDER[i]); break; }
-    case 'search': showModal('mSearch'); $('#sInput').value = ''; search(''); break;
+    case 'sfilt': sFilter = arg || null; search($('#sInput').value); $('#sInput').focus(); break;
+    case 'search': sFilter = null; showModal('mSearch'); $('#sInput').value = ''; search(''); break;
     case 'sq': $('#sInput').value = arg; search(arg); $('#sInput').focus(); break;
     case 'help': showModal('mHelp'); break;
     case 'closemodal': hideModal(); break;
