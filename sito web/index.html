@@ -109,6 +109,14 @@ svg.i { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-
 .canto-pick:active { transform: scale(.97); }
 .canto-pick .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
 .sp { flex: 1; }
+/* barra di ricerca nello spazio libero dell'intestazione; se non ci sta resta la lente (fitSearch) */
+.top .sp { display: flex; justify-content: center; min-width: 0; }
+.searchbar { display: none; align-items: center; gap: .55rem; width: 100%; max-width: 34rem; height: 38px; margin: 0 .5rem; padding: 0 .55rem 0 .85rem; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); color: var(--mute); font-size: .9rem; text-align: left; transition: border-color var(--dur); }
+.searchbar:hover { border-color: var(--accent); }
+.searchbar svg { flex: none; width: 1.05rem; height: 1.05rem; }
+.searchbar span { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.top.has-sb .searchbar { display: flex; }
+.top.has-sb > .ib[data-act="search"] { display: none; }
 .ib {
   display: inline-grid; place-items: center; min-width: 38px; height: 38px; padding: 0 .55rem; border-radius: 10px;
   color: var(--ink2); transition: background var(--dur), color var(--dur), transform .15s var(--ease);
@@ -373,6 +381,8 @@ body.drawer-open .drawer { transform: none; visibility: visible; transition: tra
 /* ---------- Modali (ricerca, mappa, aiuto, lightbox) ---------- */
 .modal { position: fixed; inset: 0; z-index: 80; display: none; place-items: start center; padding: 9vh 1rem 1rem; }
 .modal.on { display: grid; }
+/* la pagina dietro non scorre mentre una finestra è aperta */
+html:has(.modal.on) { overflow: hidden; scrollbar-gutter: stable; }
 .modal .box { position: relative; z-index: 2; width: min(46rem, 100%); max-height: 82vh; display: flex; flex-direction: column; border-radius: 20px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 30px 90px rgba(0,0,0,.5); font-family: var(--sans); animation: pop .35s var(--ease); overflow: hidden; }
 @keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
 .s-input { display: flex; align-items: center; gap: .7rem; padding: .95rem 1.1rem; border-bottom: 1px solid var(--line); color: var(--mute); }
@@ -599,7 +609,12 @@ html[data-page="home"] #prevCanto, html[data-page="home"] #nextCanto { display: 
 .dtd-cover .cd { display: inline-block; margin-top: 2.6cqw; padding: .25em .9em; border-radius: 99px; background: #fff8ee; color: #9d1f18; font-family: var(--sans); font-weight: 700; font-size: clamp(.72rem, 1.9cqw, 1.1rem); }
 button.dtd-cover { cursor: pointer; transition: transform .3s var(--ease), box-shadow .3s; }
 button.dtd-cover:hover, button.dtd-cover:focus-visible { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0,0,0,.4); }
-.dtd-home { padding: 1.1rem var(--gut) 0; max-width: calc(58rem + 2 * var(--gut)); }
+.ric .track { align-items: stretch; }
+.ric .track > li { width: min(34rem, 84vw); display: flex; }
+.ric .dtd-cover { height: 100%; }
+.dtd-cover .nm.lungo { font-size: min(7.8cqw, 4.4rem); line-height: 1.05; text-wrap: balance; }
+.dtd-cover .dt.lunga { font-size: min(3.5cqw, 2rem); }
+.dtd-art .dtd-cover { max-height: 30rem; }
 .dtd-art { max-width: 46rem; margin: 0 auto; padding: 1.5rem var(--gut) 5rem; }
 .dtd-art h2 { margin-top: 2.2rem; font-family: var(--serif-display); font-weight: 400; font-size: 1.7rem; line-height: 1.15; }
 .dtd-art p { margin-top: .8rem; }
@@ -637,7 +652,7 @@ button.dtd-cover:hover, button.dtd-cover:focus-visible { transform: translateY(-
 img.pz-img { opacity: .9; mix-blend-mode: normal; }
 .pz::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, transparent 28%, rgba(0,0,0,.35) 55%, rgba(0,0,0,.9) 100%); pointer-events: none; transition: opacity .3s; }
 .pz.arr { filter: saturate(.78) brightness(.94); }
-.pz.live { border-color: color-mix(in srgb, var(--accent2) 80%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent2) 60%, transparent), 0 10px 30px color-mix(in srgb, var(--accent2) 22%, transparent); }
+.pz.letto { border-color: color-mix(in srgb, var(--accent2) 80%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent2) 60%, transparent), 0 10px 30px color-mix(in srgb, var(--accent2) 22%, transparent); }
 .pz .bd { position: absolute; z-index: 2; top: .55rem; left: .55rem; padding: .08rem .5rem; border-radius: 99px; font-family: var(--sans); font-size: .62rem; font-weight: 600; background: rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(4px); }
 .pz.live .bd { background: var(--accent2); color: #1a1208; border-color: transparent; }
 .pz .num { position: absolute; z-index: 2; left: .6rem; top: 1.9rem; font-family: var(--serif-display); font-style: italic; line-height: 1; white-space: nowrap; font-size: 36cqi; text-shadow: 0 3px 18px rgba(0,0,0,.6); }
@@ -751,6 +766,11 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .g-vids .poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .h-tabs { display: flex; gap: .4rem; flex-wrap: wrap; padding: .9rem var(--gut) 0; }
 .h-tabs .chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+.h-autore { display: flex; align-items: center; gap: .85rem; width: fit-content; max-width: calc(100% - 2 * var(--gut)); margin: 1.2rem var(--gut) 0; padding: .55rem 1.4rem .55rem .55rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
+a.h-autore { color: inherit; text-decoration: none; transition: border-color .2s; } a.h-autore:hover, a.h-autore:focus-visible { border-color: var(--accent); }
+.h-autore img { width: 56px; height: 56px; flex: none; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--accent); }
+.h-autore small { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .09em; text-transform: uppercase; color: var(--ink2); }
+.h-autore b { display: block; font-family: var(--serif-display); font-weight: 400; font-size: 1.3rem; line-height: 1.2; color: var(--ink); }
 .h-foot { max-width: 46rem; margin: 3rem auto 0; padding: 1.4rem var(--gut) 0; border-top: 1px solid var(--line); font-family: var(--sans); font-size: .82rem; color: var(--mute); line-height: 1.6; }
 @media (max-width: 700px) {
   .h-hero { min-height: clamp(27rem, 82svh, 40rem); }
@@ -824,7 +844,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .pz .pb i { display: block; height: 100%; background: var(--accent2); border-radius: 0 3px 3px 0; box-shadow: 0 0 8px var(--accent2); }
 .pz .rdk { position: absolute; z-index: 3; top: .5rem; right: .5rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent2); color: #1a1208; display: grid; place-items: center; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
 .pz .rdk svg { width: .95rem; height: .95rem; stroke-width: 2.6; }
-.pz.read .art { filter: saturate(.85); }
+.pz.letto .art { filter: saturate(.85); }
 .terz .tc { display: grid; align-content: start; justify-items: start; gap: .3rem; }
 .terz .bm { width: 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 50%; color: var(--mute); opacity: 0; transition: opacity .2s, color .2s, background .2s, transform .15s; }
 .terz .bm svg { width: 1rem; height: 1rem; }
@@ -853,9 +873,20 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .resume.on { opacity: 1; transform: translate(-50%, 0); }
 .resume .rz-t { display: grid; gap: .1rem; min-width: 0; } .resume .rz-t b { font-size: .98rem; } .resume .rz-t span { font-size: .84rem; color: var(--ink2); }
 .resume .rz-b { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; } .resume .btn { padding: .5rem 1rem; font-size: .88rem; }
-.set { padding: 0 0 .6rem; } .set .tm-top { padding: 1.2rem 1.3rem 0; }
+.set { padding: 0 0 .6rem; } .set .tm-top { position: sticky; top: 0; z-index: 1; background: var(--panel); padding: 1.2rem 1.3rem .2rem; }
+/* le impostazioni scorrono dentro la finestra, senza barra visibile */
+#setBox { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+#setBox::-webkit-scrollbar { display: none; }
+/* altezze sullo schermo visibile (senza le barre del browser mobile) */
+@supports (height: 1dvh) {
+  .modal:not(.lb):not(#mTime):not(#mStu) { padding-top: 9dvh; }
+  .modal .box { max-height: 82dvh; }
+  #mTime .box { max-height: 88dvh; }
+  @media (max-width: 700px) { #mTime { padding-top: 3dvh; } #mTime .box { max-height: 94dvh; } }
+}
 .set-row { display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: .95rem 1.3rem; border-top: 1px solid var(--line); margin-top: .9rem; }
 .set-btns { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
+.set-btns .chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
 .set-row b { display: block; font-family: var(--sans); } .set-row small { display: block; color: var(--mute); font-size: .82rem; max-width: 27rem; margin-top: .15rem; font-family: var(--sans); }
 .set-sec { padding: .9rem 1.3rem .3rem; border-top: 1px solid var(--line); } .set-sec h3 { font-family: var(--sans); font-size: .86rem; color: var(--mute); margin-bottom: .5rem; }
 .set-list { display: grid; gap: .2rem; } .set-list button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; padding: .55rem .7rem; border-radius: 9px; font-family: var(--sans); font-size: .92rem; text-align: left; } .set-list button:hover { background: var(--panel2); } .set-list span { color: var(--ink2); }
@@ -974,7 +1005,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
   .mainnav, .top .wide-only { display: none; }
   .set-narrow { display: flex; }
   html[data-page="home"] .top .brand span { display: inline; }
-  .tabbar { display: grid; grid-template-columns: repeat(3, minmax(0, 7.6rem)); justify-content: center; align-items: center; column-gap: .9rem; position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; height: var(--tabs-h); padding: 0 .8rem env(safe-area-inset-bottom, 0px); background: var(--bg); }
+  .tabbar { display: grid; grid-template-columns: repeat(4, minmax(0, 6.6rem)); justify-content: center; align-items: center; column-gap: .35rem; position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; height: var(--tabs-h); padding: 0 .5rem env(safe-area-inset-bottom, 0px); background: var(--bg); }
   .tabbar .nv { flex-direction: column; gap: .15rem; height: 3.5rem; border-radius: 99px; font-size: .78rem; font-weight: 600; line-height: 1.2; color: var(--mute); transition: background .25s, color .2s, transform .15s; -webkit-tap-highlight-color: transparent; }
   .tabbar .nv:active { transform: scale(.95); }
   .tabbar .nv svg { width: 1.55rem; height: 1.55rem; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -1000,8 +1031,78 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 .hub-head h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; }
 .hub-head p { color: var(--ink2); margin-top: .4rem; max-width: 40rem; }
 .hub-jump { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
-.home .dtd-home { max-width: calc(40rem + 2 * var(--gut)); }
 .ap.go { min-height: 0; }
+
+/* ---------- Studio: scaffali, letture, citazioni ---------- */
+.hubv.stu { min-height: 75vh; padding-bottom: 3rem; }
+.stu img { display: block; }
+.stu-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.stu-back { display: inline-flex; align-items: center; gap: .3rem; justify-self: start; font-family: var(--sans); font-weight: 600; color: var(--accent); margin-bottom: .5rem; }
+.stu-hero { padding: 1rem var(--gut) 0; }
+.stu-hero button, .sp-c, .ed, .qc, .stu .cover, .apr-body .cover { position: relative; isolation: isolate; overflow: hidden; color: #fff8ee; background: #1a1210; }
+.stu-hero button > img, .sp-c > img, .ed > img, .qc > img, .cover > img, .peek-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; z-index: -1; }
+.stu-hero button { display: flex; align-items: flex-end; width: 100%; max-width: 52rem; height: clamp(13rem, 30vw, 19rem); border-radius: 18px; border: 1px solid var(--line); text-align: left; }
+.stu-hero span, .ed > span, .qc > span, .cover > div { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: .4rem; }
+.stu-hero span { padding: 1.1rem; align-items: flex-start; background: linear-gradient(transparent 20%, rgba(0,0,0,.9)); }
+.stu-hero small, .ed small, .qc small, .cover small { font-family: var(--sans); font-size: .72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #f3c56b; text-shadow: 0 1px 6px #000; }
+.stu-hero b, .ed b, .cover h1 { font-family: var(--serif-display); font-weight: 400; line-height: 1.1; text-shadow: 0 2px 12px #000; }
+.stu-hero b { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.stu-hero em { font-style: normal; margin-top: .3rem; padding: .55rem 1.1rem; font-size: .9rem; }
+.sp-c { display: block; width: var(--pw); aspect-ratio: 7 / 10; border-radius: 14px; border: 1px solid rgba(255,255,255,.14); text-align: left; background: linear-gradient(160deg, #3a2a18, #120c0a); transition: transform .25s var(--ease); }
+.sp-c.letto { border-color: color-mix(in srgb, var(--accent2) 80%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent2) 60%, transparent); }
+.sp-c i { position: absolute; left: .6rem; top: .3rem; font-family: var(--serif-display); font-size: 1.9rem; text-shadow: 0 2px 8px #000; }
+.sp-c b { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.8rem .6rem .55rem; font-family: var(--serif-display); font-weight: 400; font-size: 1rem; line-height: 1.15; background: linear-gradient(transparent, rgba(0,0,0,.92)); }
+.sp-c.no { --tint: #8a2a16; background: linear-gradient(165deg, var(--tint), color-mix(in srgb, var(--tint) 45%, #0d0807)); }
+.k-purgatorio .sp-c.no { --tint: #1f6654; } .k-paradiso .sp-c.no { --tint: #34449c; }
+.sp-c em { position: absolute; left: .5rem; right: .5rem; top: 36%; text-align: center; font-style: normal; font-family: var(--sans); font-size: .7rem; font-weight: 700; letter-spacing: .08em; line-height: 1.5; text-transform: uppercase; color: #ffe2a8; }
+.ed, .qc { display: block; width: min(17rem, 78vw); height: 22rem; border-radius: 20px; border: 1px solid var(--line); text-align: left; transition: transform .25s var(--ease); }
+.ed > span { padding: 1.1rem; background: linear-gradient(rgba(0,0,0,.05) 30%, rgba(0,0,0,.72) 62%, rgba(0,0,0,.95)); }
+.ed b { font-size: 1.7rem; }
+.ed em { font-style: normal; font-family: var(--sans); font-size: .86rem; line-height: 1.4; color: #eadfd3; }
+.qc { --tint: #6e1a0e; text-align: center; }
+.qc.k-purgatorio { --tint: #17493d; } .qc.k-paradiso { --tint: #242f78; }
+.qc > span { align-items: center; gap: .8rem; padding: 1.3rem 1.2rem 1.4rem; background: linear-gradient(color-mix(in srgb, var(--tint) 18%, transparent) 25%, color-mix(in srgb, var(--tint) 74%, transparent) 58%, rgba(8,4,3,.94)); }
+.qc q { quotes: none; font-family: var(--serif-display); font-style: italic; font-size: 1.7rem; line-height: 1.28; text-shadow: 0 2px 12px #000; }
+.qc q.lungo { font-size: 1.35rem; }
+.qc i { width: 36px; height: 2px; background: #f3c56b; }
+.ed:hover, .qc:hover, .sp-c:hover, .ed:focus-visible, .qc:focus-visible, .sp-c:focus-visible { transform: translateY(-4px); }
+.ed-list { list-style: none; margin: 0; padding: 1.1rem var(--gut) 0; display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+.ed-list .ed { width: 100%; height: 18.5rem; }
+.deck { list-style: none; margin: 0; padding: 1.1rem var(--gut) 0; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gut); scrollbar-width: none; }
+.deck::-webkit-scrollbar { display: none; }
+.deck li { flex: none; scroll-snap-align: start; }
+.deck .qc { width: min(22rem, calc(100vw - 3.2rem)); height: clamp(19rem, calc(100svh - 24rem), 30rem); }
+.deck-nav { display: flex; justify-content: center; align-items: center; gap: 1.5rem; padding: .9rem var(--gut); font-family: var(--sans); font-weight: 600; color: var(--ink2); }
+.deck-nav .chip { min-width: 3rem; justify-content: center; }
+.deck-all { display: flex; justify-content: center; }
+.stu .stu-chips { margin-top: .9rem; }
+.cover { height: 22rem; }
+.cover > div { padding: 1.2rem; background: linear-gradient(transparent 30%, rgba(0,0,0,.66) 65%, rgba(0,0,0,.94)); }
+.cover h1 { margin: 0; font-size: clamp(1.8rem, 4.5vw, 2.8rem); color: #fff8ee; }
+.stu-art { max-width: 48rem; margin: 0 auto; }
+.stu-art .cover { height: clamp(20rem, 55vh, 28rem); }
+.stu-art .stu-back { position: absolute; top: .9rem; left: .9rem; padding: .4rem .9rem; border-radius: 99px; background: rgba(0,0,0,.62); color: #fff8ee; }
+.apr-body .cover { border-radius: 18px; isolation: isolate; }
+.apr-body .cover h1 { text-wrap: balance; }
+.stu-art .art { padding: 1.2rem var(--gut) 1rem; font-size: calc(var(--fs) * .92px); line-height: 1.72; }
+.stu-art .art p { margin-top: .9rem; color: var(--ink2); }
+.stu-art .art .vv { font-family: var(--serif-display); font-style: italic; font-size: 1.3em; text-align: center; padding: 1rem 0; border-block: 1px solid var(--line); }
+.stu-art .art .vv span { display: block; }
+.stu-art .art .btn { margin-top: 1.3rem; display: inline-flex; text-decoration: none; }
+.modal .stu-box { overflow-y: auto; padding: 1.1rem 1.2rem 1.4rem; }
+.stu-box h2 { font-family: var(--serif-display); font-weight: 400; font-size: 1.6rem; line-height: 1.15; margin: .2rem 2.6rem .7rem 0; }
+.stu-box small { font-size: .72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent2); }
+.stu-box p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; color: var(--ink2); margin-bottom: 1rem; }
+.stu-x { position: absolute; z-index: 3; top: .6rem; right: .6rem; background: var(--panel); }
+.peek-img { position: relative; flex: none; height: 13rem; border-radius: 14px; overflow: hidden; margin-bottom: .8rem; }
+.peek-img img { z-index: 0; }
+.pad { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.4rem, 1fr)); gap: .5rem; }
+.pad button { height: 3.2rem; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent2) 55%, transparent); font-weight: 700; font-size: 1.05rem; }
+.pad button:disabled { opacity: .3; border-color: var(--line); cursor: default; }
+@media (max-width: 700px) {
+  #mStu { padding: 3rem 0 0; place-items: end stretch; }
+  #mStu .box { width: 100%; max-height: 88svh; border-radius: 24px 24px 0 0; }
+}
 </style>
 <link rel="stylesheet" href="gioco.css">
 </head>
@@ -1017,7 +1118,8 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     </button>
     <nav class="mainnav" aria-label="Sezioni">
       <button class="nv" data-nav="home" data-act="home" title="Home ( h )"><svg class="i" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5M6 10v10h12V10M10 20v-6h4v6"/></svg><span>Home</span></button>
-      <button class="nv" data-nav="scopri" data-act="scopri" title="Scopri ( a )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Scopri</span></button>
+      <button class="nv" data-nav="scopri" data-act="scopri" title="Scopri ( s )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Scopri</span></button>
+      <button class="nv" data-nav="studio" data-act="studio" title="Studio ( a )"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg><span>Studio</span></button>
       <button class="nv" data-nav="gal" data-act="galleria" title="Galleria ( i )"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><span>Galleria</span></button>
     </nav>
     <button class="canto-pick" data-act="map" aria-haspopup="dialog" id="cantoPick">
@@ -1026,7 +1128,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     </button>
     <button class="ib" data-act="prevcanto" id="prevCanto" aria-label="Canto precedente" title="Canto precedente ( [ )"><svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="ib" data-act="nextcanto" id="nextCanto" aria-label="Canto successivo" title="Canto successivo ( ] )"><svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
-    <span class="sp"></span>
+    <span class="sp"><button class="searchbar" data-act="search" aria-label="Cerca" title="Cerca ( / )"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Cerca nella Commedia…</span><kbd>/</kbd></button></span>
     <button class="ib" data-act="time" aria-label="Il viaggio nel tempo" title="Il viaggio nel tempo ( v )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></button>
     <button class="ib" data-act="search" aria-label="Cerca" title="Cerca ( / )"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>/</kbd></button>
     <button class="ib" data-act="user" id="userBtn" aria-label="Profilo e sincronizzazione" title="Profilo e sincronizzazione"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
@@ -1036,7 +1138,8 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
   </header>
   <nav class="tabbar" aria-label="Sezioni">
     <button class="nv" data-nav="home" data-act="home" title="Home ( h )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.6 10.8 4.8a1.8 1.8 0 0 1 2.4 0L20 10.6V18a2 2 0 0 1-2 2h-3v-4.5a1.5 1.5 0 0 0-1.5-1.5h-3A1.5 1.5 0 0 0 9 15.5V20H6a2 2 0 0 1-2-2z"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.2 3.9a2.8 2.8 0 0 1 3.6 0l6.6 5.6c.4.4.6.9.6 1.500v7.500a2.500 2.500 0 0 1-2.500 2.500H15a.8.8 0 0 1-.8-.8v-4.400a1.500 1.500 0 0 0-1.500-1.500h-1.400a1.500 1.500 0 0 0-1.500 1.500v4.400a.8.8 0 0 1-.8.8H5.500A2.500 2.500 0 0 1 3 18.500V11c0-.6.2-1.100.6-1.500z"/></svg><span>Home</span></button>
-    <button class="nv" data-nav="scopri" data-act="scopri" title="Scopri ( a )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm4.6 5.400-6.200 2.500-2.500 6.700 6.200-2.500z"/></svg><span>Scopri</span></button>
+    <button class="nv" data-nav="scopri" data-act="scopri" title="Scopri ( s )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm4.6 5.400-6.200 2.500-2.500 6.700 6.200-2.500z"/></svg><span>Scopri</span></button>
+    <button class="nv" data-nav="studio" data-act="studio" title="Studio ( a )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6.3C9 4.6 6 4 3.1 4.4A1.3 1.3 0 0 0 2 5.7v12.1c0 .8.7 1.4 1.5 1.3 3-.4 5.6.1 7.5 1.4zM13 6.3c2-1.7 5-2.3 7.9-1.9A1.3 1.3 0 0 1 22 5.7v12.1c0 .8-.7 1.4-1.5 1.3-3-.4-5.6.1-7.5 1.4z"/></svg><span>Studio</span></button>
     <button class="nv" data-nav="gal" data-act="galleria" title="Galleria ( i )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3.500"/><circle cx="8.500" cy="9.500" r="1.500"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6.500 3h11A3.500 3.500 0 0 1 21 6.500v11a3.500 3.500 0 0 1-3.500 3.500h-11A3.500 3.500 0 0 1 3 17.500v-11A3.500 3.500 0 0 1 6.500 3zm2 4.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 17.200v.3c0 .8.7 1.500 1.500 1.500h11c.8 0 1.500-.7 1.500-1.500v-.6l-2.600-2.600a1.200 1.200 0 0 0-1.700 0L13 16l-3.100-3.100a1.200 1.200 0 0 0-1.700 0z"/></svg><span>Galleria</span></button>
   </nav>
   <div class="tool" id="tool">
@@ -1085,6 +1188,11 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
   <div class="scrim on" data-act="closemodal"></div>
   <div class="box"><div class="map-box" id="mapBox"></div></div>
 </div>
+<div class="modal" id="mStu" role="dialog" aria-modal="true" aria-label="Studio">
+  <div class="scrim on" data-act="closemodal"></div>
+  <div class="box"><div class="stu-box" id="stuBox"></div></div>
+</div>
+
 <div class="modal" id="mTime" role="dialog" aria-modal="true" aria-label="Il viaggio nel tempo">
   <div class="scrim on" data-act="closemodal"></div>
   <div class="box"><div class="map-box" id="timeBox"></div></div>
@@ -1102,7 +1210,8 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     <span><kbd>g</kbd></span><span>Scegli un canto</span>
     <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd></span><span>Nella home: scorri una fila di locandine</span>
     <span><kbd>v</kbd></span><span>Il viaggio nel tempo</span>
-    <span><kbd>a</kbd></span><span>Scopri (letture, gioco, mappe, personaggi, riassunti)</span>
+    <span><kbd>s</kbd></span><span>Scopri (Dantedì, gioco, mappe, luoghi, personaggi)</span>
+    <span><kbd>a</kbd></span><span>Studio (letture, citazioni, riassunti)</span>
     <span><kbd>m</kbd></span><span>Mappa dell'Inferno (il cammino e i cerchi)</span>
     <span><kbd>i</kbd></span><span>Galleria di immagini e video</span>
     <span><kbd>+</kbd> <kbd>-</kbd></span><span>Dimensione del testo (anche negli approfondimenti)</span>
@@ -1353,6 +1462,7 @@ function applyPrefs() {
   $('#themeBtn').innerHTML = prefs.theme === 'dark'
     ? '<svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg>'
     : '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  $$('[data-act="settheme"]').forEach(b => b.setAttribute('aria-pressed', b.dataset.arg === prefs.theme));
   const app = $('#app'); if (app) app.dataset.view = prefs.view;
   document.documentElement.dataset.view = prefs.view;
   savePrefs();
@@ -1557,7 +1667,7 @@ function cantoDesc(c) {
 }
 /* o: key, num, live, h, title, kicker, desc, meta, art, img, label, pct (avanzamento 0-100), done, act (default 'canto'), go (testo del pulsante) */
 function posterHTML(o, tab, row) {
-  return '<li' + (row ? ' style="grid-row:' + row + '"' : '') + '><button class="pz ' + (o.live ? 'live' : 'arr') + (o.done ? ' read' : '') + '" style="--h:' + o.h + '" data-act="' + (o.act || 'canto') + '" data-arg="' + o.key + '" data-l="' + Math.min(o.num.length, 6) + '" tabindex="' + (tab ? 0 : -1) + '" aria-label="' + esc(o.label) + '">' +
+  return '<li' + (row ? ' style="grid-row:' + row + '"' : '') + '><button class="pz ' + (o.live ? 'live' : 'arr') + (o.done || o.ring ? ' letto' : '') + '" style="--h:' + o.h + '" data-act="' + (o.act || 'canto') + '" data-arg="' + o.key + '" data-l="' + Math.min(o.num.length, 6) + '" tabindex="' + (tab ? 0 : -1) + '" aria-label="' + esc(o.label) + '">' +
     (o.img ? '<img class="art" src="' + o.img + '" alt="" loading="lazy" decoding="async">' : '<svg class="mq-art" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + o.art + '</svg>') +
     '<span class="bd">' + (o.live ? (o.done ? 'Letto' : 'Disponibile') : 'In arrivo') + '</span>' + (o.done ? '<span class="rdk" aria-hidden="true">' + ICON.check + '</span>' : '') + '<span class="num" aria-hidden="true">' + o.num + '</span>' +
     '<span class="cap"><span class="tt">' + esc(o.title) + '</span>' + (o.kicker ? '<span class="kk">' + esc(o.kicker) + '</span>' : '') +
@@ -1606,7 +1716,7 @@ function luogoPoster(k, d, tab) {
   const kk = k === 'inferno' ? (i ? 'Cerchio ' + ROMAN(i) : 'Soglia') : k === 'purgatorio' ? (i && i < 8 ? 'Cornice ' + ROMAN(i) : 'Soglia') : 'Cielo ' + ROMAN(i);
   const live = its.some(c => isLiveKey(c.key));
   const hh = hueOf({ k: k, n: first.n, cerchio: i === 8 && k === 'purgatorio' ? '\u2014' : i === 0 ? '\u2014' : String(i) });
-  return posterHTML({ key: (its.find(c => isLiveKey(c.key)) || first).key, num: i > 0 && !(k === 'purgatorio' && i === 8) ? ROMAN(i) : '\u00b7', live: live, h: hh, title: d[1], kicker: kk, desc: d[2], meta: rom,
+  return posterHTML({ key: (its.find(c => isLiveKey(c.key)) || first).key, num: i > 0 && !(k === 'purgatorio' && i === 8) ? ROMAN(i) : '\u00b7', live: live, ring: its.length > 0 && its.every(c => isLiveKey(c.key) && isDone(pe(c.key))), h: hh, title: d[1], kicker: kk, desc: d[2], meta: rom,
     art: artSVG(k, k === 'purgatorio' && i === 8 ? 0 : i, k === 'purgatorio' && i === 8 ? 28 : first.n), label: d[1] + ', ' + kk + ': ' + rom + '. ' + d[2] }, tab);
 }
 
@@ -1632,15 +1742,6 @@ function tileHTML(x, i, act) {
 function vidHTML(x, id) {
   return '<article class="vid"' + (id ? ' id="gv-' + x.k + '-' + x.v.n + '"' : '') + '><div><button class="poster" data-act="gplay" data-arg="' + x.k + ':' + x.v.n + '" aria-label="Riproduci: ' + esc(x.titolo) + '"><img src="https://i.ytimg.com/vi/' + x.v.id + '/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play">' + ICON.play + '</span></button></div>' +
     '<div class="vm"><h3>' + esc(x.titolo) + '</h3><a href="' + x.v.watch + '" target="_blank" rel="noopener">Aprilo su YouTube</a></div></article>';
-}
-/* anteprima in home: qualche tavola e qualche video, il resto sta nella pagina Galleria */
-function homeGallery() {
-  const dl = dellItems(), il = illItems(), vl = vidItems(), set = dl.length ? dl : il;
-  if (!set.length && !vl.length) return '';
-  const pick = (a, n) => a.filter((x, i) => i % Math.max(1, Math.floor(a.length / n)) === 0).slice(0, n);
-  return '<section class="h-sec" aria-labelledby="h-gal">' + secHead('h-gal', 'Galleria', (dl.length + il.length) + ' immagini, ' + vl.length + ' video', (dl.length ? 'Le tavole di Gabriele Dell\u2019Otto, le illustrazioni dei canti e i video' : 'Le illustrazioni dei canti e i video') + ', in una pagina tutta per loro.') +
-    '<ul class="gp gp-img">' + pick(set, 6).map(x => '<li>' + tileHTML(x, (dl.length ? 'dellotto:' : 'ill:') + set.indexOf(x), 'gprev') + '</li>').join('') + '</ul>' +
-    '<div class="gp-more"><button class="btn pri" data-act="galleria">' + ICON.right + 'Apri la galleria</button></div></section>';
 }
 const galHash = p => '#/galleria/' + (p.tab === 'vid' ? 'video' : 'immagini/' + (p.set === 'ill' ? 'illustrazioni' : 'dellotto')) + (p.cant !== 'all' ? '/' + p.cant : '');
 const galPage = o => Object.assign({ type: 'gal', tab: 'img', set: 'dellotto', cant: 'all' }, o);
@@ -1704,6 +1805,10 @@ function renderHome() {
     '<p class="h-meta">' + (c1 ? '<b>Giorno ' + c1.giorno_viaggio + '</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' : '') + hd.n_versi + ' versi, ' + hd.episodi.length + ' tappe.' + (cont[0] && hp ? ' Letto al ' + pctOf(hp) + ' per cento.' : '') + '</p>' +
     '<div class="hero-cta">' + (cont[0] ? '<button class="btn pri" data-act="resume" data-arg="' + hk + '">' + PLAY + 'Riprendi dal verso ' + hrv + '</button><button class="btn" data-act="canto" data-arg="' + hk + '">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-arg="' + hk + '">' + PLAY + 'Leggi il canto</button>') +
     '<button class="btn" data-act="rsopen" data-arg="' + hk + '">' + ICON.note + 'Riassunto</button></div></div>' + (him ? '<p class="h-credit">' + esc(him.didascalia) + '</p>' : '') + '</section>';
+  /* autore del progetto */
+  /* il cartellino autore non serve all'autore: si legge il profilo dal localStorage (USER e' dichiarato piu' sotto) */
+  let autore = false; try { autore = String((JSON.parse(localStorage.getItem('dc-user')) || {}).name || '').trim().toLowerCase() === 'enzo schitini'; } catch (e) {}
+  if (!autore) h += '<a class="h-autore" href="https://www.linkedin.com/in/enzoschitini/" target="_blank" rel="noopener" aria-label="Un progetto di Enzo Schitini: apri il profilo LinkedIn in una nuova scheda"><img src="img/autore/enzo-schitini.jpg" alt="Enzo Schitini" width="56" height="56" decoding="async"><p><small>Un progetto di</small><b>Enzo Schitini</b></p></a>';
   /* il punto nel viaggio: distinto da "continua a leggere" (che e' solo cio' che ho aperto di recente) */
   const pk = posKey(), pcn = CRON_OF[pk], pman = !!posManual();
   h += '<section class="h-sec" aria-labelledby="h-pos">' + secHead('h-pos', 'Il tuo punto nel viaggio', pman ? 'impostato a mano' : 'segue la tua lettura', 'Dove sei nel cammino di Dante. Non cambia quando apri un canto per dare un\u2019occhiata.') +
@@ -1720,25 +1825,16 @@ function renderHome() {
     h += '<section class="h-sec cat k-' + k + '" data-k="' + k + '" aria-labelledby="cat-' + k + '">' + secHead('cat-' + k, CANTICHE[k].nome, CANTICHE[k].canti + ' canti', CANTICHE[k].tag) +
       carouselTwo(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0, i < half ? 1 : 2))) + '</section>';
   });
-  h += homeScopri() + homeGallery() + homeDantedi();
-  h += '<p class="h-foot">Prototipo dell\'interfaccia. Testo, parafrasi e riassunto reali sono disponibili per ' + LIVE_KEYS.length + ' canti (' + LIVE_KEYS.map(nomeCanto).join(', ') + '): gli altri ' + (100 - LIVE_KEYS.length) + ' sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova. I tuoi progressi di lettura restano solo in questo browser.</p></div>';
+  h += '</div>';
   return h;
 }
-/* la porta d'ingresso alla pagina Scopri: letture, gioco e scorciatoie alle raccolte */
-function homeScopri() {
-  const go = (id, k, t, p) => '<li><button class="ap go" data-act="gosec" data-arg="' + id + '"><span class="k">' + k + '</span><b>' + t + '</b><p>' + p + '</p></button></li>';
-  return '<section class="h-sec" aria-labelledby="h-let">' + secHead('h-let', 'Scopri', '', 'Letture, mappe, personaggi e riassunti, per capire il poema.', '<button class="chip" data-act="scopri">Vedi tutto</button>') + giocoInvito() +
-    carousel('Scopri', APPR.map(apprCard).join('') + go('h-map', 'Mappe', 'La mappa dell\u2019Inferno', 'Il cammino e i cerchi.') + go('h-ris', 'Ripasso', 'Riassunti', 'Il racconto dei canti, tappa per tappa.') +
-      go('h-lg', 'Esplora', 'Luoghi dell\u2019oltretomba', 'Cerchi, cornici e cieli.') + go('h-pers', 'Esplora', 'Personaggi', 'Chi si incontra e dove.')) + '</section>';
-}
-/* pagina #/approfondimenti: tutto cio' che non e' lettura dei canti */
+const hubHead = (sec, titolo, testo, jump) => '<div class="home hubv" id="hub" data-sec="' + sec + '"><header class="hub-head"><h1>' + titolo + '</h1><p>' + testo + '</p><div class="hub-jump">' + jump.map(x => '<button class="chip" data-act="gosec" data-arg="' + x[0] + '">' + x[1] + '</button>').join('') + '</div></header>';
+/* pagina #/scopri: da esplorare */
 function renderHub() {
-  const jump = [['h-appr', 'Letture e gioco'], ['h-map', 'Mappe'], ['h-ris', 'Riassunti'], ['h-lg', 'Luoghi'], ['h-pers', 'Personaggi'], ['h-scopri', 'Dantedì']];
-  let h = '<div class="home hubv" id="hub"><header class="hub-head"><h1>Scopri</h1><p>Letture, mappe, riassunti, luoghi e personaggi della Commedia.</p><div class="hub-jump">' + jump.map(x => '<button class="chip" data-act="gosec" data-arg="' + x[0] + '">' + x[1] + '</button>').join('') + '</div></header>';
-  h += homeApprMap();
-  /* riassunti */
-  const rcs = LIVE_KEYS.map(k => { const d = window.CANTI[k]; return '<li><button class="rc" data-act="rsopen" data-arg="' + k + '"><span class="rn">' + nomeCanto(k) + '</span><p>' + esc(plain(d.riassunto.intro[0])) + '</p><span class="chip acc">' + ICON.note + 'Leggi il riassunto</span></button></li>'; }).join('');
-  h += '<section class="h-sec" aria-labelledby="h-ris">' + secHead('h-ris', 'Riassunti', LIVE_KEYS.length + ' su 100', 'Il racconto di ogni canto, tappa per tappa, e il senso del canto.') + carousel('Riassunti dei canti', rcs) + '</section>';
+  let h = hubHead('hub', 'Scopri', 'Le ricorrenze, il gioco, le mappe, i luoghi e i personaggi.', [['h-scopri', 'Ricorrenze'], ['h-gioco', 'Gioco'], ['h-map', 'Mappe'], ['h-lg', 'Luoghi'], ['h-pers', 'Personaggi']]);
+  h += homeDantedi();
+  if (window.GIOCO_DATI) h += '<section class="h-sec" aria-labelledby="h-gioco">' + secHead('h-gioco', 'Il gioco', '', '') + giocoInvito() + '</section>';
+  h += sezMappe();
   /* luoghi */
   h += '<section class="h-sec" aria-labelledby="h-lg">' + secHead('h-lg', 'Luoghi dell\'oltretomba', '', 'I cerchi dell\'Inferno, le cornici del Purgatorio, i cieli del Paradiso.') +
     '<div class="h-tabs" id="lgTabs" role="group" aria-label="Scegli il regno">' + Object.keys(CANTICHE).map(k => '<button class="chip" data-act="lgtab" data-arg="' + k + '" aria-pressed="' + (k === 'inferno') + '">' + CANTICHE[k].nome + '</button>').join('') + '</div>' +
@@ -1747,7 +1843,96 @@ function renderHub() {
   const pers = personaMap();
   h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le voci che la pagina d\'origine collega ai canti disponibili. Tocca un volto per vedere dove compare.') +
     carousel('Personaggi', pers.map(x => { const v = x.v; return '<li><button class="pr ' + catCls(v) + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + x.ks[0] + ':' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + x.ks.map(shortK).join(', ') + '</small></button></li>'; }).join('')) + '</section>';
-  return h + homeDantedi() + '</div>';
+  return h + '</div>';
+}
+/* ---------- Studio: scaffali di copertine (#/studio), letture, citazioni ---------- */
+const SKEY_STU = 'dc-studio';   /* { last: "<cantica>-<n>" } ultimo riassunto aperto in questo browser */
+const STU = { cit: 'inferno', i: {}, rows: [] };
+const stuLast = () => { try { const k = JSON.parse(localStorage.getItem(SKEY_STU) || '{}').last; return isLiveKey(k) ? k : null; } catch (e) { return null; } };
+const stuSeen = k => { if (!isLiveKey(k)) return; try { localStorage.setItem(SKEY_STU, JSON.stringify({ last: k })); } catch (e) {} };
+const stuPage = (tab, cit) => ({ type: 'studio', tab: tab || '', cit: cit || '', id: (tab || '') + '/' + (cit || '') });
+const stuHash = p => '#/studio' + (p.tab ? '/' + p.tab : '') + (p.cit ? '/' + p.cit : '');
+const citAll = () => APPR.filter(a => a.tipo === 'citazioni').reduce((l, a) => l.concat(a.citazioni), []);
+const letture = () => APPR.filter(a => a.tipo !== 'citazioni');
+const romanVal = r => { const v = { I: 1, V: 5, X: 10, L: 50 }; let t = 0; for (let i = 0; i < r.length; i++) t += v[r[i]] < (v[r[i + 1]] || 0) ? -v[r[i]] : v[r[i]]; return t; };
+const cantoImg = k => { const d = window.CANTI[k]; return d && d.immagini.length ? d.immagini[clamp((d.copertina || 1) - 1, 0, d.immagini.length - 1)].file : ''; };
+const tavola = (k, n) => DELL.find(x => x.cantica === k && x.canto === n);
+const imgTag = src => src ? '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async">' : '';
+/* copertina di una lettura: una tavola fissa per posizione, cosi' resta sempre la stessa */
+function lettImg(a) {
+  const i = Math.max(0, letture().indexOf(a)), x = [['inferno', 1], ['paradiso', 33], ['purgatorio', 1], ['paradiso', 1]][i % 4], t = tavola(x[0], x[1]) || DELL[i % (DELL.length || 1)];
+  return t ? t.file : cantoImg(FIRST_LIVE);
+}
+/* immagine e canto di ogni citazione: la tavola del canto; per le citazioni dello stesso canto si alternano le illustrazioni */
+let citArt = null;
+function artOf(c) {
+  if (!citArt) {
+    citArt = new Map(); const usate = {};
+    citAll().forEach(q => {
+      const m = (q.rif || '').match(/Canto ([IVXL]+)/), n = m ? romanVal(m[1]) : 1, key = q.cantica + '-' + n;
+      const tt = DELL.filter(x => x.cantica === q.cantica && x.canto === n).map(x => x.file); if (cantoImg(key)) tt.push(cantoImg(key));
+      usate[key] = usate[key] || 0;
+      citArt.set(q.id, { img: tt.length ? tt[usate[key]++ % tt.length] : '', canto: m ? m[1] : '' });
+    });
+  }
+  return citArt.get(c.id);
+}
+const lettCover = a => { const pr = APROG[a.id], pc = pr ? Math.round(pr.p * 100) : 0;
+  return '<li><button class="ed" data-act="apr" data-arg="' + a.id + '">' + imgTag(lettImg(a)) + '<span><small>' + a.minuti + ' min di lettura' + (pc > 2 ? ' \u00b7 ' + (pc >= 95 ? 'letta' : 'al ' + pc + '%') : '') + '</small><b>' + esc(apTitle(a)) + '</b><em>' + esc(a.sottotitolo) + '</em></span></button></li>'; };
+const quoteCard = c => { const x = artOf(c);
+  return '<li><button class="qc k-' + c.cantica + '" data-act="stucit" data-arg="' + c.id + '">' + imgTag(x.img) + '<span><q' + (c.titolo.length > 70 ? ' class="lungo"' : '') + '>' + esc(c.titolo) + '</q><i></i><small>' + CANTICHE[c.cantica].nome + (x.canto ? ' \u00b7 Canto ' + x.canto : '') + '</small></span></button></li>'; };
+const stuBack = (tab, label) => '<button class="stu-back" data-act="stugo" data-arg="' + tab + '" aria-label="Torna a ' + label + '" title="Torna a ' + label + ' ( Esc )">' + ICON.left + '<span>' + label + '</span></button>';
+const stuWrap = (sec, deep, inner) => '<div class="home hubv stu' + (deep ? ' stu-deep' : '') + '" id="hub" data-sec="studio' + sec + '">' + inner + '</div>';
+function renderStudio() {
+  const tab = subpage.tab, cit = subpage.cit;
+  if (tab === 'letture') return stuWrap('/letture', true, '<header class="hub-head">' + stuBack('', 'Studio') + '<h1>Letture</h1></header><ul class="ed-list">' + letture().map(lettCover).join('') + '</ul>');
+  if (tab === 'citazioni' && cit) {
+    const c = citAll().find(q => q.id === cit);
+    if (c) {
+      const x = artOf(c), href = citHref(c); STU.cit = c.cantica;
+      return stuWrap('/cit', true, '<article class="stu-art"><div class="cover">' + imgTag(x.img) + '<div>' + stuBack('citazioni', 'Citazioni') + '<small>' + CANTICHE[c.cantica].nome + (c.rif ? ' \u00b7 ' + esc(c.rif) : '') + '</small><h1>' + esc(c.titolo) + '</h1></div></div><div class="art">' +
+        (c.terzina.length ? '<div class="vv">' + c.terzina.map(r => '<span>' + esc(r) + '</span>').join('') + '</div>' : '') + c.spiegazione.map(p => '<p>' + inl(p, esc) + '</p>').join('') +
+        (href ? '<a class="btn pri" href="' + href + '">Vai ai versi nel canto</a>' : '') + '</div></article>');
+    }
+  }
+  if (tab === 'citazioni') {
+    const l = citAll().filter(c => c.cantica === STU.cit), a = APPR.find(x => x.tipo === 'citazioni');
+    return stuWrap('/citazioni', true, '<header class="hub-head">' + stuBack('', 'Studio') + '<h1>Citazioni</h1><div class="stu-chips" role="group" aria-label="Scegli la cantica">' + Object.keys(CANTICHE).map(k => '<button class="chip" data-act="stucant" data-arg="' + k + '" aria-pressed="' + (k === STU.cit) + '">' + CANTICHE[k].nome + '</button>').join('') + '</div></header>' +
+      '<ul class="deck" id="deck">' + l.map(quoteCard).join('') + '</ul><div class="deck-nav"><button class="chip" data-act="stustep" data-arg="-1" aria-label="Citazione precedente">' + ICON.left + '</button><span id="deckN" aria-live="polite">1 di ' + l.length + '</span><button class="chip" data-act="stustep" data-arg="1" aria-label="Citazione successiva">' + ICON.right + '</button></div>' +
+      (a ? '<div class="deck-all"><button class="btn" data-act="apr" data-arg="' + a.id + '">Elenco completo con ricerca</button></div>' : ''));
+  }
+  /* la vista principale: riprendi, una fila per cantica, letture, citazioni */
+  const last = stuLast();
+  let h = '<header class="hub-head stu-head"><h1>Studio</h1><button class="chip" data-act="search">Cerca</button></header>';
+  h += '<section class="h-sec" aria-labelledby="stu-cit">' + secHead('stu-cit', 'Citazioni celebri', '', '', '<button class="chip" data-act="stugo" data-arg="citazioni">Tutte</button>') + carousel('Citazioni celebri', citAll().slice(0, 8).map(quoteCard).join('')) + '</section>';
+  h += '<section class="h-sec" id="h-appr" aria-labelledby="stu-let">' + secHead('stu-let', 'Letture', '', '', '<button class="chip" data-act="stugo" data-arg="letture">Tutte</button>') + carousel('Letture', letture().map(lettCover).join('')) + '</section>';
+  if (last) { const c = CRON_OF[last];
+    h += '<div class="stu-hero"><button data-act="rsopen" data-arg="' + last + '">' + imgTag(cantoImg(last)) + '<span><small>Riprendi</small><b>' + esc(CANTICHE[c.k].nome) + ' ' + c.romano + ' \u00b7 ' + esc(placeTitle(c).t) + '</b><em class="btn pri">Leggi il riassunto</em></span></button></div>'; }
+  Object.keys(CANTICHE).forEach((k, x) => {
+    const items = CRON.filter(c => c.k === k).map(c => { const live = isLiveKey(c.key); return '<li><button class="sp-c' + (live ? (isDone(pe(c.key)) ? ' letto' : '') : ' no') + '" data-act="stupeek" data-arg="' + c.key + '" aria-label="' + esc(CANTICHE[k].nome + ' ' + c.romano + ': ' + placeTitle(c).t + (live ? '' : ', in arrivo')) + '">' + (live ? imgTag(cantoImg(c.key)) : '') + '<i>' + c.romano + '</i>' + (live ? '' : '<em>Riassunto in arrivo</em>') + '<b>' + esc(placeTitle(c).t) + '</b></button></li>'; }).join('');
+    h += '<section class="h-sec k-' + k + '"' + (x ? '' : ' id="h-ris"') + ' aria-labelledby="stu-' + k + '">' + secHead('stu-' + k, 'Riassunti \u00b7 ' + CANTICHE[k].nome, '', '', '<button class="chip" data-act="stupad" data-arg="' + k + '">Vai al canto</button>') + carousel('Riassunti ' + CANTICHE[k].nome, items) + '</section>';
+  });
+  return stuWrap('', false, h);
+}
+/* foglio con l'anteprima di un canto o con il tastierino */
+function stuSheet(html) { $('#stuBox').innerHTML = '<button class="ib stu-x" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' + html; showModal('mStu'); }
+function stuPeek(k) {
+  if (!isLiveKey(k)) { toast('Riassunto in arrivo'); return; }
+  const c = CRON_OF[k], img = cantoImg(k);
+  stuSheet((img ? '<div class="peek-img">' + imgTag(img) + '</div>' : '') + '<small>' + CANTICHE[c.k].nome + ' \u00b7 Canto ' + c.romano + '</small><h2>' + esc(placeTitle(c).t) + '</h2><p>' + esc(plain(window.CANTI[k].riassunto.intro[0])) + '</p><button class="btn pri" data-act="rsopen" data-arg="' + k + '">Leggi il riassunto</button>');
+}
+function stuPad(k) {
+  stuSheet('<h2>' + CANTICHE[k].nome + ': quale canto?</h2><div class="pad">' + CRON.filter(c => c.k === k).map(c => '<button data-act="rsopen" data-arg="' + c.key + '"' + (isLiveKey(c.key) ? '' : ' disabled') + ' aria-label="Canto ' + c.n + '">' + c.n + '</button>').join('') + '</div>');
+}
+function deckState() {
+  const d = $('#deck'); if (!d || !d.children.length) return;
+  const i = clamp(Math.round(d.scrollLeft / (d.children[0].offsetWidth + 12)), 0, d.children.length - 1);
+  STU.i[STU.cit] = d.scrollLeft; $('#deckN').textContent = (i + 1) + ' di ' + d.children.length;
+}
+function initStudio() {
+  $$('#hub .stu-hero img, #hub .cover img').forEach(i => { i.loading = 'eager'; });
+  if (!subpage.tab) $$('#hub .track').forEach((t, i) => { t.scrollLeft = STU.rows[i] || 0; });
+  const d = $('#deck'); if (d) { d.scrollLeft = STU.i[STU.cit] || 0; d.addEventListener('scroll', deckState, { passive: true }); deckState(); }
 }
 function carState(car) {
   const tr = $('.track', car), p = $('.prev', car), n = $('.next', car);
@@ -1783,16 +1968,9 @@ const giocoInvito = () => window.GIOCO_DATI ? '<div class="gk-invito"><div><b>La
 const nCit = c => { const m = c.numero.match(/^(\d+)[\u2013-](\d+)$/); return m ? +m[2] - +m[1] + 1 : 1; };
 const apTitle = a => a.titolo_breve || a.titolo;
 const apAcc = i => ['var(--accent2)', 'var(--accent)', 'color-mix(in srgb, var(--accent) 55%, var(--accent2))'][i % 3];
-function apprCard(a, i) {
-  const pr = APROG[a.id], pc = pr ? Math.round(pr.p * 100) : 0;
-  const meta = a.tipo === 'citazioni' ? a.conteggio + ' citazioni' : a.sezioni.filter(s => s.titolo).length + ' sezioni';
-  return '<li><button class="ap" style="--aa:' + apAcc(i) + '" data-act="apr" data-arg="' + a.id + '"><span class="k">' + esc(APPR_KICK[a.id] || 'Approfondimento') + '</span><b>' + esc(apTitle(a)) + '</b><p>' + esc(a.sottotitolo) + '</p>' +
-    (pc > 2 ? '<span class="pb" aria-hidden="true"><i style="width:' + pc + '%"></i></span>' : '') +
-    '<span class="ft"><span>' + meta + ' \u00b7 ' + a.minuti + ' min</span><span class="chip acc">' + ICON.book + (pc >= 95 ? 'Riletto' : pc > 2 ? 'Riprendi (' + pc + '%)' : 'Leggi') + '</span></span></button></li>';
-}
-function homeApprMap() {
-  if (!APPR.length) return '';
-  let h = '<section class="h-sec" aria-labelledby="h-appr">' + secHead('h-appr', 'Approfondimenti', APPR.length + ' letture', 'Per capire il poema prima, durante e dopo la lettura dei canti. Il progresso si ricorda in questo browser.') + giocoInvito() + carousel('Approfondimenti', APPR.map(apprCard).join('')) + '</section>';
+
+function sezMappe() {
+  let h = '';
   h += '<section class="h-sec" aria-labelledby="h-map">' + secHead('h-map', 'Mappa dell\'Inferno', '2 mappe', 'Due modi di vedere la discesa: un racconto a schermo intero e la linea del tempo dei canti.') +
     '<div class="mp-grid">' +
     '<a class="mq main" href="mappe/cammino-inferno.html" target="_blank" rel="noopener" aria-label="Il cammino dell\'Inferno: si apre in una nuova scheda"><svg class="mq-art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="mpg" cx="80%" cy="90%" r="70%"><stop offset="0" stop-color="#ff7a3a" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a3a" stop-opacity="0"/></radialGradient></defs><rect width="400" height="260" fill="url(#mpg)"/><path d="M-10 40 C80 20 90 100 180 90 S290 40 330 110 S250 200 330 230 S420 200 420 200" fill="none" stroke="#f0b45a" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round" opacity=".35"/><circle cx="180" cy="90" r="5" fill="#f0b45a"/><circle cx="330" cy="110" r="5" fill="#ee5a2e"/><circle cx="330" cy="230" r="5" fill="#ee5a2e" opacity=".7"/></svg>' +
@@ -1843,13 +2021,13 @@ function renderAppr(a, sec) {
     body = a.sezioni.map(s => '<section class="apr-sec" id="a-' + s.id + '">' + (s.titolo ? '<h2>' + inl(s.titolo, esc) + '</h2>' : '') + s.blocchi.map(mdBlock).join('') + '</section>').join('');
   }
   return '<div class="apr" id="apr" data-id="' + a.id + '"><div class="apr-bar">' +
-    '<button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button>' +
+    '<button class="ib" data-act="su" aria-label="Indietro" title="Indietro ( Esc )">' + ICON.left + '<span>' + (STU.da === 'letture' && a.tipo !== 'citazioni' ? 'Letture' : STU.da === 'citazioni' && a.tipo === 'citazioni' ? 'Citazioni' : 'Studio') + '</span></button>' +
     '<span class="t">' + esc(apTitle(a)) + '</span><span class="mn">' + a.minuti + ' min di lettura</span>' +
     '<button class="ib" data-act="asize" data-arg="-1" aria-label="Riduci il testo" title="Testo pi\u00f9 piccolo ( - )"><span style="font-family:var(--serif);font-size:.85rem">A</span><svg class="i" viewBox="0 0 24 24" style="width:.8em"><path d="M5 12h14"/></svg></button>' +
     '<button class="ib" data-act="asize" data-arg="1" aria-label="Ingrandisci il testo" title="Testo pi\u00f9 grande ( + )"><span style="font-family:var(--serif);font-size:1.15rem">A</span><svg class="i" viewBox="0 0 24 24" style="width:.8em"><path d="M12 5v14M5 12h14"/></svg></button>' +
     '<button class="ib apr-tocbtn" data-act="aprtoc" aria-expanded="false" aria-label="Indice delle sezioni"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg><span class="lbl-long">Indice</span></button></div>' +
     '<div class="apr-shell"><nav class="apr-toc" id="aprToc" aria-label="Indice"><h2>' + (a.tipo === 'citazioni' ? 'Le tre cantiche' : 'In questa pagina') + '</h2>' + apprToc(a) + '</nav>' +
-    '<article class="apr-body" id="aprBody"><p class="apr-kick">' + esc(APPR_KICK[a.id] || 'Approfondimento') + '</p><h1>' + esc(a.titolo) + '</h1>' +
+    '<article class="apr-body" id="aprBody">' + (a.tipo === 'citazioni' ? '<p class="apr-kick">' + esc(APPR_KICK[a.id] || 'Approfondimento') + '</p><h1>' + esc(a.titolo) + '</h1>' : '<div class="cover">' + imgTag(lettImg(a)).replace('lazy', 'eager') + '<div><small>' + a.minuti + ' min di lettura</small><h1>' + esc(a.titolo) + '</h1></div></div>') +
     (a.intro ? '<p class="apr-lead">' + esc(a.intro) + '</p>' : '') +
     '<div class="apr-meta"><span class="chip">' + ICON.clock + a.minuti + ' min di lettura</span><span class="chip">' + a.parole + ' parole</span></div>' +
     (resume ? '<div class="apr-resume" id="aprResume"><span>Eri arrivato al ' + Math.round(pr.p * 100) + ' per cento.</span><button class="btn pri" data-act="aprresume">Riprendi</button><button class="btn" data-act="aprdismiss">Dall\'inizio</button></div>' : '') +
@@ -1863,19 +2041,20 @@ function renderCerchi() {
     '<p class="mapv-note">La mappa \u00e8 una pagina a s\u00e9: se il riquadro \u00e8 stretto, aprila a schermo intero.</p></div>';
 }
 const inGal = () => !!subpage && subpage.type === 'gal';
-const inHub = () => !!subpage && subpage.type === 'hub';
-const inChild = () => !!subpage && (subpage.type === 'appr' || subpage.type === 'cerchi' || subpage.type === 'dantedi');   /* pagine dentro Scopri */
-let hubY = 0, fromChild = false;
+const inHub = () => !!subpage && (subpage.type === 'hub' || subpage.type === 'studio');
+const parentOf = () => subpage.type === 'appr' || subpage.type === 'studio' ? 'su' : 'scopri';
+const inChild = () => !!subpage && ((subpage.type === 'studio' && !!subpage.tab) || subpage.type === 'appr' || subpage.type === 'cerchi' || subpage.type === 'dantedi');   /* pagine dentro Scopri o Studio */
+let hubY = {}, fromChild = false;
 /* voce attiva nelle due barre */
 function setNav() {
-  const k = !isHome ? '' : inGal() ? 'gal' : subpage ? 'scopri' : 'home';
+  const k = !isHome ? '' : inGal() ? 'gal' : !subpage ? 'home' : subpage.type === 'studio' || inAppr() ? 'studio' : 'scopri';
   $$('.nv').forEach(b => { if (b.dataset.nav === k) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
 }
 const inDtd = () => !!subpage && subpage.type === 'dantedi';
-const subTitle = () => inHub() ? 'Scopri' : inDtd() ? 'Dantedì' : inAppr() ? apTitle(APPR_OF[subpage.id]) : inGal() ? 'Galleria' : 'I cerchi dell\'Inferno';
-function renderSub() { return inHub() ? renderHub() : inDtd() ? renderDantedi() : inAppr() ? renderAppr(APPR_OF[subpage.id], subpage.sec) : inGal() ? renderGal(subpage) : renderCerchi(); }
+const subTitle = () => inHub() ? (subpage.type === 'studio' ? 'Studio' : 'Scopri') : inDtd() ? RIC_OF(subpage.id).nm : inAppr() ? apTitle(APPR_OF[subpage.id]) : inGal() ? 'Galleria' : 'I cerchi dell\'Inferno';
+function renderSub() { return inHub() ? (subpage.type === 'studio' ? renderStudio() : renderHub()) : inDtd() ? (subpage.id ? renderRic(RIC_OF(subpage.id)) : renderDantedi()) : inAppr() ? renderAppr(APPR_OF[subpage.id], subpage.sec) : inGal() ? renderGal(subpage) : renderCerchi(); }
 function initSub() {
-  if (inHub()) { initHome(); window.scrollTo({ top: fromChild ? hubY : 0, behavior: 'instant' }); return; }
+  if (inHub()) { initHome(); const sec = subpage.type === 'studio' ? 'studio' + (subpage.tab ? '/' + (subpage.cit ? 'cit' : subpage.tab) : '') : 'hub'; if (subpage.type === 'studio') initStudio(); window.scrollTo({ top: fromChild && !subpage.cit ? hubY[sec] || 0 : 0, behavior: 'instant' }); return; }
   if (inGal() && subpage.cant !== 'all') document.documentElement.dataset.cantica = subpage.cant;
   if (!inAppr()) { window.scrollTo({ top: 0, behavior: 'instant' }); return; }
   window.scrollTo({ top: 0, behavior: 'instant' }); aprArmed = false;
@@ -1905,7 +2084,7 @@ function openPage(p) {
   if (isHome && !subpage) homeY = scrollY;
   closeDrawer(true); sel = null; stack = []; hideModal();
   subpage = p; isHome = true; mount();
-  try { history.pushState(null, '', p.type === 'appr' ? '#/approfondimenti/' + p.id + (p.sec ? '/' + p.sec : '') : p.type === 'gal' ? galHash(p) : p.type === 'dantedi' ? '#/dantedi' : p.type === 'hub' ? '#/approfondimenti' : '#/mappa/cerchi'); } catch (e) {}
+  try { history.pushState(null, '', p.type === 'appr' ? '#/approfondimenti/' + p.id + (p.sec ? '/' + p.sec : '') : p.type === 'gal' ? galHash(p) : p.type === 'dantedi' ? (p.id ? '#/ricorrenze/' + p.id : '#/dantedi') : p.type === 'hub' ? '#/scopri' : p.type === 'studio' ? stuHash(p) : '#/mappa/cerchi'); } catch (e) {}
 }
 function filterCits() {
   const root = $('#apr'); if (!root) return;
@@ -1926,7 +2105,8 @@ document.addEventListener('change', e => { if (e.target.id !== 'gJump' || !e.tar
 document.addEventListener('click', e => { if (e.target.closest('[data-gioco]')) stopVideo(); }, true);
 function goSec(id) {
   const go2 = () => { const el = document.getElementById(id); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: behavior() }); };
-  if (!inHub()) { openPage({ type: 'hub' }); setTimeout(go2, 60); } else go2();
+  const t = id === 'h-ris' || id === 'h-appr' ? 'studio' : 'hub';
+  if (!subpage || subpage.type !== t || (t === 'studio' && subpage.tab)) { openPage(t === 'studio' ? stuPage() : { type: t }); setTimeout(go2, 60); } else { hideModal(); go2(); }
 }
 
 /* ============================================================
@@ -1940,9 +2120,63 @@ function dtdCountdown(now) {
   const g = Math.round((t - oggi) / 864e5);
   return g === 0 ? 'È oggi' : g === 1 ? 'Manca un giorno' : 'Mancano ' + g + ' giorni';
 }
-const dtdCover = btn => (btn ? '<button class="dtd-cover" data-act="dantedi" aria-label="Dantedì, 25 marzo. ' + dtdCountdown() + '. Apri la pagina">' : '<div class="dtd-cover">') + DTD_ART +
-  '<span class="tx"><span class="nm">Dantedì</span><span class="dt">25 MARZO</span><span class="cd">' + dtdCountdown() + '</span></span>' + (btn ? '</button>' : '</div>');
-const homeDantedi = () => '<section class="h-sec" aria-labelledby="h-scopri">' + secHead('h-scopri', 'Dantedì', '', 'La giornata nazionale dedicata a Dante, ogni 25 marzo.') + '<div class="dtd-home">' + dtdCover(true) + '</div></section>';
+/* Le altre ricorrenze: stessa copertina del Dantedì, con fondo e illustrazione propri.
+   quando: intervallo di giorni [mese, giorno], oppure soli mesi quando il giorno non è certo. */
+const ART_VIAGGIO = '<svg viewBox="0 0 520 560" aria-hidden="true"><g stroke="#180d0a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><circle cx="262" cy="232" r="96" fill="#e3a847"/><path fill="#2f6b45" d="M40 470Q262 170 484 470Z"/><path fill="#d9b98a" d="M214 520C300 470 200 420 262 388C292 372 270 350 280 330C310 356 318 380 290 398C246 428 372 452 306 520Z"/><path fill="#4a2c1f" d="M62 520L77 210L28 130L81 164L92 60L107 180L152 144L122 520Z"/><path fill="#4a2c1f" d="M410 520L425 242L376 162L429 196L440 92L455 212L500 176L470 520Z"/><path fill="#6b4430" d="M146 520L153 400L112 320L157 354L160 250L167 370L204 334L174 520Z"/><path fill="#6b4430" d="M370 520L377 418L336 338L381 372L384 268L391 388L428 352L398 520Z"/><path fill="#b9251d" d="M196 512C200 452 212 420 238 418C264 420 268 462 278 512Z"/><circle cx="240" cy="398" r="22" fill="#e2b877"/><path fill="#b9251d" d="M216 392C222 366 256 362 270 384C254 388 236 386 216 392Z"/><path fill="#1c130f" d="M20 512H500V532H20Z"/></g><path fill="#fff8ee" d="M262 40L269.8 62.2L292 70L269.8 77.8L262 100L254.2 77.8L232 70L254.2 62.2Z"/></svg>';
+const ART_NASCITA = '<svg viewBox="0 0 520 560" aria-hidden="true"><g fill="none" stroke="#fff8ee" stroke-width="5" stroke-linecap="round"><path d="M110 60L168 92L236 74M168 92L160 168M300 52L356 88L420 66M356 88L372 164M236 74L300 52"/></g><path fill="#fff8ee" d="M110 38L115.7 54.3L132 60L115.7 65.7L110 82L104.3 65.7L88 60L104.3 54.3Z"/><path fill="#fff8ee" d="M168 77L171.9 88.1L183 92L171.9 95.9L168 107L164.1 95.9L153 92L164.1 88.1Z"/><path fill="#fff8ee" d="M236 48L242.8 67.2L262 74L242.8 80.8L236 100L229.2 80.8L210 74L229.2 67.2Z"/><path fill="#fff8ee" d="M160 151L164.4 163.6L177 168L164.4 172.4L160 185L155.6 172.4L143 168L155.6 163.6Z"/><path fill="#fff8ee" d="M300 26L306.8 45.2L326 52L306.8 58.8L300 78L293.2 58.8L274 52L293.2 45.2Z"/><path fill="#fff8ee" d="M356 73L359.9 84.1L371 88L359.9 91.9L356 103L352.1 91.9L341 88L352.1 84.1Z"/><path fill="#fff8ee" d="M420 44L425.7 60.3L442 66L425.7 71.7L420 88L414.3 71.7L398 66L414.3 60.3Z"/><path fill="#fff8ee" d="M372 147L376.4 159.6L389 164L376.4 168.4L372 181L367.6 168.4L355 164L367.6 159.6Z"/><g stroke="#180d0a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path fill="#fff8ee" d="M140 300L200 250H320L380 300V500H140Z"/><path fill="#2f4a1d" d="M128 302L204 232H316L392 302Z"/><path fill="#fff8ee" d="M232 232V200H288V232Z"/><path fill="#e3a847" d="M224 200L260 168L296 200Z"/><path fill="#1f5a3a" d="M140 318H380V346H140ZM140 456H380V480H140Z"/><path fill="#b9251d" d="M232 500V420C232 384 288 384 288 420V500Z"/><path fill="#1f5a3a" d="M160 438V392C160 368 204 368 204 392V438ZM316 438V392C316 368 360 368 360 392V438Z"/><path fill="#6b4430" d="M106 500H414V524H106Z"/></g></svg>';
+const ART_BEATRICE = '<svg viewBox="0 0 520 560" aria-hidden="true"><path fill="#e3a847" d="M70 60L75.2 74.8L90 80L75.2 85.2L70 100L64.8 85.2L50 80L64.8 74.8Z"/><path fill="#e3a847" d="M452 84L458.8 103.2L478 110L458.8 116.8L452 136L445.2 116.8L426 110L445.2 103.2Z"/><path fill="#e3a847" d="M92 436L96.2 447.8L108 452L96.2 456.2L92 468L87.8 456.2L76 452L87.8 447.8Z"/><path fill="#e3a847" d="M438 422L442.7 435.3L456 440L442.7 444.7L438 458L433.3 444.7L420 440L433.3 435.3Z"/><path fill="#e3a847" d="M260 12L264.7 25.3L278 30L264.7 34.7L260 48L255.3 34.7L242 30L255.3 25.3Z"/><g stroke="#180d0a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path fill="#fff8ee" transform="translate(260 262) rotate(0)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(45)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(90)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(135)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(180)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(225)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(270)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(315)" d="M0 0C80 -51 80 -195 0 -206 C-80 -195 -80 -51 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(22)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(67)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(112)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(157)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(202)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(247)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(292)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#f3e2c6" transform="translate(260 262) rotate(337)" d="M0 0C58 -36 58 -138 0 -146 C-58 -138 -58 -36 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(0)" d="M0 0C40 -23 40 -89 0 -94 C-40 -89 -40 -23 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(60)" d="M0 0C40 -23 40 -89 0 -94 C-40 -89 -40 -23 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(120)" d="M0 0C40 -23 40 -89 0 -94 C-40 -89 -40 -23 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(180)" d="M0 0C40 -23 40 -89 0 -94 C-40 -89 -40 -23 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(240)" d="M0 0C40 -23 40 -89 0 -94 C-40 -89 -40 -23 0 0Z"/><path fill="#fff8ee" transform="translate(260 262) rotate(300)" d="M0 0C40 -23 40 -89 0 -94 C-40 -89 -40 -23 0 0Z"/><circle cx="260" cy="262" r="40" fill="#e3a847"/><circle cx="260" cy="262" r="16" fill="#b9251d"/></g></svg>';
+const ART_MORTE = '<svg viewBox="0 0 520 560" aria-hidden="true"><path fill="#e3a847" d="M92 72L98.2 89.8L116 96L98.2 102.2L92 120L85.8 102.2L68 96L85.8 89.8Z"/><path fill="#e3a847" d="M428 52L432.7 65.3L446 70L432.7 74.7L428 88L423.3 74.7L410 70L423.3 65.3Z"/><path fill="#fff8ee" d="M442 178L445.1 186.9L454 190L445.1 193.1L442 202L438.9 193.1L430 190L438.9 186.9Z"/><g stroke="#180d0a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path fill="#efe3d4" d="M130 230H390V480H130Z"/><path fill="#d8c4a8" d="M108 230L260 142L412 230Z"/><path fill="#8c7563" d="M188 165C196 96 228 66 260 66S324 96 332 165L260 142Z"/><path fill="none" d="M260 66V36"/><path fill="#d8c4a8" d="M144 250H172V480H144ZM348 250H376V480H348Z"/><path fill="#33223f" d="M202 480V324C202 250 318 250 318 324V480Z"/><path fill="none" d="M260 280V346"/><path fill="#e3a847" d="M236 370C236 340 284 340 284 370Z"/><path fill="#ee5a2e" d="M260 302C280 326 276 346 260 346S240 326 260 302Z"/><path fill="#b9251d" d="M216 418H304V480H216Z"/><path fill="#8c7563" d="M100 480H420V504H100ZM78 504H442V528H78Z"/></g></svg>';
+const ART_LINGUA = '<svg viewBox="0 0 520 560" aria-hidden="true"><g stroke="#180d0a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path fill="#fff8ee" d="M150 60H390C420 60 440 80 440 110V220C440 250 420 270 390 270H300L236 330L246 270H150C120 270 100 250 100 220V110C100 80 120 60 150 60Z"/></g><text x="270" y="220" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="700" font-size="170" fill="#b9251d">sì</text><g stroke="#180d0a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path fill="#b9251d" d="M58 388C130 356 206 362 260 396C314 362 390 356 462 388V514C390 486 314 490 260 522C206 490 130 486 58 514Z"/><path fill="#fff8ee" d="M80 372C146 348 210 354 260 388V500C210 470 146 466 80 488ZM440 372C374 348 310 354 260 388V500C310 470 374 466 440 488Z"/><path fill="none" stroke-width="4" d="M108 400C148 390 190 394 228 410M108 428C148 418 190 422 228 438M412 400C372 390 330 394 292 410M412 428C372 418 330 422 292 438"/></g></svg>';
+const ART_ESILIO = '<svg viewBox="0 0 520 560" aria-hidden="true"><path fill="#e3a847" d="M420 44L426.8 63.2L446 70L426.8 76.8L420 96L413.2 76.8L394 70L413.2 63.2Z"/><g stroke="#180d0a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path fill="#d98a5c" d="M40 520V176H74V144H108V176H142V144H176V176H206V520Z"/><path fill="#d98a5c" d="M314 520V176H344V144H378V176H412V144H446V176H480V520Z"/><path fill="#e2b877" d="M188 520V250C188 150 332 150 332 250V520H306V258C306 190 214 190 214 258V520Z"/><path fill="#3a2017" d="M214 520V258C214 190 306 190 306 258V520Z"/><path fill="#6b4430" d="M214 520V236L264 262V500Z"/><path fill="none" stroke-width="4" d="M232 250V510M248 258V504M216 330L262 348M216 432L262 440"/><path fill="#b9251d" d="M352 512C356 438 372 392 400 390C430 392 440 442 452 512Z"/><circle cx="398" cy="368" r="24" fill="#e2b877"/><path fill="#b9251d" d="M372 362C378 332 416 330 432 356C414 360 392 356 372 362Z"/><path fill="none" d="M446 396L468 512"/><path fill="#1c130f" d="M20 512H500V532H20Z"/><path fill="none" stroke-width="4" d="M66 250H120M110 300H170M60 380H118M340 230H402M420 290H462"/></g></svg>';
+const RIC = [
+  { id: '', nm: 'Dantedì', dt: '25 MARZO', bg: '#cf2e25', quando: [[3, 25], [3, 25]], art: DTD_ART },
+  { id: 'viaggio', nm: 'Il viaggio comincia', dt: '7-8 APRILE', bg: '#1f3d2b', quando: [[4, 7], [4, 8]], art: ART_VIAGGIO },
+  { id: 'nascita', nm: 'La nascita di Dante', dt: 'MAGGIO-GIUGNO 1265', bg: '#8a5a12', mesi: [5, 6], art: ART_NASCITA },
+  { id: 'beatrice', nm: 'Beatrice', dt: '8 GIUGNO', bg: '#34477e', quando: [[6, 8], [6, 8]], art: ART_BEATRICE },
+  { id: 'morte', nm: 'La morte di Dante', dt: '13-14 SETTEMBRE', bg: '#33223f', quando: [[9, 13], [9, 14]], art: ART_MORTE },
+  { id: 'lingua', nm: 'L’italiano nel mondo', dt: 'TERZA SETTIMANA DI OTTOBRE', bg: '#0f5e5e', mesi: [10], art: ART_LINGUA },
+  { id: 'esilio', nm: 'L’esilio', dt: '27 GENNAIO', bg: '#6e3a22', quando: [[1, 27], [1, 27]], art: ART_ESILIO },
+];
+const RIC_OF = id => RIC.find(r => r.id === (id || ''));
+function ricCountdown(r, now) {
+  const n = now || new Date(), y = n.getFullYear(), m = n.getMonth() + 1;
+  if (r.mesi) {   /* giorno incerto o variabile: si conta a mesi */
+    if (r.mesi.indexOf(m) >= 0) return 'È il periodo';
+    const k = (r.mesi[0] - m + 12) % 12;
+    return k === 1 ? 'Manca circa un mese' : 'Mancano circa ' + k + ' mesi';
+  }
+  const oggi = Date.UTC(y, m - 1, n.getDate()), da = r.quando[0], a = r.quando[1];
+  if (oggi >= Date.UTC(y, da[0] - 1, da[1]) && oggi <= Date.UTC(y, a[0] - 1, a[1])) return 'È oggi';
+  let t = Date.UTC(y, da[0] - 1, da[1]); if (t < oggi) t = Date.UTC(y + 1, da[0] - 1, da[1]);
+  const g = Math.round((t - oggi) / 864e5);
+  return g === 1 ? 'Manca un giorno' : 'Mancano ' + g + ' giorni';
+}
+function ricCover(r, btn) {
+  const cd = ricCountdown(r), st = ' style="background:' + r.bg + '"';
+  return (btn ? '<button class="dtd-cover"' + st + ' data-act="dantedi" data-arg="' + r.id + '" aria-label="' + r.nm + ', ' + r.dt.toLowerCase() + '. ' + cd + '. Apri la pagina">' : '<div class="dtd-cover"' + st + '>') + r.art +
+    '<span class="tx"><span class="nm' + (r.id ? ' lungo' : '') + '">' + r.nm + '</span><span class="dt' + (r.dt.length > 14 ? ' lunga' : '') + '">' + r.dt + '</span><span class="cd">' + cd + '</span></span>' + (btn ? '</button>' : '</div>');
+}
+const dtdCover = btn => ricCover(RIC[0], btn);
+const homeDantedi = () => '<section class="h-sec ric" aria-labelledby="h-scopri">' + secHead('h-scopri', 'Ricorrenze', '', 'Le date di Dante durante l’anno, a partire dal Dantedì.') +
+  carousel('Ricorrenze', RIC.map(r => '<li>' + ricCover(r, true) + '</li>').join('')) + '</section>';
+
+const RIC_TESTI = {
+  viaggio: '<h2>Quando</h2><p>Nella cronologia di questo sito Dante si smarrisce nella selva la notte del 7 aprile 1300 e l’8 aprile, Venerdì Santo, comincia il cammino con Virgilio. Molti studiosi preferiscono invece il 25 marzo: è la data scelta per il Dantedì.</p><h2>L’inizio</h2><p>Il poema si apre con un uomo di circa trentacinque anni che non trova più la strada:</p><blockquote><span>Nel mezzo del cammin di nostra vita</span><span>mi ritrovai per una selva oscura,</span><span>ché la diritta via era smarrita.</span></blockquote>',
+  nascita: '<h2>Che cosa sappiamo</h2><p>Dante nasce a Firenze nel 1265. Il giorno non è documentato: nel Paradiso (canto XXII) si dice nato sotto la costellazione dei Gemelli, quindi tra la metà di maggio e la metà di giugno circa.</p><blockquote><span>O glorïose stelle, o lume pregno</span><span>di gran virtù…</span></blockquote><h2>Il battesimo</h2><p>Fu battezzato nel Battistero di San Giovanni, che nel poema chiama «il mio bel San Giovanni» (Inferno, XIX).</p>',
+  beatrice: '<h2>Chi è</h2><p>La tradizione, a partire da Boccaccio, la identifica con Bice di Folco Portinari. Nella <i>Vita nova</i> Dante racconta di averla vista per la prima volta a nove anni.</p><h2>L’8 giugno 1290</h2><p>È la data della sua morte, che si ricava dal complicato computo della <i>Vita nova</i>. Nella <i>Commedia</i> Beatrice manda Virgilio in soccorso di Dante e gli appare in cima al Purgatorio:</p><blockquote><span>sovra candido vel cinta d’uliva</span><span>donna m’apparve, sotto verde manto</span><span>vestita di color di fiamma viva.</span></blockquote>',
+  morte: '<h2>Ravenna, 1321</h2><p>Dante muore a Ravenna nella notte tra il 13 e il 14 settembre 1321, di ritorno da un’ambasceria a Venezia. Non rivide mai Firenze.</p><h2>La tomba e le ossa</h2><p>Firenze ne chiese più volte le spoglie. I frati di San Francesco le nascosero, e furono ritrovate per caso nel 1865. Oggi riposano nel tempietto costruito da Camillo Morigia tra il 1780 e il 1781.</p><h2>L’olio di Firenze</h2><p>Ogni anno, la seconda domenica di settembre, Firenze offre l’olio per la lampada che arde sulla tomba.</p><p class="dtd-src">Sulla data: <a href="https://cris.unibo.it/retrieve/8a191e24-fab3-46b2-921a-c3f1aeb99a2f/%5Bd%5D%201-546%20Brunetti%20-%20Ultimi%20giorni%20Dante%20-%20tutto.pdf" target="_blank" rel="noopener">studi sugli ultimi giorni di Dante (Università di Bologna)</a>.</p>',
+  lingua: '<h2>La Settimana della lingua italiana nel mondo</h2><p>Nata nel 2001 da un’intesa tra il Ministero degli Esteri e l’Accademia della Crusca, si tiene in ottobre, di norma nella terza settimana, con un tema diverso ogni anno. Le date esatte cambiano: conviene controllare il programma dell’edizione in corso.</p><h2>Perché Dante</h2><p>Con la <i>Commedia</i> Dante mostrò che il volgare poteva dire tutto, dall’Inferno al Paradiso. L’Italia, nel poema, è</p><blockquote><span>del bel paese là dove ’l sì suona</span></blockquote><p class="dtd-src">Fonte: <a href="https://www.puntogrecia.gr/la-settimana-della-lingua-italiana-nel-mondo/" target="_blank" rel="noopener">La Settimana della Lingua Italiana nel mondo</a>.</p>',
+  esilio: '<h2>Le due condanne</h2><p>Il 27 gennaio 1302, assente da Firenze e accusato di baratteria, Dante fu condannato a una multa di 5.000 fiorini, a due anni di confino e all’esclusione perpetua dai pubblici uffici. Non si presentò, e il 10 marzo 1302 fu condannato al rogo.</p><h2>La profezia</h2><p>Nel Paradiso il trisavolo Cacciaguida gli annuncia ciò che lo aspetta:</p><blockquote><span>Tu proverai sì come sa di sale</span><span>lo pane altrui, e come è duro calle</span><span>lo scendere e ’l salir per l’altrui scale.</span></blockquote><p class="dtd-src">Fonte: <a href="https://archiviodistatofirenze.cultura.gov.it/asfi/dante-tra-le-carte/default-8bab8ff0b0/la-condanna-e-lesilio" target="_blank" rel="noopener">Archivio di Stato di Firenze</a>.</p>',
+};
+const ricLinks = id => '<div class="dtd-go">' +
+  (id === 'viaggio' && isLiveKey('inferno-1') ? '<a class="btn pri" href="#/inferno/1">' + ICON.book + 'Leggi il Canto I</a><a class="btn" href="#/mappa/cerchi">La mappa dell’Inferno</a>' : '') +
+  (id === 'beatrice' && isLiveKey('inferno-2') ? '<a class="btn pri" href="#/inferno/2">' + ICON.book + 'Leggi il Canto II</a>' : '') +
+  (id !== 'viaggio' && APPR_OF.citazioni ? '<a class="btn" href="#/approfondimenti/citazioni">Le citazioni celebri</a>' : '') + '</div>';
+function renderRic(r) {
+  return '<div class="apr"><div class="apr-bar"><button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button><span class="t">' + r.nm + '</span></div>' +
+    '<article class="apr-body dtd-art"><h1>' + r.nm + ', ' + r.dt.toLowerCase() + '</h1>' + ricCover(r, false) + RIC_TESTI[r.id] + ricLinks(r.id) + '</article></div>';
+}
+
 function renderDantedi() {
   return '<div class="apr"><div class="apr-bar"><button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button><span class="t">Dantedì</span></div>' +
     '<article class="apr-body dtd-art"><h1>Dantedì, 25 marzo</h1>' + dtdCover(false) +
@@ -1989,8 +2223,9 @@ let roObs = null;
 function mount() {
   const root = document.documentElement, skipResume = noResumeOnce; noResumeOnce = false;
   root.dataset.page = isHome ? 'home' : 'canto';
-  if ($('#hub')) hubY = scrollY;
-  fromChild = !!$('#app > .apr, #app > .mapv');
+  if ($('#hub')) hubY[$('#hub').dataset.sec] = scrollY;
+  if ($('#hub[data-sec="studio"]')) STU.rows = $$('#hub .track').map(t => t.scrollLeft);
+  fromChild = !!$('#app > .apr, #app > .mapv, #app > .stu-deep');
   setNav();
   if (homeIO) { homeIO.disconnect(); homeIO = null; }
   if (roObs) { roObs.disconnect(); roObs = null; }
@@ -2016,6 +2251,7 @@ function mount() {
   $('#tool').style.display = live ? '' : 'none';
   $('#app').innerHTML = live ? renderCanto() : renderSoon(cur.cantica, cur.canto);
   $('#app').dataset.view = prefs.view; root.dataset.view = prefs.view;
+  if (live && prefs.view === 'riass') stuSeen(key());
   const i = ORDER.indexOf(key());
   $('#prevCanto').disabled = i <= 0; $('#nextCanto').disabled = i >= ORDER.length - 1;
   $('.sheet-rail') && $('.sheet-rail').remove();
@@ -2040,9 +2276,9 @@ function route() {
     }
     return;
   }
-  const ma = location.hash.match(/^#\/approfondimenti\/([\w-]+)(?:\/([\w-]+))?/), mm = /^#\/mappa\/cerchi/.test(location.hash), dd = /^#\/dantedi(\/|$)/.test(location.hash), hubm = /^#\/approfondimenti\/?$/.test(location.hash);
-  if ((ma && APPR_OF[ma[1]]) || mm || dd || hubm) {
-    const p = hubm ? { type: 'hub' } : dd ? { type: 'dantedi' } : mm ? { type: 'cerchi' } : { type: 'appr', id: ma[1], sec: ma[2] || null };
+  const ma = location.hash.match(/^#\/approfondimenti\/([\w-]+)(?:\/([\w-]+))?/), mm = /^#\/mappa\/cerchi/.test(location.hash), dd = /^#\/dantedi(\/|$)/.test(location.hash), rm = location.hash.match(/^#\/ricorrenze\/([a-z]+)\/?$/), rid = rm && RIC_OF(rm[1]) ? rm[1] : null, hubm = /^#\/scopri\/?$/.test(location.hash), stm = location.hash.match(/^#\/(?:studio(?:\/(riassunti|letture|citazioni)(?:\/([\w-]+))?)?|approfondimenti)\/?$/);
+  if ((ma && APPR_OF[ma[1]]) || mm || dd || rid || hubm || stm) {
+    const p = stm ? stuPage(stm[1] === 'riassunti' ? '' : stm[1], stm[2]) : hubm ? { type: 'hub' } : rid ? { type: 'dantedi', id: rid } : dd ? { type: 'dantedi' } : mm ? { type: 'cerchi' } : { type: 'appr', id: ma[1], sec: ma[2] || null };
     if (!isHome || !subpage || subpage.type !== p.type || subpage.id !== p.id || !$('#app').children.length) {
       if (isHome && !subpage) homeY = scrollY;
       closeDrawer(true); sel = null; stack = []; subpage = p; isHome = true; mount();
@@ -2228,8 +2464,9 @@ function gotoVerse(v, opts) {
   selectTerz(t.n, Object.assign({ verse: v, scroll: true, flash: true }, opts || {}));
 }
 function anchorTerz() { const ref = scrollY + innerHeight * .4; let a = null; LAY.terz.forEach(t => { if (t.top <= ref) a = t; }); return a; }
-function showView(v) { prefs.view = v; applyPrefs(); layout(); onScroll(); }
+function showView(v) { if (v === 'riass' && isLive()) stuSeen(key()); prefs.view = v; applyPrefs(); layout(); onScroll(); }
 function setView(v) {
+  if (v === 'riass' && isLive()) stuSeen(key());
   if (v === prefs.view) return;
   const viaR = v === 'riass' || prefs.view === 'riass';   /* da/verso il riassunto si mantiene la tappa, non la terzina */
   let ep = null; if (viaR) { const ref = scrollY + innerHeight * .4; LAY.eps.forEach(e => { if (e.top <= ref) ep = e.el; }); }
@@ -2604,11 +2841,12 @@ function resumeAt() {
 function renderSettings() {
   const ks = Object.keys(PROG.cantos).filter(k => isLiveKey(k) && (started(pe(k)) || (pe(k).extra || []).length));
   let h = '<div class="set"><div class="tm-top"><div><h2>Impostazioni</h2><p>' + (hasUser() ? 'La lettura è salvata nel tuo profilo e ti segue su ogni dispositivo.' : 'La lettura viene ricordata solo in questo browser.') + '</p></div><button class="ib" data-act="closemodal" aria-label="Chiudi"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
+    '<div class="set-row set-narrow"><div><b>Tema</b><small>L\'aspetto del sito: chiaro o scuro.</small></div><div class="set-btns" role="group" aria-label="Tema">' + [['light', 'Chiaro'], ['dark', 'Scuro']].map(t => '<button class="chip" data-act="settheme" data-arg="' + t[0] + '" aria-pressed="' + (prefs.theme === t[0]) + '">' + t[1] + '</button>').join('') + '</div></div>' +
     (hasUser()
-      ? '<div class="set-row"><div><b>Profilo: ' + esc(USER.name) + '</b><small id="syncTxt">' + statusText() + '</small></div><button class="btn" data-act="user">Cambia utente</button></div>'
+      ? '<div class="set-row"><div><b>Profilo:' + esc(USER.name) + '</b><small id="syncTxt">' + statusText() + '</small></div><button class="btn" data-act="user">Cambia utente</button></div>'
       : '<div class="set-row"><div><b>Salva su tutti i dispositivi</b><small>Scegli o crea un profilo, senza password: i progressi ti seguono dal PC al telefono.</small></div><button class="btn pri" data-act="user">Scegli utente</button></div>') +
     '<div class="set-row"><div><b>Riprendi automaticamente</b><small>Aprendo un canto ti porta subito al segnalibro o all\'ultimo verso letto, senza chiedere.</small></div><button class="chip" role="switch" aria-checked="' + prefs.autoresume + '" aria-pressed="' + prefs.autoresume + '" data-act="autoresume">' + (prefs.autoresume ? 'Attiva' : 'Disattiva') + '</button></div>' +
-    '<div class="set-row set-narrow"><div><b>Aspetto e aiuto</b><small>Tema chiaro o scuro, scorciatoie da tastiera.</small></div><div class="set-btns"><button class="btn" data-act="theme">Cambia tema</button><button class="btn" data-act="help">Scorciatoie</button></div></div>' +
+    '<div class="set-row set-narrow"><div><b>Scorciatoie da tastiera</b><small>L\'elenco dei comandi, per chi usa una tastiera.</small></div><button class="btn" data-act="help">Scorciatoie</button></div>' +
     '<div class="set-sec"><h3>I tuoi progressi</h3>' + (ks.length ? '<ul class="set-list">' + ks.map(k => { const e = pe(k); return '<li><button data-act="resume" data-arg="' + k + '"><b>' + esc(nomeCanto(k)) + '</b><span>' + (isDone(e) ? 'Letto' : pctOf(e) + '% \u00b7 verso ' + resumeVerse(e)) + (e.mark ? ' \u00b7 con segnalibro' : '') + '</span></button></li>'; }).join('') + '</ul>' : '<p class="set-none">Ancora nessun canto iniziato.</p>') + '</div>' +
     '<div class="set-row"><div><b>Azzera progressi</b><small>Cancella posizioni, percentuali, segnalibri e canti letti. Non si può annullare.</small></div><button class="btn" data-act="resetprog">Azzera progressi</button></div>' +
     (hasUser() && lockOf(USER.name) ? '<div class="set-row"><div><b>Backup del profilo</b><small>Scarica i progressi in un file JSON, oppure ripristinali da un backup salvato.</small></div><div class="set-btns"><button class="btn" data-act="bakexp">Esporta backup</button><button class="btn" data-act="bakimp">Importa backup</button></div></div>' : '') +
@@ -2626,7 +2864,7 @@ const splitArg = a => { const i = String(a).indexOf(':'); return i < 0 ? [null, 
 function runAct(act, arg, el) {
   switch (act) {
     case 'home': hideModal(); goHome(subpage ? { restore: true } : undefined); break;
-    case 'apr': { const pa = splitArg(arg === undefined ? '' : String(arg).replace('/', ':')); openPage({ type: 'appr', id: pa[0] || pa[1], sec: pa[0] ? pa[1] : null }); break; }
+    case 'apr': { if (subpage && !inAppr()) STU.da = subpage.type === 'studio' ? subpage.tab : ''; const pa = splitArg(arg === undefined ? '' : String(arg).replace('/', ':')); openPage({ type: 'appr', id: pa[0] || pa[1], sec: pa[0] ? pa[1] : null }); break; }
     case 'cerchi': openPage({ type: 'cerchi' }); break;
     case 'cammino': window.open('mappe/cammino-inferno.html', '_blank', 'noopener'); break;
     case 'gosec': goSec(arg); break;
@@ -2646,7 +2884,7 @@ function runAct(act, arg, el) {
     case 'mark': toggleMark(+arg || curTerz(), false); break;
     case 'markx': toggleMark(+arg || curTerz(), true); break;
     case 'readtoggle': toggleRead(arg || key()); break;
-    case 'settings': renderSettings(); showModal('mSet'); break;
+    case 'settings': renderSettings(); showModal('mSet'); $('#setBox').scrollTop = 0; break;
     case 'user': hideModal(); openWho(); loadWho(); break;
     case 'userdel': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } deleteUser(); break;
     case 'bakexp': exportBackup(); break;
@@ -2666,6 +2904,7 @@ function runAct(act, arg, el) {
     case 'help': hideModal(); showModal('mHelp'); break;
     case 'closemodal': hideModal(); break;
     case 'theme': prefs.theme = prefs.theme === 'dark' ? 'light' : 'dark'; applyPrefs(); break;
+    case 'settheme': prefs.theme = arg; applyPrefs(); break;
     case 'names': prefs.names = !prefs.names; applyPrefs(); toast(prefs.names ? 'Nomi evidenziati' : 'Nomi non evidenziati'); break;
     case 'size': { const a = prefs.size, s = clamp(a + 2 * (+arg), 14, 32); if (s !== a) { const an = anchorTerz(); const off = an ? hostOf(an.el).getBoundingClientRect().top : 0; prefs.size = s; applyPrefs(); layout(); if (an) window.scrollTo({ top: hostOf(an.el).getBoundingClientRect().top + scrollY - off, behavior: 'instant' }); onScroll(); } toast('Testo ' + prefs.size + ' px'); break; }
     case 'view': setView(arg); break;
@@ -2697,8 +2936,16 @@ function runAct(act, arg, el) {
       s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 130, behavior: behavior() }); }); break; }
     case 'rsgo': showView('testo'); runAct('ep', arg); break;
     case 'time': hideModal(); openTime(); break;
-    case 'scopri': hideModal(); if (inHub()) window.scrollTo({ top: 0, behavior: behavior() }); else openPage({ type: 'hub' }); break;
-    case 'dantedi': hideModal(); openPage({ type: 'dantedi' }); break;
+    case 'stugo': hideModal(); openPage(stuPage(arg)); break;
+    case 'su': openPage(stuPage(inAppr() ? STU.da : subpage.cit ? 'citazioni' : '')); break;
+    case 'stucant': STU.cit = arg; STU.i[arg] = 0; openPage(stuPage('citazioni')); break;
+    case 'stucit': openPage(stuPage('citazioni', arg)); break;
+    case 'stustep': { const d = $('#deck'); d && d.scrollBy({ left: +arg * (d.children[0].offsetWidth + 12), behavior: behavior() }); break; }
+    case 'stupeek': stuPeek(arg); break;
+    case 'stupad': stuPad(arg); break;
+    case 'scopri': case 'studio': { hideModal(); const t = act === 'studio' ? 'studio' : 'hub';
+      if (subpage && subpage.type === t && !subpage.tab) window.scrollTo({ top: 0, behavior: behavior() }); else openPage(t === 'studio' ? stuPage() : { type: t }); break; }
+    case 'dantedi': hideModal(); openPage({ type: 'dantedi', id: arg || undefined }); break;
     case 'galleria': hideModal(); if (!inGal()) openPage(galPage()); else window.scrollTo({ top: 0, behavior: behavior() }); break;
     case 'gtab': if (subpage.tab !== arg) galNav({ tab: arg }); break;
     case 'gset': if (subpage.set !== arg) galNav({ set: arg }); break;
@@ -2744,7 +2991,7 @@ document.addEventListener('keydown', e => {
     if (document.body.classList.contains('sheet-open')) { runAct('sheet'); return; }
     if (document.body.classList.contains('drawer-open')) { closeDrawer(); return; }
     if (subpage && $('#apr') && $('#apr').classList.contains('toc-open')) { $('#apr').classList.remove('toc-open'); return; }
-    if (subpage && !typing) { if (inChild()) runAct('scopri'); else goHome({ restore: true }); return; }
+    if (subpage && !typing) { if (inChild()) runAct(parentOf()); else goHome({ restore: true }); return; }
     return;
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); runAct('search'); return; }
@@ -2769,7 +3016,8 @@ document.addEventListener('keydown', e => {
     case 'h': goHome(); break;
     case 'g': runAct('map'); break;
     case 'v': runAct('time'); break;
-    case 'a': runAct('scopri'); break;
+    case 'a': runAct('studio'); break;
+    case 's': runAct('scopri'); break;
     case 'm': goSec('h-map'); break;
     case 'i': runAct('galleria'); break;
     case 't': runAct('theme'); break;
@@ -3036,6 +3284,14 @@ if (!$('#app').children.length) mount();
 renderAv();
 if (USER === null) { openWho(); loadWho(); }
 else if (hasUser()) { lastSent = SYNC.dirty ? '' : JSON.stringify(docNow()); pull(); }
+/* mostra la barra se lo spazio libero (lente compresa) basta per almeno 180px di campo */
+function fitSearch() {
+  const top = $('.top'), sp = $('.top .sp'), lens = $('.top > .ib[data-act="search"]');
+  const free = sp.getBoundingClientRect().width + (lens.offsetWidth ? lens.offsetWidth + parseFloat(getComputedStyle(top).columnGap || 0) : 0);
+  top.classList.toggle('has-sb', free >= 196);
+}
+if (window.ResizeObserver) new ResizeObserver(() => requestAnimationFrame(fitSearch)).observe($('.top .sp'));
+fitSearch();
 })();
 </script>
 </body>
