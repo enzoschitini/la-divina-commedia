@@ -1,0 +1,130 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Già veggia, per mezzul perdere o lulla,",
+        "com'io vidi un, così non si pertugia,",
+        "rotto dal mento infin dove si trulla..."
+      ],
+      "testo": "Già veggia, per mezzul perdere o lulla,\ncom'io vidi un, così non si pertugia,\nrotto dal mento infin dove si trulla...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 22,
+        "a": 24
+      },
+      "terzina": 8,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 23,
+          "tipo": "replace",
+          "epigrafe": "com'io",
+          "testo_verso": "com’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 24,
+          "tipo": "replace",
+          "epigrafe": "trulla...",
+          "testo_verso": "trulla."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...rimembriti di Pier da Medicina,",
+        "se mai torni a veder lo dolce piano",
+        "che da Vercelli a Marcabò dichina...\""
+      ],
+      "testo": "\"...rimembriti di Pier da Medicina,\nse mai torni a veder lo dolce piano\nche da Vercelli a Marcabò dichina...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 73,
+        "a": 75
+      },
+      "terzina": 25,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "\"...rimembriti",
+          "testo_verso": "rimembriti"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "dichina...\"",
+          "testo_verso": "dichina."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Oh quanto mi pareva sbigottito",
+        "con la lingua tagliata ne la strozza",
+        "Curïo, ch'a dir fu così ardito! ..."
+      ],
+      "testo": "Oh quanto mi pareva sbigottito\ncon la lingua tagliata ne la strozza\nCurïo, ch'a dir fu così ardito! ...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 100,
+        "a": 102
+      },
+      "terzina": 34,
+      "verifica": {
+        "similarita": 0.987,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 102,
+          "tipo": "replace",
+          "epigrafe": "Curïo, ch'a",
+          "testo_verso": "Curio, ch’a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 102,
+          "tipo": "delete",
+          "epigrafe": "...",
+          "testo_verso": ""
+        }
+      ]
+    }
+  ]
+}

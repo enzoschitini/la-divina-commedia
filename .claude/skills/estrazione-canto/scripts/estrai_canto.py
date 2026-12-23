@@ -52,6 +52,9 @@ SEZIONI_FISSE = {
 }
 NOME2CHIAVE = {v.lower(): k for k, v in SEZIONI_FISSE.items()}
 NOME2CHIAVE_ESATTO = {v: k for k, v in SEZIONI_FISSE.items()}
+# refusi noti nelle intestazioni della fonte (es. Inferno XXXIII)
+NOME2CHIAVE["intepretazione complessiva"] = "interpretazione"
+NOME2CHIAVE_ESATTO["Intepretazione complessiva"] = "interpretazione"
 RE_HASH = re.compile(r"^#{1,6}\s+(.*\S)\s*$")
 RE_EPISODIO = re.compile(r"^(.*?\S)\s*\((\d+)\s*[-–]\s*(\d+)\)\s*$")
 RE_TITOLO = re.compile(r"^(\w+),?\s+Canto\s+([IVXLC]+)\s*$")

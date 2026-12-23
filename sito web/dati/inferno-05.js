@@ -1822,13 +1822,65 @@ window.CANTI["inferno-5"] = {
   "Dante non intende affatto risarcire i due amanti clandestini della loro morte, né giustificare in alcun modo il loro peccato, ma piuttosto mettere in guardia tutti i lettori dai rischi insiti nella letteratura di argomento amoroso. Francesca, infatti, è una donna colta, esperta di letteratura: cita indirettamente Guinizelli e lo stesso Dante, dei quali riprende alcuni versi nella famosa anafora Amor... amor... amor, nonché le leggi del De amore di A. Cappellano, testo notissimo nel Medioevo e base teorica della lirica provenzale.Il suo amore con Paolo è nato per una reciproca attrazione fisica e l'occasione è venuta proprio dalla lettura di un libro, il romanzo cortese di Lancillotto e Ginevra (che Dante sicuramente non conosceva direttamente, ma attraverso qualche volgarizzamento tardo). La loro colpa non è tanto di essersi innamorati, ma di aver messo in pratica il comportamento peccaminoso dei due personaggi letterari; hanno scambiato la letteratura con la vita e ciò ha causato la loro irrevocabile dannazione.",
   "La pietà provata da Dante verso di loro non è dunque una generica compassione né la riabilitazione del loro amore clandestino (errata è dunque l'interpretazione dei critici romantici, come De Sanctis), ma è il turbamento angoscioso di uno scrittore che prende coscienza della pericolosità della poesia amorosa da lui prodotta in passato. Non è del resto un caso che una lussuriosa sia il primo dannato descritto da Dante, mentre gli ultimi penitenti del Purgatorio (Canto XXVI) saranno Guido Guinizelli e Arnaut Daniel, condannati proprio in quanto poeti amorosi."
  ],
- "senso": [],
+ "senso": [
+  "Il Canto V è il primo dell'Inferno che mostra la pena di una categoria di dannati, e **Francesca** è il primo peccatore a dialogare con Dante. Sulla soglia c'è anche una figura demoniaca, **Minosse**, il giudice dei dannati: mostruoso e animalesco, con la lunga coda che avvolge intorno a sé per indicare il luogo di destinazione, è una bizzarra parodia della giustizia divina. Del re saggio e giusto del mito classico, e della dignità che aveva in Virgilio, resta solo un esecutore della volontà di Dio.",
+  "La bufera incessante che trascina i lussuriosi simboleggia la forza della passione a cui non seppero opporsi in vita: sono i *«peccator carnali, che la ragion sommettono al talento»*. Le similitudini con gli uccelli (stornelli, gru, colombe) riprendono immagini consuete nella poesia amorosa, e le colombe in particolare appartenevano al corteo di Venere. Anche i dannati indicati da Virgilio vengono quasi tutti dalla letteratura o dal mito, e le *«donne antiche e ' cavalieri»* richiamano il ciclo arturiano.",
+  "Il tema centrale è infatti la letteratura amorosa, che Dante condanna come possibile fonte di peccato per chi è indotto a mettere in pratica ciò che legge. Il poeta, che ne era stato avido lettore e autore, si sente coinvolto in prima persona: per questo capisce senza spiegazioni chi sono i dannati di questo Cerchio ed è preso da turbamento fin dall'inizio dell'incontro. Francesca è una donna colta: la sua anafora *«Amor... Amor... Amor»* riprende versi di Guinizelli e dello stesso Dante, oltre alle regole del *De amore* di Andrea Cappellano. La colpa sua e di Paolo non è tanto essersi innamorati, quanto avere imitato Lancillotto e Ginevra, scambiando la letteratura con la vita.",
+  "La pietà di Dante non è quindi una semplice compassione, né una riabilitazione di quell'amore clandestino, come vollero alcuni critici romantici: è l'angoscia di uno scrittore che prende coscienza della pericolosità della poesia amorosa da lui composta in passato. Lo svenimento finale, *«E caddi come corpo morto cade»*, chiude l'episodio su questo turbamento."
+ ],
  "riassunto": {
   "intro": [
-   "Ingresso nel II Cerchio. Incontro con Minosse. La pena dei lussuriosi; i morti violentemente per amore. Incontro con Paolo e Francesca."
+   "Siamo nella sera di venerdì 8 aprile del 1300 (secondo un'altra datazione, il 25 marzo). **Dante** e **Virgilio** lasciano il Limbo e scendono nel secondo Cerchio, meno ampio del primo ma pieno di un dolore molto più grande. Qui sono puniti i lussuriosi, che in vita sottomisero la ragione al desiderio e ora sono trascinati senza tregua da una bufera infernale."
   ],
-  "tappe": [],
-  "chiusa": []
+  "tappe": [
+   {
+    "n": 1,
+    "titolo": "Minosse sulla soglia",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "All'ingresso del Cerchio **Minosse** ringhia e giudica le anime, che gli confessano tutto: si avvolge la coda intorno al corpo tante volte quanti sono i Cerchi che il dannato deve scendere. Vedendo un vivo, ammonisce Dante a non fidarsi di chi lo guida, perché uscire dall'Inferno non è facile come entrarvi. Virgilio lo zittisce ricordandogli che il viaggio è voluto da Dio."
+     }
+    ],
+    "episodio": 1
+   },
+   {
+    "n": 2,
+    "titolo": "La bufera dei lussuriosi",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "In un luogo privo di luce, che mugghia come il mare in tempesta, il vento sbatte le anime da ogni parte, senza speranza di riposo né di una pena minore; davanti alla «rovina» gridano, piangono e bestemmiano Dio. Volano come stornelli in una larga schiera, mentre un'altra schiera, quella dei morti per amore, avanza in lunga fila come le gru. Virgilio ne indica i nomi, tra cui **Semiramide**, **Didone**, **Cleopatra**, Elena, Achille, Paride e Tristano, e Dante, colpito dalla pietà, quasi si smarrisce."
+     }
+    ],
+    "episodio": 2
+   },
+   {
+    "n": 3,
+    "titolo": "L'incontro con Paolo e Francesca",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "Dante vuole parlare con due anime che volano insieme e, col consenso di Virgilio, le chiama con affetto: si avvicinano come colombe al dolce nido. Parla solo **Francesca**, che ringrazia il poeta per la sua pietà, ricorda di essere nata a Ravenna e racconta, ripetendo tre volte la parola «Amor», il legame che ancora la unisce a **Paolo** e che portò entrambi alla stessa morte. La Caina, la zona dei traditori dei parenti, attende il loro uccisore."
+     }
+    ],
+    "episodio": 3
+   },
+   {
+    "n": 4,
+    "titolo": "Il libro galeotto e lo svenimento",
+    "blocchi": [
+     {
+      "tipo": "p",
+      "testo": "Dante resta a lungo a capo chino, poi chiede a Francesca come nacque il loro amore. Lei risponde che nulla è più doloroso che ricordare la felicità nella miseria, poi racconta: un giorno leggevano per diletto di Lancillotto e Ginevra e, giunti al bacio dei due amanti, Paolo la baciò tutto tremante; il libro fece da «Galeotto», e quel giorno non lessero oltre. Mentre lei parla, Paolo piange, e Dante, sopraffatto dal turbamento, cade svenuto come un corpo morto."
+     }
+    ],
+    "episodio": 4
+   }
+  ],
+  "chiusa": [
+   "La storia di Paolo e Francesca, legata a un adulterio che i lettori del tempo dovevano conoscere e che finì con l'uccisione dei due amanti per mano di Gianciotto Malatesta, diventa per Dante un monito sui rischi della letteratura amorosa. La pietà che lo travolge non cancella la condanna."
+  ]
  },
  "link_esterni": [
   {

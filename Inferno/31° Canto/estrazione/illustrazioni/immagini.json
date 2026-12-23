@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      368,
+      392
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1174342.jpg?235",
+      "didascalia": "W. Blake, Anteo depone Dante e Virgilio",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        368,
+        372
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-anteo-depone-dante-virgilio.jpg",
+        "width": 234,
+        "height": 338,
+        "size_bytes": 26917,
+        "sha256": "1791e0627cd8161799e473f86182f1c51a261c96a4b5a7bdda8acc47016e3121",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4785908.jpg?180",
+      "didascalia": "G. Stradano, I giganti (1587)",
+      "alt": "Picture",
+      "sezione": "I giganti. Incontro con Nembrod (34-66)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        373,
+        377
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "I giganti. Incontro con Nembrod"
+      },
+      "sezione_pagina": "I giganti. Incontro con Nembrod",
+      "aggiunti": {
+        "file": "02_stradano-giganti-1587.jpg",
+        "width": 180,
+        "height": 227,
+        "size_bytes": 13045,
+        "sha256": "cba381146ceda8c047f6dd92f3110882940f124da9974eb3a5838625803893f0",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450617.jpg",
+      "didascalia": "G. Doré, Fialte",
+      "alt": "Picture",
+      "sezione": "Parole incomprensibili di Nembrod (67-81)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        378,
+        382
+      ],
+      "riga_didascalia_nel_testo": 35,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Parole incomprensibili di Nembrod"
+      },
+      "sezione_pagina": "Parole incomprensibili di Nembrod",
+      "aggiunti": {
+        "file": "03_dore-fialte.jpg",
+        "width": 259,
+        "height": 188,
+        "size_bytes": 27165,
+        "sha256": "abf87bff0f4598525d4f2816fee7c1ac137fcdd81eeafd3d836dd70ad299099d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450656.jpg",
+      "didascalia": "G. Doré, Anteo",
+      "alt": "Picture",
+      "sezione": "Il gigante Anteo. Discorso di Virgilio (112-145)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        383,
+        387
+      ],
+      "riga_didascalia_nel_testo": 44,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Il gigante Anteo. Discorso di Virgilio"
+      },
+      "sezione_pagina": "Il gigante Anteo. Discorso di Virgilio",
+      "aggiunti": {
+        "file": "04_dore-anteo.jpg",
+        "width": 199,
+        "height": 233,
+        "size_bytes": 23803,
+        "sha256": "28826bc3ad7d24799a73ffe0258e4ed3f5dd0ccdb96180fbfd77460f34c64870",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6299946.jpg?218",
+      "didascalia": "La pigna di San Pietro, a Roma",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        388,
+        392
+      ],
+      "riga_didascalia_nel_testo": 56,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "05_la-pigna-di-san-pietro-roma.jpg",
+        "width": 218,
+        "height": 290,
+        "size_bytes": 20514,
+        "sha256": "76d0a6c56bd9732a2dee45905a8303f468263954a7a8ac4b9a6dfe8edd5e07a1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

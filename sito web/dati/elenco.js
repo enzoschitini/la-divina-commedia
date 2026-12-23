@@ -136,6 +136,41 @@ window.ELENCO_CANTI = [
   "titolo": "Guido da Montefeltro"
  },
  {
+  "key": "inferno-28",
+  "file": "dati/inferno-28.js",
+  "titolo": "Maometto e Bertram del Bornio"
+ },
+ {
+  "key": "inferno-29",
+  "file": "dati/inferno-29.js",
+  "titolo": "Geri del Bello e gli alchimisti"
+ },
+ {
+  "key": "inferno-30",
+  "file": "dati/inferno-30.js",
+  "titolo": "Mastro Adamo e Sinone"
+ },
+ {
+  "key": "inferno-31",
+  "file": "dati/inferno-31.js",
+  "titolo": "I giganti"
+ },
+ {
+  "key": "inferno-32",
+  "file": "dati/inferno-32.js",
+  "titolo": "Bocca degli Abati"
+ },
+ {
+  "key": "inferno-33",
+  "file": "dati/inferno-33.js",
+  "titolo": "Il conte Ugolino"
+ },
+ {
+  "key": "inferno-34",
+  "file": "dati/inferno-34.js",
+  "titolo": "Lucifero e le stelle"
+ },
+ {
   "key": "purgatorio-1",
   "file": "dati/purgatorio-01.js",
   "titolo": "Il custode della libertà"

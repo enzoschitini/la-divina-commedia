@@ -92,6 +92,16 @@ E Virgilio gli risponde: «Qui ci sono gli eresiarchi — i capi e fondatori del
 
 Detto questo, Virgilio si volge verso destra, e Dante lo segue, camminando insieme a lui tra i luoghi di quel martirio, le tombe infuocate e gli alti spalti — le imponenti mura fortificate — della città di Dite. Anche questo canto, come il precedente, si chiude prima che l'episodio sia concluso: lascia i due poeti in cammino tra i sepolcri e rimanda al canto seguente l'incontro con Farinata — quell'incontro che forse il lettore, non meno di Dante stesso, si aspettava di trovare proprio qui.
 
+---
+
+## Il senso del canto
+
+Il canto è la necessaria conclusione del precedente, che si era chiuso nell'attesa dell'aiuto preannunciato da Virgilio: si svolge tra le mura di Dite, dove i diavoli e le Furie si oppongono al viaggio di Dante, e il sesto Cerchio, dove sono puniti gli eresiarchi con i loro seguaci. Il passaggio ha un peso particolare, perché la città segna il confine tra l'Alto e il Basso Inferno. Il tema dominante è l'insufficienza della sola ragione: Virgilio esita, lascia una frase a metà, è messo implicitamente in dubbio dal discepolo, e davanti all'ostacolo può soltanto aspettare. A vincere la resistenza dei demoni è un inviato del Cielo, segno che per superare gli ostacoli del peccato occorre il soccorso della Grazia divina, e che il viaggio di Dante non può essere impedito perché è voluto dall'alto.
+
+È a questo significato che sembra rimandare l'appello al lettore, invitato a cercare «la dottrina che s'asconde / sotto 'l velame de li versi strani»: non è del tutto chiaro a che cosa Dante voglia alludere, ma l'interpretazione più probabile legge la scena come una sorta di sacra rappresentazione del soccorso divino. Il simbolismo si nutre insieme di mitologia classica e di tradizione biblica: le Furie e Medusa sono antiche divinità infernali trasformate in demoni, Teseo ed Ercole richiamano lo schema dell'eroe che sconfigge il mostro, e il messo vince la ribellione dei diavoli come l'arcangelo Michele sconfisse Lucifero. Fitti sono anche i rimandi letterari: l'episodio di Eritone si ispira al *Bellum civile* di Lucano, la fuga delle anime come rane davanti alla biscia alle *Metamorfosi* di Ovidio, mentre il fragore che annuncia il messo sembra venire dagli Atti degli Apostoli e l'immagine del vento che abbatte gli alberi dal profeta Ezechiele.
+
+La costruzione procede dalla tensione alla quiete: all'attesa angosciosa al buio seguono l'apparizione improvvisa delle Furie, il fracasso che scuote le due sponde dello Stige e infine l'apertura della porta con una semplice verghetta, dopo la quale i poeti entrano «sanz'alcuna guerra». Il nuovo paesaggio, una distesa di tombe infuocate, prepara il canto seguente: lì si chiarirà il contrappasso degli epicurei e avverrà l'incontro con Farinata, che Dante e forse anche il lettore si aspettavano già qui.
+
 ## Riassunto
 
 ---
@@ -110,11 +120,11 @@ Dante chiede se sia mai accaduto che un'anima del Limbo scendesse fino in fondo 
 
 Sulla cima infuocata di una torre appaiono improvvisamente tre figure femminili insanguinate, cinte di serpenti: sono le **Erinni** (Furie), ancelle di Proserpina. Virgilio le nomina una per una:
 
-- **Megera**, a sinistra;
-- **Aletto**, a destra, quella che piange;
-- **Tesifone**, al centro.
+   - **Megera**, a sinistra;
+   - **Aletto**, a destra, quella che piange;
+   - **Tesifone**, al centro.
 
-Le Furie si percuotono il petto gridando e minacciano di far venire **Medusa** per pietrificare Dante, rammaricandosi di non aver punito allo stesso modo **Teseo**, altro vivo disceso agli Inferi. Virgilio, allarmato, volta Dante con le proprie mani e gli copre gli occhi sovrapponendo i propri palmi ai suoi; in questo punto l'autore si rivolge direttamente al lettore, invitandolo a cercare la dottrina nascosta sotto il velo dei versi — il segno che la sola ragione umana non basta contro certi ostacoli del peccato, ed è necessario l'intervento della Grazia divina.
+   Le Furie si percuotono il petto gridando e minacciano di far venire **Medusa** per pietrificare Dante, rammaricandosi di non aver punito allo stesso modo **Teseo**, altro vivo disceso agli Inferi. Virgilio, allarmato, volta Dante con le proprie mani e gli copre gli occhi sovrapponendo i propri palmi ai suoi; in questo punto l'autore si rivolge direttamente al lettore, invitandolo a cercare la dottrina nascosta sotto il velo dei versi — il segno che la sola ragione umana non basta contro certi ostacoli del peccato, ed è necessario l'intervento della Grazia divina.
 
 **4. L'arrivo del messo celeste**
 

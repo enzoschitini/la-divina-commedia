@@ -348,3 +348,32 @@ Ma non si ferma lì. Più si legge con attenzione, più emergono altri livelli.
 C’è la riflessione sull’amore, sulla responsabilità, sulla libertà. C’è il modo in cui Francesca racconta e cerca di dare un senso a ciò che è successo. E c’è lo sguardo di Dante, che prova pietà ma non cancella il giudizio.
 
 La frase “Galeotto fu il libro e chi lo scrisse” diventa allora qualcosa di più di una spiegazione: è il punto in cui si vede chiaramente come gli esseri umani tendano a dare senso alle proprie azioni, a raccontarle in modo da renderle accettabili.
+
+---
+
+## Il senso del canto
+
+Il Canto V è il primo dell'Inferno che mostra la pena di una categoria di dannati, e **Francesca** è il primo peccatore a dialogare con Dante. Sulla soglia c'è anche una figura demoniaca, **Minosse**, il giudice dei dannati: mostruoso e animalesco, con la lunga coda che avvolge intorno a sé per indicare il luogo di destinazione, è una bizzarra parodia della giustizia divina. Del re saggio e giusto del mito classico, e della dignità che aveva in Virgilio, resta solo un esecutore della volontà di Dio.
+
+La bufera incessante che trascina i lussuriosi simboleggia la forza della passione a cui non seppero opporsi in vita: sono i *«peccator carnali, che la ragion sommettono al talento»*. Le similitudini con gli uccelli (stornelli, gru, colombe) riprendono immagini consuete nella poesia amorosa, e le colombe in particolare appartenevano al corteo di Venere. Anche i dannati indicati da Virgilio vengono quasi tutti dalla letteratura o dal mito, e le *«donne antiche e ' cavalieri»* richiamano il ciclo arturiano.
+
+Il tema centrale è infatti la letteratura amorosa, che Dante condanna come possibile fonte di peccato per chi è indotto a mettere in pratica ciò che legge. Il poeta, che ne era stato avido lettore e autore, si sente coinvolto in prima persona: per questo capisce senza spiegazioni chi sono i dannati di questo Cerchio ed è preso da turbamento fin dall'inizio dell'incontro. Francesca è una donna colta: la sua anafora *«Amor... Amor... Amor»* riprende versi di Guinizelli e dello stesso Dante, oltre alle regole del *De amore* di Andrea Cappellano. La colpa sua e di Paolo non è tanto essersi innamorati, quanto avere imitato Lancillotto e Ginevra, scambiando la letteratura con la vita.
+
+La pietà di Dante non è quindi una semplice compassione, né una riabilitazione di quell'amore clandestino, come vollero alcuni critici romantici: è l'angoscia di uno scrittore che prende coscienza della pericolosità della poesia amorosa da lui composta in passato. Lo svenimento finale, *«E caddi come corpo morto cade»*, chiude l'episodio su questo turbamento.
+
+## Riassunto
+
+---
+
+Siamo nella sera di venerdì 8 aprile del 1300 (secondo un'altra datazione, il 25 marzo). **Dante** e **Virgilio** lasciano il Limbo e scendono nel secondo Cerchio, meno ampio del primo ma pieno di un dolore molto più grande. Qui sono puniti i lussuriosi, che in vita sottomisero la ragione al desiderio e ora sono trascinati senza tregua da una bufera infernale.
+
+1. **Minosse sulla soglia**
+   All'ingresso del Cerchio **Minosse** ringhia e giudica le anime, che gli confessano tutto: si avvolge la coda intorno al corpo tante volte quanti sono i Cerchi che il dannato deve scendere. Vedendo un vivo, ammonisce Dante a non fidarsi di chi lo guida, perché uscire dall'Inferno non è facile come entrarvi. Virgilio lo zittisce ricordandogli che il viaggio è voluto da Dio.
+2. **La bufera dei lussuriosi**
+   In un luogo privo di luce, che mugghia come il mare in tempesta, il vento sbatte le anime da ogni parte, senza speranza di riposo né di una pena minore; davanti alla «rovina» gridano, piangono e bestemmiano Dio. Volano come stornelli in una larga schiera, mentre un'altra schiera, quella dei morti per amore, avanza in lunga fila come le gru. Virgilio ne indica i nomi, tra cui **Semiramide**, **Didone**, **Cleopatra**, Elena, Achille, Paride e Tristano, e Dante, colpito dalla pietà, quasi si smarrisce.
+3. **L'incontro con Paolo e Francesca**
+   Dante vuole parlare con due anime che volano insieme e, col consenso di Virgilio, le chiama con affetto: si avvicinano come colombe al dolce nido. Parla solo **Francesca**, che ringrazia il poeta per la sua pietà, ricorda di essere nata a Ravenna e racconta, ripetendo tre volte la parola «Amor», il legame che ancora la unisce a **Paolo** e che portò entrambi alla stessa morte. La Caina, la zona dei traditori dei parenti, attende il loro uccisore.
+4. **Il libro galeotto e lo svenimento**
+   Dante resta a lungo a capo chino, poi chiede a Francesca come nacque il loro amore. Lei risponde che nulla è più doloroso che ricordare la felicità nella miseria, poi racconta: un giorno leggevano per diletto di Lancillotto e Ginevra e, giunti al bacio dei due amanti, Paolo la baciò tutto tremante; il libro fece da «Galeotto», e quel giorno non lessero oltre. Mentre lei parla, Paolo piange, e Dante, sopraffatto dal turbamento, cade svenuto come un corpo morto.
+
+La storia di Paolo e Francesca, legata a un adulterio che i lettori del tempo dovevano conoscere e che finì con l'uccisione dei due amanti per mano di Gianciotto Malatesta, diventa per Dante un monito sui rischi della letteratura amorosa. La pietà che lo travolge non cancella la condanna.

@@ -110,6 +110,16 @@ Cioè: quando un giorno si troverà davanti a Beatrice, colei i cui begli occhi 
 
 Infine Virgilio volta a sinistra. I due poeti lasciano il muro della città di Dite e imboccano un sentiero che scende verso l'orlo interno del cerchio, dirigendosi verso il centro. E da laggiù comincia a salire fino a loro un puzzo tremendo, insopportabile — il *"lezzo"* che si leva dal Settimo Cerchio, quello sottostante, dove sono puniti i violenti, e verso il quale ora sono diretti.
 
+---
+
+## Il senso del canto
+
+Il canto si svolge nel sesto Cerchio, tra le tombe infuocate degli eretici, e ha per protagonista assoluto Farinata degli Uberti, il capo ghibellino che si erge dal sepolcro come un gigante, pieno di disprezzo per tutto l'Inferno. Il suo colloquio con Dante è quasi interamente politico e ha il ritmo di un «contrasto», di uno scambio polemico di accuse: alla rivendicazione delle due cacciate dei Guelfi il poeta ribatte che i suoi seppero sempre tornare, e Farinata risponde per le rime profetizzandogli l'esilio. Eppure lo stesso uomo che resta tenacemente legato agli odi di parte, ormai privi di significato nell'aldilà, rivela anche il rimpianto per la sua città e il merito di averla difesa a viso aperto dalla distruzione.
+
+L'episodio di Cavalcante sembra una parentesi, ma è strettamente legato al tema principale. Avversari politici in vita, i due dannati sono entrambi epicurei e hanno una visione materiale dell'esistenza che esclude la dimensione trascendente: per questo nessuno dei due comprende le vere ragioni della propria dannazione. Cavalcante crede che il viaggio di Dante si compia per sola «altezza d'ingegno» e, frainteso il pronome ambiguo *cui* e quel verbo al passato, *ebbe*, si convince che il figlio Guido sia morto; Farinata riprende il discorso senza fare una piega, preoccupato solo di rintuzzare l'attacco dell'avversario. Sarà però lui a sciogliere l'equivoco, spiegando che i dannati vedono soltanto gli eventi lontani, mentre quelli imminenti o presenti restano per loro invisibili.
+
+La conclusione è la logica conseguenza di tutto il canto. Virgilio ricorda a Dante che sarà Beatrice a spiegargli il cammino della sua vita futura: la meta del viaggio è la grazia, non la sola conoscenza razionale. La filosofia da sola non basta a salvarsi, come dimostrano Epicuro, Federico II e il cardinale Ottaviano degli Ubaldini, destinati a essere chiusi per sempre nelle loro arche nel giorno del Giudizio, quel Giudizio che Virgilio evoca all'inizio del canto e al quale Farinata torna spiegando i limiti della preveggenza dei dannati.
+
 ## Riassunto
 
 ---
@@ -139,3 +149,5 @@ Dante chiede spiegazione di un dubbio: come mai i dannati prevedono il futuro (c
 **6. Il congedo e le parole di Virgilio**
 
 Farinata si ricala nella tomba e scompare. Turbato dalla profezia dell'esilio, Dante confida il proprio smarrimento a Virgilio, che lo esorta a ricordare bene quelle parole ostili, promettendogli che sarà **Beatrice**, un giorno, a rivelargli per intero il cammino della sua vita. Il canto si chiude con i due poeti che lasciano le mura di Dite dirigendosi verso il centro del cerchio, mentre comincia a salire un puzzo insopportabile dal settimo cerchio sottostante, quello dei violenti, verso cui sono ormai diretti.
+
+Il canto lascia Dante turbato da una profezia che solo Beatrice potrà chiarirgli fino in fondo, a conferma che la ragione da sola non basta a comprendere il proprio destino e a salvarsi. Il cammino prosegue verso il centro del cerchio, da dove sale il puzzo del settimo Cerchio, la prossima meta dei due poeti.

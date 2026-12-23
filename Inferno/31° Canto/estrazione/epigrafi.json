@@ -1,0 +1,130 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Dopo la dolorosa rotta, quando",
+        "Carlo Magno perdé la santa gesta,",
+        "non sonò sì terribilmente Orlando..."
+      ],
+      "testo": "Dopo la dolorosa rotta, quando\nCarlo Magno perdé la santa gesta,\nnon sonò sì terribilmente Orlando...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 16,
+        "a": 18
+      },
+      "terzina": 6,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "Orlando...",
+          "testo_verso": "Orlando."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "La faccia sua mi parea lunga e grossa",
+        "come la pina di San Pietro a Roma,",
+        "e a sua proporzione eran l'altre ossa..."
+      ],
+      "testo": "La faccia sua mi parea lunga e grossa\ncome la pina di San Pietro a Roma,\ne a sua proporzione eran l'altre ossa...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 58,
+        "a": 60
+      },
+      "terzina": 20,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 60,
+          "tipo": "replace",
+          "epigrafe": "l'altre ossa...",
+          "testo_verso": "l’altre ossa;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Così disse 'l maestro; e quelli in fretta",
+        "le man distese, e prese 'l duca mio,",
+        "ond'Ercule sentì già grande stretta..."
+      ],
+      "testo": "Così disse 'l maestro; e quelli in fretta\nle man distese, e prese 'l duca mio,\nond'Ercule sentì già grande stretta...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 130,
+        "a": 132
+      },
+      "terzina": 44,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 130,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 131,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 132,
+          "tipo": "replace",
+          "epigrafe": "ond'Ercule",
+          "testo_verso": "ond’Ercule"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 132,
+          "tipo": "replace",
+          "epigrafe": "stretta...",
+          "testo_verso": "stretta."
+        }
+      ]
+    }
+  ]
+}

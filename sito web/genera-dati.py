@@ -169,7 +169,12 @@ def genera(cfg, elenco_tutti):
                          'w': i['aggiunti']['width'], 'h': i['aggiunti']['height'],
                          'episodio': (i['episodio'] or {}).get('indice'), 'sezione': i.get('sezione_pagina')})
     video = []
-    for v in vid['video']:
+    # id YouTube non valido nella pagina di origine (es. Inferno XXXIV): il video non va sul sito
+    validi = [v for v in vid['video'] if re.fullmatch(r'[\w-]{11}', v['derivati']['id_youtube'] or '')]
+    scartati = {v['n'] for v in vid['video']} - {v['n'] for v in validi}
+    if scartati: print('AVVISO', key, 'video con id non valido esclusi:', sorted(scartati), file=sys.stderr)
+    for e in episodi: e['video'] = [n for n in e['video'] if n not in scartati]
+    for v in validi:
         ag = v.get('aggiunti') or {}; pg = v['pagina']; d = pg.get('descrizione') or {}
         desc = d.get('testo_in_risorse') or ' '.join(d.get('righe') or [])
         can = pg.get('canale_nella_pagina') or {}
@@ -197,7 +202,7 @@ def genera(cfg, elenco_tutti):
                      'cat': cat.get(s), 'pat': pat, 'cs': cs, 'versi': vt, 'parafrasi': pp, 'rimandi': rim.get(s, [])})
     rimandi_canti = [{'testo': r['testo'], 'url': r['url'], 'cantica': r['cantica'], 'canto': r['canto_numero'], 'romano': r['canto_romano']}
                      for r in pers['rimandi_a_canti']]
-    interp = [b.strip() for b in re.split(r'\n\s*\n', interp_raw) if b.strip() and not b.lstrip().startswith('#')]
+    interp = [b.strip() for b in re.split(r'\n+', interp_raw) if b.strip() and not b.lstrip().startswith('#')]
     appr_ed = edit.get('approfondimenti', {})
     approfondimenti = [dict({'titolo': k, 'testo': v}, **appr_ed.get(k, {})) for k, v in appr.items()]
     eta = (meta.get('eta_dante') or {}).get('valore')

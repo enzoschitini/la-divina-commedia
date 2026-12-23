@@ -30,13 +30,40 @@ Segnalibri, posizione, percentuali e canti letti si salvano nel browser (`localS
 
 Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LOCKS` in `index.html`: serve solo a evitare clic involontari) e, nelle impostazioni, offre «Esporta backup» (scarica i progressi in un file JSON) e «Importa backup» (ripristina da quel file, sostituendo i progressi attuali).
 
+## Navigazione
+
+- Quattro sezioni (pagine vere): Home, Scopri, Studio, Galleria. Da 1024 px in su sono nella barra in alto; sotto, in una barra a schede in basso (tema e scorciatoie passano nelle Impostazioni). La voce attiva la imposta `setNav()`. Cantiche e Cronologia sono finestre, non sezioni: si aprono dal selettore dei canti e dal pulsante con l'orologio, e non cambiano la voce attiva.
+- Home, nell'ordine: copertina di lettura, punto nel viaggio, continua a leggere (senza il canto già in copertina), Inferno, Purgatorio, Paradiso (due file di canti ciascuna, `carouselTwo`). La home contiene solo i canti e termina con il Paradiso: il resto si raggiunge da Scopri, Studio e Galleria.
+- Scopri (`#/scopri`, `renderHub()`): Dantedì, gioco, mappe, luoghi, personaggi. Studio (`#/studio`, `renderStudio()`): in cima l'ultimo riassunto aperto in questo browser (`localStorage`, chiave `dc-studio`), poi una fila di copertine per cantica (toccandone una si apre l'anteprima; «Vai al canto» apre il tastierino), le Letture e le Citazioni. «Tutte» apre `#/studio/letture` e `#/studio/citazioni` (schede da sfogliare; ogni citazione ha la sua schermata `#/studio/citazioni/<id>`). Le immagini sono le tavole Dell'Otto e le illustrazioni dei canti. L'elenco completo delle citazioni con ricerca resta in `#/approfondimenti/citazioni`.
+- Nell'intestazione, lo spazio libero ospita la barra «Cerca nella Commedia…» (`/`); se restano meno di 180 px circa torna la sola lente (`fitSearch()`).
+- Sulle copertine dei canti il contorno colorato indica solo ciò che è già letto (`isDone`): classe `letto`. Non usare `read` sulle card, è la classe della colonna di lettura.
+- «Indietro» ed `Esc` tornano a Studio dalle letture e dalle citazioni, a Scopri dalla mappa dei cerchi e dal Dantedì. Scorciatoie: `s` Scopri, `a` Studio, `m` mappe.
+
 ## Approfondimenti e mappe
 
 - `contenuti/notion/*.md`: i tre testi estratti da Notion (premesse, senso dell'opera, citazioni celebri), verbatim. `estrai-notion.py` li estrae; `indice.json` ne riassume titoli e parole.
 - `genera-approfondimenti.py` (solo libreria standard) li converte in `dati/approfondimenti.js` (`window.APPROFONDIMENTI`: sezioni, blocchi, citazioni, tempo di lettura). Per le citazioni usa anche `contenuti/notion/citazioni-canti.json` (generato da `genera-collegamenti-citazioni.py`): la citazione ha il link ai versi solo se il canto e' nel sito.
 - Dalla cartella `sito web`: `python genera-approfondimenti.py`. Rilancialo dopo ogni modifica ai .md o dopo aver aggiunto canti (rigenera prima `citazioni-canti.json`).
-- Il sito li mostra nella home (sezione «Approfondimenti»), nel lettore `#/approfondimenti/<id>` (indice, tempo di lettura, dimensione testo, ripresa dal punto lasciato: `localStorage`, chiave `dc-appr`) e nella ricerca. Le citazioni hanno filtro per cantica e ricerca.
+- Il sito li mostra in Studio, nel lettore `#/approfondimenti/<id>` (indice, tempo di lettura, dimensione testo, ripresa dal punto lasciato: `localStorage`, chiave `dc-appr`) e nella ricerca. Le citazioni hanno filtro per cantica e ricerca.
 - Non compaiono nel sito (restano nei .md): la nota dell'autore «AGGIUNGERE: ...» e le immagini `notion-file-block://`.
-- **Nuovo approfondimento**: copia il .md in `contenuti/notion/`, aggiungi una voce in `ELENCO` di `genera-approfondimenti.py` (id, file, tipo `testo`, titolo breve, sottotitolo) e rilancia lo script. Per mostrarne il titolo breve nelle card della home non serve toccare `index.html`; le etichette editoriali opzionali (`APPR_KICK`, `APPR_SHORT`) sono in `index.html`.
+- **Nuovo approfondimento**: copia il .md in `contenuti/notion/`, aggiungi una voce in `ELENCO` di `genera-approfondimenti.py` (id, file, tipo `testo`, titolo breve, sottotitolo) e rilancia lo script. Per mostrarne il titolo breve nelle card di Studio non serve toccare `index.html`; le etichette editoriali opzionali (`APPR_KICK`, `APPR_SHORT`) sono in `index.html`.
 - `mappe/cammino-inferno.html` (schermo intero, sempre scura: si apre in una nuova scheda dalla card «Il cammino dell'Inferno») e `mappe/cerchi-inferno.html` (mostrata in un iframe in `#/mappa/cerchi`, con link «Apri a schermo intero»). I due file sono originali e non vanno modificati.
-- Scorciatoie nuove: `a` (Approfondimenti), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
+- Scorciatoie nuove: `a` (Studio), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
+
+## Il gioco «La sfida dei tre regni»
+
+- File: `gioco.js`, `gioco.css`, `gioco-dati.js`. Si apre dal pulsante «Gioca» nella sezione Approfondimenti e nella pagina delle citazioni; funziona offline.
+- Usa le citazioni di `dati/approfondimenti.js`; `gioco-dati.js` aggiunge momento del viaggio, spiegazione breve e finali sbagliati. Se aggiungi una citazione, aggiungi lì le voci con lo stesso `id`.
+
+## Avvio in locale
+
+Doppio clic su `avvia-sito.bat` (nella radice del repository): accende un server su `http://localhost:8000/` e apre il browser. Serve Python; si chiude chiudendo la finestra. Se la porta 8000 è già in uso, apre solo il browser.
+
+## Tavole di Gabriele Dell'Otto
+
+Dalla cartella `sito web`: `python genera-dellotto.py`. Legge `Ars - Gabriele Dell'Otto/` (senza modificarla; esclusi i file `Gemini_Generated_Image_*` e `D8-ARS-*`), copia le tavole in `img/dellotto/` e scrive `dati/dellotto.js` (`window.DELLOTTO`, generato: non modificare a mano). I titoli si correggono nel dizionario `TITOLI` dello script. Le miniature (`img/dellotto/thumb/`) si creano solo se Pillow è installato; altrimenti la galleria usa i file interi.
+
+## Dantedì
+
+- In cima a Scopri la copertina apre la pagina `#/dantedi`. Disegno (SVG), testi e fonti sono in `index.html`, blocco «Dantedì»; non usa file né servizi esterni.
+- Il conto alla rovescia al 25 marzo si calcola dalla data del dispositivo quando la pagina viene disegnata: nessun anno da aggiornare.

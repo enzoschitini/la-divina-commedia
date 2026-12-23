@@ -1769,7 +1769,11 @@ window.CANTI["inferno-10"] = {
   "L'equivoco serve a chiarire che Cavalcante non comprende nulla del viaggio allegorico di Dante, essendo totalmente sordo a tutto ciò che riguarda la fede cristiana, la grazia e la salvezza rappresentate da Beatrice. Non meno sordo è Farinata, che riprende il colloquio interrotto senza fare una piega per quanto accaduto e si mostra ansioso solo di rintuzzare l'attacco politico di Dante, profetizzandogli l'esilio che lo attende di lì a pochi anni. Sarà lo stesso Farinata a sciogliere l'equivoco creatosi col compagno di pena, spiegando a Dante che i dannati possono prevedere solo gli eventi lontani, mentre quelli imminenti o presenti sono per loro invisibili.",
   "La conclusione del Canto è la logica conseguenza di questo discorso, con Virgilio che ricorda a Dante che sarà proprio Beatrice a spiegargli nel dettaglio la sua vita futura, quindi rammentando che la grazia, non la sola conoscenza razionale, è l'obiettivo del viaggio dantesco. Per l'ennesima volta viene ribadito che la sola filosofia razionale è insufficiente a salvarsi, come ben dimostra la presenza nel Cerchio di illustri pensatori quali Epicuro, Federico II, il cardinale Ottaviano degli Ubaldini, tutti destinati a essere chiusi in eterno nelle loro tombe infuocate il giorno del Giudizio, dopo essersi rivestiti delle loro carni (e il Giudizio viene citato da Virgilio in apertura di Canto come da Farinata in conclusione, a voler dire che la sentenza finale sarà implacabile con tutti quelli che pretendono di arrivare alla salvezza eterna solo per altezza d'ingegno)."
  ],
- "senso": [],
+ "senso": [
+  "Il canto si svolge nel sesto Cerchio, tra le tombe infuocate degli eretici, e ha per protagonista assoluto Farinata degli Uberti, il capo ghibellino che si erge dal sepolcro come un gigante, pieno di disprezzo per tutto l'Inferno. Il suo colloquio con Dante è quasi interamente politico e ha il ritmo di un «contrasto», di uno scambio polemico di accuse: alla rivendicazione delle due cacciate dei Guelfi il poeta ribatte che i suoi seppero sempre tornare, e Farinata risponde per le rime profetizzandogli l'esilio. Eppure lo stesso uomo che resta tenacemente legato agli odi di parte, ormai privi di significato nell'aldilà, rivela anche il rimpianto per la sua città e il merito di averla difesa a viso aperto dalla distruzione.",
+  "L'episodio di Cavalcante sembra una parentesi, ma è strettamente legato al tema principale. Avversari politici in vita, i due dannati sono entrambi epicurei e hanno una visione materiale dell'esistenza che esclude la dimensione trascendente: per questo nessuno dei due comprende le vere ragioni della propria dannazione. Cavalcante crede che il viaggio di Dante si compia per sola «altezza d'ingegno» e, frainteso il pronome ambiguo *cui* e quel verbo al passato, *ebbe*, si convince che il figlio Guido sia morto; Farinata riprende il discorso senza fare una piega, preoccupato solo di rintuzzare l'attacco dell'avversario. Sarà però lui a sciogliere l'equivoco, spiegando che i dannati vedono soltanto gli eventi lontani, mentre quelli imminenti o presenti restano per loro invisibili.",
+  "La conclusione è la logica conseguenza di tutto il canto. Virgilio ricorda a Dante che sarà Beatrice a spiegargli il cammino della sua vita futura: la meta del viaggio è la grazia, non la sola conoscenza razionale. La filosofia da sola non basta a salvarsi, come dimostrano Epicuro, Federico II e il cardinale Ottaviano degli Ubaldini, destinati a essere chiusi per sempre nelle loro arche nel giorno del Giudizio, quel Giudizio che Virgilio evoca all'inizio del canto e al quale Farinata torna spiegando i limiti della preveggenza dei dannati."
+ ],
  "riassunto": {
   "intro": [
    "È notte fonda, tra sabato 9 aprile e la domenica successiva dell'anno 1300 (secondo altri, il 26 marzo), anno del Giubileo. Il canto prosegue direttamente l'episodio iniziato nel canto precedente: siamo ancora dentro le mura di Dite, nel sesto cerchio, dove sono puniti gli eretici, in particolare gli epicurei che negarono l'immortalità dell'anima."
@@ -1842,7 +1846,9 @@ window.CANTI["inferno-10"] = {
     "episodio": 6
    }
   ],
-  "chiusa": []
+  "chiusa": [
+   "Il canto lascia Dante turbato da una profezia che solo Beatrice potrà chiarirgli fino in fondo, a conferma che la ragione da sola non basta a comprendere il proprio destino e a salvarsi. Il cammino prosegue verso il centro del cerchio, da dove sale il puzzo del settimo Cerchio, la prossima meta dei due poeti."
+  ]
  },
  "link_esterni": [
   {

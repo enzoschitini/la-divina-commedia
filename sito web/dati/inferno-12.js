@@ -1917,7 +1917,9 @@ window.CANTI["inferno-12"] = {
     "episodio": 5
    }
   ],
-  "chiusa": []
+  "chiusa": [
+   "Il canto si chiude con Nesso che, compiuto il suo ufficio, ripassa il guado e lascia i due poeti sull'altra sponda del Flegetonte. Il primo girone del Settimo Cerchio, con i suoi tiranni, assassini e predoni, resta così alle loro spalle: al Minotauro che ne ostacolava l'accesso si contrappongono i centauri, che hanno fatto da guida e da mezzo di passaggio."
+  ]
  },
  "link_esterni": [
   {
