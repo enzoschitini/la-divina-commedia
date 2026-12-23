@@ -1408,7 +1408,7 @@ function whenProg(c, btn) {
 const DEF = { theme: document.documentElement.dataset.theme || 'dark', size: 20, view: 'testo', names: true, autoresume: false };
 let prefs = Object.assign({}, DEF);
 try { prefs = Object.assign(prefs, JSON.parse(localStorage.getItem('dc-prefs') || '{}')); } catch (e) {}
-const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(prefs)); } catch (e) {} try { syncSoon(); } catch (e) {} };
+const savePrefs = () => { if (stale()) return; try { localStorage.setItem('dc-prefs', JSON.stringify(prefs)); } catch (e) {} try { syncSoon(); } catch (e) {} };
 
 /* ============================================================
    Progressi di lettura (solo localStorage, struttura versionata)
@@ -1420,7 +1420,7 @@ const savePrefs = () => { try { localStorage.setItem('dc-prefs', JSON.stringify(
 const PKEY = 'dc-progress';
 function loadProg() { try { const o = JSON.parse(localStorage.getItem(PKEY) || 'null'); if (o && o.v === 1 && o.cantos && typeof o.cantos === 'object') return o; } catch (e) {} return { v: 1, cantos: {} }; }
 let PROG = loadProg(), progTimer = null;
-function saveProg(now) { clearTimeout(progTimer); const f = () => { try { localStorage.setItem(PKEY, JSON.stringify(PROG)); } catch (e) {} try { syncSoon(); } catch (e) {} }; if (now) f(); else progTimer = setTimeout(f, 350); }
+function saveProg(now) { clearTimeout(progTimer); const f = () => { if (stale()) return; try { localStorage.setItem(PKEY, JSON.stringify(PROG)); } catch (e) {} try { syncSoon(); } catch (e) {} }; if (now) f(); else progTimer = setTimeout(f, 350); }
 window.addEventListener('pagehide', () => saveProg(true));
 document.addEventListener('visibilitychange', () => { if (document.hidden) saveProg(true); });
 const pe = k => PROG.cantos[k] || null;
@@ -1960,7 +1960,7 @@ const APPR_SHORT = { premesse: 'Premesse', 'senso-e-morale': 'Senso e morale', c
 const AKEY = 'dc-appr';   /* { "<id>": { p: 0..1 (avanzamento), at } } */
 let APROG = {}; try { APROG = JSON.parse(localStorage.getItem(AKEY) || '{}') || {}; } catch (e) {}
 let aprTimer = null;
-function saveAprog(now) { clearTimeout(aprTimer); const f = () => { try { localStorage.setItem(AKEY, JSON.stringify(APROG)); } catch (e) {} try { syncSoon(); } catch (e) {} }; if (now) f(); else aprTimer = setTimeout(f, 400); }
+function saveAprog(now) { clearTimeout(aprTimer); const f = () => { if (stale()) return; try { localStorage.setItem(AKEY, JSON.stringify(APROG)); } catch (e) {} try { syncSoon(); } catch (e) {} }; if (now) f(); else aprTimer = setTimeout(f, 400); }
 window.addEventListener('pagehide', () => saveAprog(true));
 let subpage = null;       // null = home; { type: 'appr', id, sec }, { type: 'cerchi' } oppure { type: 'gal', tab, set, cant } (isHome resta true)
 const inAppr = () => !!subpage && subpage.type === 'appr';
@@ -3061,6 +3061,8 @@ const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 let USER = lsGet(UKEY, null), SYNC = lsGet(SKEY, { at: null, dirty: false });
 let syncTimer = null, syncBusy = false, syncStatus = 'idle', applying = false, forceNext = false, lastSent = '';
 function hasUser() { return !!(USER && USER.id); }
+/* il profilo nel localStorage non e' piu' quello in memoria (cambio profilo in corso, o fatto da un'altra scheda): questa pagina non deve piu' scrivere ne' inviare, o i suoi dati finiscono nel profilo nuovo */
+function stale() { const u = lsGet(UKEY, null); return ((u && u.id) || null) !== ((USER && USER.id) || null); }
 async function sb(path, o) {
   o = o || {};
   const r = await fetch(SB.url + path, { method: o.method || 'GET', keepalive: !!o.keepalive, body: o.body ? JSON.stringify(o.body) : undefined,
@@ -3090,6 +3092,7 @@ function storeDoc(d) {   /* scrive nel localStorage (prima di un reload) */
   return d;
 }
 function applyDoc(d) {   /* applica a memoria e interfaccia senza ricaricare */
+  if (stale()) return;
   d = storeDoc(d); applying = true;
   PROG = d.progress; APROG = d.aprog; if (d.pos) prefs.pos = d.pos; else delete prefs.pos; prefs.autoresume = d.autoresume;
   applying = false; lastSent = JSON.stringify(d);
@@ -3101,7 +3104,7 @@ function renderAv() {
   const b = $('#userBtn'); if (!b) return;
   if (hasUser()) { b.innerHTML = '<span class="av" style="background:' + AV[USER.color % 8] + '">' + esc(USER.name.charAt(0).toUpperCase()) + '</span>'; b.title = 'Profilo: ' + USER.name; }
 }
-function saveSync(at, dirty) { SYNC = { at: at === undefined ? SYNC.at : at, dirty: dirty }; lsSet(SKEY, SYNC); }
+function saveSync(at, dirty) { if (stale()) return; SYNC = { at: at === undefined ? SYNC.at : at, dirty: dirty }; lsSet(SKEY, SYNC); }
 function syncSoon(force) {
   if (applying || !hasUser()) return;
   if (!force && JSON.stringify(docNow()) === lastSent) return;
@@ -3110,7 +3113,7 @@ function syncSoon(force) {
   setStatus(syncStatus === 'offline' ? 'offline' : 'idle');
 }
 async function push(o) {
-  o = o || {}; if (!hasUser()) return false;
+  o = o || {}; if (!hasUser() || stale()) return false;
   if (syncBusy) { clearTimeout(syncTimer); syncTimer = setTimeout(() => push(o), 800); return false; }
   clearTimeout(syncTimer); syncBusy = true; setStatus('busy');
   try {
@@ -3124,6 +3127,8 @@ async function push(o) {
     setStatus('ok'); if (still) syncSoon(); return true;
   } catch (e) { setStatus('offline'); return false; } finally { syncBusy = false; }
 }
+/* prima di cambiare profilo: aspetta un eventuale invio in corso (non e' "offline") e manda il resto */
+async function flush() { while (syncBusy) await new Promise(r => setTimeout(r, 200)); return !SYNC.dirty || push({}); }
 async function pull(depth) {
   if (!hasUser()) return false;
   try {
@@ -3164,6 +3169,7 @@ function importBackup() {
   inp.click();
 }
 function lostUser() {
+  if (stale()) return;
   toast('Questo profilo non esiste più'); USER = null; localStorage.removeItem(UKEY); localStorage.removeItem(SKEY);
   const b = $('#userBtn'); if (b) b.dataset.s = ''; openWho(); loadWho();
 }
@@ -3175,6 +3181,12 @@ async function deleteUser() {
 window.addEventListener('pagehide', () => { if (hasUser() && SYNC.dirty) push({ keepalive: true }); });
 document.addEventListener('visibilitychange', () => { if (!hasUser()) return; if (document.hidden) { if (SYNC.dirty) push({ keepalive: true }); } else pull(); });
 window.addEventListener('online', () => pull());
+/* un'altra scheda ha scritto: se ha cambiato profilo si ricarica, altrimenti si allinea la memoria per non riscrivere dati vecchi */
+window.addEventListener('storage', e => {
+  if (stale()) { location.reload(); return; }
+  if (e.key === PKEY) PROG = loadProg(); else if (e.key === AKEY) APROG = lsGet(AKEY, {}); else if (e.key === SKEY) SYNC = lsGet(SKEY, { at: null, dirty: false }); else return;
+  refreshProgressUI();
+});
 setInterval(() => { if (!document.hidden && hasUser() && !syncBusy) pull(); }, 60000);
 
 /* --- scelta del profilo ("Chi sei?") --- */
@@ -3227,7 +3239,7 @@ function enterUser(r) {   /* installa il profilo nel browser e ricarica con i su
 }
 async function chooseUser(id) {
   if (hasUser() && USER.id === id) { closeWho(); return; }
-  if (hasUser() && SYNC.dirty && !(await push({}))) { toast('Offline: prima sincronizza le modifiche del profilo attuale'); return; }
+  if (hasUser() && !(await flush())) { toast('Offline: prima sincronizza le modifiche del profilo attuale'); return; }
   try {
     const rows = await sb('profiles?id=eq.' + encodeURIComponent(id) + '&select=id,name,color,data,updated_at');
     if (!rows.length) { loadWho(); return; }
@@ -3241,7 +3253,7 @@ async function chooseUser(id) {
 async function createUser() {
   const name = ($('#whoName').value || '').trim(), err = m => { $('#whoErr').textContent = m; };
   whoSt.name = name; if (!name) { err('Scrivi un nome.'); return; }
-  if (hasUser() && SYNC.dirty && !(await push({}))) { err('Offline: sincronizza prima il profilo attuale.'); return; }
+  if (hasUser() && !(await flush())) { err('Offline: sincronizza prima il profilo attuale.'); return; }
   const imp = !!($('#whoImp') && $('#whoImp').checked);
   try {
     const rows = await sb('profiles?select=id,name,color,data,updated_at', { method: 'POST', prefer: 'return=representation', body: { name, color: whoSt.color, data: imp ? docNow() : docEmpty() } });
@@ -3250,7 +3262,7 @@ async function createUser() {
 }
 async function useGuest() {
   if (hasUser()) {
-    if (SYNC.dirty && !(await push({}))) { toast('Offline: prima sincronizza le modifiche del profilo'); return; }
+    if (!(await flush())) { toast('Offline: prima sincronizza le modifiche del profilo'); return; }
     storeDoc(docEmpty()); lsSet(UKEY, { guest: true }); localStorage.removeItem(SKEY); location.reload(); return;
   }
   USER = { guest: true }; lsSet(UKEY, USER); closeWho();
@@ -3279,12 +3291,14 @@ who.addEventListener('keydown', ev => { if (ev.key === 'Escape' && USER !== null
 /* ============================================================
    Avvio
    ============================================================ */
+/* prima di applyPrefs(), che salva le preferenze: senza, ogni avvio risulta "modificato" e la copia vecchia di questo browser viene fusa nel server */
+if (hasUser() && !SYNC.dirty) lastSent = JSON.stringify(docNow());
 applyPrefs();
 route();
 if (!$('#app').children.length) mount();
 renderAv();
 if (USER === null) { openWho(); loadWho(); }
-else if (hasUser()) { lastSent = SYNC.dirty ? '' : JSON.stringify(docNow()); pull(); }
+else if (hasUser()) pull();
 /* mostra la barra se lo spazio libero (lente compresa) basta per almeno 180px di campo */
 function fitSearch() {
   const top = $('.top'), sp = $('.top .sp'), lens = $('.top > .ib[data-act="search"]');
