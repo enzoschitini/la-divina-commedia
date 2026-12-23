@@ -573,7 +573,6 @@ button.jb:hover i { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 55%, 
 /* ---------- Home: il catalogo ---------- */
 html[data-page="home"] { --tool-h: 0px; }
 html[data-page="home"] #prevCanto, html[data-page="home"] #nextCanto { display: none; }
-.home-btn[aria-current="page"] { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .home { --gut: clamp(1rem, 4vw, 3.5rem); --pw: clamp(8.6rem, 15vw, 11.6rem); padding-bottom: 2rem; overflow-x: clip; }
 .h-hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(29rem, 80svh, 46rem); overflow: hidden; border-bottom: 1px solid var(--line); }
 .h-art { position: absolute; inset: 0; z-index: -2; }
@@ -591,10 +590,6 @@ html[data-page="home"] #prevCanto, html[data-page="home"] #nextCanto { display: 
 .h-credit { position: absolute; right: var(--gut); bottom: .9rem; font-family: var(--sans); font-size: .72rem; color: var(--ink2); opacity: .8; max-width: 40%; text-align: right; }
 .h-hero.go .h-in > * { animation: rise .9s var(--ease) both; }
 .h-hero.go .h-in > :nth-child(2) { animation-delay: .1s; } .h-hero.go .h-in > :nth-child(3) { animation-delay: .22s; } .h-hero.go .h-in > :nth-child(4) { animation-delay: .34s; } .h-hero.go .h-in > :nth-child(5) { animation-delay: .46s; }
-.h-search { position: relative; z-index: 2; display: flex; align-items: center; gap: .8rem; width: min(46rem, calc(100% - 2 * var(--gut))); margin: -1.7rem auto 0; padding: .95rem 1.2rem; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); box-shadow: 0 14px 44px rgba(0,0,0,.28); font-family: var(--sans); font-size: 1.02rem; color: var(--mute); text-align: left; transition: border-color .25s, transform .25s var(--ease); }
-.h-search:hover { border-color: var(--accent); transform: translateY(-2px); }
-.h-search span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.h-sugg { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; width: min(46rem, calc(100% - 2 * var(--gut))); margin: .9rem auto 0; }
 /* Dantedi: copertina (rossa in tutti i temi) e pagina */
 .dtd-cover { display: grid; grid-template-columns: 46fr 54fr; align-items: center; width: 100%; aspect-ratio: 16 / 9; max-height: 30rem; padding: 0; border: 0; border-radius: 18px; overflow: hidden; background: #cf2e25; color: #fff8ee; text-align: left; container-type: inline-size; }
 .dtd-cover svg { justify-self: end; width: 92%; height: auto; max-height: 100%; }
@@ -762,9 +757,6 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   .h-art img { object-position: 70% 20%; }
   .h-hero::before { background: linear-gradient(0deg, var(--bg) 6%, color-mix(in srgb, var(--bg) 82%, transparent) 38%, color-mix(in srgb, var(--bg) 22%, transparent) 75%, transparent); }
   .h-credit { display: none; }
-  .h-search { margin-top: -1.4rem; padding: .8rem 1rem; font-size: .95rem; }
-  .h-search kbd { display: none; }
-  .home-btn .lbl-long { display: none; }
 }
 
 /* ---------- Responsive ---------- */
@@ -800,7 +792,6 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   [data-view="both"] .p { padding: 0 0 0 2.3rem; border-left: 0; margin-top: -.6rem; margin-bottom: 1.8rem; font-style: normal; }
   [data-view="both"] .p .pbar { display: none; }
   .where { display: none; }
-  .brand span { display: none; }
 }
 @media (max-width: 900px) {
   html[data-theme="light"] .hero::before { background: linear-gradient(0deg, color-mix(in srgb, var(--bg) 96%, transparent) 0%, color-mix(in srgb, var(--bg) 90%, transparent) 70%, color-mix(in srgb, var(--bg) 55%, transparent) 100%); }
@@ -811,7 +802,7 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
   .seg button { padding: .35rem .6rem; }
   .canto-pick .lbl-long { display: none; }
   #prevCanto, #nextCanto, .top [data-act="help"] { display: none; }
-  .top .brand { display: none; }
+  html[data-page="canto"] .top .brand { display: none; }
   .top .sp { min-width: 0; }
   .canto-pick { white-space: nowrap; font-size: .85rem; padding: .4rem .65rem; }
   .tool { gap: .3rem; }
@@ -870,14 +861,8 @@ a.rc:hover, button.rc:hover { transform: translateY(-4px); border-color: var(--a
 .set-list { display: grid; gap: .2rem; } .set-list button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; padding: .55rem .7rem; border-radius: 9px; font-family: var(--sans); font-size: .92rem; text-align: left; } .set-list button:hover { background: var(--panel2); } .set-list span { color: var(--ink2); }
 .set-none { color: var(--mute); font-size: .92rem; font-family: var(--sans); }
 @media (max-width: 700px) { .resume { bottom: .6rem; } .set-row { flex-wrap: wrap; } }
-@media (max-width: 480px) { .top > [data-act="time"] { display: none; } .top { gap: .15rem; } .top .ib { min-width: 34px; padding: 0 .3rem; } .canto-pick { padding: .38rem .6rem; gap: .35rem; min-width: 0; flex: 0 1 auto; } .canto-pick b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 8.4rem; } }   /* su telefono la cronologia resta raggiungibile dal sentiero e dalla home */
 
 /* ---------- Approfondimenti e mappe ---------- */
-.nav-x .lbl-long, .gal-btn .lbl-long { display: none; }
-@media (max-width: 699px) { .nav-x { display: none; } .canto-pick { white-space: nowrap; } }
-@media (min-width: 561px) and (max-width: 780px) { .top .brand, .top [data-act="help"] { display: none; } .top { gap: .2rem; } .top .ib { min-width: 34px; padding: 0 .3rem; } .top .ib kbd { display: none; } .canto-pick b { overflow: hidden; text-overflow: ellipsis; max-width: 8.4rem; } }   /* su schermi stretti Approfondimenti e Mappa restano raggiungibili dalla home e dalle scorciatoie (a, m) */
-@media (min-width: 1180px) { .nav-x .lbl-long, .gal-btn .lbl-long { display: inline; } }
-@media (max-width: 420px) { .top .canto-pick b { max-width: 6.4rem; } }
 .ap { --aa: var(--accent2); width: clamp(15.5rem, 27vw, 20rem); min-height: 13rem; padding: 1.1rem 1.15rem 1rem; border-radius: 16px; position: relative; overflow: hidden; isolation: isolate; display: grid; align-content: start; gap: .5rem; text-align: left; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--aa); transition: transform .3s var(--ease), border-color .3s, box-shadow .3s; }
 .ap::before { content: ""; position: absolute; z-index: -1; width: 170px; height: 170px; right: -60px; top: -70px; border-radius: 50%; background: radial-gradient(color-mix(in srgb, var(--aa) 30%, transparent), transparent 70%); transition: transform .5s var(--ease); }
 .ap:hover, .ap:focus-visible { transform: translateY(-5px); border-color: var(--aa); box-shadow: 0 16px 36px rgba(0,0,0,.28); }
@@ -970,6 +955,53 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 }
 @media (max-width: 560px) { .apr-bar .lbl-long { display: none; } .apr-bar .mn { display: none; } .cq { padding: 1rem; } .mapv { padding-inline: .6rem; } .mapv-frame { border-radius: 12px; } }
 @media print { .apr-bar, .apr-toc, .cq-tools { display: none !important; } }
+
+/* ---------- Navigazione principale: barra in alto (desktop) e schede in basso ---------- */
+:root { --tabs-h: 0px; }
+.mainnav { display: flex; gap: .15rem; margin-left: .4rem; }
+.tabbar { display: none; }
+.nv { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; font-family: var(--sans); font-weight: 600; color: var(--ink2); white-space: nowrap; }
+.mainnav .nv { padding: .45rem .7rem; border-radius: 99px; font-size: .9rem; transition: color .2s, background .2s; }
+.mainnav .nv svg { display: none; }
+.mainnav .nv:hover { color: var(--ink); background: var(--panel2); }
+.nv[aria-current="page"], .mainnav .nv[aria-current="page"] { color: var(--accent); }
+.mainnav .nv[aria-current="page"] { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.canto-pick { min-width: 0; white-space: nowrap; }
+.set-narrow { display: none; }
+@media (max-width: 1199px) { .top .brand span, .top .ib kbd { display: none; } .top { gap: .2rem; } .top .ib { min-width: 34px; padding: 0 .35rem; } }
+@media (max-width: 1023px) {
+  :root { --tabs-h: calc(4.4rem + env(safe-area-inset-bottom, 0px)); }
+  .mainnav, .top .wide-only { display: none; }
+  .set-narrow { display: flex; }
+  html[data-page="home"] .top .brand span { display: inline; }
+  .tabbar { display: grid; grid-template-columns: repeat(3, minmax(0, 7.6rem)); justify-content: center; align-items: center; column-gap: .9rem; position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; height: var(--tabs-h); padding: 0 .8rem env(safe-area-inset-bottom, 0px); background: var(--bg); }
+  .tabbar .nv { flex-direction: column; gap: .15rem; height: 3.5rem; border-radius: 99px; font-size: .78rem; font-weight: 600; line-height: 1.2; color: var(--mute); transition: background .25s, color .2s, transform .15s; -webkit-tap-highlight-color: transparent; }
+  .tabbar .nv:active { transform: scale(.95); }
+  .tabbar .nv svg { width: 1.55rem; height: 1.55rem; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar .nv svg.f { display: none; fill: currentColor; stroke: none; }
+  .tabbar .nv[aria-current="page"] { color: var(--ink); font-weight: 700; background: color-mix(in srgb, var(--ink) 11%, var(--bg)); }
+  .tabbar .nv[aria-current="page"] svg.o { display: none; }
+  .tabbar .nv[aria-current="page"] svg.f { display: block; }
+  body { padding-bottom: var(--tabs-h); }
+  .resume { bottom: calc(var(--tabs-h) + .5rem); }
+  .toast { bottom: calc(var(--tabs-h) + .8rem); }
+  .hero { min-height: calc(100svh - var(--head-h) - var(--tool-h) - var(--tabs-h)); }
+  .h-hero { max-height: calc(100svh - var(--head-h) - var(--tabs-h)); }
+  .mapv-frame { height: calc(100svh - var(--head-h) - var(--tabs-h) - 8rem); }
+}
+@media (max-width: 640px) { html[data-page="home"] .top .brand span { display: none; } }
+@media (max-width: 480px) { .canto-pick { padding: .38rem .6rem; gap: .35rem; min-width: 0; flex: 0 1 auto; } .canto-pick b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+@media print { .tabbar { display: none !important; } }
+
+/* ---------- Home e pagina Scopri ---------- */
+.hp-days { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-family: var(--sans); font-size: .82rem; color: var(--mute); }
+.hp-days .chip { min-width: 2.2rem; justify-content: center; }
+.hub-head { padding: 1.6rem var(--gut) 0; }
+.hub-head h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; }
+.hub-head p { color: var(--ink2); margin-top: .4rem; max-width: 40rem; }
+.hub-jump { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+.home .dtd-home { max-width: calc(40rem + 2 * var(--gut)); }
+.ap.go { min-height: 0; }
 </style>
 <link rel="stylesheet" href="gioco.css">
 </head>
@@ -983,7 +1015,11 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
       <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 1C35 8 42 10 42 19C42 26 36 31 35.5 42H28.5C28 31 22 26 22 19C22 10 29 8 32 1Z"/><path d="M29 41C28 28 21 19 12 20C5 21 1 27 2 34C3 41 11 44 16 39C18 36 16 32 13 33C11 35 8 33 9 30C10 26 16 26 19 30C21 33 22 37 22 41Z"/><path d="M29 41C28 28 21 19 12 20C5 21 1 27 2 34C3 41 11 44 16 39C18 36 16 32 13 33C11 35 8 33 9 30C10 26 16 26 19 30C21 33 22 37 22 41Z" transform="translate(64 0) scale(-1 1)"/><rect x="14" y="40" width="36" height="8" rx="4"/><path d="M27 47H37C38 52 42 54 49 52C47 59 41 60 36 57C36 60 34 62 32 64C30 62 28 60 28 57C23 60 17 59 15 52C22 54 26 52 27 47Z"/></svg>
       <span>La Commedia</span>
     </button>
-    <button class="ib home-btn" data-act="home" id="homeBtn" aria-label="Home" title="Home ( h )"><svg class="i" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5M6 10v10h12V10M10 20v-6h4v6"/></svg><span class="lbl-long">Home</span></button>
+    <nav class="mainnav" aria-label="Sezioni">
+      <button class="nv" data-nav="home" data-act="home" title="Home ( h )"><svg class="i" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5M6 10v10h12V10M10 20v-6h4v6"/></svg><span>Home</span></button>
+      <button class="nv" data-nav="scopri" data-act="scopri" title="Scopri ( a )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Scopri</span></button>
+      <button class="nv" data-nav="gal" data-act="galleria" title="Galleria ( i )"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><span>Galleria</span></button>
+    </nav>
     <button class="canto-pick" data-act="map" aria-haspopup="dialog" id="cantoPick">
       <i class="dot"></i><b id="pickLabel">Inferno, Canto I</b>
       <svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
@@ -991,16 +1027,18 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     <button class="ib" data-act="prevcanto" id="prevCanto" aria-label="Canto precedente" title="Canto precedente ( [ )"><svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="ib" data-act="nextcanto" id="nextCanto" aria-label="Canto successivo" title="Canto successivo ( ] )"><svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
     <span class="sp"></span>
-    <button class="ib nav-x" data-act="gosec" data-arg="h-appr" aria-label="Approfondimenti" title="Approfondimenti ( a )"><svg class="i" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M9 7h6"/></svg><span class="lbl-long">Approfondimenti</span></button>
-    <button class="ib nav-x" data-act="gosec" data-arg="h-map" aria-label="Mappa dell'Inferno" title="Mappa dell'Inferno ( m )"><svg class="i" viewBox="0 0 24 24"><path d="M9 4 3 6.5v13L9 17m0-13 6 2.5M9 4v13m6-10.5L21 4v13l-6 2.5m0-13v13"/></svg><span class="lbl-long">Mappa</span></button>
-    <button class="ib gal-btn" data-act="galleria" id="galBtn" aria-label="Galleria di immagini e video" title="Galleria ( i )"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><span class="lbl-long">Galleria</span></button>
     <button class="ib" data-act="time" aria-label="Il viaggio nel tempo" title="Il viaggio nel tempo ( v )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></button>
     <button class="ib" data-act="search" aria-label="Cerca" title="Cerca ( / )"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>/</kbd></button>
     <button class="ib" data-act="user" id="userBtn" aria-label="Profilo e sincronizzazione" title="Profilo e sincronizzazione"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
     <button class="ib" data-act="settings" aria-label="Impostazioni e progressi" title="Impostazioni e progressi"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
-    <button class="ib" data-act="theme" aria-label="Cambia tema chiaro/scuro" title="Tema ( t )" id="themeBtn"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
-    <button class="ib" data-act="help" aria-label="Scorciatoie da tastiera" title="Scorciatoie ( ? )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></button>
+    <button class="ib wide-only" data-act="theme" aria-label="Cambia tema chiaro/scuro" title="Tema ( t )" id="themeBtn"><svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
+    <button class="ib wide-only" data-act="help" aria-label="Scorciatoie da tastiera" title="Scorciatoie ( ? )"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></button>
   </header>
+  <nav class="tabbar" aria-label="Sezioni">
+    <button class="nv" data-nav="home" data-act="home" title="Home ( h )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.6 10.8 4.8a1.8 1.8 0 0 1 2.4 0L20 10.6V18a2 2 0 0 1-2 2h-3v-4.5a1.5 1.5 0 0 0-1.5-1.5h-3A1.5 1.5 0 0 0 9 15.5V20H6a2 2 0 0 1-2-2z"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.2 3.9a2.8 2.8 0 0 1 3.6 0l6.6 5.6c.4.4.6.9.6 1.500v7.500a2.500 2.500 0 0 1-2.500 2.500H15a.8.8 0 0 1-.8-.8v-4.400a1.500 1.500 0 0 0-1.500-1.500h-1.400a1.500 1.500 0 0 0-1.500 1.500v4.400a.8.8 0 0 1-.8.8H5.500A2.500 2.500 0 0 1 3 18.500V11c0-.6.2-1.100.6-1.500z"/></svg><span>Home</span></button>
+    <button class="nv" data-nav="scopri" data-act="scopri" title="Scopri ( a )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm4.6 5.400-6.200 2.500-2.500 6.700 6.200-2.500z"/></svg><span>Scopri</span></button>
+    <button class="nv" data-nav="gal" data-act="galleria" title="Galleria ( i )"><svg class="i o" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3.500"/><circle cx="8.500" cy="9.500" r="1.500"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg><svg class="i f" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6.500 3h11A3.500 3.500 0 0 1 21 6.500v11a3.500 3.500 0 0 1-3.500 3.500h-11A3.500 3.500 0 0 1 3 17.500v-11A3.500 3.500 0 0 1 6.500 3zm2 4.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 17.200v.3c0 .8.7 1.500 1.500 1.500h11c.8 0 1.500-.7 1.500-1.500v-.6l-2.600-2.600a1.200 1.200 0 0 0-1.700 0L13 16l-3.100-3.100a1.200 1.200 0 0 0-1.700 0z"/></svg><span>Galleria</span></button>
+  </nav>
   <div class="tool" id="tool">
     <div class="seg" id="seg" role="radiogroup" aria-label="Modalità di lettura">
       <span class="ind"></span>
@@ -1064,7 +1102,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     <span><kbd>g</kbd></span><span>Scegli un canto</span>
     <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd></span><span>Nella home: scorri una fila di locandine</span>
     <span><kbd>v</kbd></span><span>Il viaggio nel tempo</span>
-    <span><kbd>a</kbd></span><span>Approfondimenti (premesse, senso dell'opera, citazioni celebri)</span>
+    <span><kbd>a</kbd></span><span>Scopri (letture, gioco, mappe, personaggi, riassunti)</span>
     <span><kbd>m</kbd></span><span>Mappa dell'Inferno (il cammino e i cerchi)</span>
     <span><kbd>i</kbd></span><span>Galleria di immagini e video</span>
     <span><kbd>+</kbd> <kbd>-</kbd></span><span>Dimensione del testo (anche negli approfondimenti)</span>
@@ -1602,7 +1640,6 @@ function homeGallery() {
   const pick = (a, n) => a.filter((x, i) => i % Math.max(1, Math.floor(a.length / n)) === 0).slice(0, n);
   return '<section class="h-sec" aria-labelledby="h-gal">' + secHead('h-gal', 'Galleria', (dl.length + il.length) + ' immagini, ' + vl.length + ' video', (dl.length ? 'Le tavole di Gabriele Dell\u2019Otto, le illustrazioni dei canti e i video' : 'Le illustrazioni dei canti e i video') + ', in una pagina tutta per loro.') +
     '<ul class="gp gp-img">' + pick(set, 6).map(x => '<li>' + tileHTML(x, (dl.length ? 'dellotto:' : 'ill:') + set.indexOf(x), 'gprev') + '</li>').join('') + '</ul>' +
-    '<ul class="gp gp-vid">' + pick(vl, 3).map(x => '<li>' + vidHTML(x) + '</li>').join('') + '</ul>' +
     '<div class="gp-more"><button class="btn pri" data-act="galleria">' + ICON.right + 'Apri la galleria</button></div></section>';
 }
 const galHash = p => '#/galleria/' + (p.tab === 'vid' ? 'video' : 'immagini/' + (p.set === 'ill' ? 'illustrazioni' : 'dellotto')) + (p.cant !== 'all' ? '/' + p.cant : '');
@@ -1667,61 +1704,64 @@ function renderHome() {
     '<p class="h-meta">' + (c1 ? '<b>Giorno ' + c1.giorno_viaggio + '</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' : '') + hd.n_versi + ' versi, ' + hd.episodi.length + ' tappe.' + (cont[0] && hp ? ' Letto al ' + pctOf(hp) + ' per cento.' : '') + '</p>' +
     '<div class="hero-cta">' + (cont[0] ? '<button class="btn pri" data-act="resume" data-arg="' + hk + '">' + PLAY + 'Riprendi dal verso ' + hrv + '</button><button class="btn" data-act="canto" data-arg="' + hk + '">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-arg="' + hk + '">' + PLAY + 'Leggi il canto</button>') +
     '<button class="btn" data-act="rsopen" data-arg="' + hk + '">' + ICON.note + 'Riassunto</button></div></div>' + (him ? '<p class="h-credit">' + esc(him.didascalia) + '</p>' : '') + '</section>';
-  /* ricerca */
-  const sugg = personaMap().slice(0, 6).map(x => x.v.nome);
-  h += '<button class="h-search" data-act="search" aria-label="Cerca nel sito">' + '<svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Cerca un verso, un personaggio, un luogo\u2026</span><kbd>/</kbd></button>' +
-    '<div class="h-sugg">' + sugg.map(s => '<button class="chip" data-act="hsq" data-arg="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</div>';
-  h += homeDantedi();
   /* il punto nel viaggio: distinto da "continua a leggere" (che e' solo cio' che ho aperto di recente) */
   const pk = posKey(), pcn = CRON_OF[pk], pman = !!posManual();
   h += '<section class="h-sec" aria-labelledby="h-pos">' + secHead('h-pos', 'Il tuo punto nel viaggio', pman ? 'impostato a mano' : 'segue la tua lettura', 'Dove sei nel cammino di Dante. Non cambia quando apri un canto per dare un\u2019occhiata.') +
     '<div class="h-pos k-' + pcn.k + '"><div class="hp-w"><span class="tp-id">' + SHORT[pcn.k] + ' ' + pcn.romano + '</span><b>' + esc(pcn.luogo) + '</b><small>' + esc(pcn.giorno) + ', ' + esc(pcn.data) + '</small></div>' + whenProg(pcn, false) +
-    '<div class="hp-b"><button class="btn pri" data-act="canto" data-arg="' + pk + '">Apri il canto</button><button class="btn" data-act="time">' + ICON.pin + 'Cambia punto</button>' + (pman ? '<button class="btn" data-act="autopos">Segui la lettura</button>' : '') + '</div></div></section>';
-  /* continua a leggere */
-  if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), 'Riprendi da dove ti sei fermato: la barra sotto la locandina mostra quanto hai letto.') +
-    carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: 'Riprendi', meta: 'v. ' + resumeVerse(e) + ' \u00b7 ' + pctOf(e) + '%' }); }).join('')) + '</section>';
-  /* viaggio */
-  h += '<section class="h-sec" aria-labelledby="h-via">' + secHead('h-via', 'Il viaggio giorno per giorno', '7 giorni', 'Dalla notte nella selva del 7 aprile al 14 aprile 1300, in cento canti.', '<button class="chip" data-act="time">' + ICON.clock + 'Apri la cronologia</button>') +
-    carousel('I sette giorni del viaggio', DAYS.map(d => {
-      const a = d.items[0], b = d.items[d.items.length - 1];
-      return '<li><button class="dy" style="--h1:' + hueOf(a) + ';--h2:' + hueOf(b) + '" data-act="daygo" data-arg="' + d.n + '"><span class="dn" aria-hidden="true">' + d.n + '</span><small>Giorno ' + d.n + '</small><b>' + esc(d.nome) + '</b><small>' + esc(d.data) + '</small><span class="rg">' + SHORT[a.k] + ' ' + a.romano + ' \u2013 ' + (a.k === b.k ? '' : SHORT[b.k] + ' ') + b.romano + ', ' + d.items.length + ' canti</span></button></li>';
-    }).join('')) + '</section>';
+    '<div class="hp-b"><button class="btn pri" data-act="canto" data-arg="' + pk + '">Apri il canto</button><button class="btn" data-act="time">' + ICON.pin + 'Cambia punto</button>' + (pman ? '<button class="btn" data-act="autopos">Segui la lettura</button>' : '') + '</div>' +
+    '<div class="hp-days"><span>Vai a un giorno</span>' + DAYS.map(d => '<button class="chip" data-act="daygo" data-arg="' + d.n + '" aria-label="Giorno ' + d.n + ' nella cronologia: ' + esc(d.nome) + '">' + d.n + '</button>').join('') + '</div></div></section>';
+  /* continua a leggere: il canto gia' in copertina non si ripete */
+  const altri = cont.slice(1);
+  if (altri.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', altri.length + (altri.length === 1 ? ' altro canto' : ' altri canti'), '') +
+    carousel('Continua a leggere', altri.map((k, i) => { const e = pe(k); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: 'Riprendi', meta: 'v. ' + resumeVerse(e) + ' \u00b7 ' + pctOf(e) + '%' }); }).join('')) + '</section>';
   /* le tre cantiche: due file di locandine che scorrono insieme */
   Object.keys(CANTICHE).forEach(k => {
     const cs = CRON.filter(c => c.k === k), half = Math.ceil(cs.length / 2);
     h += '<section class="h-sec cat k-' + k + '" data-k="' + k + '" aria-labelledby="cat-' + k + '">' + secHead('cat-' + k, CANTICHE[k].nome, CANTICHE[k].canti + ' canti', CANTICHE[k].tag) +
       carouselTwo(CANTICHE[k].nome + ': i canti', cs.map((c, i) => cantoPoster(c, i === 0, i < half ? 1 : 2))) + '</section>';
   });
+  h += homeScopri() + homeGallery() + homeDantedi();
+  h += '<p class="h-foot">Prototipo dell\'interfaccia. Testo, parafrasi e riassunto reali sono disponibili per ' + LIVE_KEYS.length + ' canti (' + LIVE_KEYS.map(nomeCanto).join(', ') + '): gli altri ' + (100 - LIVE_KEYS.length) + ' sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova. I tuoi progressi di lettura restano solo in questo browser.</p></div>';
+  return h;
+}
+/* la porta d'ingresso alla pagina Scopri: letture, gioco e scorciatoie alle raccolte */
+function homeScopri() {
+  const go = (id, k, t, p) => '<li><button class="ap go" data-act="gosec" data-arg="' + id + '"><span class="k">' + k + '</span><b>' + t + '</b><p>' + p + '</p></button></li>';
+  return '<section class="h-sec" aria-labelledby="h-let">' + secHead('h-let', 'Scopri', '', 'Letture, mappe, personaggi e riassunti, per capire il poema.', '<button class="chip" data-act="scopri">Vedi tutto</button>') + giocoInvito() +
+    carousel('Scopri', APPR.map(apprCard).join('') + go('h-map', 'Mappe', 'La mappa dell\u2019Inferno', 'Il cammino e i cerchi.') + go('h-ris', 'Ripasso', 'Riassunti', 'Il racconto dei canti, tappa per tappa.') +
+      go('h-lg', 'Esplora', 'Luoghi dell\u2019oltretomba', 'Cerchi, cornici e cieli.') + go('h-pers', 'Esplora', 'Personaggi', 'Chi si incontra e dove.')) + '</section>';
+}
+/* pagina #/approfondimenti: tutto cio' che non e' lettura dei canti */
+function renderHub() {
+  const jump = [['h-appr', 'Letture e gioco'], ['h-map', 'Mappe'], ['h-ris', 'Riassunti'], ['h-lg', 'Luoghi'], ['h-pers', 'Personaggi'], ['h-scopri', 'Dantedì']];
+  let h = '<div class="home hubv" id="hub"><header class="hub-head"><h1>Scopri</h1><p>Letture, mappe, riassunti, luoghi e personaggi della Commedia.</p><div class="hub-jump">' + jump.map(x => '<button class="chip" data-act="gosec" data-arg="' + x[0] + '">' + x[1] + '</button>').join('') + '</div></header>';
+  h += homeApprMap();
   /* riassunti */
-  const ghosts = CRON.filter(c => !isLiveKey(c.key)).slice(0, 8).map(c => '<li><div class="rc ghost" role="group" aria-label="Riassunto di ' + CANTICHE[c.k].nome + ' ' + c.romano + ': in arrivo"><span class="rn">' + CANTICHE[c.k].nome + ' ' + c.romano + '</span><i style="width:94%"></i><i style="width:72%"></i><i style="width:84%"></i><span class="chip">In arrivo</span></div></li>').join('');
   const rcs = LIVE_KEYS.map(k => { const d = window.CANTI[k]; return '<li><button class="rc" data-act="rsopen" data-arg="' + k + '"><span class="rn">' + nomeCanto(k) + '</span><p>' + esc(plain(d.riassunto.intro[0])) + '</p><span class="chip acc">' + ICON.note + 'Leggi il riassunto</span></button></li>'; }).join('');
-  h += '<section class="h-sec" aria-labelledby="h-ris">' + secHead('h-ris', 'Riassunti', LIVE_KEYS.length + ' su 100', 'Il racconto di ogni canto, tappa per tappa, e il senso del canto.') + carousel('Riassunti dei canti', rcs + ghosts) + '</section>';
+  h += '<section class="h-sec" aria-labelledby="h-ris">' + secHead('h-ris', 'Riassunti', LIVE_KEYS.length + ' su 100', 'Il racconto di ogni canto, tappa per tappa, e il senso del canto.') + carousel('Riassunti dei canti', rcs) + '</section>';
   /* luoghi */
   h += '<section class="h-sec" aria-labelledby="h-lg">' + secHead('h-lg', 'Luoghi dell\'oltretomba', '', 'I cerchi dell\'Inferno, le cornici del Purgatorio, i cieli del Paradiso.') +
     '<div class="h-tabs" id="lgTabs" role="group" aria-label="Scegli il regno">' + Object.keys(CANTICHE).map(k => '<button class="chip" data-act="lgtab" data-arg="' + k + '" aria-pressed="' + (k === 'inferno') + '">' + CANTICHE[k].nome + '</button>').join('') + '</div>' +
     '<div id="lgWrap">' + Object.keys(LUOGHI).map(k => carousel('Luoghi: ' + CANTICHE[k].nome, LUOGHI[k].map((d, i) => luogoPoster(k, d, i === 0)).join(''), ' data-k="' + k + '"' + (k === 'inferno' ? '' : ' hidden'))).join('') + '</div></section>';
-  h += homeApprMap();
   /* personaggi */
   const pers = personaMap();
   h += '<section class="h-sec" aria-labelledby="h-pers">' + secHead('h-pers', 'Personaggi', pers.length + ' schede', 'Le voci che la pagina d\'origine collega ai canti disponibili. Tocca un volto per vedere dove compare.') +
     carousel('Personaggi', pers.map(x => { const v = x.v; return '<li><button class="pr ' + catCls(v) + '" style="--h:' + hashHue(v.slug) + '" data-act="persona" data-arg="' + x.ks[0] + ':' + v.slug + '"><span class="ring"><span class="mono">' + esc(v.nome.charAt(0).toUpperCase()) + '</span></span><b>' + esc(v.nome) + '</b><small>' + x.ks.map(shortK).join(', ') + '</small></button></li>'; }).join('')) + '</section>';
-  h += homeGallery();
-  h += '<p class="h-foot">Prototipo dell\'interfaccia. Testo, parafrasi e riassunto reali sono disponibili per ' + LIVE_KEYS.length + ' canti (' + LIVE_KEYS.map(nomeCanto).join(', ') + '): gli altri ' + (100 - LIVE_KEYS.length) + ' sono segnaposto. I titoli, le illustrazioni, i luoghi e i giorni delle locandine in arrivo sono ricavati dalla cronologia del viaggio e generati in automatico; le descrizioni dei luoghi sono aggiunte editoriali di prova. I tuoi progressi di lettura restano solo in questo browser.</p></div>';
-  return h;
+  return h + homeDantedi() + '</div>';
 }
 function carState(car) {
   const tr = $('.track', car), p = $('.prev', car), n = $('.next', car);
   p.disabled = tr.scrollLeft <= 2; n.disabled = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 2;
 }
 function initHome() {
-  $$('#home .car').forEach(car => { $('.track', car).addEventListener('scroll', () => carState(car), { passive: true }); carState(car); });
+  $$('#app .car').forEach(car => { $('.track', car).addEventListener('scroll', () => carState(car), { passive: true }); carState(car); });
   const hero = $('#hHero'); if (hero) requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add('go')));
   if ('IntersectionObserver' in window) {
     homeIO = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) document.documentElement.dataset.cantica = en.target.dataset.k; }), { rootMargin: '-42% 0px -42% 0px' });
-    $$('#home [data-k]').forEach(el => { if (el.tagName === 'SECTION') homeIO.observe(el); });
+    $$('#app [data-k]').forEach(el => { if (el.tagName === 'SECTION') homeIO.observe(el); });
   }
 }
-window.addEventListener('resize', () => $$('#home .car:not([hidden])').forEach(carState));
+window.addEventListener('resize', () => $$('#app .car:not([hidden])').forEach(carState));
 document.addEventListener('focusin', e => { const b = e.target.closest && e.target.closest('.pz'); if (!b) return; $$('.pz', b.closest('.track, .pgrid')).forEach(x => { x.tabIndex = x === b ? 0 : -1; }); });
 
 /* ============================================================
@@ -1803,7 +1843,7 @@ function renderAppr(a, sec) {
     body = a.sezioni.map(s => '<section class="apr-sec" id="a-' + s.id + '">' + (s.titolo ? '<h2>' + inl(s.titolo, esc) + '</h2>' : '') + s.blocchi.map(mdBlock).join('') + '</section>').join('');
   }
   return '<div class="apr" id="apr" data-id="' + a.id + '"><div class="apr-bar">' +
-    '<button class="ib" data-act="home" aria-label="Torna alla home" title="Torna alla home ( Esc )">' + ICON.left + '<span class="lbl-long">Home</span></button>' +
+    '<button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button>' +
     '<span class="t">' + esc(apTitle(a)) + '</span><span class="mn">' + a.minuti + ' min di lettura</span>' +
     '<button class="ib" data-act="asize" data-arg="-1" aria-label="Riduci il testo" title="Testo pi\u00f9 piccolo ( - )"><span style="font-family:var(--serif);font-size:.85rem">A</span><svg class="i" viewBox="0 0 24 24" style="width:.8em"><path d="M5 12h14"/></svg></button>' +
     '<button class="ib" data-act="asize" data-arg="1" aria-label="Ingrandisci il testo" title="Testo pi\u00f9 grande ( + )"><span style="font-family:var(--serif);font-size:1.15rem">A</span><svg class="i" viewBox="0 0 24 24" style="width:.8em"><path d="M12 5v14M5 12h14"/></svg></button>' +
@@ -1816,17 +1856,26 @@ function renderAppr(a, sec) {
     body + '</article></div></div>';
 }
 function renderCerchi() {
-  return '<div class="mapv"><div class="mapv-bar"><button class="ib" data-act="home" aria-label="Torna alla home" title="Torna alla home ( Esc )">' + ICON.left + '<span class="lbl-long">Home</span></button><h1>I cerchi dell\'Inferno</h1>' +
+  return '<div class="mapv"><div class="mapv-bar"><button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button><h1>I cerchi dell\'Inferno</h1>' +
     '<a class="btn" href="mappe/cerchi-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Apri a schermo intero</a>' +
     '<a class="btn" href="mappe/cammino-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Il cammino dell\'Inferno</a></div>' +
     '<iframe class="mapv-frame" src="mappe/cerchi-inferno.html" title="I cerchi dell\'Inferno, linea del tempo dei canti" loading="lazy"></iframe>' +
     '<p class="mapv-note">La mappa \u00e8 una pagina a s\u00e9: se il riquadro \u00e8 stretto, aprila a schermo intero.</p></div>';
 }
 const inGal = () => !!subpage && subpage.type === 'gal';
+const inHub = () => !!subpage && subpage.type === 'hub';
+const inChild = () => !!subpage && (subpage.type === 'appr' || subpage.type === 'cerchi' || subpage.type === 'dantedi');   /* pagine dentro Scopri */
+let hubY = 0, fromChild = false;
+/* voce attiva nelle due barre */
+function setNav() {
+  const k = !isHome ? '' : inGal() ? 'gal' : subpage ? 'scopri' : 'home';
+  $$('.nv').forEach(b => { if (b.dataset.nav === k) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+}
 const inDtd = () => !!subpage && subpage.type === 'dantedi';
-const subTitle = () => inDtd() ? 'Dantedì' : inAppr() ? apTitle(APPR_OF[subpage.id]) : inGal() ? 'Galleria' : 'I cerchi dell\'Inferno';
-function renderSub() { return inDtd() ? renderDantedi() : inAppr() ? renderAppr(APPR_OF[subpage.id], subpage.sec) : inGal() ? renderGal(subpage) : renderCerchi(); }
+const subTitle = () => inHub() ? 'Scopri' : inDtd() ? 'Dantedì' : inAppr() ? apTitle(APPR_OF[subpage.id]) : inGal() ? 'Galleria' : 'I cerchi dell\'Inferno';
+function renderSub() { return inHub() ? renderHub() : inDtd() ? renderDantedi() : inAppr() ? renderAppr(APPR_OF[subpage.id], subpage.sec) : inGal() ? renderGal(subpage) : renderCerchi(); }
 function initSub() {
+  if (inHub()) { initHome(); window.scrollTo({ top: fromChild ? hubY : 0, behavior: 'instant' }); return; }
   if (inGal() && subpage.cant !== 'all') document.documentElement.dataset.cantica = subpage.cant;
   if (!inAppr()) { window.scrollTo({ top: 0, behavior: 'instant' }); return; }
   window.scrollTo({ top: 0, behavior: 'instant' }); aprArmed = false;
@@ -1856,7 +1905,7 @@ function openPage(p) {
   if (isHome && !subpage) homeY = scrollY;
   closeDrawer(true); sel = null; stack = []; hideModal();
   subpage = p; isHome = true; mount();
-  try { history.pushState(null, '', p.type === 'appr' ? '#/approfondimenti/' + p.id + (p.sec ? '/' + p.sec : '') : p.type === 'gal' ? galHash(p) : p.type === 'dantedi' ? '#/dantedi' : '#/mappa/cerchi'); } catch (e) {}
+  try { history.pushState(null, '', p.type === 'appr' ? '#/approfondimenti/' + p.id + (p.sec ? '/' + p.sec : '') : p.type === 'gal' ? galHash(p) : p.type === 'dantedi' ? '#/dantedi' : p.type === 'hub' ? '#/approfondimenti' : '#/mappa/cerchi'); } catch (e) {}
 }
 function filterCits() {
   const root = $('#apr'); if (!root) return;
@@ -1877,7 +1926,7 @@ document.addEventListener('change', e => { if (e.target.id !== 'gJump' || !e.tar
 document.addEventListener('click', e => { if (e.target.closest('[data-gioco]')) stopVideo(); }, true);
 function goSec(id) {
   const go2 = () => { const el = document.getElementById(id); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: behavior() }); };
-  if (!isHome || subpage) { hideModal(); goHome({ keepHash: false }); setTimeout(go2, 60); } else go2();
+  if (!inHub()) { openPage({ type: 'hub' }); setTimeout(go2, 60); } else go2();
 }
 
 /* ============================================================
@@ -1893,9 +1942,9 @@ function dtdCountdown(now) {
 }
 const dtdCover = btn => (btn ? '<button class="dtd-cover" data-act="dantedi" aria-label="Dantedì, 25 marzo. ' + dtdCountdown() + '. Apri la pagina">' : '<div class="dtd-cover">') + DTD_ART +
   '<span class="tx"><span class="nm">Dantedì</span><span class="dt">25 MARZO</span><span class="cd">' + dtdCountdown() + '</span></span>' + (btn ? '</button>' : '</div>');
-const homeDantedi = () => '<section class="h-sec" aria-labelledby="h-scopri">' + secHead('h-scopri', 'Scopri', '', 'La giornata nazionale dedicata a Dante, ogni 25 marzo.') + '<div class="dtd-home">' + dtdCover(true) + '</div></section>';
+const homeDantedi = () => '<section class="h-sec" aria-labelledby="h-scopri">' + secHead('h-scopri', 'Dantedì', '', 'La giornata nazionale dedicata a Dante, ogni 25 marzo.') + '<div class="dtd-home">' + dtdCover(true) + '</div></section>';
 function renderDantedi() {
-  return '<div class="apr"><div class="apr-bar"><button class="ib" data-act="home" aria-label="Torna alla home" title="Torna alla home ( Esc )">' + ICON.left + '<span class="lbl-long">Home</span></button><span class="t">Dantedì</span></div>' +
+  return '<div class="apr"><div class="apr-bar"><button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button><span class="t">Dantedì</span></div>' +
     '<article class="apr-body dtd-art"><h1>Dantedì, 25 marzo</h1>' + dtdCover(false) +
     '<h2>Che cos’è</h2><p>Il Dantedì è la giornata nazionale dedicata a Dante Alighieri. Si celebra ogni anno il 25 marzo, con letture, incontri e iniziative nelle scuole e nei luoghi della cultura.</p>' +
     '<h2>Come è nato</h2><p>L’idea è del giornalista e scrittore Paolo Di Stefano, che la sostenne sul <i>Corriere della Sera</i> pensando al Bloomsday, la festa che ogni 16 giugno celebra l’<i>Ulisse</i> di James Joyce. Il nome «Dantedì» lo trovò insieme al linguista Francesco Sabatini: «dì» è un’antica parola italiana per «giorno».</p>' +
@@ -1940,9 +1989,9 @@ let roObs = null;
 function mount() {
   const root = document.documentElement, skipResume = noResumeOnce; noResumeOnce = false;
   root.dataset.page = isHome ? 'home' : 'canto';
-  const hb = $('#homeBtn'); if (isHome && !subpage) hb.setAttribute('aria-current', 'page'); else hb.removeAttribute('aria-current');
-  const gb = $('#galBtn'); if (inGal()) gb.setAttribute('aria-current', 'page'); else gb.removeAttribute('aria-current');
-  gb.setAttribute('aria-pressed', inGal());
+  if ($('#hub')) hubY = scrollY;
+  fromChild = !!$('#app > .apr, #app > .mapv');
+  setNav();
   if (homeIO) { homeIO.disconnect(); homeIO = null; }
   if (roObs) { roObs.disconnect(); roObs = null; }
   hideResume();
@@ -1991,9 +2040,9 @@ function route() {
     }
     return;
   }
-  const ma = location.hash.match(/^#\/approfondimenti\/([\w-]+)(?:\/([\w-]+))?/), mm = /^#\/mappa\/cerchi/.test(location.hash), dd = /^#\/dantedi(\/|$)/.test(location.hash);
-  if ((ma && APPR_OF[ma[1]]) || mm || dd) {
-    const p = dd ? { type: 'dantedi' } : mm ? { type: 'cerchi' } : { type: 'appr', id: ma[1], sec: ma[2] || null };
+  const ma = location.hash.match(/^#\/approfondimenti\/([\w-]+)(?:\/([\w-]+))?/), mm = /^#\/mappa\/cerchi/.test(location.hash), dd = /^#\/dantedi(\/|$)/.test(location.hash), hubm = /^#\/approfondimenti\/?$/.test(location.hash);
+  if ((ma && APPR_OF[ma[1]]) || mm || dd || hubm) {
+    const p = hubm ? { type: 'hub' } : dd ? { type: 'dantedi' } : mm ? { type: 'cerchi' } : { type: 'appr', id: ma[1], sec: ma[2] || null };
     if (!isHome || !subpage || subpage.type !== p.type || subpage.id !== p.id || !$('#app').children.length) {
       if (isHome && !subpage) homeY = scrollY;
       closeDrawer(true); sel = null; stack = []; subpage = p; isHome = true; mount();
@@ -2559,6 +2608,7 @@ function renderSettings() {
       ? '<div class="set-row"><div><b>Profilo: ' + esc(USER.name) + '</b><small id="syncTxt">' + statusText() + '</small></div><button class="btn" data-act="user">Cambia utente</button></div>'
       : '<div class="set-row"><div><b>Salva su tutti i dispositivi</b><small>Scegli o crea un profilo, senza password: i progressi ti seguono dal PC al telefono.</small></div><button class="btn pri" data-act="user">Scegli utente</button></div>') +
     '<div class="set-row"><div><b>Riprendi automaticamente</b><small>Aprendo un canto ti porta subito al segnalibro o all\'ultimo verso letto, senza chiedere.</small></div><button class="chip" role="switch" aria-checked="' + prefs.autoresume + '" aria-pressed="' + prefs.autoresume + '" data-act="autoresume">' + (prefs.autoresume ? 'Attiva' : 'Disattiva') + '</button></div>' +
+    '<div class="set-row set-narrow"><div><b>Aspetto e aiuto</b><small>Tema chiaro o scuro, scorciatoie da tastiera.</small></div><div class="set-btns"><button class="btn" data-act="theme">Cambia tema</button><button class="btn" data-act="help">Scorciatoie</button></div></div>' +
     '<div class="set-sec"><h3>I tuoi progressi</h3>' + (ks.length ? '<ul class="set-list">' + ks.map(k => { const e = pe(k); return '<li><button data-act="resume" data-arg="' + k + '"><b>' + esc(nomeCanto(k)) + '</b><span>' + (isDone(e) ? 'Letto' : pctOf(e) + '% \u00b7 verso ' + resumeVerse(e)) + (e.mark ? ' \u00b7 con segnalibro' : '') + '</span></button></li>'; }).join('') + '</ul>' : '<p class="set-none">Ancora nessun canto iniziato.</p>') + '</div>' +
     '<div class="set-row"><div><b>Azzera progressi</b><small>Cancella posizioni, percentuali, segnalibri e canti letti. Non si può annullare.</small></div><button class="btn" data-act="resetprog">Azzera progressi</button></div>' +
     (hasUser() && lockOf(USER.name) ? '<div class="set-row"><div><b>Backup del profilo</b><small>Scarica i progressi in un file JSON, oppure ripristinali da un backup salvato.</small></div><div class="set-btns"><button class="btn" data-act="bakexp">Esporta backup</button><button class="btn" data-act="bakimp">Importa backup</button></div></div>' : '') +
@@ -2613,7 +2663,7 @@ function runAct(act, arg, el) {
     case 'sfilt': sFilter = arg || null; search($('#sInput').value); $('#sInput').focus(); break;
     case 'search': sFilter = null; showModal('mSearch'); $('#sInput').value = ''; search(''); break;
     case 'sq': $('#sInput').value = arg; search(arg); $('#sInput').focus(); break;
-    case 'help': showModal('mHelp'); break;
+    case 'help': hideModal(); showModal('mHelp'); break;
     case 'closemodal': hideModal(); break;
     case 'theme': prefs.theme = prefs.theme === 'dark' ? 'light' : 'dark'; applyPrefs(); break;
     case 'names': prefs.names = !prefs.names; applyPrefs(); toast(prefs.names ? 'Nomi evidenziati' : 'Nomi non evidenziati'); break;
@@ -2647,6 +2697,7 @@ function runAct(act, arg, el) {
       s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 130, behavior: behavior() }); }); break; }
     case 'rsgo': showView('testo'); runAct('ep', arg); break;
     case 'time': hideModal(); openTime(); break;
+    case 'scopri': hideModal(); if (inHub()) window.scrollTo({ top: 0, behavior: behavior() }); else openPage({ type: 'hub' }); break;
     case 'dantedi': hideModal(); openPage({ type: 'dantedi' }); break;
     case 'galleria': hideModal(); if (!inGal()) openPage(galPage()); else window.scrollTo({ top: 0, behavior: behavior() }); break;
     case 'gtab': if (subpage.tab !== arg) galNav({ tab: arg }); break;
@@ -2693,7 +2744,7 @@ document.addEventListener('keydown', e => {
     if (document.body.classList.contains('sheet-open')) { runAct('sheet'); return; }
     if (document.body.classList.contains('drawer-open')) { closeDrawer(); return; }
     if (subpage && $('#apr') && $('#apr').classList.contains('toc-open')) { $('#apr').classList.remove('toc-open'); return; }
-    if (subpage && !typing) { goHome({ restore: true }); return; }
+    if (subpage && !typing) { if (inChild()) runAct('scopri'); else goHome({ restore: true }); return; }
     return;
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); runAct('search'); return; }
@@ -2718,7 +2769,7 @@ document.addEventListener('keydown', e => {
     case 'h': goHome(); break;
     case 'g': runAct('map'); break;
     case 'v': runAct('time'); break;
-    case 'a': goSec('h-appr'); break;
+    case 'a': runAct('scopri'); break;
     case 'm': goSec('h-map'); break;
     case 'i': runAct('galleria'); break;
     case 't': runAct('theme'); break;

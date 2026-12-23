@@ -30,16 +30,22 @@ Segnalibri, posizione, percentuali e canti letti si salvano nel browser (`localS
 
 Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LOCKS` in `index.html`: serve solo a evitare clic involontari) e, nelle impostazioni, offre «Esporta backup» (scarica i progressi in un file JSON) e «Importa backup» (ripristina da quel file, sostituendo i progressi attuali).
 
+## Navigazione
+
+- Tre sezioni (pagine vere): Home, Scopri, Galleria. Cantiche e Cronologia sono finestre, non sezioni: si aprono dal selettore dei canti e dal pulsante con l'orologio nella barra in alto, e non cambiano la voce attiva. Da 1024 px in su sono nella barra in alto; sotto, in una barra a schede in basso (tema e scorciatoie passano nelle Impostazioni). La voce attiva la imposta `setNav()`.
+- Home, nell'ordine: copertina di lettura, punto nel viaggio, continua a leggere (senza il canto già in copertina), Inferno, Purgatorio, Paradiso (due file di canti ciascuna, `carouselTwo`), anteprima di Scopri, anteprima della galleria, Dantedì.
+- Scopri (`#/approfondimenti`, `renderHub()`): letture e gioco, mappe, riassunti, luoghi, personaggi, Dantedì. Da una lettura, dalla mappa dei cerchi e dalla pagina Dantedì, il pulsante «Scopri» ed `Esc` tornano qui.
+
 ## Approfondimenti e mappe
 
 - `contenuti/notion/*.md`: i tre testi estratti da Notion (premesse, senso dell'opera, citazioni celebri), verbatim. `estrai-notion.py` li estrae; `indice.json` ne riassume titoli e parole.
 - `genera-approfondimenti.py` (solo libreria standard) li converte in `dati/approfondimenti.js` (`window.APPROFONDIMENTI`: sezioni, blocchi, citazioni, tempo di lettura). Per le citazioni usa anche `contenuti/notion/citazioni-canti.json` (generato da `genera-collegamenti-citazioni.py`): la citazione ha il link ai versi solo se il canto e' nel sito.
 - Dalla cartella `sito web`: `python genera-approfondimenti.py`. Rilancialo dopo ogni modifica ai .md o dopo aver aggiunto canti (rigenera prima `citazioni-canti.json`).
-- Il sito li mostra nella home (sezione «Approfondimenti»), nel lettore `#/approfondimenti/<id>` (indice, tempo di lettura, dimensione testo, ripresa dal punto lasciato: `localStorage`, chiave `dc-appr`) e nella ricerca. Le citazioni hanno filtro per cantica e ricerca.
+- Il sito li mostra in Scopri (e in anteprima nella home), nel lettore `#/approfondimenti/<id>` (indice, tempo di lettura, dimensione testo, ripresa dal punto lasciato: `localStorage`, chiave `dc-appr`) e nella ricerca. Le citazioni hanno filtro per cantica e ricerca.
 - Non compaiono nel sito (restano nei .md): la nota dell'autore «AGGIUNGERE: ...» e le immagini `notion-file-block://`.
 - **Nuovo approfondimento**: copia il .md in `contenuti/notion/`, aggiungi una voce in `ELENCO` di `genera-approfondimenti.py` (id, file, tipo `testo`, titolo breve, sottotitolo) e rilancia lo script. Per mostrarne il titolo breve nelle card della home non serve toccare `index.html`; le etichette editoriali opzionali (`APPR_KICK`, `APPR_SHORT`) sono in `index.html`.
 - `mappe/cammino-inferno.html` (schermo intero, sempre scura: si apre in una nuova scheda dalla card «Il cammino dell'Inferno») e `mappe/cerchi-inferno.html` (mostrata in un iframe in `#/mappa/cerchi`, con link «Apri a schermo intero»). I due file sono originali e non vanno modificati.
-- Scorciatoie nuove: `a` (Approfondimenti), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
+- Scorciatoie nuove: `a` (Scopri), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
 
 ## Il gioco «La sfida dei tre regni»
 
@@ -56,5 +62,5 @@ Dalla cartella `sito web`: `python genera-dellotto.py`. Legge `Ars - Gabriele De
 
 ## Dantedì
 
-- In home, nella sezione «Scopri», la copertina apre la pagina `#/dantedi`. Disegno (SVG), testi e fonti sono in `index.html`, blocco «Dantedì»; non usa file né servizi esterni.
+- In fondo alla home e a Scopri, la copertina apre la pagina `#/dantedi`. Disegno (SVG), testi e fonti sono in `index.html`, blocco «Dantedì»; non usa file né servizi esterni.
 - Il conto alla rovescia al 25 marzo si calcola dalla data del dispositivo quando la pagina viene disegnata: nessun anno da aggiornare.
