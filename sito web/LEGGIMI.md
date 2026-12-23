@@ -45,3 +45,16 @@ Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LO
 
 - File: `gioco.js`, `gioco.css`, `gioco-dati.js`. Si apre dal pulsante «Gioca» nella sezione Approfondimenti e nella pagina delle citazioni; funziona offline.
 - Usa le citazioni di `dati/approfondimenti.js`; `gioco-dati.js` aggiunge momento del viaggio, spiegazione breve e finali sbagliati. Se aggiungi una citazione, aggiungi lì le voci con lo stesso `id`.
+
+## Avvio in locale
+
+Doppio clic su `avvia-sito.bat` (nella radice del repository): accende un server su `http://localhost:8000/` e apre il browser. Serve Python; si chiude chiudendo la finestra. Se la porta 8000 è già in uso, apre solo il browser.
+
+## Tavole di Gabriele Dell'Otto
+
+Dalla cartella `sito web`: `python genera-dellotto.py`. Legge `Ars - Gabriele Dell'Otto/` (senza modificarla; esclusi i file `Gemini_Generated_Image_*` e `D8-ARS-*`), copia le tavole in `img/dellotto/` e scrive `dati/dellotto.js` (`window.DELLOTTO`, generato: non modificare a mano). I titoli si correggono nel dizionario `TITOLI` dello script. Le miniature (`img/dellotto/thumb/`) si creano solo se Pillow è installato; altrimenti la galleria usa i file interi.
+
+## Dantedì
+
+- In home, nella sezione «Scopri», la copertina apre la pagina `#/dantedi`. Disegno (SVG), testi e fonti sono in `index.html`, blocco «Dantedì»; non usa file né servizi esterni.
+- Il conto alla rovescia al 25 marzo si calcola dalla data del dispositivo quando la pagina viene disegnata: nessun anno da aggiornare.
