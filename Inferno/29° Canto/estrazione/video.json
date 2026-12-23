@@ -1,0 +1,62 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Video + testo della pagina"
+  },
+  "regola": "'pagina' contiene solo dati della fonte; la descrizione è riportata riga per riga come nel testo della pagina. 'aggiunti' contiene dati oEmbed non presenti nella fonte (solo con --oembed; altrimenti null). L'associazione descrizione -> video usa l'ordine dell'elenco o il canale citato (campo 'associazione').",
+  "video": [
+    {
+      "n": 1,
+      "pagina": {
+        "watch_url": "https://www.youtube.com/watch?v=RC7hM72tzTc",
+        "embed_url": "https://www.youtube.com/embed/RC7hM72tzTc?wmode=opaque",
+        "titolo_youtube": null,
+        "sezione": "Capocchio (121-139)",
+        "righe_fonte": [
+          364,
+          366
+        ],
+        "canale_dichiarato_nelle_risorse": null,
+        "posizione_originale": null,
+        "descrizione": {
+          "righe": [
+            "Qui è possibile vedere un breve video",
+            "con il riassunto del Canto,",
+            "tratto dal canale YouTube",
+            "\"La Divina Commedia in HD\""
+          ],
+          "righe_fonte": [
+            43,
+            46
+          ],
+          "testo_in_risorse": null,
+          "riga_testo_in_risorse": null,
+          "associazione": "per_ordine"
+        },
+        "canale_nella_pagina": {
+          "testo": "La Divina Commedia in HD",
+          "url": "https://www.youtube.com/channel/UCMU4ZVV_s-EtVdJuI-tQUPA",
+          "riga_fonte": 425
+        }
+      },
+      "episodio": {
+        "indice": 4,
+        "titolo": "Capocchio",
+        "da": 121,
+        "a": 139,
+        "sezione_in_risorse_coincide": true
+      },
+      "derivati": {
+        "id_youtube": "RC7hM72tzTc"
+      },
+      "aggiunti": {
+        "author_name": "La Divina Commedia in HD",
+        "author_url": "https://www.youtube.com/@LaDivinaCommediainHD",
+        "title_oembed": "La Divina Commedia in HD - INFERNO, canto XXIX [29]",
+        "title_oembed_coincide_con_titolo_pagina": false,
+        "origine": "YouTube oEmbed; non presente in content.txt"
+      }
+    }
+  ],
+  "descrizioni_non_associate": []
+}

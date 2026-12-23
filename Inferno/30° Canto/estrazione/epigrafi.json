@@ -1,0 +1,179 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "E l'Aretin che rimase, tremando",
+        "mi disse: \"Quel folletto è Gianni Schicchi,",
+        "e va rabbioso altrui così conciando\"..."
+      ],
+      "testo": "E l'Aretin che rimase, tremando\nmi disse: \"Quel folletto è Gianni Schicchi,\ne va rabbioso altrui così conciando\"...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "l'Aretin",
+          "testo_verso": "l’Aretin"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 32,
+          "tipo": "replace",
+          "epigrafe": "\"Quel",
+          "testo_verso": "«Quel"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "conciando\"...",
+          "testo_verso": "conciando»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Io vidi un, a guisa di leuto,",
+        "pur ch'elli avesse avuta l'anguinaia",
+        "tronca da l'altro che l'uomo ha forcuto..."
+      ],
+      "testo": "Io vidi un, a guisa di leuto,\npur ch'elli avesse avuta l'anguinaia\ntronca da l'altro che l'uomo ha forcuto...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 0.97,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "insert",
+          "epigrafe": "",
+          "testo_verso": "fatto"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 50,
+          "tipo": "replace",
+          "epigrafe": "ch'elli",
+          "testo_verso": "ch’elli"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 50,
+          "tipo": "replace",
+          "epigrafe": "l'anguinaia",
+          "testo_verso": "l’anguinaia"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "l'altro",
+          "testo_verso": "l’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "l'uomo",
+          "testo_verso": "l’uomo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "forcuto...",
+          "testo_verso": "forcuto."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...L'una è la falsa ch'accusò Gioseppo;",
+        "l'altr'è 'l falso Sinon greco di Troia:",
+        "per febbre aguta gittan tanto leppo\"..."
+      ],
+      "testo": "\"...L'una è la falsa ch'accusò Gioseppo;\nl'altr'è 'l falso Sinon greco di Troia:\nper febbre aguta gittan tanto leppo\"...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 97,
+          "tipo": "replace",
+          "epigrafe": "\"...L'una",
+          "testo_verso": "L’una"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 97,
+          "tipo": "replace",
+          "epigrafe": "ch'accusò",
+          "testo_verso": "ch’accusò"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 98,
+          "tipo": "replace",
+          "epigrafe": "l'altr'è 'l",
+          "testo_verso": "l’altr’è ’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "leppo\"...",
+          "testo_verso": "leppo»."
+        }
+      ]
+    }
+  ]
+}

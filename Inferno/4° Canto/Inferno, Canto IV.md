@@ -156,11 +156,11 @@ Siamo nella sera di venerdì 8 aprile del 1300 (secondo un'altra datazione, il 2
 Un forte tuono sveglia **Dante**, che ha attraversato l'Acheronte da svenuto e ora si ritrova sull'orlo dell'abisso, in un luogo così oscuro da non lasciargli vedere nulla. **Virgilio**, il poeta latino che per Dante è la ragione umana, è pallidissimo e lo invita a scendere nel mondo «cieco», privo della luce di Dio, ma spiega che il suo pallore non è paura bensì pietà per le anime di quel luogo, di cui egli stesso fa parte. Insieme entrano nel Limbo, il «lembo» estremo della voragine infernale.
 2. **I sospiri del Limbo**
 Nel primo Cerchio non si sentono urla, ma solo sospiri che fanno tremare l'aria, emessi da una folla di bambini, donne e uomini che non subiscono alcun tormento fisico. Virgilio spiega che:
-- queste anime non peccarono, ma non ricevettero il battesimo;
-- altre vissero prima del cristianesimo e non adorarono Dio come dovuto, e fra queste c'è anche lui;
-- la loro unica pena è vivere in un desiderio senza speranza: non il fuoco, ma la nostalgia infinita di un bene irraggiungibile.
+   - queste anime non peccarono, ma non ricevettero il battesimo;
+   - altre vissero prima del cristianesimo e non adorarono Dio come dovuto, e fra queste c'è anche lui;
+   - la loro unica pena è vivere in un desiderio senza speranza: non il fuoco, ma la nostalgia infinita di un bene irraggiungibile.
 
-Dante prova un grande dolore perché capisce che vi sono sospese anime di grande valore; è il tema, discusso da teologi e ripreso dalla Chiesa nel 2007, del destino dei bambini morti senza battesimo.
+   Dante prova un grande dolore perché capisce che vi sono sospese anime di grande valore; è il tema, discusso da teologi e ripreso dalla Chiesa nel 2007, del destino dei bambini morti senza battesimo.
 3. **Cristo nel Limbo**
 Con parole velate Dante chiede se qualcuno sia mai uscito dal Limbo e sia poi diventato beato. Virgilio ricorda di aver visto, poco dopo il proprio arrivo, entrare un possente coronato di vittoria, cioè Cristo, disceso agli Inferi per liberare i giusti, che trasse fuori i patriarchi biblici (Adamo, Abele, Noè, Mosè, Abramo, David, Giacobbe con Isacco, i figli e Rachele) e li rese beati. Prima di loro nessuno si era mai salvato; Virgilio assistette alla liberazione ma restò escluso.
 4. **La luce e i quattro poeti**
@@ -169,3 +169,5 @@ I due proseguono nella folla e Dante vede una luce che sconfigge un emisfero di 
 Giungono a un nobile castello circondato da sette ordini di mura e da un fiumicello, che oltrepassano come terra solida attraversando sette porte. Si trovano in un prato verde, dove genti dallo sguardo grave e dalle voci soavi li accolgono; i poeti salgono su un luogo alto e luminoso da cui vedere tutti. Le sette mura e le sette porte hanno avuto varie interpretazioni tradizionali (virtù o parti della filosofia per le mura, arti liberali per le porte, eloquenza o passioni superate per il fiumicello), ma nessuna prevale; il castello rappresenta la nobiltà del sapere umano.
 6. **Gli spiriti magni**
 Dante vede gli «spiriti magni»: eroi e personaggi della storia come **Elettra**, Ettore, **Enea**, Cesare, Camilla, Pentesilea, il re Latino e Lavinia, Lucio Bruto, Lucrezia, Giulia, Marzia, Cornelia, e in disparte il **Saladino**, sultano ammirato per la magnanimità ma estraneo al mondo classico. Poi i filosofi e i sapienti, guidati da **Aristotele**, «maestro di color che sanno», con Socrate e Platone più vicini, e ancora Democrito, Diogene, Anassagora, Talete, Empedocle, Eraclito, Zenone, Dioscoride, Orfeo, Cicerone, Lino, Seneca, Euclide, Tolomeo, Ippocrate, Avicenna, Galeno e Averroè. Dante, non potendo nominarli tutti, interrompe l'elenco; il gruppo dei sei si divide e Virgilio lo conduce nel secondo Cerchio, in un luogo buio dove non c'è nulla che risplenda.
+
+Con il Limbo Dante attraversa il primo Cerchio, dove la sola pena è un desiderio senza speranza e dove il castello degli spiriti magni onora la grandezza del sapere umano, che da sola non basta a salvare. Lasciata quella luce, i due poeti scendono nel buio del secondo Cerchio.

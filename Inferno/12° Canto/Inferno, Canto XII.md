@@ -126,3 +126,5 @@ Nesso scorta i poeti lungo il fiume e mostra i dannati in base alla profondità:
    - fino ai piedi, nel punto del guado, dove il sangue è più basso.
 
    Mentre attraversano, Nesso spiega che dall'altra parte il fondo è più profondo, dove sono puniti Attila, Pirro, Sesto Pompeo, Rinieri da Corneto e Rinieri dei Pazzi. Poi riporta Dante sull'altra sponda e torna indietro.
+
+Il canto si chiude con Nesso che, compiuto il suo ufficio, ripassa il guado e lascia i due poeti sull'altra sponda del Flegetonte. Il primo girone del Settimo Cerchio, con i suoi tiranni, assassini e predoni, resta così alle loro spalle: al Minotauro che ne ostacolava l'accesso si contrappongono i centauri, che hanno fatto da guida e da mezzo di passaggio.

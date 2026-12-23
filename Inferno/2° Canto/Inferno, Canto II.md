@@ -180,19 +180,19 @@ Siamo alla sera di venerdì 8 aprile 1300 (secondo un'altra datazione, il 25 mar
 Con l'oscurità che cala, Dante è l'unico a prepararsi a un cammino difficile, fatto di fatica e di pietà. Invoca le **Muse**, l'ingegno e la propria mente che ha fissato per iscritto le visioni, perché lo aiutino a ricordare fedelmente: è qui che si vedrà la sua nobiltà. I primi versi riecheggiano l'*Eneide*.
 2. **I dubbi di Dante**
 Il coraggio dell'inizio viene meno e Dante chiede a Virgilio di verificare se le sue forze bastino. Porta due esempi di viaggiatori nell'aldilà:
-- **Enea**, andato vivo agli Inferi, scelto per fondare Roma e il suo impero, futura sede del Papato;
-- **san Paolo**, il «vas d'elezione», rapito fino al III Cielo per rafforzare la fede cristiana.
+   - **Enea**, andato vivo agli Inferi, scelto per fondare Roma e il suo impero, futura sede del Papato;
+   - **san Paolo**, il «vas d'elezione», rapito fino al III Cielo per rafforzare la fede cristiana.
 
-Ma lui non è né l'uno né l'altro: nessuno lo ritiene degno e teme che il viaggio sia una follia. Come chi cambia idea all'improvviso, recede dal proposito preso con tanta fretta.
+   Ma lui non è né l'uno né l'altro: nessuno lo ritiene degno e teme che il viaggio sia una follia. Come chi cambia idea all'improvviso, recede dal proposito preso con tanta fretta.
 3. **Il racconto di Virgilio: l'incontro con Beatrice**
 Virgilio lo accusa di **viltà**, paragonandolo a una bestia che si adombra, e per convincerlo racconta come è stato mandato in suo soccorso. Nel Limbo, tra le anime sospese (né dannate né salve, prive della visione di Dio), gli apparve **Beatrice**, la donna amata da Dante in vita e ora beata in Paradiso, bella e beata, con gli occhi più lucenti di una stella: lo lodò come anima cortese mantovana la cui fama durerà quanto il mondo, e gli chiese di soccorrere Dante, suo amico disinteressato, che sulla piaggia deserta stava tornando indietro per paura. Gli affidò la «parola ornata» e promise di lodarlo presso Dio.
 4. **Il racconto di Beatrice: le tre donne benedette**
 Interrogata da Virgilio su come possa scendere all'Inferno senza temere, Beatrice risponde che si deve temere solo ciò che può nuocere e che Dio l'ha resa immune alla miseria dei dannati e alle fiamme. Spiega poi la catena di intercessioni:
-- la **Vergine Maria**, che si duole per l'impedimento di Dante, incarica Lucia;
-- **santa Lucia**, nemica di ogni crudele e protettrice della vista (da cui il legame con la malattia agli occhi di Dante), va da Beatrice, seduta con **Rachele**, moglie di Giacobbe e simbolo della vita contemplativa, e la rimprovera di non soccorrere chi l'ha tanto amata, trascinato dal fiume del peccato dove il mare non ha vanto;
-- **Beatrice**, rapidissima, lascia il suo scanno e va da Virgilio, e con gli occhi pieni di lacrime lo spinge a muoversi.
+   - la **Vergine Maria**, che si duole per l'impedimento di Dante, incarica Lucia;
+   - **santa Lucia**, nemica di ogni crudele e protettrice della vista (da cui il legame con la malattia agli occhi di Dante), va da Beatrice, seduta con **Rachele**, moglie di Giacobbe e simbolo della vita contemplativa, e la rimprovera di non soccorrere chi l'ha tanto amata, trascinato dal fiume del peccato dove il mare non ha vanto;
+   - **Beatrice**, rapidissima, lascia il suo scanno e va da Virgilio, e con gli occhi pieni di lacrime lo spinge a muoversi.
 
-Così Virgilio ha tolto Dante dalla lupa che gli impediva di salire il colle.
+   Così Virgilio ha tolto Dante dalla lupa che gli impediva di salire il colle.
 5. **L'esortazione di Virgilio e la ripartenza**
 Virgilio lo incalza con una serie di *perché*: come può avere paura, con tre donne benedette che si curano di lui in cielo? Dante si risolleva come fiori chiusi dal gelo che il sole riapre (una similitudine rovesciata, perché è sera), ringrazia Beatrice e Virgilio, dichiara di essere tornato al primo proposito e lo chiama duca, signore e maestro. Virgilio si mette in cammino e Dante lo segue per il sentiero «alto e silvestro».
 

@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      361,
+      385
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7503639.jpg?225",
+      "didascalia": "J.H. Füssli, Il lago di Cocito",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        361,
+        365
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_fussli-il-lago-di-cocito.jpg",
+        "width": 224,
+        "height": 322,
+        "size_bytes": 13853,
+        "sha256": "4b961027c068c67eb7b3d3b2f11940052e5e0c5f8552df636189fb76816cf8eb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450737.jpg",
+      "didascalia": "G. Doré, I traditori dei parenti",
+      "alt": "Picture",
+      "sezione": "Prima zona di Cocito: la Caina (16-39)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        366,
+        370
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Prima zona di Cocito: la Caina"
+      },
+      "sezione_pagina": "Prima zona di Cocito: la Caina",
+      "aggiunti": {
+        "file": "02_dore-traditori-dei-parenti.jpg",
+        "width": 253,
+        "height": 176,
+        "size_bytes": 16011,
+        "sha256": "2ab644a622df040e6e9c2fcb19e2abac282e8bccf04afa6b21908741bb95701c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8511243.jpg",
+      "didascalia": "P. Della Quercia, Cocito",
+      "alt": "Picture",
+      "sezione": "I conti di Mangona e altri traditori dei parenti (40-69)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        371,
+        375
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "I conti di Mangona e altri traditori dei parenti"
+      },
+      "sezione_pagina": "I conti di Mangona e altri traditori dei parenti",
+      "aggiunti": {
+        "file": "03_della-quercia-cocito.jpg",
+        "width": 250,
+        "height": 128,
+        "size_bytes": 31875,
+        "sha256": "347a8dc4b0fa925c1988b45433f5b2e8844e9637115ca8bd0e6c0c84f720f3aa",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450766.jpg",
+      "didascalia": "G. Doré, Bocca degli Abati",
+      "alt": "Picture",
+      "sezione": "Seconda zona di Cocito: la Antenòra. Bocca degli Abati (70-111)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        376,
+        380
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Seconda zona di Cocito: la Antenòra. Bocca degli Abati"
+      },
+      "sezione_pagina": "Seconda zona di Cocito: la Antenòra. Bocca degli Abati",
+      "aggiunti": {
+        "file": "04_dore-bocca-degli-abati.jpg",
+        "width": 266,
+        "height": 160,
+        "size_bytes": 18115,
+        "sha256": "d2ebb2f3f16e5e4f47bc76c932dc527987833e75cea404c03af4421bd34339d5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450791.jpg",
+      "didascalia": "G. Doré, Ugolino e Ruggieri",
+      "alt": "Picture",
+      "sezione": "Incontro con Ugolino e l'arcivescovo Ruggieri (124-139)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        381,
+        385
+      ],
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Incontro con Ugolino e l'arcivescovo Ruggieri"
+      },
+      "sezione_pagina": "Incontro con Ugolino e l'arcivescovo Ruggieri",
+      "aggiunti": {
+        "file": "05_dore-ugolino-ruggieri.jpg",
+        "width": 269,
+        "height": 193,
+        "size_bytes": 27935,
+        "sha256": "bd858c071a7b25f6294b9918b1ece84b34097b26160d6926051a46d68bbf022b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

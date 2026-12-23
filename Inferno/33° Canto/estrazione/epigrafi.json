@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...però quel che non puoi avere inteso,",
+        "cioè come la morte mia fu cruda,",
+        "udirai, e saprai s'e' m'ha offeso...\""
+      ],
+      "testo": "\"...però quel che non puoi avere inteso,\ncioè come la morte mia fu cruda,\nudirai, e saprai s'e' m'ha offeso...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "\"...però",
+          "testo_verso": "però"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "s'e' m'ha offeso...\"",
+          "testo_verso": "s’e’ m’ha offeso."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Poscia che fummo al quarto dì venuti,",
+        "Gaddo mi si gittò disteso a' piedi,",
+        "dicendo: 'Padre mio, ché non m'aiuti?'...\""
+      ],
+      "testo": "\"...Poscia che fummo al quarto dì venuti,\nGaddo mi si gittò disteso a' piedi,\ndicendo: 'Padre mio, ché non m'aiuti?'...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "\"...Poscia",
+          "testo_verso": "Poscia"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 68,
+          "tipo": "replace",
+          "epigrafe": "a'",
+          "testo_verso": "a’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "'Padre",
+          "testo_verso": "\"Padre"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "m'aiuti?'...\"",
+          "testo_verso": "mi aiuti?\"."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Ma distendi oggimai in qua la mano;",
+        "aprimi gli occhi\". E io non gliel'apersi;",
+        "e cortesia fu lui l'esser villano..."
+      ],
+      "testo": "\"...Ma distendi oggimai in qua la mano;\naprimi gli occhi\". E io non gliel'apersi;\ne cortesia fu lui l'esser villano...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 148,
+        "a": 150
+      },
+      "terzina": 50,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 148,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 149,
+          "tipo": "replace",
+          "epigrafe": "gli occhi\".",
+          "testo_verso": "li occhi»."
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 149,
+          "tipo": "replace",
+          "epigrafe": "gliel'apersi;",
+          "testo_verso": "gliel’apersi;"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 150,
+          "tipo": "replace",
+          "epigrafe": "l'esser villano...",
+          "testo_verso": "esser villano."
+        }
+      ]
+    }
+  ]
+}

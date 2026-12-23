@@ -1586,7 +1586,12 @@ window.CANTI["inferno-11"] = {
   "La spiegazione di Virgilio prende ovviamente spunto dalla filosofia aristotelica (Eth., VII, 1, 1145a), ampiamente ripresa dalla teologia medievale e che distingueva tre principali peccati: di eccesso, di violenza e di frode, che sono di gravità crescente e quindi puniti nelle zone infernali che via via si avvicinano al centro della Terra (violenza e frode sono comprese nel peccato di malizia, ovvero azione tesa ad arrecare offesa al prossimo, più grave dell'eccesso e perciò punita nei cerchi del basso Inferno). Nella classificazione di Virgilio mancano gli ignavi, le anime del Limbo e soprattutto gli eretici, il cui peccato sembra non rientrare propriamente in nessuna delle tre categorie menzionate prima; sono state avanzate numerose ipotesi al riguardo e nessuna pienamente convincente, tranne forse quella che identifica questo peccato in una categoria a sé stante. Piuttosto controversa anche l'interpretazione della matta bestialitade, che potrebbe significare «violenza», oppure «eresia», o forse indicare un altro tipo di peccato non rientrante nella topografia morale dell'Inferno.",
   "Particolare rilievo viene poi dato al peccato d'usura, ulteriormente chiarito da Virgilio a seguito della domanda di Dante. Questa insistenza non deve stupire, dal momento che l'usura era largamente diffusa nell'Italia del Due-Trecento ed era sentita una pratica particolarmente odiosa, non tanto perché l'usuraio chiedesse interessi esorbitanti, ma perché la Chiesa condannava chi semplicemente ricavava denaro da altro denaro e non dal lavoro onesto. È chiaro che per Dante l'usura si collegava al peccato di avarizia e alla corruzione che investiva la Chiesa stessa e la poltica, all'origine del disordine morale che sconvolgeva il mondo ed era fonte di ingiustizia; ciò valeva anche per la stessa città di Firenze dove la gente nuova e i sùbiti guadagni avevano creato orgoglio e alterigia, scacciando la «cortesia» e provocando le divisioni politiche. L'usura viene vista allora come un peccato più grave dell'avarizia, come un attentato all'operosità umana e quindi a Dio, come un peccato di violenza e quindi di malizia meritevole di essere punita nel basso Inferno, dove si trovano le anime più nere."
  ],
- "senso": [],
+ "senso": [
+  "Il canto è una pausa nel racconto del viaggio: non ci sono incontri con i dannati né nuove pene da osservare, e tutto lo spazio è lasciato alla spiegazione di Virgilio. La sua funzione è preparare la discesa nel basso Inferno e mostrare al lettore la topografia morale del primo regno, che fin qui l'autore non aveva esposto apertamente. Il puzzo che sale dal settimo Cerchio è l'espediente che rende possibile la lezione: costringe i due poeti a fermarsi e trasforma l'attesa in tempo speso per capire.",
+  "L'impianto è quello di un ragionamento filosofico. La distinzione tra incontinenza, violenza e frode viene dall'*Etica* di Aristotele, ripresa dalla teologia medievale, e stabilisce una gravità crescente a cui corrisponde la posizione dei dannati, sempre più vicina al centro della Terra. Il criterio decisivo è il ruolo della ragione: la frode, male proprio dell'uomo, è più sgradita a Dio della violenza. Lo schema però non risolve tutto, perché nella classificazione mancano gli ignavi, le anime del Limbo e soprattutto gli eretici, appena incontrati dentro Dite, e il significato della *matta bestialità* resta controverso.",
+  "Il linguaggio segue questo carattere dottrinale: Virgilio procede per divisioni e suddivisioni ordinate, e si appoggia ad autorità precise, l'*Etica* e la *Fisica* di Aristotele e la *Genesi*. A scaldare la lezione sono il rapporto tra maestro e discepolo, con il «figliuol mio» affettuoso, il rimprovero severo e l'immagine del sole che risana ogni vista turbata, e la chiusa, in cui l'ora è indicata attraverso le costellazioni, i Pesci e il Carro.",
+  "Un rilievo particolare ha l'usura, a cui è dedicato un chiarimento a parte. Chi fa fruttare il denaro col denaro disprezza la natura e il lavoro, che da Dio discendono, e perciò compie violenza contro di lui. Per Dante la questione non è astratta: l'usura, largamente diffusa nell'Italia del suo tempo, si lega all'avarizia e alla corruzione che investivano la Chiesa e la politica, e alla stessa Firenze della gente nuova e dei *sùbiti guadagni*."
+ ],
  "riassunto": {
   "intro": [
    "È notte fonda, verso le quattro del mattino di un sabato di primavera dell'anno 1300 (tradizionalmente il 9 aprile, secondo altri il 26 marzo), a circa due ore dall'alba. Il canto si svolge sull'orlo tra il sesto e il settimo cerchio: Dante e Virgilio si sono appena lasciati alle spalle la città di Dite, dove sono puniti gli eresiarchi, e sostano prima di scendere tra i violenti."
@@ -1621,6 +1626,14 @@ window.CANTI["inferno-11"] = {
      {
       "tipo": "p",
       "testo": "Virgilio descrive il settimo cerchio, diviso in tre gironi concentrici secondo il bersaglio della violenza:"
+     },
+     {
+      "tipo": "ul",
+      "voci": [
+       "primo girone: violenti contro il prossimo (omicidi, feritori, devastatori di beni altrui);",
+       "secondo girone: violenti contro se stessi, cioè suicidi e scialacquatori che dissipano i propri beni;",
+       "terzo girone: violenti contro Dio, distinti in bestemmiatori, sodomiti (che offendono la natura) e usurai (che offendono l'operosità, legati alla città di Cahors, sinonimo medievale di usura)."
+      ]
      }
     ],
     "episodio": 2
@@ -1671,7 +1684,6 @@ window.CANTI["inferno-11"] = {
    }
   ],
   "chiusa": [
-   "- primo girone: violenti contro il prossimo (omicidi, feritori, devastatori di beni altrui); - secondo girone: violenti contro se stessi, cioè suicidi e scialacquatori che dissipano i propri beni; - terzo girone: violenti contro Dio, distinti in bestemmiatori, sodomiti (che offendono la natura) e usurai (che offendono l'operosità, legati alla città di Cahors, sinonimo medievale di usura).",
    "Il canto, privo di incontri con dannati, funge da pausa esplicativa: attraverso l'espediente narrativo del puzzo, Dante autore fa da sé la mappa morale dell'Inferno, fondata sulla distinzione aristotelico-teologica tra incontinenza, violenza e frode, in ordine di gravità crescente verso il centro della Terra."
   ]
  },

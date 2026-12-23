@@ -1,0 +1,82 @@
+/* "La sfida dei tre regni": overlay a tutto schermo. Usa le variabili di tema di index.html. */
+html.gk-lock, html.gk-lock body { overflow: hidden; }
+.gk { position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  font-size: clamp(16px, min(1.25vw + 9px, 2.5vh + 3px), 32px); }
+.gk::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(70% 55% at 85% 100%, var(--a1), transparent 70%), radial-gradient(60% 45% at 5% 0%, var(--a2), transparent 70%); }
+.gk-top { position: relative; display: flex; align-items: center; gap: .8em; padding: max(.5em, env(safe-area-inset-top)) 1em .5em; border-bottom: 1px solid var(--line); }
+.gk-brand { font-family: var(--serif-display); font-style: italic; font-size: 1.05em; color: var(--accent2); }
+.gk-info { margin-left: auto; font-size: .78em; color: var(--ink2); text-align: right; }
+.gk-stage { position: relative; flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 1.2em 1em calc(2em + env(safe-area-inset-bottom)); outline: none; }
+.gk-wrap { width: min(58rem, 100%); min-height: 100%; margin: 0 auto; display: flex; flex-direction: column; justify-content: safe center; align-items: center; gap: .9em; text-align: center; animation: gk-in .3s var(--ease); }
+@keyframes gk-in { from { opacity: 0; transform: translateY(10px); } }
+.gk h1 { margin: 0; font-family: var(--serif-display); font-weight: 400; font-size: 2.1em; line-height: 1.15; overflow-wrap: anywhere; }
+.gk h2 { margin: 0 0 .5em; font-size: .85em; font-weight: 600; color: var(--ink2); }
+.gk p { margin: 0; }
+.gk section { width: 100%; }
+.gk .btn { font-size: .9em; color: var(--ink); cursor: pointer; }
+.gk .btn.pri { color: var(--on-accent); }
+.gk .btn:disabled { opacity: .45; cursor: default; transform: none; }
+.gk .btn.gk-go { font-size: 1.1em; padding: .8em 2em; flex: none; }
+.gk-x { flex: none; }
+.gk-lead { color: var(--ink2); max-width: 36em; }
+.gk-kick { font-size: .85em; font-weight: 600; color: var(--accent2); }
+.gk-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .6em; }
+
+.gk-nomi { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(14em, 100%), 1fr)); gap: .5em; margin-bottom: .6em; }
+.gk-nome { display: flex; gap: .4em; }
+.gk-nome input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .55em .8em; }
+.gk-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(11em, 100%), 1fr)); gap: .5em; }
+.gk-opt { font: inherit; color: var(--ink); background: var(--panel); border: 2px solid var(--line); border-radius: 14px; padding: .6em; display: grid; gap: .15em; cursor: pointer; }
+.gk-opt small { color: var(--ink2); font-size: .72em; }
+.gk-opt[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel)); }
+
+.gk-head { display: flex; align-items: center; justify-content: center; gap: 1em; }
+.gk-clock { min-width: 2.4em; height: 2.4em; border-radius: 50%; border: 3px solid var(--accent2); display: grid; place-items: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.gk-clock.poco { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+.gk-quote, .gk-terz { margin: 0; display: grid; font-family: var(--serif); font-style: italic; }
+.gk-quote { font-size: 1.55em; line-height: 1.4; max-width: 28em; }
+.gk-terz { font-size: 1.05em; line-height: 1.55; padding: .8em 1.2em; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); color: var(--ink2); }
+.gk-terz .hl { color: var(--ink); font-weight: 600; }
+.gk-answers { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(20em, 100%), 1fr)); gap: .6em; }
+.gk-a { width: 100%; height: 100%; font: inherit; color: var(--ink); text-align: left; display: flex; gap: .7em; align-items: center; padding: .75em .9em; border-radius: 16px; background: var(--panel); border: 2px solid var(--line); cursor: pointer; }
+.gk-a:hover:not(:disabled) { border-color: var(--accent); }
+.gk-a:disabled { opacity: .22; text-decoration: line-through; cursor: default; }
+.gk-a .n { flex: none; width: 1.7em; height: 1.7em; border-radius: 50%; display: grid; place-items: center; background: var(--panel2); font-weight: 700; font-size: .85em; }
+.gk-a b { display: grid; font-weight: 600; }
+.gk-a small { display: block; color: var(--ink2); font-size: .8em; line-height: 1.35; }
+
+.gk-score { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5em; }
+.gk-score li { display: flex; gap: .7em; padding: .35em .9em; border-radius: 99px; border: 1px solid var(--line); background: var(--panel); font-size: .85em; }
+.gk-score li.att { border-color: var(--accent); }
+.gk .gk-esito { font-family: var(--serif-display); font-size: 2.3em; line-height: 1.1; }
+.gk-esito.si { color: #3f9d5a; }
+.gk-esito.no { color: var(--accent); }
+.gk-serie, .gk-tua { font-size: .85em; color: var(--ink2); }
+.gk-luogo { font-weight: 600; }
+.gk-spiega { max-width: 34em; color: var(--ink2); line-height: 1.5; }
+
+.gk-rank { list-style: none; margin: 0; padding: 0; width: min(30em, 100%); display: grid; gap: .5em; }
+.gk-rank li { display: flex; align-items: center; justify-content: space-between; gap: 1em; text-align: left; padding: .6em 1em; border-radius: 14px; background: var(--panel); border-left: 6px solid var(--mute); }
+.gk-rank li.r-paradiso { border-left-color: #e3b341; }
+.gk-rank li.r-purgatorio { border-left-color: #5fae90; }
+.gk-rank li.r-inferno { border-left-color: #d9481f; }
+.gk-rank .nm { display: grid; font-weight: 600; overflow-wrap: anywhere; }
+.gk-rank small { font-weight: 400; color: var(--ink2); font-size: .75em; }
+.gk-rank b { font-size: 1.4em; font-variant-numeric: tabular-nums; }
+.gk-pen { padding: 1em; border-radius: 16px; border: 1px dashed var(--accent); }
+.gk-pen .gk-quote { font-size: 1.2em; margin: .5em auto 0; }
+
+.gk-conf { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 1em; background: rgba(5,3,2,.7); }
+.gk-box { display: grid; gap: .8em; text-align: center; padding: 1.4em; border-radius: 20px; background: var(--panel); border: 1px solid var(--line); max-width: 28em; }
+.gk-box h2 { font-size: 1.2em; color: var(--ink); margin: 0; }
+
+/* inviti al gioco nella pagina */
+.gk-invito { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.5rem; margin: 1.4rem 0 .4rem; padding: 1.1rem 1.25rem; border-radius: 16px; font-family: var(--sans);
+  background: linear-gradient(120deg, color-mix(in srgb, var(--accent) 20%, var(--panel)), var(--panel)); border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); }
+.gk-invito > div { display: grid; gap: .2rem; flex: 1 1 16rem; }
+.gk-invito b { font-family: var(--serif-display); font-style: italic; font-weight: 400; font-size: 1.5rem; }
+.gk-invito span { color: var(--ink2); font-size: .92rem; }
+.h-sec > .gk-invito { margin: 0 var(--gut) 1rem; }
+
+@media (max-height: 560px) { .gk-wrap { gap: .6em; } .gk-quote { font-size: 1.3em; } }
+@media (prefers-reduced-motion: reduce) { .gk-wrap { animation: none; } .gk .btn:hover, .gk .btn:active { transform: none; } }

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      342,
+      361
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9966055.jpg?226",
+      "didascalia": "Canto XXIX, Codex Altonensis",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        342,
+        346
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_canto-xxix-codex-altonensis.jpg",
+        "width": 226,
+        "height": 332,
+        "size_bytes": 30458,
+        "sha256": "a0bae6f45c57fa08e1eb43fb926c47fb950efc6e3f8ed5828a4593bc094ae712",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450417.jpg",
+      "didascalia": "G. Doré, Geri del Bello",
+      "alt": "Picture",
+      "sezione": "Rimprovero di Virgilio; Geri del Bello (1-39)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        347,
+        351
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Rimprovero di Virgilio; Geri del Bello"
+      },
+      "sezione_pagina": "Rimprovero di Virgilio; Geri del Bello",
+      "aggiunti": {
+        "file": "02_dore-geri-del-bello.jpg",
+        "width": 205,
+        "height": 266,
+        "size_bytes": 27061,
+        "sha256": "df10b320e42d62760c3b38e2da6ca7aa4b50e2d8d3f8c32c22272ca280edaf9b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450442.jpg",
+      "didascalia": "G. Doré, Gli alchimisti",
+      "alt": "Picture",
+      "sezione": "Griffolino d'Arezzo (73-120)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        352,
+        356
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Griffolino d'Arezzo"
+      },
+      "sezione_pagina": "Griffolino d'Arezzo",
+      "aggiunti": {
+        "file": "03_dore-gli-alchimisti.jpg",
+        "width": 256,
+        "height": 181,
+        "size_bytes": 29338,
+        "sha256": "3542c99a2c78dba60da8e42d8966d94ce6b6921b1f88921d85638f16afaf13c1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/547064.jpg",
+      "didascalia": "Codex Altonensis, La brigata spendereccia",
+      "alt": "Picture",
+      "sezione": "Capocchio (121-139)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        357,
+        361
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Capocchio"
+      },
+      "sezione_pagina": "Capocchio",
+      "aggiunti": {
+        "file": "04_codex-altonensis-la-brigata-spendereccia.jpg",
+        "width": 250,
+        "height": 95,
+        "size_bytes": 17753,
+        "sha256": "79cc17894e4b2cca02200def792eb1addc92a19ddc38b8b282389c5ab81d230c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

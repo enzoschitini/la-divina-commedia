@@ -1,0 +1,194 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      379,
+      408
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/504954.jpg",
+      "didascalia": "G. Stradano, Seminatori di scisma (1587)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        379,
+        383
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-seminatori-di-scisma-1587.jpg",
+        "width": 250,
+        "height": 293,
+        "size_bytes": 31403,
+        "sha256": "ddab0ac523cd9b76cdf8d10f1361eebe1dfff852876309c1b27c968b19a00f36",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9044344.jpg",
+      "didascalia": "P. Della Quercia, La IX Bolgia",
+      "alt": "Picture",
+      "sezione": "Maometto (22-42)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        384,
+        388
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Maometto"
+      },
+      "sezione_pagina": "Maometto",
+      "aggiunti": {
+        "file": "02_della-quercia-la-ix-bolgia.jpg",
+        "width": 250,
+        "height": 134,
+        "size_bytes": 38233,
+        "sha256": "d2ebf7726e0d0ea3d46a81e3c9bf92405cd5fdc37e7f2b816537c620befa0f7a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450241.jpg",
+      "didascalia": "G. Doré, Maometto",
+      "alt": "Picture",
+      "sezione": "Profezia su fra Dolcino (43-63)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        389,
+        393
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Profezia su fra Dolcino"
+      },
+      "sezione_pagina": "Profezia su fra Dolcino",
+      "aggiunti": {
+        "file": "03_dore-maometto.jpg",
+        "width": 224,
+        "height": 289,
+        "size_bytes": 32641,
+        "sha256": "b1e79b7a3154a28d5bf93def4ed1f70dfefdd5c1e113f1a93a1b6c3a2bfff85f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450292.jpg",
+      "didascalia": "G. Doré, Seminatori di discordie",
+      "alt": "Picture",
+      "sezione": "Presentazione di Curione (91-102)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        394,
+        398
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Presentazione di Curione"
+      },
+      "sezione_pagina": "Presentazione di Curione",
+      "aggiunti": {
+        "file": "04_dore-seminatori-di-discordie.jpg",
+        "width": 273,
+        "height": 198,
+        "size_bytes": 32312,
+        "sha256": "271d12550434a8161611d4e53574a4d2c24737fd4479ce7ce801e2b8b5afc96f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450319.jpg",
+      "didascalia": "G. Doré, Bertram del Bornio",
+      "alt": "Picture",
+      "sezione": "Bertram del Bornio (112-142)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        399,
+        403
+      ],
+      "riga_didascalia_nel_testo": 56,
+      "episodio": {
+        "indice": 7,
+        "titolo": "Bertram del Bornio"
+      },
+      "sezione_pagina": "Bertram del Bornio",
+      "aggiunti": {
+        "file": "05_dore-bertram-del-bornio.jpg",
+        "width": 170,
+        "height": 237,
+        "size_bytes": 21905,
+        "sha256": "e43261e4abf260e0e1e946a90c8575b48e35449f11d968baecf499606c7ba785",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 6,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5613334.jpg",
+      "didascalia": "La presa di Gerusalemme (1099)",
+      "alt": "Picture",
+      "sezione": "L'Islam nella Commedia.",
+      "og_image": {
+        "n": 6,
+        "marcatore": "candidata copertina (og:image n.6)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        404,
+        408
+      ],
+      "riga_didascalia_nel_testo": 80,
+      "episodio": null,
+      "sezione_pagina": "L'Islam nella Commedia.",
+      "aggiunti": {
+        "file": "06_la-presa-di-gerusalemme-1099.jpg",
+        "width": 250,
+        "height": 239,
+        "size_bytes": 33285,
+        "sha256": "e29b83ec9a47153668b0f6e9e831733ce5f2788fdf7ba421fad3d774fe48f503",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

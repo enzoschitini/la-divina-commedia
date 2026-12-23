@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      381,
+      405
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1427420.jpg?257",
+      "didascalia": "W.A. Bouguereau, I falsari",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        381,
+        385
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_bouguereau-falsari.jpg",
+        "width": 257,
+        "height": 319,
+        "size_bytes": 22430,
+        "sha256": "b1c297ab5acfb53400149ed66f601931bc09dc6b8ded150865bdbc06e2fcb6ad",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450519.jpg",
+      "didascalia": "G. Doré, Gianni Schicchi",
+      "alt": "Picture",
+      "sezione": "Gianni Schicchi e Mirra (31-48)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        386,
+        390
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Gianni Schicchi e Mirra"
+      },
+      "sezione_pagina": "Gianni Schicchi e Mirra",
+      "aggiunti": {
+        "file": "02_dore-gianni-schicchi.jpg",
+        "width": 227,
+        "height": 145,
+        "size_bytes": 19584,
+        "sha256": "c0171e64d2f4dc4f2bc44fb629ed97ad03b3642b118ff051a6ea047c4f400916",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6348121.jpg?214",
+      "didascalia": "G. Stradano, Mastro Adamo e Sinone",
+      "alt": "Picture",
+      "sezione": "I falsari di monete: Mastro Adamo (49-90)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        391,
+        395
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "I falsari di monete: Mastro Adamo"
+      },
+      "sezione_pagina": "I falsari di monete: Mastro Adamo",
+      "aggiunti": {
+        "file": "03_stradano-mastro-adamo-sinone.jpg",
+        "width": 214,
+        "height": 266,
+        "size_bytes": 24455,
+        "sha256": "5ce30aae5bdfbe6d37768cf38c04c87a72ec3034cf6c04cb5e20d1c13478f259",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8627810.jpg?291",
+      "didascalia": "P. Della Quercia, Rissa tra Sinone e Adamo",
+      "alt": "Picture",
+      "sezione": "Rimprovero di Virgilio a Dante (130-148)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        396,
+        400
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Rimprovero di Virgilio a Dante"
+      },
+      "sezione_pagina": "Rimprovero di Virgilio a Dante",
+      "aggiunti": {
+        "file": "04_della-quercia-rissa-tra-sinone-adamo.jpg",
+        "width": 290,
+        "height": 154,
+        "size_bytes": 29406,
+        "sha256": "7127b8dc0cc875933e1c3f129ea05610f062a70238a4891e520e7838f514733b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3959170.jpg?307",
+      "didascalia": "Ippocrate e Galeno (affresco del sec. XII, Anagni)",
+      "alt": "Picture",
+      "sezione": "Le cognizioni mediche in Dante",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        401,
+        405
+      ],
+      "riga_didascalia_nel_testo": 65,
+      "episodio": null,
+      "sezione_pagina": "Le cognizioni mediche in Dante",
+      "aggiunti": {
+        "file": "05_ippocrate-galeno-affresco-del-sec-xii-anagni.jpg",
+        "width": 306,
+        "height": 230,
+        "size_bytes": 31167,
+        "sha256": "0765bb80f4d66d6463b977165934840439ea42636a893bf04aade14088891708",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

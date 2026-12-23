@@ -1802,7 +1802,9 @@ window.CANTI["inferno-15"] = {
     "episodio": 4
    }
   ],
-  "chiusa": []
+  "chiusa": [
+   "Il canto si chiude con l'immagine di Brunetto che corre via come il vincitore del palio di Verona, dopo aver raccomandato a Dante il proprio *Trésor*. Nell'incontro l'affetto del discepolo per la «cara e buona imagine paterna» del maestro convive con la condanna che lo pone tra i sodomiti, e la profezia dell'esilio, dopo quelle di Ciacco e di Farinata, trova Dante pronto ad accettare i colpi della Fortuna."
+  ]
  },
  "link_esterni": [
   {

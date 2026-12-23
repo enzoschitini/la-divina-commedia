@@ -125,3 +125,5 @@ Dante vede una folla di anime sulla riva di un grande fiume, e Virgilio gli prom
 Caronte stipa le anime sulla barca e batte col remo chi tenta di sdraiarsi; esse si gettano dalla riva come foglie d'autunno, e prima che siano scese sull'altra sponda si è già formata un'altra schiera. Virgilio spiega che la giustizia divina spinge i dannati a desiderare il passaggio e che da lì non passa mai un'anima buona: perciò Caronte protesta per la presenza di Dante, destinato a salvarsi.
 5. **Il terremoto e lo svenimento**
 Il suolo infernale è scosso da un tremendo terremoto e si vede una luce rossastra, che fa perdere i sensi a Dante: egli cade a terra come preso dal sonno. Il canto si chiude senza mostrare l'attraversamento del fiume, espediente narrativo che tornerà anche alla fine del Canto V.
+
+Il Canto III è dunque il canto della soglia: varcata la porta che toglie ogni speranza, Dante incontra negli ignavi il primo contrappasso del poema e, sulla riva dell'Acheronte, il primo dei guardiani infernali. Le parole di Caronte e di Virgilio lasciano però intendere che quel vivo tra i morti è destinato a salvarsi.

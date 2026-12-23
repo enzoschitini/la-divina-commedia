@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      404,
+      428
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9842901.jpg",
+      "didascalia": "G. Stradano, Il conte Ugolino (1587)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        404,
+        408
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_stradano-il-conte-ugolino-1587.jpg",
+        "width": 250,
+        "height": 311,
+        "size_bytes": 55208,
+        "sha256": "cf1ede9eff5441f2946fdde4857fe006fdfd74e4a84aa115d5a34927701bf715",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450937.jpg",
+      "didascalia": "G. Doré, Ugolino e i suoi figli",
+      "alt": "Picture",
+      "sezione": "Il racconto di Ugolino: il sogno premonitore e l'uscio inchiodato (22-54)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        409,
+        413
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Il racconto di Ugolino: il sogno premonitore e l'uscio inchiodato"
+      },
+      "sezione_pagina": "Il racconto di Ugolino: il sogno premonitore e l'uscio inchiodato",
+      "aggiunti": {
+        "file": "02_dore-ugolino-suoi-figli.jpg",
+        "width": 210,
+        "height": 166,
+        "size_bytes": 16359,
+        "sha256": "b4793b8f1947411e5d5eb97059583a7dff6e09da1e398de0479e72cfdb88b195",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309450966.jpg",
+      "didascalia": "G. Doré, La morte di Ugolino",
+      "alt": "Picture",
+      "sezione": "Il racconto di Ugolino: la morte dei figli e di lui per fame (55-75)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        414,
+        418
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Il racconto di Ugolino: la morte dei figli e di lui per fame"
+      },
+      "sezione_pagina": "Il racconto di Ugolino: la morte dei figli e di lui per fame",
+      "aggiunti": {
+        "file": "03_dore-la-morte-di-ugolino.jpg",
+        "width": 250,
+        "height": 179,
+        "size_bytes": 19342,
+        "sha256": "ac4d17040307390c7725c2c12198d0790f4cb0a301694b16c4c626cecf59f432",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4293900.jpg?285",
+      "didascalia": "P. Della Quercia, Canto XXXIII",
+      "alt": "Picture",
+      "sezione": "Incontro con frate Alberigo. Invettiva contro i Genovesi (109-157)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        419,
+        423
+      ],
+      "riga_didascalia_nel_testo": 48,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Incontro con frate Alberigo. Invettiva contro i Genovesi"
+      },
+      "sezione_pagina": "Incontro con frate Alberigo. Invettiva contro i Genovesi",
+      "aggiunti": {
+        "file": "04_della-quercia-canto-xxxiii.jpg",
+        "width": 284,
+        "height": 146,
+        "size_bytes": 22504,
+        "sha256": "a16165d73d629127fd5b844b2b75bc6b55567430bc2a03e0a1d1ce61b60cec6d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9209401.jpg?223",
+      "didascalia": "La Torre della Muda, a Pisa",
+      "alt": "Picture",
+      "sezione": "Intepretazione complessiva",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        424,
+        428
+      ],
+      "riga_didascalia_nel_testo": 60,
+      "episodio": null,
+      "sezione_pagina": "Intepretazione complessiva",
+      "aggiunti": {
+        "file": "05_la-torre-della-muda-pisa.jpg",
+        "width": 222,
+        "height": 322,
+        "size_bytes": 25818,
+        "sha256": "44c250afd603cb651ea14b814637d53f4f3f7a504e73807ac31b3fac7144df75",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -921,6 +921,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 @media (max-width: 560px) { .apr-bar .lbl-long { display: none; } .apr-bar .mn { display: none; } .cq { padding: 1rem; } .mapv { padding-inline: .6rem; } .mapv-frame { border-radius: 12px; } }
 @media print { .apr-bar, .apr-toc, .cq-tools { display: none !important; } }
 </style>
+<link rel="stylesheet" href="gioco.css">
 </head>
 <body>
 <div id="ambient" aria-hidden="true"></div>
@@ -1042,6 +1043,8 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 
 <script src="dati/elenco.js"></script>
 <script src="dati/approfondimenti.js"></script>
+<script src="gioco-dati.js"></script>
+<script src="gioco.js"></script>
 <script>
 /* Carica i file dati dei canti elencati in dati/elenco.js (funziona anche da file://, senza fetch). */
 (function () { (window.ELENCO_CANTI || []).forEach(function (c) { document.write('<script src="' + c.file + '"><\/script>'); }); })();
@@ -1628,6 +1631,8 @@ function saveAprog(now) { clearTimeout(aprTimer); const f = () => { try { localS
 window.addEventListener('pagehide', () => saveAprog(true));
 let subpage = null;       // null = home; { type: 'appr', id, sec } oppure { type: 'cerchi' } (isHome resta true)
 const inAppr = () => !!subpage && subpage.type === 'appr';
+/* invito al gioco (gioco.js apre su [data-gioco]) */
+const giocoInvito = () => window.GIOCO_DATI ? '<div class="gk-invito"><div><b>La sfida dei tre regni</b><span>Il gioco delle citazioni: indovina il canto e completa il verso, da soli o in famiglia.</span></div><button type="button" class="btn pri" data-gioco="apri">Gioca</button></div>' : '';
 const nCit = c => { const m = c.numero.match(/^(\d+)[\u2013-](\d+)$/); return m ? +m[2] - +m[1] + 1 : 1; };
 const apTitle = a => a.titolo_breve || a.titolo;
 const apAcc = i => ['var(--accent2)', 'var(--accent)', 'color-mix(in srgb, var(--accent) 55%, var(--accent2))'][i % 3];
@@ -1640,7 +1645,7 @@ function apprCard(a, i) {
 }
 function homeApprMap() {
   if (!APPR.length) return '';
-  let h = '<section class="h-sec" aria-labelledby="h-appr">' + secHead('h-appr', 'Approfondimenti', APPR.length + ' letture', 'Per capire il poema prima, durante e dopo la lettura dei canti. Il progresso si ricorda in questo browser.') + carousel('Approfondimenti', APPR.map(apprCard).join('')) + '</section>';
+  let h = '<section class="h-sec" aria-labelledby="h-appr">' + secHead('h-appr', 'Approfondimenti', APPR.length + ' letture', 'Per capire il poema prima, durante e dopo la lettura dei canti. Il progresso si ricorda in questo browser.') + giocoInvito() + carousel('Approfondimenti', APPR.map(apprCard).join('')) + '</section>';
   h += '<section class="h-sec" aria-labelledby="h-map">' + secHead('h-map', 'Mappa dell\'Inferno', '2 mappe', 'Due modi di vedere la discesa: un racconto a schermo intero e la linea del tempo dei canti.') +
     '<div class="mp-grid">' +
     '<a class="mq main" href="mappe/cammino-inferno.html" target="_blank" rel="noopener" aria-label="Il cammino dell\'Inferno: si apre in una nuova scheda"><svg class="mq-art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="mpg" cx="80%" cy="90%" r="70%"><stop offset="0" stop-color="#ff7a3a" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a3a" stop-opacity="0"/></radialGradient></defs><rect width="400" height="260" fill="url(#mpg)"/><path d="M-10 40 C80 20 90 100 180 90 S290 40 330 110 S250 200 330 230 S420 200 420 200" fill="none" stroke="#f0b45a" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round" opacity=".35"/><circle cx="180" cy="90" r="5" fill="#f0b45a"/><circle cx="330" cy="110" r="5" fill="#ee5a2e"/><circle cx="330" cy="230" r="5" fill="#ee5a2e" opacity=".7"/></svg>' +
@@ -1681,7 +1686,7 @@ function renderAppr(a, sec) {
   let body;
   if (a.tipo === 'citazioni') {
     const tot = a.conteggio, ks = ['inferno', 'purgatorio', 'paradiso'];
-    body = '<div class="cq-tools"><div class="filters" id="cqF" role="group" aria-label="Filtra per cantica"><button class="chip" data-act="cqf" data-arg="all" aria-pressed="true">Tutte <small>' + tot + '</small></button>' +
+    body = giocoInvito() + '<div class="cq-tools"><div class="filters" id="cqF" role="group" aria-label="Filtra per cantica"><button class="chip" data-act="cqf" data-arg="all" aria-pressed="true">Tutte <small>' + tot + '</small></button>' +
       ks.map(k => '<button class="chip" data-act="cqf" data-arg="' + k + '" aria-pressed="false">' + CANTICHE[k].nome + ' <small>' + a.citazioni.filter(c => c.cantica === k).reduce((s, c) => s + nCit(c), 0) + '</small></button>').join('') + '</div>' +
       '<label class="cq-s"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="cqSearch" type="search" placeholder="Cerca nelle citazioni: una parola, un verso, un personaggio\u2026" autocomplete="off" spellcheck="false" aria-label="Cerca nelle citazioni"></label>' +
       '<p class="cq-n" id="cqN" aria-live="polite"></p></div>' +

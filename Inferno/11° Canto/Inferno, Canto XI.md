@@ -120,6 +120,18 @@ Sono segni astronomici precisi: la costellazione dei Pesci — che precede quell
 
 **Il senso simbolico dietro alla scena.** Questo canto non racconta un incontro con dannati, ma è una sorta di pausa tecnica nel viaggio, costruita apposta da Dante autore per spiegare al lettore come è organizzato moralmente tutto l'Inferno. Il puzzo insopportabile che costringe i due poeti a fermarsi è un espediente narrativo: dà il tempo a Virgilio di illustrare la struttura infernale prima di addentrarsi nei cerchi più bassi e terribili. La classificazione dei peccati segue la filosofia di Aristotele, ripresa poi dalla teologia medievale, che distingue tre categorie di colpa di gravità crescente — incontinenza, violenza (malizia per forza) e frode (malizia per inganno) — punite in zone sempre più vicine al centro della Terra, dove si trova Lucifero.
 
+---
+
+## Il senso del canto
+
+Il canto è una pausa nel racconto del viaggio: non ci sono incontri con i dannati né nuove pene da osservare, e tutto lo spazio è lasciato alla spiegazione di Virgilio. La sua funzione è preparare la discesa nel basso Inferno e mostrare al lettore la topografia morale del primo regno, che fin qui l'autore non aveva esposto apertamente. Il puzzo che sale dal settimo Cerchio è l'espediente che rende possibile la lezione: costringe i due poeti a fermarsi e trasforma l'attesa in tempo speso per capire.
+
+L'impianto è quello di un ragionamento filosofico. La distinzione tra incontinenza, violenza e frode viene dall'*Etica* di Aristotele, ripresa dalla teologia medievale, e stabilisce una gravità crescente a cui corrisponde la posizione dei dannati, sempre più vicina al centro della Terra. Il criterio decisivo è il ruolo della ragione: la frode, male proprio dell'uomo, è più sgradita a Dio della violenza. Lo schema però non risolve tutto, perché nella classificazione mancano gli ignavi, le anime del Limbo e soprattutto gli eretici, appena incontrati dentro Dite, e il significato della *matta bestialità* resta controverso.
+
+Il linguaggio segue questo carattere dottrinale: Virgilio procede per divisioni e suddivisioni ordinate, e si appoggia ad autorità precise, l'*Etica* e la *Fisica* di Aristotele e la *Genesi*. A scaldare la lezione sono il rapporto tra maestro e discepolo, con il «figliuol mio» affettuoso, il rimprovero severo e l'immagine del sole che risana ogni vista turbata, e la chiusa, in cui l'ora è indicata attraverso le costellazioni, i Pesci e il Carro.
+
+Un rilievo particolare ha l'usura, a cui è dedicato un chiarimento a parte. Chi fa fruttare il denaro col denaro disprezza la natura e il lavoro, che da Dio discendono, e perciò compie violenza contro di lui. Per Dante la questione non è astratta: l'usura, largamente diffusa nell'Italia del suo tempo, si lega all'avarizia e alla corruzione che investivano la Chiesa e la politica, e alla stessa Firenze della gente nuova e dei *sùbiti guadagni*.
+
 ## Riassunto
 
 ---
@@ -138,9 +150,9 @@ Virgilio propone di attendere lì finché l'olfatto non si abitui al puzzo, e Da
 
 Virgilio descrive il settimo cerchio, diviso in tre gironi concentrici secondo il bersaglio della violenza:
 
-- primo girone: violenti contro il prossimo (omicidi, feritori, devastatori di beni altrui);
-- secondo girone: violenti contro se stessi, cioè suicidi e scialacquatori che dissipano i propri beni;
-- terzo girone: violenti contro Dio, distinti in bestemmiatori, sodomiti (che offendono la natura) e usurai (che offendono l'operosità, legati alla città di Cahors, sinonimo medievale di usura).
+   - primo girone: violenti contro il prossimo (omicidi, feritori, devastatori di beni altrui);
+   - secondo girone: violenti contro se stessi, cioè suicidi e scialacquatori che dissipano i propri beni;
+   - terzo girone: violenti contro Dio, distinti in bestemmiatori, sodomiti (che offendono la natura) e usurai (che offendono l'operosità, legati alla città di Cahors, sinonimo medievale di usura).
 
 **4. L'ottavo e il nono Cerchio: i fraudolenti e i traditori**
 

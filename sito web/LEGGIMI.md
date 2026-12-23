@@ -40,3 +40,8 @@ Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LO
 - **Nuovo approfondimento**: copia il .md in `contenuti/notion/`, aggiungi una voce in `ELENCO` di `genera-approfondimenti.py` (id, file, tipo `testo`, titolo breve, sottotitolo) e rilancia lo script. Per mostrarne il titolo breve nelle card della home non serve toccare `index.html`; le etichette editoriali opzionali (`APPR_KICK`, `APPR_SHORT`) sono in `index.html`.
 - `mappe/cammino-inferno.html` (schermo intero, sempre scura: si apre in una nuova scheda dalla card «Il cammino dell'Inferno») e `mappe/cerchi-inferno.html` (mostrata in un iframe in `#/mappa/cerchi`, con link «Apri a schermo intero»). I due file sono originali e non vanno modificati.
 - Scorciatoie nuove: `a` (Approfondimenti), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
+
+## Il gioco «La sfida dei tre regni»
+
+- File: `gioco.js`, `gioco.css`, `gioco-dati.js`. Si apre dal pulsante «Gioca» nella sezione Approfondimenti e nella pagina delle citazioni; funziona offline.
+- Usa le citazioni di `dati/approfondimenti.js`; `gioco-dati.js` aggiunge momento del viaggio, spiegazione breve e finali sbagliati. Se aggiungi una citazione, aggiungi lì le voci con lo stesso `id`.

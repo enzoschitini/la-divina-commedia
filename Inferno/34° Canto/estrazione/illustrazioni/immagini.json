@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      356,
+      380
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3987003.jpg",
+      "didascalia": "W. Blake, Lucifero",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        356,
+        360
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-lucifero.jpg",
+        "width": 250,
+        "height": 361,
+        "size_bytes": 51903,
+        "sha256": "017d82f16331de20225cae494a3e95624cf29b4d9e76d406a639c0bb7a01d6c2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309451233.jpg",
+      "didascalia": "G. Doré, Lucifero al centro di Cocito",
+      "alt": "Picture",
+      "sezione": "Descrizione di Lucifero (22-54)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        361,
+        365
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Descrizione di Lucifero"
+      },
+      "sezione_pagina": "Descrizione di Lucifero",
+      "aggiunti": {
+        "file": "02_dore-lucifero-al-centro-di-cocito.jpg",
+        "width": 250,
+        "height": 180,
+        "size_bytes": 21314,
+        "sha256": "d928902802908faa43ab01ff3680893f0bcb8659e844c4105e510afdc03227e5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5889735.jpg",
+      "didascalia": "Giotto, Lucifero (Cappella Scrovegni)",
+      "alt": "Picture",
+      "sezione": "I tre supremi traditori: Bruto, Cassio e Giuda (55-69)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        366,
+        370
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "I tre supremi traditori: Bruto, Cassio e Giuda"
+      },
+      "sezione_pagina": "I tre supremi traditori: Bruto, Cassio e Giuda",
+      "aggiunti": {
+        "file": "03_giotto-lucifero-cappella-scrovegni.jpg",
+        "width": 250,
+        "height": 191,
+        "size_bytes": 35033,
+        "sha256": "aa18efb38ee4e4fa2f0870a0480f4b05a05e2b890059629504e9e4ef2f74d9e6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1174454.jpg",
+      "didascalia": "Lucifero capovolto, Codex Altonensis",
+      "alt": "Picture",
+      "sezione": "Dante e Virgilio escono dall'Inferno (70-87)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        371,
+        375
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Dante e Virgilio escono dall'Inferno"
+      },
+      "sezione_pagina": "Dante e Virgilio escono dall'Inferno",
+      "aggiunti": {
+        "file": "04_lucifero-capovolto-codex-altonensis.jpg",
+        "width": 250,
+        "height": 299,
+        "size_bytes": 40970,
+        "sha256": "6be1db85eb0e334ba2122b946f61292ac1fd9d30038fca9958dac9a9af3e58e1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309451262.jpg",
+      "didascalia": "G. Doré, Fine del viaggio",
+      "alt": "Picture",
+      "sezione": "Dante e Virgilio escono «a riveder le stelle» (127-139)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        376,
+        380
+      ],
+      "riga_didascalia_nel_testo": 49,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Dante e Virgilio escono «a riveder le stelle»"
+      },
+      "sezione_pagina": "Dante e Virgilio escono «a riveder le stelle»",
+      "aggiunti": {
+        "file": "05_dore-fine-del-viaggio.jpg",
+        "width": 190,
+        "height": 204,
+        "size_bytes": 17142,
+        "sha256": "1e064f89e9c3eae634259eacf0cbb813c6008006636552129187bccf8c86115c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

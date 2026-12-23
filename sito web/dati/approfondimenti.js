@@ -462,7 +462,12 @@ window.APPROFONDIMENTI = [
     ],
     "spiegazione": [
      "Sono i primi due versi di tre terzine costruite in anafora sulla parola \"Amor\". Francesca spiega la propria colpa richiamando la lirica cortese e lo Stilnovo (in particolare Guido Guinizelli): l'amore nasce spontaneo nei cuori nobili e, una volta nato, non può non essere ricambiato. È una difesa elegante ma anche una giustificazione del peccato: la passione viene presentata come una forza ineluttabile."
-    ]
+    ],
+    "collegamento": {
+     "canto": "inferno-5",
+     "da": 100,
+     "a": 107
+    }
    },
    {
     "id": "inf-7",
@@ -478,7 +483,12 @@ window.APPROFONDIMENTI = [
     ],
     "spiegazione": [
      "Francesca, ripresa da un concetto già presente in Boezio, dice che nulla fa soffrire quanto ricordare la felicità perduta mentre si è nella disgrazia. È il cuore emotivo del canto: il dolore di Francesca non è solo per la pena infernale, ma per la memoria dell'amore vissuto."
-    ]
+    ],
+    "collegamento": {
+     "canto": "inferno-5",
+     "da": 121,
+     "a": 123
+    }
    },
    {
     "id": "inf-8",
@@ -503,7 +513,12 @@ window.APPROFONDIMENTI = [
     ],
     "spiegazione": [
      "Paolo e Francesca, leggendo insieme il romanzo di Lancillotto, arrivano al punto in cui Ginevra bacia Lancillotto: quella lettura fa da \"mezzano\" al loro bacio, proprio come nel romanzo il personaggio di Galeotto favorisce l'incontro tra gli amanti. Da questo verso deriva l'uso della parola \"galeotto\" per indicare chi o cosa induce al peccato."
-    ]
+    ],
+    "collegamento": {
+     "canto": "inferno-5",
+     "da": 127,
+     "a": 138
+    }
    },
    {
     "id": "inf-9",
@@ -520,7 +535,12 @@ window.APPROFONDIMENTI = [
     ],
     "spiegazione": [
      "Chiude il canto di Francesca: Dante, sopraffatto dalla pietà per la storia appena ascoltata, sviene e cade a terra come un cadavere. È uno dei momenti in cui l'autore mostra la propria fragilità umana di fronte al dolore altrui, in contrasto con la rigidità della giustizia divina."
-    ]
+    ],
+    "collegamento": {
+     "canto": "inferno-5",
+     "da": 139,
+     "a": 142
+    }
    },
    {
     "id": "inf-10",
@@ -559,7 +579,12 @@ window.APPROFONDIMENTI = [
     ],
     "spiegazione": [
      "È il cuore del discorso con cui Ulisse convince i suoi compagni a superare le Colonne d'Ercole, il limite invalicabile posto da Dio al mondo conosciuto. Ulisse fa leva sulla dignità dell'uomo, nato non per vivere come una bestia ma per inseguire conoscenza e virtù. È un elogio della sete di sapere, ma nell'economia del poema è anche un atto di superbia (frode), che porterà Ulisse e i suoi alla dannazione: la conoscenza cercata senza il limite della fede diventa colpa."
-    ]
+    ],
+    "collegamento": {
+     "canto": "inferno-26",
+     "da": 112,
+     "a": 120
+    }
    },
    {
     "id": "inf-13",
@@ -571,7 +596,12 @@ window.APPROFONDIMENTI = [
     "terzina": [],
     "spiegazione": [
      "Ultimo verso dell'Inferno: Dante e Virgilio, risaliti attraverso il corpo di Lucifero, escono dagli inferi e rivedono il cielo stellato. Le stelle sono simbolo di speranza, luce e ascesa verso Dio; non a caso ciascuna delle tre cantiche si chiude proprio con questa parola."
-    ]
+    ],
+    "collegamento": {
+     "canto": "inferno-34",
+     "da": 139,
+     "a": 139
+    }
    },
    {
     "id": "pur-1",

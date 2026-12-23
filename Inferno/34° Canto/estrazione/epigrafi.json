@@ -1,0 +1,186 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Com'io divenni allor gelato e fioco,",
+        "nol dimandar, lettor, ch'i' non lo scrivo,",
+        "però ch'ogne parlar sarebbe poco..."
+      ],
+      "testo": "Com'io divenni allor gelato e fioco,\nnol dimandar, lettor, ch'i' non lo scrivo,\nperò ch'ogne parlar sarebbe poco...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 22,
+        "a": 24
+      },
+      "terzina": 8,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 22,
+          "tipo": "replace",
+          "epigrafe": "Com'io",
+          "testo_verso": "Com’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 23,
+          "tipo": "replace",
+          "epigrafe": "ch'i'",
+          "testo_verso": "ch’i’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 24,
+          "tipo": "replace",
+          "epigrafe": "ch'ogne",
+          "testo_verso": "ch’ogne"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 24,
+          "tipo": "replace",
+          "epigrafe": "poco...",
+          "testo_verso": "poco."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"Quell'anima là sù c'ha maggior pena\",",
+        "disse 'l maestro, \"è Giuda Scariotto,",
+        "che 'l capo ha dentro e fuor le gambe mena...\""
+      ],
+      "testo": "\"Quell'anima là sù c'ha maggior pena\",\ndisse 'l maestro, \"è Giuda Scariotto,\nche 'l capo ha dentro e fuor le gambe mena...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 61,
+        "a": 63
+      },
+      "terzina": 21,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "\"Quell'anima",
+          "testo_verso": "«Quell’anima"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "c'ha",
+          "testo_verso": "c’ha"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "pena\",",
+          "testo_verso": "pena»,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 62,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 62,
+          "tipo": "replace",
+          "epigrafe": "\"è",
+          "testo_verso": "«è"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "mena...\"",
+          "testo_verso": "mena."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Non era camminata di palagio",
+        "là 'v'eravam, ma natural burella",
+        "ch'avea mal suolo e di lume disagio..."
+      ],
+      "testo": "Non era camminata di palagio\nlà 'v'eravam, ma natural burella\nch'avea mal suolo e di lume disagio...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 98,
+          "tipo": "replace",
+          "epigrafe": "'v'eravam,",
+          "testo_verso": "’v’eravam,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "ch'avea",
+          "testo_verso": "ch’avea"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "disagio...",
+          "testo_verso": "disagio."
+        }
+      ]
+    }
+  ]
+}

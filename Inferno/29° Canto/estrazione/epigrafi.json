@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...ch'io vidi lui a piè del ponticello",
+        "mostrarti e minacciar forte col dito,",
+        "e udi' 'l nominar Geri del Bello...\""
+      ],
+      "testo": "\"...ch'io vidi lui a piè del ponticello\nmostrarti e minacciar forte col dito,\ne udi' 'l nominar Geri del Bello...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 25,
+        "a": 27
+      },
+      "terzina": 9,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 25,
+          "tipo": "replace",
+          "epigrafe": "\"...ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "mostrarti",
+          "testo_verso": "mostrarti,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "forte",
+          "testo_verso": "forte,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 27,
+          "tipo": "replace",
+          "epigrafe": "udi' 'l",
+          "testo_verso": "udi’ ’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 27,
+          "tipo": "replace",
+          "epigrafe": "Bello...\"",
+          "testo_verso": "Bello."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Passo passo andavam sanza sermone,",
+        "guardando e ascoltando li ammalati,",
+        "che non potean levar le lor persone..."
+      ],
+      "testo": "Passo passo andavam sanza sermone,\nguardando e ascoltando li ammalati,\nche non potean levar le lor persone...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 70,
+        "a": 72
+      },
+      "terzina": 24,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "persone...",
+          "testo_verso": "persone."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Ma ne l'ultima bolgia de le diece",
+        "me per l'alchìmia che nel mondo usai",
+        "dannò Minòs, a cui fallar non lece...\""
+      ],
+      "testo": "\"...Ma ne l'ultima bolgia de le diece\nme per l'alchìmia che nel mondo usai\ndannò Minòs, a cui fallar non lece...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 118,
+        "a": 120
+      },
+      "terzina": 40,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 118,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma ne l'ultima",
+          "testo_verso": "Ma nell ’ultima"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 119,
+          "tipo": "replace",
+          "epigrafe": "l'alchìmia",
+          "testo_verso": "l’alchìmia"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "replace",
+          "epigrafe": "lece...\"",
+          "testo_verso": "lece»."
+        }
+      ]
+    }
+  ]
+}

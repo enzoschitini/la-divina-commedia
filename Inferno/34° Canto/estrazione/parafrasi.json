@@ -1,0 +1,878 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Parafrasi",
+    "righe": [
+      271,
+      343
+    ]
+  },
+  "regola": "I paragrafi (una riga della fonte ciascuno) sono identici alla fonte. La mappa verso -> paragrafo NON è presente nella fonte: è sempre 'stimata'.",
+  "metodo_mappa": "La fonte ha 37 paragrafi di parafrasi contro 47 terzine, senza indicazione dei versi. Metodo: allineamento ordinato e contiguo paragrafi -> terzine, scelto per massima somma di similarità lessicale (stemmi di 5 lettere, pesi idf, glosse tra parentesi comprese), con prior un paragrafo per terzina; i confini coincidono sempre con confini di terzina. Va verificato a mano se serve certezza (campo 'confidenza'). 28 paragrafi = 1 terzina, 8 = 2 terzine, 1 = 3 o più terzine.",
+  "n_paragrafi": 37,
+  "paragrafi": [
+    {
+      "n": 1,
+      "testo": "Il mio maestro disse: «I vessilli del re dell'Inferno (Lucifero) si avvicinano a noi; quindi guarda davanti a te, se riesci a vederlo».",
+      "riga_fonte": 271,
+      "versi": {
+        "da": 1,
+        "a": 3
+      },
+      "terzine": {
+        "da": 1,
+        "a": 1,
+        "indici": [
+          1
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 1-1 (vv. 1-3): similarità 0.21; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Lucifero)"
+      ]
+    },
+    {
+      "n": 2,
+      "testo": "Come quando c'è una nebbia fitta o quando nel nostro emisfero cala la notte, e appare in lontananza un mulino che è mosso dal vento, così allora mi parve di vedere una simile costruzione; quindi per il vento mi riparai dietro la mia guida, visto che non c'era nessun altro rifugio.",
+      "riga_fonte": 273,
+      "versi": {
+        "da": 4,
+        "a": 9
+      },
+      "terzine": {
+        "da": 2,
+        "a": 3,
+        "indici": [
+          2,
+          3
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 2-3 (vv. 4-9): similarità 0.17; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 3,
+      "testo": "Ormai mi trovavo, e lo scrivo con paura nei miei versi, nella zona (Giudecca) dove le anime erano del tutto sepolte nel ghiaccio, e trasparivano come pagliuzze nel vetro.",
+      "riga_fonte": 275,
+      "versi": {
+        "da": 10,
+        "a": 12
+      },
+      "terzine": {
+        "da": 4,
+        "a": 4,
+        "indici": [
+          4
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 4-4 (vv. 10-12): similarità 0.24; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Giudecca)"
+      ]
+    },
+    {
+      "n": 4,
+      "testo": "Alcune sono sdraiate, altre sono dritte, a volte con la testa alta e a volte con i piedi; altre ancora portano il volto ai piedi, piegandosi come un arco.",
+      "riga_fonte": 277,
+      "versi": {
+        "da": 13,
+        "a": 15
+      },
+      "terzine": {
+        "da": 5,
+        "a": 5,
+        "indici": [
+          5
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 5-5 (vv. 13-15): similarità 0.16; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 5,
+      "testo": "Quando fummo avanzati fino al punto in cui al mio maestro parve opportuno mostrarmi la creatura che fu così bella, si tolse di fronte a me e mi fece fermare, dicendo: «Ecco Dite ed ecco il luogo dove è necessario che tu ti armi di coraggio».",
+      "riga_fonte": 279,
+      "versi": {
+        "da": 16,
+        "a": 21
+      },
+      "terzine": {
+        "da": 6,
+        "a": 7,
+        "indici": [
+          6,
+          7
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 6-7 (vv. 16-21): similarità 0.31; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 6,
+      "testo": "Non domandare, lettore, come io in quel momento raggelai e ammutolii: non lo scrivo, poiché ogni parola sarebbe inadeguata.",
+      "riga_fonte": 281,
+      "versi": {
+        "da": 22,
+        "a": 24
+      },
+      "terzine": {
+        "da": 8,
+        "a": 8,
+        "indici": [
+          8
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 8-8 (vv. 22-24): similarità 0.22; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 7,
+      "testo": "Io non morii e non rimasi in vita: pensa oramai da te, se hai un po' d'ingegno, come divenni in quello stato sospeso tra la vita e la morte.",
+      "riga_fonte": 283,
+      "versi": {
+        "da": 25,
+        "a": 27
+      },
+      "terzine": {
+        "da": 9,
+        "a": 9,
+        "indici": [
+          9
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 9-9 (vv. 25-27): similarità 0.21; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 8,
+      "testo": "L'imperatore del regno del dolore usciva fuori dal ghiaccio fino alla cintola; e c'è maggior proporzione fra me e un gigante che non fra i giganti e le sue braccia: vedi ormai, rispetto a quella parte del corpo, quali devono essere le dimensioni totali di quell'essere.",
+      "riga_fonte": 285,
+      "versi": {
+        "da": 28,
+        "a": 33
+      },
+      "terzine": {
+        "da": 10,
+        "a": 11,
+        "indici": [
+          10,
+          11
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 10-11 (vv. 28-33): similarità 0.27; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 9,
+      "testo": "Se egli fu tanto bello quanto ora è brutto, e nonostante questo osò ribellarsi al suo Creatore, è giusto che da lui derivi ogni male.",
+      "riga_fonte": 287,
+      "versi": {
+        "da": 34,
+        "a": 36
+      },
+      "terzine": {
+        "da": 12,
+        "a": 12,
+        "indici": [
+          12
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 12-12 (vv. 34-36): similarità 0.17; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 10,
+      "testo": "Oh, quanto mi meravigliai quando vidi che la sua testa aveva tre facce! Una era al centro ed era rossa;",
+      "riga_fonte": 289,
+      "versi": {
+        "da": 37,
+        "a": 39
+      },
+      "terzine": {
+        "da": 13,
+        "a": 13,
+        "indici": [
+          13
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 13-13 (vv. 37-39): similarità 0.39; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 11,
+      "testo": "le altre erano due e si congiungevano alla prima a metà di ogni spalla, e si univano nella parte posteriore del capo:",
+      "riga_fonte": 291,
+      "versi": {
+        "da": 40,
+        "a": 42
+      },
+      "terzine": {
+        "da": 14,
+        "a": 14,
+        "indici": [
+          14
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 14-14 (vv. 40-42): similarità 0.16; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 12,
+      "testo": "la destra mi sembrava tra bianca e gialla; la sinistra era del colore di quelli che vengono dal paese (Etiopia) dove il Nilo entra in una valle.",
+      "riga_fonte": 293,
+      "versi": {
+        "da": 43,
+        "a": 45
+      },
+      "terzine": {
+        "da": 15,
+        "a": 15,
+        "indici": [
+          15
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 15-15 (vv. 43-45): similarità 0.36; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Etiopia)"
+      ]
+    },
+    {
+      "n": 13,
+      "testo": "Sotto ogni faccia uscivano due grandi ali, proporzionate a un essere tanto grande: non ho mai visto vele di navi così estese.",
+      "riga_fonte": 295,
+      "versi": {
+        "da": 46,
+        "a": 48
+      },
+      "terzine": {
+        "da": 16,
+        "a": 16,
+        "indici": [
+          16
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 16-16 (vv. 46-48): similarità 0.42; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 14,
+      "testo": "Non erano piumate, ma sembravano quelle di un pipistrello; e Lucifero le sbatteva, producendo da sé tre venti:",
+      "riga_fonte": 297,
+      "versi": {
+        "da": 49,
+        "a": 51
+      },
+      "terzine": {
+        "da": 17,
+        "a": 17,
+        "indici": [
+          17
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 17-17 (vv. 49-51): similarità 0.22; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 15,
+      "testo": "a causa di essi, tutto il lago di Cocito si ghiacciava. Piangeva con sei occhi e le lacrime gocciolavano sui tre menti, mischiato a una bava sanguinolenta.",
+      "riga_fonte": 299,
+      "versi": {
+        "da": 52,
+        "a": 54
+      },
+      "terzine": {
+        "da": 18,
+        "a": 18,
+        "indici": [
+          18
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 18-18 (vv. 52-54): similarità 0.61; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 16,
+      "testo": "In ognuna delle tre bocche dilaniava coi denti un peccatore, come fosse una gramola, così che ne tormentava tre al tempo stesso.",
+      "riga_fonte": 301,
+      "versi": {
+        "da": 55,
+        "a": 57
+      },
+      "terzine": {
+        "da": 19,
+        "a": 19,
+        "indici": [
+          19
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 19-19 (vv. 55-57): similarità 0.25; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 17,
+      "testo": "Per il peccatore al centro l'essere morso non era niente rispetto all'essere graffiato, al punto che talvolta la schiena gli restava tutta scorticata.",
+      "riga_fonte": 303,
+      "versi": {
+        "da": 58,
+        "a": 60
+      },
+      "terzine": {
+        "da": 20,
+        "a": 20,
+        "indici": [
+          20
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 20-20 (vv. 58-60): similarità 0.32; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 18,
+      "testo": "Il maestro disse: «Quel dannato lassù che soffre una pena più grave è Giuda Iscariota, che tiene la testa dentro le fauci di Lucifero e fa pendere fuori le gambe.",
+      "riga_fonte": 305,
+      "versi": {
+        "da": 61,
+        "a": 63
+      },
+      "terzine": {
+        "da": 21,
+        "a": 21,
+        "indici": [
+          21
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 21-21 (vv. 61-63): similarità 0.33; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 19,
+      "testo": "Degli altri due che hanno la testa rivolta in basso, quello che pende dalla faccia nera è Bruto: vedi come si contorce senza dire nulla!",
+      "riga_fonte": 307,
+      "versi": {
+        "da": 64,
+        "a": 66
+      },
+      "terzine": {
+        "da": 22,
+        "a": 22,
+        "indici": [
+          22
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 22-22 (vv. 64-66): similarità 0.33; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 20,
+      "testo": "L'altro è Cassio, che sembra così robusto. Ma è quasi notte e ormai dobbiamo andare, poiché abbiamo visto ogni cosa».",
+      "riga_fonte": 309,
+      "versi": {
+        "da": 67,
+        "a": 69
+      },
+      "terzine": {
+        "da": 23,
+        "a": 23,
+        "indici": [
+          23
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 23-23 (vv. 67-69): similarità 0.14; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 21,
+      "testo": "Come Virgilio volle, abbracciai il suo collo; ed egli attese il momento e il luogo opportuno, e quando le ali del mostro furono abbastanza aperte si aggrappò ai suoi fianchi pelosi; poi scese in basso tenendosi alle sue ciocche, passando tra il suo pelo folto e la crosta gelata di Cocito.",
+      "riga_fonte": 311,
+      "versi": {
+        "da": 70,
+        "a": 75
+      },
+      "terzine": {
+        "da": 24,
+        "a": 25,
+        "indici": [
+          24,
+          25
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 24-25 (vv. 70-75): similarità 0.21; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 22,
+      "testo": "Quando fummo arrivati nel punto in cui la coscia di articola nel bacino, all'altezza del femore, Virgilio, con fatica e affanno, volse la testa dove Lucifero aveva le gambe, e si aggrappò al suo pelo come uno che sale, così che io credevo tornassimo nuovamente all'Inferno.",
+      "riga_fonte": 313,
+      "versi": {
+        "da": 76,
+        "a": 81
+      },
+      "terzine": {
+        "da": 26,
+        "a": 27,
+        "indici": [
+          26,
+          27
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 26-27 (vv. 76-81): similarità 0.44; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 23,
+      "testo": "Il maestro, ansimando come un uomo affaticato, disse: «Tieniti forte, poiché dobbiamo allontanarci da tanto male (l'Inferno) salendo su queste scale».",
+      "riga_fonte": 315,
+      "versi": {
+        "da": 82,
+        "a": 84
+      },
+      "terzine": {
+        "da": 28,
+        "a": 28,
+        "indici": [
+          28
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 28-28 (vv. 82-84): similarità 0.25; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(l'Inferno)"
+      ]
+    },
+    {
+      "n": 24,
+      "testo": "Poi uscì fuori attraverso una spaccatura nella roccia, e mi fece sedere sull'orlo dell'apertura; quindi diresse con attenzione il passo verso di me.",
+      "riga_fonte": 317,
+      "versi": {
+        "da": 85,
+        "a": 87
+      },
+      "terzine": {
+        "da": 29,
+        "a": 29,
+        "indici": [
+          29
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 29-29 (vv. 85-87): similarità 0.20; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 25,
+      "testo": "Io alzai lo sguardo e credetti di vedere Lucifero come l'avevo lasciato, invece vidi che teneva le gambe in alto;",
+      "riga_fonte": 319,
+      "versi": {
+        "da": 88,
+        "a": 90
+      },
+      "terzine": {
+        "da": 30,
+        "a": 30,
+        "indici": [
+          30
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 30-30 (vv. 88-90): similarità 0.35; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 26,
+      "testo": "e se io allora rimasi perplesso, lo pensi la gente ignorante, che non ha capito qual è il punto (il centro della Terra) che io avevo oltrepassato.",
+      "riga_fonte": 321,
+      "versi": {
+        "da": 91,
+        "a": 93
+      },
+      "terzine": {
+        "da": 31,
+        "a": 31,
+        "indici": [
+          31
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 31-31 (vv. 91-93): similarità 0.33; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(il centro della Terra)"
+      ]
+    },
+    {
+      "n": 27,
+      "testo": "Il maestro disse: «Alzati in piedi: la via è lunga e il cammino è malagevole, e il sole è già a metà della terza ora (sono le sette e mezza del mattino)».",
+      "riga_fonte": 323,
+      "versi": {
+        "da": 94,
+        "a": 96
+      },
+      "terzine": {
+        "da": 32,
+        "a": 32,
+        "indici": [
+          32
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 32-32 (vv. 94-96): similarità 0.53; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(sono le sette e mezza del mattino)"
+      ]
+    },
+    {
+      "n": 28,
+      "testo": "Il punto in cui eravamo non era un percorso agevole come in un palazzo, ma una cavità sotterranea che aveva il suolo impervio e ben poca luce.",
+      "riga_fonte": 325,
+      "versi": {
+        "da": 97,
+        "a": 99
+      },
+      "terzine": {
+        "da": 33,
+        "a": 33,
+        "indici": [
+          33
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 33-33 (vv. 97-99): similarità 0.08; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 29,
+      "testo": "Quando mi fui alzato dissi: «Maestro mio, prima che io lasci l'abisso infernale, parlami un poco per risolvermi un dubbio:",
+      "riga_fonte": 327,
+      "versi": {
+        "da": 100,
+        "a": 102
+      },
+      "terzine": {
+        "da": 34,
+        "a": 34,
+        "indici": [
+          34
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 34-34 (vv. 100-102): similarità 0.35; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 30,
+      "testo": "dov'è il ghiaccio? e Lucifero come può essere confitto così sottosopra? e come è possibile che il sole abbia percorso così in fretta il tragitto dalla sera alla mattina?»",
+      "riga_fonte": 329,
+      "versi": {
+        "da": 103,
+        "a": 105
+      },
+      "terzine": {
+        "da": 35,
+        "a": 35,
+        "indici": [
+          35
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 35-35 (vv. 103-105): similarità 0.25; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 31,
+      "testo": "E lui a me: «Tu pensi ancora di essere al di là del centro della Terra, dove io mi sono aggrappato al pelo dell'orrendo animale che guasta il mondo.",
+      "riga_fonte": 331,
+      "versi": {
+        "da": 106,
+        "a": 108
+      },
+      "terzine": {
+        "da": 36,
+        "a": 36,
+        "indici": [
+          36
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 36-36 (vv. 106-108): similarità 0.21; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 32,
+      "testo": "Tu sei stato di là finché io sono disceso; quando mi sono girato, tu hai oltrepassato il punto verso il quale tendono tutti i pesi del mondo.",
+      "riga_fonte": 333,
+      "versi": {
+        "da": 109,
+        "a": 111
+      },
+      "terzine": {
+        "da": 37,
+        "a": 37,
+        "indici": [
+          37
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "bassa",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 37-37 (vv. 109-111): similarità 0.12; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 33,
+      "testo": "E ora sei giunto sotto l'emisfero (australe) che è opposto a quello (boreale) che copre le terre emerse, e dove, sotto il punto più alto dell'emisfero celeste (Gerusalemme), fu ucciso l'uomo (Gesù) che nacque e visse senza peccato: tu hai i piedi su una piccola sfera che ha la faccia opposta nella Giudecca.",
+      "riga_fonte": 335,
+      "versi": {
+        "da": 112,
+        "a": 117
+      },
+      "terzine": {
+        "da": 38,
+        "a": 39,
+        "indici": [
+          38,
+          39
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 38-39 (vv. 112-117): similarità 0.32; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(australe)",
+        "(boreale)",
+        "(Gerusalemme)",
+        "(Gesù)"
+      ]
+    },
+    {
+      "n": 34,
+      "testo": "Qui è mattino, quando nell'altro emisfero è sera; e Lucifero, che col suo pelo ci ha fatto da scala, è confitto esattamente come lo era prima.",
+      "riga_fonte": 337,
+      "versi": {
+        "da": 118,
+        "a": 120
+      },
+      "terzine": {
+        "da": 40,
+        "a": 40,
+        "indici": [
+          40
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 40-40 (vv. 118-120): similarità 0.35; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 35,
+      "testo": "Cadde giù dal cielo da questa parte e la terra, che prima emergeva dalle acque nell'emisfero australe, per paura di lui si nascose sotto il mare e venne nel nostro emisfero; e forse, per rifuggire da lui, quella che appare di qua lasciò questo spazio vuoto e riemerse nell'emisfero australe (formando il Purgatorio)».",
+      "riga_fonte": 339,
+      "versi": {
+        "da": 121,
+        "a": 126
+      },
+      "terzine": {
+        "da": 41,
+        "a": 42,
+        "indici": [
+          41,
+          42
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "alta",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 41-42 (vv. 121-126): similarità 0.40; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(formando il Purgatorio)"
+      ]
+    },
+    {
+      "n": 36,
+      "testo": "Laggiù c'è un luogo tanto lontano da Belzebù (Lucifero) quanto si estende la cavità sotterranea, che non si può vedere ma da cui si sente il suono di un fiumiciattolo (lo scarico del Lete) che scende qui attraverso una cavità che esso ha scavato nella roccia lungo il suo corso, che ha poca pendenza.",
+      "riga_fonte": 341,
+      "versi": {
+        "da": 127,
+        "a": 132
+      },
+      "terzine": {
+        "da": 43,
+        "a": 44,
+        "indici": [
+          43,
+          44
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 43-44 (vv. 127-132): similarità 0.22; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": [
+        "(Lucifero)",
+        "(lo scarico del Lete)"
+      ]
+    },
+    {
+      "n": 37,
+      "testo": "Il maestro ed io entrammo in quel cammino nascosto per tornare alla luce del sole; e senza prenderci un attimo di riposo salimmo in alto, lui per primo e io dietro, fino a quando vidi gli astri del cielo attraverso un'apertura circolare. E di lì uscimmo per rivedere le stelle.",
+      "riga_fonte": 343,
+      "versi": {
+        "da": 133,
+        "a": 139
+      },
+      "terzine": {
+        "da": 45,
+        "a": 47,
+        "indici": [
+          45,
+          46,
+          47
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "euristica",
+      "confidenza": "media",
+      "criterio": "Allineamento automatico per similarità lessicale (coseno sugli stemmi, pesi idf) tra il paragrafo e le terzine 45-47 (vv. 133-139): similarità 0.27; prior = un paragrafo per terzina.",
+      "glosse_tra_parentesi": []
+    }
+  ],
+  "terzina_to_paragrafo": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    6,
+    7,
+    8,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    21,
+    22,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    33,
+    34,
+    35,
+    35,
+    36,
+    36,
+    37,
+    37,
+    37
+  ],
+  "copertura": {
+    "versi_coperti": "1-139",
+    "buchi": [],
+    "sovrapposizioni": []
+  }
+}
