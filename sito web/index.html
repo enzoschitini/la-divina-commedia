@@ -862,6 +862,10 @@ a.h-autore { color: inherit; text-decoration: none; transition: border-color .2s
 .stop .sm svg { width: .95em; height: .95em; fill: currentColor; }
 .stop.has-mark .dot { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent2) 45%, transparent); }
 .rail-more .rd-t[aria-pressed="true"], .btn.rd-t[aria-pressed="true"] { color: var(--accent2); border-color: var(--accent2); }
+.rd-t .rd-tick { display: none; }
+.rd-t[aria-pressed="true"] .rd-tick { display: block; }
+.rd-t[aria-pressed="true"] .rd-ring { fill: var(--accent2); stroke: var(--accent2); }
+.rd-t[aria-pressed="true"] .rd-tick { stroke: var(--bg); }
 .row .p .cont { font-style: italic; color: var(--mute); font-size: .9rem; }
 .hero-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; z-index: -3; opacity: .55; }
 .hero.art::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
@@ -1402,6 +1406,8 @@ function whenProg(c, btn) {
     (btn ? '<button class="btn" data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button>' : '') + '</div>';
 }
 
+const RD_ICON = '<svg class="i" viewBox="0 0 24 24"><circle class="rd-ring" cx="12" cy="12" r="9"/><path class="rd-tick" d="m8 12.5 2.7 2.7L16 9.8"/></svg>';
+
 /* ============================================================
    Stato e preferenze
    ============================================================ */
@@ -1506,7 +1512,7 @@ function renderCanto() {
   /* percorso */
   const stops = E.map((e, i) => '<li class="stop" data-s="' + i + '" data-e="' + e.n + '"><i class="dot"></i><button data-act="ep" data-arg="' + e.n + '"><span class="st">' + esc(e.titolo) + '</span><span class="sr">' + rng(e.da, e.a) + '</span></button><span class="sm" hidden></span></li>').join('') +
     '<li class="stop" data-s="' + E.length + '"><i class="dot"></i><button data-act="endcanto"><span class="st">Fine del canto</span><span class="sr">v. ' + D.n_versi + '</span></button></li>';
-  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button>' + (VOCI.length ? '<button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button>' : '') + (D.immagini.length ? '<button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button>' : '') + (D.video.length ? '<button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button>' : '') + (D.interpretazione.length ? '<button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button>' : '') + '<button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button><button data-act="setpos" data-arg="' + k + '" class="pos-t" aria-pressed="' + (posKey() === k) + '">' + ICON.pin + '<span>' + (posKey() === k ? 'Il tuo punto nel viaggio' : 'Sono arrivato qui') + '</span></button><button data-act="readtoggle" data-arg="' + k + '" class="rd-t">' + ICON.check + '<span>Segna come letto</span></button></div>';
+  const more = '<div class="rail-more"><button data-act="riass" data-arg="0">' + ICON.note + 'Riassunto</button>' + (VOCI.length ? '<button data-act="goto" data-arg="sec-voci">' + ICON.people + 'Personaggi e luoghi</button>' : '') + (D.immagini.length ? '<button data-act="goto" data-arg="sec-img">' + ICON.img + 'Immagini</button>' : '') + (D.video.length ? '<button data-act="goto" data-arg="sec-video">' + ICON.vid + 'Video</button>' : '') + (D.interpretazione.length ? '<button data-act="goto" data-arg="sec-interp">' + ICON.book + 'Interpretazione</button>' : '') + '<button data-act="time">' + ICON.clock + 'Il viaggio nel tempo</button><button data-act="setpos" data-arg="' + k + '" class="pos-t" aria-pressed="' + (posKey() === k) + '">' + ICON.pin + '<span>' + (posKey() === k ? 'Il tuo punto nel viaggio' : 'Sono arrivato qui') + '</span></button><button data-act="readtoggle" data-arg="' + k + '" class="rd-t">' + RD_ICON + '<span>Segna come letto</span></button></div>';
   const railHTML = '<h2>Il sentiero</h2><ol class="path" id="path"><span class="fill" id="pFill"></span><span class="walker" id="walker"></span>' + stops + '</ol>' + more;
 
   if (c0) h += '<section class="when" aria-label="Dove e quando siamo"><div class="when-in">' + whenCard(c0) + whenProg(c0, true) + '</div></section>';
@@ -1542,7 +1548,7 @@ function renderCanto() {
   h += '<div class="rs-end">' + R.chiusa.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</div>' +
     (D.senso.length ? '<section class="rs-senso" id="riass-senso"><h2>Il senso del canto</h2>' + D.senso.map(p => '<p>' + inl(p, deco) + '</p>').join('') + '</section>' : '');
   h += '<div class="end-card" id="endcanto"><p class="v1">' + esc(T[T.length - 1].versi[0][1]) + '</p><p style="margin-top:.5rem;color:var(--ink2);font-family:var(--sans);font-size:.92rem">Fine del Canto ' + ROMAN(cur.canto) + '. Il cammino continua.</p>' +
-    '<div class="nav">' + (nm ? '<button class="btn pri" data-act="nextcanto">' + (nm[1] === cur.cantica ? 'Canto ' + ROMAN(+nm[2]) : CANTICHE[nm[1]].nome + ' ' + ROMAN(+nm[2])) + ' ' + ICON.right + '</button>' : '') + '<button class="btn rd-t" data-act="readtoggle" data-arg="' + k + '">' + ICON.check + '<span>Segna come letto</span></button>' + (VOCI.length ? '<button class="btn" data-act="goto" data-arg="sec-voci">Esplora personaggi e luoghi</button>' : '') + '</div></div>';
+    '<div class="nav">' + (nm ? '<button class="btn pri" data-act="nextcanto">' + (nm[1] === cur.cantica ? 'Canto ' + ROMAN(+nm[2]) : CANTICHE[nm[1]].nome + ' ' + ROMAN(+nm[2])) + ' ' + ICON.right + '</button>' : '') + '<button class="btn rd-t" data-act="readtoggle" data-arg="' + k + '">' + RD_ICON + '<span>Segna come letto</span></button>' + (VOCI.length ? '<button class="btn" data-act="goto" data-arg="sec-voci">Esplora personaggi e luoghi</button>' : '') + '</div></div>';
   h += '</div></main></div>';
 
   /* sezioni dopo il canto */
@@ -1721,7 +1727,10 @@ function luogoPoster(k, d, tab) {
     art: artSVG(k, k === 'purgatorio' && i === 8 ? 0 : i, k === 'purgatorio' && i === 8 ? 28 : first.n), label: d[1] + ', ' + kk + ': ' + rom + '. ' + d[2] }, tab);
 }
 
-function continueList() { return LIVE_KEYS.filter(k => { const e = pe(k); return started(e) && !isDone(e); }).sort((a, b) => pe(b).at - pe(a).at); }
+const CONT_MAX = 10;   /* la lista mostra gli ultimi 10; i progressi degli altri restano salvati */
+function continueList() { return LIVE_KEYS.filter(k => { const e = pe(k); return !!e && (!!e.opened || started(e)); }).sort((a, b) => pe(b).at - pe(a).at).slice(0, CONT_MAX); }
+/* "ho cominciato a leggere" (un clic esplicito) basta per entrare nella storia, anche senza aver scorso un verso */
+function markOpened(k) { if (!isLiveKey(k)) return; const e = pget(k); e.opened = e.at = Date.now(); saveProg(true); }
 const shortK = k => { const m = k.match(/^(\w+)-(\d+)$/); return SHORT[m[1]] + ' ' + ROMAN(+m[2]); };
 function personaMap() {
   const pm = {}; LIVE_KEYS.forEach(k => ctxOf(k).VOCI.forEach(v => { (pm[v.slug] = pm[v.slug] || { v: v, ks: [] }).ks.push(k); }));
@@ -1803,8 +1812,8 @@ function renderHome() {
   h += '<section class="h-hero" id="hHero" data-k="' + hd.cantica + '" aria-labelledby="hh1">' + (him ? '<div class="h-art" aria-hidden="true"><img src="' + him.file + '" alt="" fetchpriority="high"></div>' : '') + '<div class="h-in">' +
     '<div class="h-pills"><span class="chip acc"><i class="dot" style="width:8px;height:8px;border-radius:50%;background:var(--accent)"></i>' + esc(hd.titolo) + '</span>' + (cont[0] ? '<span class="chip">Riprendi da dove eri</span>' : '<span class="chip">Da qui si comincia</span>') + '</div>' +
     '<h1 id="hh1">' + esc(hd.titolo_canto) + '</h1><p class="h-v">' + hv1.map(s => '<span>' + esc(s) + '</span>').join('') + '</p>' +
-    '<p class="h-meta">' + (c1 ? '<b>Giorno ' + c1.giorno_viaggio + '</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' : '') + hd.n_versi + ' versi, ' + hd.episodi.length + ' tappe.' + (cont[0] && hp ? ' Letto al ' + pctOf(hp) + ' per cento.' : '') + '</p>' +
-    '<div class="hero-cta">' + (cont[0] ? '<button class="btn pri" data-act="resume" data-arg="' + hk + '">' + PLAY + 'Riprendi dal verso ' + hrv + '</button><button class="btn" data-act="canto" data-arg="' + hk + '">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-arg="' + hk + '">' + PLAY + 'Leggi il canto</button>') +
+    '<p class="h-meta">' + (c1 ? '<b>Giorno ' + c1.giorno_viaggio + '</b>, ' + esc(c1.giorno) + ', ' + esc(c1.data) + '. ' : '') + hd.n_versi + ' versi, ' + hd.episodi.length + ' tappe.' + (hrv && hp ? ' Letto al ' + pctOf(hp) + ' per cento.' : '') + '</p>' +
+    '<div class="hero-cta">' + (hrv ? '<button class="btn pri" data-act="resume" data-arg="' + hk + '">' + PLAY + 'Riprendi dal verso ' + hrv + '</button><button class="btn" data-act="canto" data-read="1" data-arg="' + hk + '">Dall\'inizio</button>' : '<button class="btn pri" data-act="canto" data-read="1" data-arg="' + hk + '">' + PLAY + 'Leggi il canto</button>') +
     '<button class="btn" data-act="rsopen" data-arg="' + hk + '">' + ICON.note + 'Riassunto</button></div></div>' + (him ? '<p class="h-credit">' + esc(him.didascalia) + '</p>' : '') + '</section>';
   /* autore del progetto */
   /* il cartellino autore non serve all'autore: si legge il profilo dal localStorage (USER e' dichiarato piu' sotto) */
@@ -1816,10 +1825,9 @@ function renderHome() {
     '<div class="h-pos k-' + pcn.k + '"><div class="hp-w"><span class="tp-id">' + SHORT[pcn.k] + ' ' + pcn.romano + '</span><b>' + esc(pcn.luogo) + '</b><small>' + esc(pcn.giorno) + ', ' + esc(pcn.data) + '</small></div>' + whenProg(pcn, false) +
     '<div class="hp-b"><button class="btn pri" data-act="canto" data-arg="' + pk + '">Apri il canto</button><button class="btn" data-act="time">' + ICON.pin + 'Cambia punto</button>' + (pman ? '<button class="btn" data-act="autopos">Segui la lettura</button>' : '') + '</div>' +
     '<div class="hp-days"><span>Vai a un giorno</span>' + DAYS.map(d => '<button class="chip" data-act="daygo" data-arg="' + d.n + '" aria-label="Giorno ' + d.n + ' nella cronologia: ' + esc(d.nome) + '">' + d.n + '</button>').join('') + '</div></div></section>';
-  /* continua a leggere: il canto gia' in copertina non si ripete */
-  const altri = cont.slice(1);
-  if (altri.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', altri.length + (altri.length === 1 ? ' altro canto' : ' altri canti'), '') +
-    carousel('Continua a leggere', altri.map((k, i) => { const e = pe(k); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: 'Riprendi', meta: 'v. ' + resumeVerse(e) + ' \u00b7 ' + pctOf(e) + '%' }); }).join('')) + '</section>';
+  /* continua a leggere: tutti i canti cominciati, dal piu' recente */
+  if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), '') +
+    carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k), v = resumeVerse(e); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: isDone(e) ? 'Rileggi' : v ? 'Riprendi' : 'Leggi', meta: isDone(e) ? 'Letto' : v ? 'v. ' + v + ' \u00b7 ' + pctOf(e) + '%' : 'Iniziato' }); }).join('')) + '</section>';
   /* le tre cantiche: due file di locandine che scorrono insieme */
   Object.keys(CANTICHE).forEach(k => {
     const cs = CRON.filter(c => c.k === k), half = Math.ceil(cs.length / 2);
@@ -2256,7 +2264,7 @@ function mount() {
   const i = ORDER.indexOf(key());
   $('#prevCanto').disabled = i <= 0; $('#nextCanto').disabled = i >= ORDER.length - 1;
   $('.sheet-rail') && $('.sheet-rail').remove();
-  lastCurT = -1; lastEp = -2; ambKey = null; sel = null;
+  lastCurT = -1; lastEp = -2; ambKey = null; sel = null; dwellPos = ''; clearTimeout(dwellTimer);
   if (live) {
     const sr = document.createElement('div'); sr.className = 'sheet-rail'; sr.innerHTML = $('#rail').innerHTML.replace('id="path"', '').replace('id="pFill"', '').replace('id="walker"', ''); document.body.appendChild(sr);
     buildForest(); startHero(); layout(); onScroll(); setAmbient(0);
@@ -2377,6 +2385,15 @@ function layout() {
 let ticking = false;
 function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; update(); }); } }
 let lastCurT = -1, lastEp = -2;
+/* La posizione si registra solo se ci si ferma sul testo: scorrere di passaggio (verso i video, le sezioni in fondo) non e' lettura */
+const DWELL = 1200;
+let dwellTimer = null, dwellPos = '';
+function dwellRecord(k, t) {
+  const id = t ? k + ':' + t : '';
+  if (id === dwellPos) return;
+  dwellPos = id; clearTimeout(dwellTimer);
+  if (t) dwellTimer = setTimeout(() => { if (isLive() && key() === k && !document.hidden) recordPos(k, t); }, DWELL);
+}
 function update() {
   if (!isLive() || !LAY.terz.length) return;
   const sy = scrollY, ref = sy + innerHeight * .4;
@@ -2390,8 +2407,13 @@ function update() {
   if (riass) { w.innerHTML = ei >= 0 && !inHero ? '<b>Tappa ' + (ei + 1) + '</b> di ' + E.length + ' &nbsp;' + Math.round(prog * 100) + '%' : ''; }
   else if (ct && !inHero) { const t = T[ct.n - 1]; w.innerHTML = '<b>v. ' + t.da + '</b> di ' + D.n_versi + ' &nbsp;' + Math.round(prog * 100) + '%'; } else { w.innerHTML = ''; }
   if (!riass && ct && ct.n !== lastCurT) { lastCurT = ct.n; $$('.terz.cur').forEach(e => e.classList.remove('cur')); ct.el.classList.add('cur'); }
-  if (!riass && ct && !inHero) recordPos(key(), ct.n);
-  else if (riass && ei >= 0 && !inHero) { const t0 = T.find(t => epOfTerz(t) === E[ei]), e0 = pe(key()); if (t0 && (!e0 || t0.n > (e0.t || 0))) recordPos(key(), t0.n); }
+  const pastText = ref > LAY.area[0] + LAY.area[1];   /* la linea di lettura e' gia' oltre la fine del testo */
+  let at = 0;
+  if (!inHero && !pastText) {
+    if (!riass) at = ct ? ct.n : 0;
+    else if (ei >= 0) { const t0 = T.find(t => epOfTerz(t) === E[ei]), e0 = pe(key()); if (t0 && (!e0 || t0.n > (e0.t || 0))) at = t0.n; }
+  }
+  dwellRecord(key(), at);
   const epKey = inHero ? 0 : ei + 1;
   if (epKey !== lastEp) { lastEp = epKey; setAmbient(epKey); }
   /* sentiero */
@@ -2786,13 +2808,17 @@ function toggleMark(t, extra) {
     if (i >= 0) { e.extra.splice(i, 1); toast('Segnalibro extra tolto'); } else { e.extra.push({ t: t, v: tz.da, at: Date.now() }); toast('Segnalibro extra al verso ' + tz.da); }
   } else if (e.mark && e.mark.t === t) { e.mark = null; toast('Segnalibro tolto'); }
   else { e.mark = { t: t, v: tz.da, view: prefs.view, at: Date.now() }; recordPos(k, t); resumeHold = null; hideResume(); toast('Segnato: ti sei fermato al verso ' + tz.da); }
-  if (!e.mark && !e.extra.length && !(e.t > 1) && e.done == null) delete PROG.cantos[k];
+  if (!e.mark && !e.extra.length && !(e.t > 1) && e.done == null && !e.opened) delete PROG.cantos[k];
   saveProg(true); refreshProgressUI();
   if (document.body.classList.contains('drawer-open')) { const top = stack[stack.length - 1]; if (top && top.type === 'terz') renderDrawer(false); }
 }
 function toggleRead(k) {
   const e = pe(k);
-  if (isDone(e)) { delete PROG.cantos[k]; toast('Segnato come da leggere: i progressi di questo canto sono azzerati'); }
+  if (isDone(e)) {
+    const c = ctxOf(k), tz = e.t > 1 ? c.T[e.t - 1] : null;
+    e.done = null; e.p = e.max = tz ? Math.min(90, Math.round(100 * tz.a / c.D.n_versi)) : 0; e.at = Date.now();   /* sotto la soglia di "letto"; verso e segnalibri restano */
+    toast('Non \u00e8 pi\u00f9 segnato come letto. Segnalibri e posizione restano');
+  }
   else { const x = pget(k); x.done = true; x.p = 100; x.max = 100; x.at = Date.now(); toast('Segnato come letto'); }
   if (k === key()) resumeHold = null;
   saveProg(true); refreshProgressUI(); if (k === key()) hideResume();
@@ -2814,7 +2840,7 @@ function refreshProgressUI() {
     sm.innerHTML = (hasM ? ICON.mark + 'Segnalibro: v. ' + e.mark.v : '') + (nx ? (hasM ? ' \u00b7 ' : ICON.mark) + nx + (nx === 1 ? ' extra' : ' extra') : '');
   });
   const dn = isDone(e);
-  $$('.rd-t').forEach(b => { b.setAttribute('aria-pressed', dn); const sp = $('span', b); if (sp) sp.textContent = dn ? 'Segna da leggere' : 'Segna come letto'; });
+  $$('.rd-t').forEach(b => { b.setAttribute('aria-pressed', dn); const sp = $('span', b); if (sp) sp.textContent = dn ? 'Letto \u00b7 annulla' : 'Segna come letto'; });
 }
 function showResume(k) {
   const e = pe(k), v = resumeVerse(e), mk = !!e.mark, pc = pctOf(e), box = $('#resume');
@@ -2877,7 +2903,7 @@ function runAct(act, arg, el) {
     case 'cqf': { $$('#cqF .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.arg === arg)); filterCits(); break; }
     case 'carousel': { const car = el.closest('.car'), tr = $('.track', car); tr.scrollBy({ left: +arg * tr.clientWidth * .85, behavior: behavior() }); break; }
     case 'hsq': runAct('search'); $('#sInput').value = arg; search(arg); break;
-    case 'resume': { hideModal(); noResumeOnce = true; go(arg); requestAnimationFrame(() => requestAnimationFrame(() => resumeAt())); break; }
+    case 'resume': { hideModal(); markOpened(arg); noResumeOnce = true; go(arg); if (resumeVerse(pe(arg))) requestAnimationFrame(() => requestAnimationFrame(() => resumeAt())); break; }
     case 'resumehere': resumeAt(); break;
     case 'fromstart': hideResume(); runAct('start'); break;
     case 'resumeclose': hideResume(); break;
@@ -2894,10 +2920,10 @@ function runAct(act, arg, el) {
     case 'resetprog': if (el && el.dataset.sure !== '1') { el.dataset.sure = '1'; el.textContent = 'Premi ancora per confermare'; break; } PROG = { v: 1, cantos: {} }; delete prefs.pos; savePrefs(); saveProg(true); APROG = {}; saveAprog(true); syncSoon(true); hideResume(); renderSettings(); refreshProgressUI(); if (isHome) { const y = scrollY; mount(); window.scrollTo(0, y); } toast('Progressi azzerati'); break;
     case 'daygo': { openTime(); setTimeout(() => runAct('timeday', arg), 120); break; }
     case 'lgtab': { $$('#lgWrap .car').forEach(c => { c.hidden = c.dataset.k !== arg; if (!c.hidden) carState(c); }); $$('#lgTabs .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.arg === arg)); break; }
-    case 'start': { if (!isLive()) break; const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
+    case 'start': { if (!isLive()) break; markOpened(key()); const r = $('#ep-1'); r && window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 120, behavior: behavior() }); break; }
     case 'map': openMap(); break;
     case 'maptab': mapTab = arg; renderMap(); break;
-    case 'canto': hideModal(); noResumeOnce = false; go(arg); break;
+    case 'canto': hideModal(); noResumeOnce = false; if (el && el.dataset.read) markOpened(arg); go(arg); break;
     case 'prevcanto': case 'nextcanto': { if (isHome) break; const i = ORDER.indexOf(key()) + (act === 'nextcanto' ? 1 : -1); if (ORDER[i]) go(ORDER[i]); break; }
     case 'sfilt': sFilter = arg || null; search($('#sInput').value); $('#sInput').focus(); break;
     case 'search': sFilter = null; showModal('mSearch'); $('#sInput').value = ''; search(''); break;
@@ -2966,7 +2992,7 @@ function runAct(act, arg, el) {
     case 'setpos': { const k = arg || key(); if (!CRON_OF[k]) break; prefs.pos = k; savePrefs(); posRefresh(); toast('Il tuo punto nel viaggio: ' + shortK(k)); break; }
     case 'autopos': delete prefs.pos; savePrefs(); posRefresh(); toast('Il punto nel viaggio torna a seguire la tua lettura'); break;
     case 'timeday': { const d = $('#td-' + arg), b = $('#timeBox'); d && b.scrollTo({ top: d.offsetTop - 6, behavior: behavior() }); break; }
-    case 'endcanto': { const s = $('#endcanto'); s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 160, behavior: behavior() }); if (document.body.classList.contains('sheet-open')) runAct('sheet'); break; }
+    case 'endcanto': { const s = prefs.view === 'riass' ? $('.rs-end') : $('#endcanto'); /* nel riassunto il cartellino di fine e' nascosto */ s && window.scrollTo({ top: s.getBoundingClientRect().top + scrollY - 160, behavior: behavior() }); if (document.body.classList.contains('sheet-open')) runAct('sheet'); break; }
     case 'filter': $$('.filters .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.arg === arg)); $$('#cards .pcard').forEach(c => { c.style.display = (arg === 'all' || c.dataset.cat === arg) ? '' : 'none'; }); break;
     case 'more': { const c = $('#clamp'); const o = c.classList.toggle('open'); $('#moreBtn').textContent = o ? 'Riduci' : 'Continua a leggere'; break; }
   }
@@ -3131,9 +3157,12 @@ async function push(o) {
 async function flush() { while (syncBusy) await new Promise(r => setTimeout(r, 200)); return !SYNC.dirty || push({}); }
 async function pull(depth) {
   if (!hasUser()) return false;
+  const base = SYNC.at;
   try {
     const rows = await sb('profiles?id=eq.' + encodeURIComponent(USER.id) + '&select=data,updated_at');
     if (!rows.length) { lostUser(); return false; }
+    if (SYNC.at !== base) return true;   /* nel frattempo un invio ha aggiornato la versione: questa risposta e' superata */
+    saveProg(true); saveAprog(true);     /* le modifiche ancora in attesa devono risultare "dirty" prima di decidere */
     const r = rows[0];
     if (r.updated_at === SYNC.at) { if (SYNC.dirty) return await push({ depth: depth || 0 }); setStatus('ok'); return true; }
     if (SYNC.dirty) { applyDoc(mergeDocs(docNow(), r.data)); saveSync(r.updated_at, true); return await push({ depth: (depth || 0) + 1 }); }
