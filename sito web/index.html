@@ -1438,8 +1438,9 @@ const posKey = () => posManual() || posAuto();
 function recordPos(k, t) {
   const c = ctxOf(k), tz = c.T[t - 1]; if (!tz) return;
   if (resumeHold && k === key()) { if (t < resumeHold.t) return; resumeHold = null; }
-  const e = pget(k), pc = Math.round(100 * tz.a / c.D.n_versi);
+  const e = pget(k), pc = Math.round(100 * tz.a / c.D.n_versi), eraLetto = isDone(e);
   e.t = t; e.v = tz.da; e.p = pc; e.max = Math.max(e.max || 0, pc); e.view = prefs.view; e.at = Date.now(); saveProg();
+  if (k === key() && isDone(e) !== eraLetto) refreshProgressUI();   /* diventato letto scorrendo: il pulsante deve dirlo, o il clic lo annulla */
 }
 
 let cur = { cantica: FIRST_LIVE.split('-')[0], canto: +FIRST_LIVE.split('-')[1] };
@@ -2292,7 +2293,7 @@ function route() {
   const m = location.hash.match(/^#\/(inferno|purgatorio|paradiso)\/(\d+)(?:\/t(\d+))?/);
   if (m) {
     const k = m[1] + '-' + m[2];
-    if (isHome || k !== key() || !$('#app').children.length) { if (isHome && !subpage) homeY = scrollY; subpage = null; isHome = false; cur = { cantica: m[1], canto: +m[2] }; if (+m[2] < 1 || +m[2] > CANTICHE[m[1]].canti) cur = { cantica: FIRST_LIVE.split('-')[0], canto: +FIRST_LIVE.split('-')[1] }; if (m[3]) noResumeOnce = true; mount(); }
+    if (isHome || k !== key() || !$('#app').children.length) { if (isHome && !subpage) homeY = scrollY; subpage = null; isHome = false; cur = { cantica: m[1], canto: +m[2] }; if (+m[2] < 1 || +m[2] > CANTICHE[m[1]].canti) cur = { cantica: FIRST_LIVE.split('-')[0], canto: +FIRST_LIVE.split('-')[1] }; if (m[3]) noResumeOnce = true; mount(); window.scrollTo({ top: 0, behavior: 'instant' }); }   /* come go(): la posizione del canto precedente non va registrata su questo */
     if (m[3] && isLive()) setTimeout(() => selectTerz(+m[3], { scroll: true, open: false }), 60);
   } else if (!isHome || subpage || !$('#app').children.length) { closeDrawer(true); sel = null; stack = []; subpage = null; isHome = true; mount(); window.scrollTo({ top: homeY, behavior: 'instant' }); }
 }
