@@ -39,6 +39,14 @@ Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LO
 - Sulle copertine dei canti il contorno colorato indica solo ciò che è già letto (`isDone`): classe `letto`. Non usare `read` sulle card, è la classe della colonna di lettura.
 - «Indietro» ed `Esc` tornano a Studio dalle letture e dalle citazioni, a Scopri dalla mappa dei cerchi e dal Dantedì. Scorciatoie: `s` Scopri, `a` Studio, `m` mappe.
 
+## Ascolto
+
+- Il pulsante «Ascolta» (tasto `o`) nella pagina di un canto apre una barra che legge con la voce italiana del browser (`speechSynthesis`). File: `voce.js` (tratti e lettore), `voce-ui.js` (barra, evidenziazione, memoria), `voce.css`.
+- Si legge ciò che è sullo schermo: terzine, paragrafi di parafrasi, entrambi (vista affiancata) o il riassunto. `Spazio` fa play e pausa.
+- Punto raggiunto, velocità e modo restano nel browser (`localStorage`, chiave `dc-voce`); non si sincronizzano con il profilo.
+- Limiti: la qualità dipende dalle voci del dispositivo; con lo schermo bloccato di solito la lettura si ferma. Le voci «online» richiedono internet.
+- Test: aprire `test-voce.html` nel browser; in alto deve comparire `RESULT: PASS`.
+
 ## Approfondimenti e mappe
 
 - `contenuti/notion/*.md`: i tre testi estratti da Notion (premesse, senso dell'opera, citazioni celebri), verbatim. `estrai-notion.py` li estrae; `indice.json` ne riassume titoli e parole.
