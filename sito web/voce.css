@@ -1,0 +1,22 @@
+/* Ascolto dei canti: barra in basso ed evidenziazione del passo letto. */
+#voce { position: fixed; z-index: 54; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: min(30rem, calc(100% - 1.2rem)); padding: .55rem .7rem .7rem; border-radius: 20px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0,0,0,.35); font-family: var(--sans); }
+#voce [hidden] { display: none; }
+#voce button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border-radius: 99px; font: inherit; font-size: .85rem; font-weight: 600; color: inherit; cursor: pointer; }
+#voce button:hover { background: color-mix(in srgb, var(--ink) 9%, transparent); }
+#voce svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.voce-top { display: flex; align-items: center; gap: .5rem; }
+.voce-dove { flex: 1; min-width: 0; padding-left: .4rem; font-size: .84rem; color: var(--ink2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.voce-ctl { display: grid; grid-template-columns: 1fr auto auto auto 1fr; align-items: center; justify-items: center; gap: .35rem; }
+#voce [data-voce="play"] { width: 56px; height: 56px; background: var(--accent); color: var(--on-accent); }
+#voce .voce-next { width: 100%; margin-bottom: .4rem; border: 1px solid var(--accent); }
+#voce select { width: 100%; margin-top: .5rem; min-height: 36px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: inherit; font: inherit; font-size: .82rem; }
+.voce-ora { background: color-mix(in srgb, var(--accent) 15%, transparent); border-radius: 8px; box-shadow: 0 0 0 .3rem color-mix(in srgb, var(--accent) 15%, transparent); }
+body.voce-on { padding-bottom: 11rem; }
+body.voce-on .resume { display: none; }
+body.voce-on .toast { bottom: 12rem; }
+@media (max-width: 1023px) {
+  #voce { bottom: calc(var(--tabs-h, 0px) + .5rem); }
+  body.voce-on .toast { bottom: calc(var(--tabs-h, 0px) + 11rem); }
+}
+@media (max-width: 1099px) { body.drawer-open #voce, body.sheet-open #voce { display: none; } }
+@media print { #voce { display: none; } }
