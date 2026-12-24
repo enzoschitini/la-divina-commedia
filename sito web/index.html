@@ -1108,6 +1108,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
   #mStu .box { width: 100%; max-height: 88svh; border-radius: 24px 24px 0 0; }
 }
 </style>
+<link rel="stylesheet" href="voce.css">
 <link rel="stylesheet" href="gioco.css">
 </head>
 <body>
@@ -1156,6 +1157,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     </div>
     <span class="stima" title="La fonte non dice a quali versi corrisponde ogni paragrafo di parafrasi: l'abbinamento è stimato."><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>abbinamento stimato</span>
     <span class="sp"></span>
+    <button class="ib" data-act="ascolta" id="ascoltaBtn" aria-label="Ascolta il canto" title="Ascolta ( o )"><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span class="lbl-long">Ascolta</span></button>
     <button class="ib" data-act="size" data-arg="-1" aria-label="Riduci il testo" title="Testo più piccolo ( - )"><span style="font-family:var(--serif);font-size:.85rem">A</span><svg class="i" viewBox="0 0 24 24" style="width:.8em"><path d="M5 12h14"/></svg></button>
     <button class="ib" data-act="size" data-arg="1" aria-label="Ingrandisci il testo" title="Testo più grande ( + )"><span style="font-family:var(--serif);font-size:1.15rem">A</span><svg class="i" viewBox="0 0 24 24" style="width:.8em"><path d="M12 5v14M5 12h14"/></svg></button>
     <button class="ib" data-act="names" id="namesBtn" aria-pressed="true" aria-label="Evidenzia i nomi" title="Evidenzia i nomi ( n )"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h6"/><path d="M15 17l2 2 4-5" /></svg><span class="lbl-long">Nomi</span></button>
@@ -1220,6 +1222,8 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
     <span><kbd>i</kbd></span><span>Galleria di immagini e video</span>
     <span><kbd>+</kbd> <kbd>-</kbd></span><span>Dimensione del testo (anche negli approfondimenti)</span>
     <span><kbd>n</kbd></span><span>Evidenzia i nomi</span>
+    <span><kbd>o</kbd></span><span>Ascolta il canto</span>
+    <span><kbd>Spazio</kbd></span><span>Con l'ascolto aperto: play e pausa</span>
     <span><kbd>b</kbd></span><span>Segnalibro «qui mi sono fermato» sulla terzina scelta o in lettura</span>
     <span><kbd>Maiusc</kbd>+<kbd>b</kbd></span><span>Segnalibro extra</span>
     <span><kbd>t</kbd></span><span>Tema chiaro o scuro</span>
@@ -1254,6 +1258,8 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 (function () { (window.ELENCO_CANTI || []).forEach(function (c) { document.write('<script src="' + c.file + '"><\/script>'); }); })();
 </script>
 <script src="cronologia.js"></script>
+<script src="voce.js"></script>
+<script src="voce-ui.js"></script>
 <script>
 (function () {
 'use strict';
@@ -1473,6 +1479,7 @@ function applyPrefs() {
   const app = $('#app'); if (app) app.dataset.view = prefs.view;
   document.documentElement.dataset.view = prefs.view;
   savePrefs();
+  VoceUI.vistaCambiata();
 }
 
 /* ============================================================
@@ -2111,7 +2118,7 @@ function filterCits() {
 document.addEventListener('input', e => { if (e.target.id === 'cqSearch') filterCits(); });
 document.addEventListener('change', e => { if (e.target.id !== 'gJump' || !e.target.value) return; const el = document.getElementById(e.target.value); e.target.value = ''; el && el.scrollIntoView({ behavior: behavior(), block: 'start' }); });
 /* il gioco si apre sopra la pagina: i video si fermano */
-document.addEventListener('click', e => { if (e.target.closest('[data-gioco]')) stopVideo(); }, true);
+document.addEventListener('click', e => { if (e.target.closest('[data-gioco]')) { stopVideo(); VoceUI.pausa(); } }, true);
 function goSec(id) {
   const go2 = () => { const el = document.getElementById(id); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: behavior() }); };
   const t = id === 'h-ris' || id === 'h-appr' ? 'studio' : 'hub';
@@ -2239,6 +2246,7 @@ function mount() {
   if (homeIO) { homeIO.disconnect(); homeIO = null; }
   if (roObs) { roObs.disconnect(); roObs = null; }
   hideResume();
+  VoceUI.chiudi();
   stopVideo();   /* il drawer può restare aperto cambiando canto dall'indirizzo */
   if (isHome) {
     const hk = continueList()[0] || FIRST_LIVE;
@@ -2882,6 +2890,19 @@ function renderSettings() {
 }
 
 /* ============================================================
+   Ascolto (voce.js, voce-ui.js)
+   ============================================================ */
+if (window.speechSynthesis) VoceUI.init({
+  synth: window.speechSynthesis, Utterance: window.SpeechSynthesisUtterance,
+  canto: () => isLive() ? { k: key(), D, titolo: 'Canto ' + ROMAN(cur.canto), epOf: t => E.indexOf(epOfTerz(t)) } : null,
+  vista: () => prefs.view,
+  scorri: el => scrollToEl(el),
+  prossimo: () => { const k = ORDER[ORDER.indexOf(key()) + 1]; if (!k || !isLiveKey(k)) return null; const m = k.split('-'); return { nome: CANTICHE[m[0]].nome + ' ' + ROMAN(+m[1]), vai: () => { noResumeOnce = true; go(k); } }; },
+  avvisa: msg => toast(msg)
+});
+else $('#ascoltaBtn').hidden = true;
+
+/* ============================================================
    Azioni (delegazione)
    ============================================================ */
 function toLive(fn) { if (!isLive()) { noResumeOnce = true; go(isLiveKey(key()) ? key() : FIRST_LIVE); setTimeout(fn, 80); } else fn(); }
@@ -2889,7 +2910,9 @@ function toLive(fn) { if (!isLive()) { noResumeOnce = true; go(isLiveKey(key()) 
 function ensure(k) { if (isLiveKey(k) && (isHome || key() !== k)) { hideModal(); noResumeOnce = true; go(k); } }
 const splitArg = a => { const i = String(a).indexOf(':'); return i < 0 ? [null, a] : [a.slice(0, i), a.slice(i + 1)]; };
 function runAct(act, arg, el) {
+  if (act === 'play' || act === 'gplay') VoceUI.pausa();
   switch (act) {
+    case 'ascolta': if (VoceUI.aperta()) VoceUI.chiudi(); else if (isLive()) { markOpened(key()); VoceUI.apri(); } break;
     case 'home': hideModal(); goHome(subpage ? { restore: true } : undefined); break;
     case 'apr': { if (subpage && !inAppr()) STU.da = subpage.type === 'studio' ? subpage.tab : ''; const pa = splitArg(arg === undefined ? '' : String(arg).replace('/', ':')); openPage({ type: 'appr', id: pa[0] || pa[1], sec: pa[0] ? pa[1] : null }); break; }
     case 'cerchi': openPage({ type: 'cerchi' }); break;
@@ -3017,6 +3040,7 @@ document.addEventListener('keydown', e => {
     if (openModalId) { hideModal(); e.preventDefault(); return; }
     if (document.body.classList.contains('sheet-open')) { runAct('sheet'); return; }
     if (document.body.classList.contains('drawer-open')) { closeDrawer(); return; }
+    if (VoceUI.aperta()) { VoceUI.chiudi(); return; }
     if (subpage && $('#apr') && $('#apr').classList.contains('toc-open')) { $('#apr').classList.remove('toc-open'); return; }
     if (subpage && !typing) { if (inChild()) runAct(parentOf()); else goHome({ restore: true }); return; }
     return;
@@ -3039,6 +3063,8 @@ document.addEventListener('keydown', e => {
   const live = isLive();
   switch (e.key) {
     case '/': e.preventDefault(); runAct('search'); break;
+    case 'o': if (live) runAct('ascolta'); break;
+    case ' ': if (VoceUI.aperta() && !e.target.closest('button, a, summary')) { e.preventDefault(); VoceUI.alterna(); } break;
     case '?': runAct('help'); break;
     case 'h': goHome(); break;
     case 'g': runAct('map'); break;

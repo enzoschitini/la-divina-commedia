@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Test ascolto</title></head>
+<body>
+<pre id="out"></pre>
+<div id="fixture"></div>
+<script>
+var falhas = [], total = 0;
+function test(nome, fn) { total++; try { fn(); } catch (e) { falhas.push('FAIL ' + nome + ': ' + e.message); } }
+function eq(obtido, esperado) { var a = JSON.stringify(obtido), b = JSON.stringify(esperado); if (a !== b) throw new Error('obtido ' + a + ', esperado ' + b); }
+window.onerror = function (m) { falhas.push('FAIL erro: ' + m); };
+</script>
+<script src="dati/inferno-01.js"></script>
+<script src="voce.js"></script>
+<script src="voce-ui.js"></script>
+<script>
+/* ---------- trechos ---------- */
+var D = window.CANTI['inferno-1'];
+var epOf = function (t) { return D.episodi.findIndex(function (e) { return t.da >= e.da && t.da <= e.a; }); };
+test('testo: uma terzina por trecho', function () {
+  var x = Voce.tratti(D, 'testo', epOf); eq(x.length, D.terzine.length);
+  eq(x[0].testo, 'Nel mezzo del cammin di nostra vita\nmi ritrovai per una selva oscura,\nché la diritta via era smarrita.');
+  eq(x[0].id, 't1'); eq(x[0].etichetta, 'terzina 1 di ' + D.terzine.length); eq(x[0].dove, [{ s: '.terz[data-t="1"]', i: 0 }]); eq(x[0].terzine, [1]);
+});
+test('para: cada parágrafo uma vez', function () { var x = Voce.tratti(D, 'para', epOf); eq(x.length, D.paragrafi.length); eq(x[0].dove, [{ s: '#row-1 .p', i: 0 }]); eq(x[0].terzine, [1]); });
+test('both: versos antes da paráfrase', function () {
+  var x = Voce.tratti(D, 'both', epOf), t = x[0].testo; eq(t.indexOf('Nel mezzo'), 0); eq(t.indexOf('A metà del percorso') > 0, true);
+  eq(x[0].dove, [{ s: '.terz[data-t="1"]', i: 0 }, { s: '#col .row .p', i: 0 }]);
+  eq([].concat.apply([], x.map(function (c) { return c.terzine; })).length, D.terzine.length);
+});
+test('riass: intro primeiro, sem asteriscos', function () {
+  var x = Voce.tratti(D, 'riass', epOf); eq(x[0].dove[0], { s: '.rs-intro p', i: 0 });
+  eq(x.some(function (c) { return c.testo.indexOf('*') >= 0; }), false);
+  eq(x.some(function (c) { return c.testo.indexOf(D.riassunto.tappe[0].titolo) === 0; }), true);
+});
+test('pulisci', function () { eq(Voce.pulisci('**Dante** e *Virgilio*'), 'Dante e Virgilio'); });
+test('frasi sem pontuação respeitam o máximo', function () {
+  var s = 'parola '.repeat(100).trim(), f = Voce.frasi(s, 200);
+  eq(f.every(function (x) { return x.length <= 200; }), true); eq(f.join(' '), s);
+});
+</script>
+<script>
+/* ---------- lettore ---------- */
+var fila = [], cancelados = 0, vozes = [];
+var synth = { speak: function (u) { fila.push(u); }, cancel: function () { cancelados++; }, getVoices: function () { return vozes; }, addEventListener: function () {} };
+var Fala = function (texto) { this.text = texto; };
+var tre = [{ testo: 'uno' }, { testo: 'due' }, { testo: 'tre' }];
+function fim() { fila[fila.length - 1].onend(); }
+function novoLettore() { fila.length = 0; return Voce.creaLettore({ synth: synth, Utterance: Fala, onStato: function () {} }); }
+test('tutto avança sozinho', function () { var L = novoLettore(); L.carica(tre); L.play(); fim(); eq(L.stato(), { s: 'leggendo', i: 1 }); eq(fila[fila.length - 1].text, 'due'); eq(fila[0].lang, 'it-IT'); });
+test('passi espera o toque', function () { var L = novoLettore(); L.imposta({ modo: 'passi' }); L.carica(tre); L.play(); fim(); eq(L.stato(), { s: 'attesa', i: 0 }); L.play(); eq(L.stato(), { s: 'leggendo', i: 1 }); });
+test('fim atrasado de fala cancelada é ignorado', function () { var L = novoLettore(); L.carica(tre); L.play(); var velha = fila[fila.length - 1]; L.successivo(); velha.onend(); eq(L.stato().i, 1); });
+test('pausa antes da primeira palavra recomeça o trecho', function () { var L = novoLettore(); L.carica(tre, 1); L.play(); L.pausa(); eq(L.stato(), { s: 'fermo', i: 1 }); L.play(); eq(fila[fila.length - 1].text, 'due'); });
+test('limites e fim', function () { var L = novoLettore(); L.carica(tre); L.precedente(); eq(L.stato().i, 0); L.vai(2); fim(); eq(L.stato().s, 'fine'); L.play(); eq(L.stato().i, 0); });
+test('trecho longo é falado frase por frase', function () { var L = novoLettore(); L.carica([{ testo: 'a. '.repeat(150) }, { testo: 'b' }]); L.play(); eq(L.stato().i, 0); fim(); eq(L.stato().i, 0); eq(fila.length, 2); });
+test('velocidade e voz vão para a fala', function () { var L = novoLettore(); var v = { name: 'x' }; L.imposta({ rate: 1.2, voce: v }); L.carica(tre); L.play(); eq(fila[0].rate, 1.2); eq(fila[0].voice, v); });
+test('erro de fala para e avisa', function () { var visto; var L = Voce.creaLettore({ synth: synth, Utterance: Fala, onStato: function (s) { visto = s; } }); L.carica(tre); L.play(); fila[fila.length - 1].onerror({ error: 'network' }); eq(visto, { s: 'fermo', i: 0, errore: 'network' }); });
+/* ---------- retomada no meio do trecho ---------- */
+var hora = 0, verso = 'Nel mezzo del cammin di nostra vita mi ritrovai';
+function comRelogio() { fila.length = 0; hora = 0; return Voce.creaLettore({ synth: synth, Utterance: Fala, adesso: function () { return hora; }, onStato: function () {} }); }
+function ultima() { return fila[fila.length - 1]; }
+function pausaERetoma(L) { L.pausa(); L.play(); return ultima().text; }
+test('com aviso de palavra retoma exatamente dela', function () { var L = comRelogio(); L.carica([{ testo: verso }]); L.play(); ultima().onstart(); ultima().onboundary({ name: 'word', charIndex: 14 }); eq(pausaERetoma(L), 'cammin di nostra vita mi ritrovai'); });
+test('sem aviso estima pelo tempo e volta uma palavra', function () { var L = comRelogio(); L.carica([{ testo: verso }]); L.play(); ultima().onstart(); hora = 2000; eq(pausaERetoma(L), 'di nostra vita mi ritrovai'); });
+test('a estimativa considera a velocidade', function () { var L = comRelogio(); L.imposta({ rate: 2 }); L.carica([{ testo: verso }]); L.play(); ultima().onstart(); hora = 1000; eq(pausaERetoma(L), 'di nostra vita mi ritrovai'); });
+test('estimativa além do fim não pula o trecho', function () { var L = comRelogio(); L.carica([{ testo: verso }, { testo: 'due' }]); L.play(); ultima().onstart(); hora = 100000; eq(pausaERetoma(L), 'mi ritrovai'); eq(L.stato().i, 0); });
+test('duas pausas seguidas acumulam', function () { var L = comRelogio(); L.carica([{ testo: verso }]); L.play(); ultima().onboundary({ name: 'word', charIndex: 14 }); pausaERetoma(L); ultima().onboundary({ name: 'word', charIndex: 10 }); eq(pausaERetoma(L), 'nostra vita mi ritrovai'); });
+test('pausa na segunda frase fica na segunda frase', function () { var L = comRelogio(); var um = 'a'.repeat(150) + '.', duo = 'b'.repeat(100) + ' fine.'; L.carica([{ testo: um + ' ' + duo }, { testo: 'x' }]); L.play(); fim(); ultima().onboundary({ name: 'word', charIndex: 101 }); eq(pausaERetoma(L), 'fine.'); fim(); eq(L.stato().i, 1); });
+test('o ritmo é aprendido com as falas completas', function () { var L = comRelogio(); L.carica([{ testo: verso }, { testo: verso }]); L.play(); ultima().onstart(); hora = 4700; fim(); ultima().onstart(); hora += 1900; eq(pausaERetoma(L), 'del cammin di nostra vita mi ritrovai'); });
+test('mudar de trecho esquece o ponto', function () { var L = comRelogio(); L.carica([{ testo: verso }, { testo: 'due' }]); L.play(); ultima().onboundary({ name: 'word', charIndex: 14 }); L.pausa(); L.successivo(); L.precedente(); eq(ultima().text, verso); });
+</script>
+<script>
+/* ---------- barra ---------- */
+var vista = 'testo', avisos = [], idas = [];
+document.getElementById('fixture').innerHTML = [1, 2, 3].map(function (n) { return '<div class="terz" data-t="' + n + '"><span class="v">verso ' + n + '</span></div>'; }).join('') + '<div id="row-2"><div class="p">par</div></div>';
+VoceUI.init({ synth: synth, Utterance: Fala,
+  canto: function () { return { k: 'inferno-1', D: D, titolo: 'Canto I', epOf: epOf }; },
+  vista: function () { return vista; }, scorri: function (el) { idas.push(el); },
+  prossimo: function () { return { nome: 'Canto II', vai: function () {} }; }, avvisa: function (m) { avisos.push(m); } });
+function limpo() { VoceUI.chiudi(); localStorage.removeItem('dc-voce'); fila.length = 0; avisos.length = 0; vozes = []; vista = 'testo'; }
+function barra() { return document.querySelector('#voce'); }
+function textoDaBarra() { return barra().textContent; }
+function botao(nome) { return barra().querySelector('[data-voce="' + nome + '"]'); }
+test('abrir não fala', function () { limpo(); VoceUI.apri(); eq(fila.length, 0); eq(!!barra(), true); eq(VoceUI.aperta(), true); eq(textoDaBarra().indexOf('Canto I · terzina 1 di') >= 0, true); });
+test('play destaca a terzina', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); eq(document.querySelector('.voce-ora').dataset.t, '1'); eq(botao('play').getAttribute('aria-pressed'), 'true'); });
+test('retoma onde parou', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); fim(); VoceUI.chiudi(); VoceUI.apri(); eq(textoDaBarra().indexOf('terzina 2 di') >= 0, true); });
+test('memória corrompida', function () { limpo(); localStorage.setItem('dc-voce', '{'); VoceUI.apri(); eq(textoDaBarra().indexOf('terzina 1 di') >= 0, true); VoceUI.alterna(); eq(fila.length > 0, true); });
+test('sem voz italiana não lê', function () { limpo(); vozes = [{ lang: 'en-US', name: 'x' }]; VoceUI.apri(); VoceUI.alterna(); botao('succ').click(); eq(fila.length, 0); eq(avisos.length, 2); });
+test('it_IT vale como italiano', function () { limpo(); vozes = [{ lang: 'it_IT', name: 'y' }]; VoceUI.apri(); VoceUI.alterna(); eq(fila[0].voice.name, 'y'); });
+test('prefere a voz natural', function () { limpo(); vozes = [{ lang: 'it-IT', name: 'Elsa' }, { lang: 'it-IT', name: 'Isabella Online (Natural)' }]; VoceUI.apri(); VoceUI.alterna(); eq(fila[0].voice.name, 'Isabella Online (Natural)'); });
+test('velocidade e modo ficam salvos', function () { limpo(); VoceUI.apri(); botao('vel').click(); botao('modo').click(); VoceUI.chiudi(); VoceUI.apri(); eq(botao('vel').textContent, '1.2x'); eq(botao('modo').textContent, 'A passi'); });
+test('trocar de vista pausa e mantém o ponto', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); fim(); vista = 'para'; VoceUI.vistaCambiata(); eq(botao('play').getAttribute('aria-pressed'), 'false'); eq(textoDaBarra().indexOf('paragrafo 2 di') >= 0, true); });
+test('clicar numa terzina lê dali', function () { limpo(); VoceUI.apri(); var passou = 0, f = function () { passou++; }; document.addEventListener('click', f); document.querySelector('.terz[data-t="3"] .v').click(); document.removeEventListener('click', f); eq(passou, 0); eq(document.querySelector('.voce-ora').dataset.t, '3'); eq(fila.length, 1); });
+test('com a barra fechada o clique passa', function () { limpo(); var passou = 0, f = function () { passou++; }; document.addEventListener('click', f); document.querySelector('.terz[data-t="3"] .v').click(); document.removeEventListener('click', f); eq(passou, 1); eq(fila.length, 0); });
+test('no fim oferece o canto seguinte', function () { limpo(); VoceUI.apri(); eq(botao('prossimo').hidden, true); for (var n = 0; n < D.terzine.length; n++) botao('succ').click(); fim(); eq(botao('prossimo').hidden, false); eq(botao('prossimo').textContent, 'Canto successivo: Canto II'); });
+test('chiudi limpa e cala', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); var c = cancelados; VoceUI.chiudi(); eq(cancelados > c, true); eq(document.querySelector('#voce, .voce-ora'), null); eq(document.body.classList.contains('voce-on'), false); });
+/* ---------- correzioni della revisione ---------- */
+function toque(nome) { botao(nome).dispatchEvent(new MouseEvent('click', { bubbles: true, detail: 1 })); }
+test('o play rola até o trecho', function () { limpo(); VoceUI.apri(); idas.length = 0; VoceUI.alterna(); eq(idas.length, 1); VoceUI.alterna(); VoceUI.alterna(); eq(idas.length, 2); });
+test('mudar a velocidade não rola de novo', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); idas.length = 0; toque('vel'); eq(idas.length, 0); });
+test('riassunto com tappe de mesmo número destaca blocos diferentes', function () {
+  var R = { intro: [], chiusa: [], tappe: [{ n: 1, episodio: 1, titolo: 'A', blocchi: [{ tipo: 'p', testo: 'um' }] }, { n: 1, episodio: 1, titolo: 'B', blocchi: [{ tipo: 'p', testo: 'dois' }] }] };
+  var x = Voce.tratti({ riassunto: R, episodi: [{ n: 1 }], terzine: [], paragrafi: [], senso: [] }, 'riass', function () { return 0; });
+  var box = document.createElement('div'); box.id = 'col'; box.innerHTML = '<article class="rs-t" id="riass-1"><p class="rs-b">um</p></article><article class="rs-t" id="riass-1"><p class="rs-b">dois</p></article>';
+  document.body.appendChild(box);
+  var lidos = x.map(function (c) { return document.querySelectorAll(c.dove[0].s)[c.dove[0].i].textContent; }); box.remove(); eq(lidos, ['um', 'dois']);
+});
+test('o foco fica no play, para o Spazio não fechar a barra', function () { limpo(); VoceUI.apri(); eq(document.activeElement, botao('play')); eq(document.activeElement.getAttribute('data-voce'), 'play'); toque('succ'); eq(document.activeElement.getAttribute('data-voce'), 'play'); toque('modo'); eq(document.activeElement.getAttribute('data-voce'), 'play'); });
+test('ouvir o riassunto não apaga o ponto no texto', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); fim(); VoceUI.chiudi(); vista = 'riass'; VoceUI.apri(); VoceUI.alterna(); VoceUI.chiudi(); vista = 'testo'; VoceUI.apri(); eq(textoDaBarra().indexOf('terzina 2 di') >= 0, true); });
+test('sem posição salva começa do que está na tela', function () {
+  limpo(); var um = document.querySelector('.terz[data-t="1"]'), dois = document.querySelector('.terz[data-t="2"]'); um.style.cssText = 'position:fixed;top:-500px;height:40px'; dois.style.cssText = 'position:fixed;top:300px;height:40px';
+  VoceUI.apri(); var t = textoDaBarra(); um.style.cssText = ''; dois.style.cssText = ''; eq(t.indexOf('terzina 2 di') >= 0, true);
+});
+limpo();
+</script>
+<script>
+document.getElementById('out').textContent = falhas.length ? falhas.join('\n') + '\nRESULT: ' + falhas.length + ' de ' + total : 'RESULT: PASS ' + total;
+</script>
+</body></html>
