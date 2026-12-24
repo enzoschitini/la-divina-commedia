@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Test ascolto</title></head>
+<body>
+<pre id="out"></pre>
+<div id="fixture"></div>
+<script>
+var falhas = [], total = 0;
+function test(nome, fn) { total++; try { fn(); } catch (e) { falhas.push('FAIL ' + nome + ': ' + e.message); } }
+function eq(obtido, esperado) { var a = JSON.stringify(obtido), b = JSON.stringify(esperado); if (a !== b) throw new Error('obtido ' + a + ', esperado ' + b); }
+window.onerror = function (m) { falhas.push('FAIL erro: ' + m); };
+</script>
+<script src="dati/inferno-01.js"></script>
+<script src="voce.js"></script>
+<script>
+/* ---------- trechos ---------- */
+var D = window.CANTI['inferno-1'];
+var epOf = function (t) { return D.episodi.findIndex(function (e) { return t.da >= e.da && t.da <= e.a; }); };
+test('testo: uma terzina por trecho', function () {
+  var x = Voce.tratti(D, 'testo', epOf); eq(x.length, D.terzine.length);
+  eq(x[0].testo, 'Nel mezzo del cammin di nostra vita\nmi ritrovai per una selva oscura,\nché la diritta via era smarrita.');
+  eq(x[0].id, 't1'); eq(x[0].etichetta, 'terzina 1 di ' + D.terzine.length); eq(x[0].dove, [{ s: '.terz[data-t="1"]', i: 0 }]); eq(x[0].terzine, [1]);
+});
+test('para: cada parágrafo uma vez', function () { var x = Voce.tratti(D, 'para', epOf); eq(x.length, D.paragrafi.length); eq(x[0].dove, [{ s: '#row-1 .p', i: 0 }]); eq(x[0].terzine, [1]); });
+test('both: versos antes da paráfrase', function () {
+  var x = Voce.tratti(D, 'both', epOf), t = x[0].testo; eq(t.indexOf('Nel mezzo'), 0); eq(t.indexOf('A metà del percorso') > 0, true);
+  eq(x[0].dove, [{ s: '.terz[data-t="1"]', i: 0 }, { s: '#col .row .p', i: 0 }]);
+  eq([].concat.apply([], x.map(function (c) { return c.terzine; })).length, D.terzine.length);
+});
+test('riass: intro primeiro, sem asteriscos', function () {
+  var x = Voce.tratti(D, 'riass', epOf); eq(x[0].dove[0], { s: '.rs-intro p', i: 0 });
+  eq(x.some(function (c) { return c.testo.indexOf('*') >= 0; }), false);
+  eq(x.some(function (c) { return c.testo.indexOf(D.riassunto.tappe[0].titolo) === 0; }), true);
+});
+test('pulisci', function () { eq(Voce.pulisci('**Dante** e *Virgilio*'), 'Dante e Virgilio'); });
+test('frasi sem pontuação respeitam o máximo', function () {
+  var s = 'parola '.repeat(100).trim(), f = Voce.frasi(s, 200);
+  eq(f.every(function (x) { return x.length <= 200; }), true); eq(f.join(' '), s);
+});
+</script>
+<script>
+document.getElementById('out').textContent = falhas.length ? falhas.join('\n') + '\nRESULT: ' + falhas.length + ' de ' + total : 'RESULT: PASS ' + total;
+</script>
+</body></html>
