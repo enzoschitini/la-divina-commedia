@@ -97,5 +97,61 @@
     });
   }
 
-  window.Voce = { pulisci: pulisci, frasi: frasi, tratti: tratti };
+  /* Il lettore: legge un tratto alla volta, frase per frase. La pausa annulla e al play il tratto ricomincia. */
+  function creaLettore(o) {
+    var synth = o.synth, Utterance = o.Utterance;
+    var lista = [], i = 0, s = 'fermo', gen = 0, corrente = null;
+    var opz = { rate: 1, voce: null, modo: 'tutto' };
+
+    function stato() { return { s: s, i: i }; }
+    function segnala(errore) { var x = stato(); if (errore) x.errore = errore; o.onStato(x); }
+    /* ogni annullamento apre una nuova generazione: gli eventi in ritardo della precedente si ignorano */
+    function zitto() { gen++; corrente = null; synth.cancel(); }
+
+    function parla() {
+      zitto();
+      if (!lista.length) return;
+      var mia = gen, parti = frasi(lista[i].testo), k = 0;
+      s = 'leggendo'; segnala();
+      (function prossima() {
+        var u = new Utterance(parti[k]);
+        u.lang = 'it-IT'; u.rate = opz.rate;
+        if (opz.voce) u.voice = opz.voce;
+        u.onend = function () {
+          if (mia !== gen) return;
+          if (++k < parti.length) prossima(); else finito();
+        };
+        u.onerror = function (ev) {
+          if (mia !== gen) return;
+          gen++; corrente = null; s = 'fermo'; segnala((ev && ev.error) || 'errore');
+        };
+        corrente = u;   /* senza un riferimento Chrome può perdere gli eventi */
+        synth.speak(u);
+      })();
+    }
+    function finito() {
+      if (i >= lista.length - 1) { s = 'fine'; segnala(); }
+      else if (opz.modo === 'passi') { s = 'attesa'; segnala(); }
+      else { i++; parla(); }
+    }
+    function limita(n) { return Math.max(0, Math.min(n, lista.length - 1)); }
+    function vai(n) { if (!lista.length) return; i = limita(n); parla(); }
+
+    return {
+      carica: function (tratti, n) { zitto(); lista = tratti; i = limita(n || 0); s = 'fermo'; segnala(); },
+      play: function () {
+        if (s === 'leggendo') return;
+        if (s === 'attesa') i = limita(i + 1); else if (s === 'fine') i = 0;
+        parla();
+      },
+      pausa: function () { if (s !== 'leggendo') return; zitto(); s = 'fermo'; segnala(); },
+      vai: vai,
+      precedente: function () { vai(i - 1); },
+      successivo: function () { vai(i + 1); },
+      imposta: function (x) { Object.keys(x).forEach(function (k) { opz[k] = x[k]; }); },
+      stato: stato
+    };
+  }
+
+  window.Voce = { pulisci: pulisci, frasi: frasi, tratti: tratti, creaLettore: creaLettore };
 })();
