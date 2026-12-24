@@ -55,6 +55,14 @@
     els.forEach(function (e) { e.classList.add('voce-ora'); });
     if (scorri && els[0]) dep.scorri(els[0]);
   }
+  /* il primo passo visibile sotto l'intestazione: chi apre l'ascolto a metà canto parte da dove sta leggendo */
+  function primoVisibile() {
+    for (var i = 0; i < lista.length; i++) {
+      var el = elementi(lista[i])[0], r = el && el.getBoundingClientRect();
+      if (r && r.height && r.bottom > 130) return i;
+    }
+    return 0;
+  }
 
   /* ---------- barra ---------- */
   function q(n) { return barra.querySelector('[data-voce="' + n + '"]'); }
@@ -92,11 +100,10 @@
     lista = Voce.tratti(canto.D, vista, canto.epOf);
     var i = -1;
     lista.forEach(function (c, n) { if (c.id === id) i = n; });
-    if (i < 0) i = t ? indiceTerzina(t) : 0;
-    mostrato = -1;
+    if (i < 0) i = t ? indiceTerzina(t) : primoVisibile();
     lettore.carica(lista, i);
     accendi(i, i > 0);
-    mostrato = i;
+    mostrato = -1;   /* al primo play si scorre fino al passo */
   }
 
   function apri() {
@@ -119,11 +126,14 @@
     document.body.appendChild(barra);
     document.body.classList.add('voce-on');
     lettore.imposta({ rate: mem.rate, modo: mem.modo });
-    ultimaT = 0;
     var p = mem.pos[canto.k] || {};
+    ultimaT = p.t || 0;
     prepara(p.vista === dep.vista() ? p.id : null, p.t);
     elencoVoci();
+    fuoco();
   }
+  /* il fuoco resta sul play, così Spazio mette in pausa invece di premere l'ultimo pulsante toccato */
+  function fuoco() { if (barra) q('play').focus({ preventScroll: true }); }
   function chiudi() {
     if (!barra) return;
     var b = barra; barra = null;
@@ -137,7 +147,7 @@
   function alterna() {
     if (!barra) return;
     if (lettore.stato().s === 'leggendo') lettore.pausa();
-    else if (pronta()) lettore.play();
+    else if (pronta()) { mostrato = -1; lettore.play(); }
   }
   function pausa() { if (barra) lettore.pausa(); }
 
@@ -152,6 +162,7 @@
       case 'prossimo': { var p = dep.prossimo(); if (p) { chiudi(); p.vai(); apri(); alterna(); } break; }
       case 'chiudi': chiudi(); break;
     }
+    if (e.detail) fuoco();   /* solo col mouse o col dito: da tastiera il fuoco non si sposta */
   }
 
   /* con la barra aperta, toccare un passo lo legge da lì (i pulsanti restano pulsanti) */

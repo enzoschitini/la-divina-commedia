@@ -50,14 +50,15 @@
   function riassunto(D) {
     var R = D.riassunto, out = [];
     function metti(testo, s, i) { out.push(tratto('s' + out.length, testo, [{ s: s, i: i }], [])); }
+    var blocco = 0;   /* indice su tutta la pagina: due tappe possono avere lo stesso numero */
     R.intro.forEach(function (p, i) { metti(p, '.rs-intro p', i); });
     D.episodi.forEach(function (e) {
       R.tappe.forEach(function (t) {
         if (t.episodio !== e.n) return;
-        var sel = '#riass-' + t.n + ' .rs-b, #riass-' + t.n + ' li', k = 0;
+        var k = 0;
         t.blocchi.forEach(function (b) {
           (b.tipo === 'p' ? [b.testo] : b.voci).forEach(function (x) {
-            metti(k === 0 ? t.titolo + '.\n' + x : x, sel, k); k++;
+            metti(k === 0 ? t.titolo + '.\n' + x : x, '#col .rs-t .rs-b, #col .rs-t li', blocco++); k++;
           });
         });
       });

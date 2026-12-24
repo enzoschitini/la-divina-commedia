@@ -80,6 +80,23 @@ test('clicar numa terzina lê dali', function () { limpo(); VoceUI.apri(); var p
 test('com a barra fechada o clique passa', function () { limpo(); var passou = 0, f = function () { passou++; }; document.addEventListener('click', f); document.querySelector('.terz[data-t="3"] .v').click(); document.removeEventListener('click', f); eq(passou, 1); eq(fila.length, 0); });
 test('no fim oferece o canto seguinte', function () { limpo(); VoceUI.apri(); eq(botao('prossimo').hidden, true); for (var n = 0; n < D.terzine.length; n++) botao('succ').click(); fim(); eq(botao('prossimo').hidden, false); eq(botao('prossimo').textContent, 'Canto successivo: Canto II'); });
 test('chiudi limpa e cala', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); var c = cancelados; VoceUI.chiudi(); eq(cancelados > c, true); eq(document.querySelector('#voce, .voce-ora'), null); eq(document.body.classList.contains('voce-on'), false); });
+/* ---------- correzioni della revisione ---------- */
+function toque(nome) { botao(nome).dispatchEvent(new MouseEvent('click', { bubbles: true, detail: 1 })); }
+test('o play rola até o trecho', function () { limpo(); VoceUI.apri(); idas.length = 0; VoceUI.alterna(); eq(idas.length, 1); VoceUI.alterna(); VoceUI.alterna(); eq(idas.length, 2); });
+test('mudar a velocidade não rola de novo', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); idas.length = 0; toque('vel'); eq(idas.length, 0); });
+test('riassunto com tappe de mesmo número destaca blocos diferentes', function () {
+  var R = { intro: [], chiusa: [], tappe: [{ n: 1, episodio: 1, titolo: 'A', blocchi: [{ tipo: 'p', testo: 'um' }] }, { n: 1, episodio: 1, titolo: 'B', blocchi: [{ tipo: 'p', testo: 'dois' }] }] };
+  var x = Voce.tratti({ riassunto: R, episodi: [{ n: 1 }], terzine: [], paragrafi: [], senso: [] }, 'riass', function () { return 0; });
+  var box = document.createElement('div'); box.id = 'col'; box.innerHTML = '<article class="rs-t" id="riass-1"><p class="rs-b">um</p></article><article class="rs-t" id="riass-1"><p class="rs-b">dois</p></article>';
+  document.body.appendChild(box);
+  var lidos = x.map(function (c) { return document.querySelectorAll(c.dove[0].s)[c.dove[0].i].textContent; }); box.remove(); eq(lidos, ['um', 'dois']);
+});
+test('o foco fica no play, para o Spazio não fechar a barra', function () { limpo(); VoceUI.apri(); eq(document.activeElement, botao('play')); eq(document.activeElement.getAttribute('data-voce'), 'play'); toque('succ'); eq(document.activeElement.getAttribute('data-voce'), 'play'); toque('modo'); eq(document.activeElement.getAttribute('data-voce'), 'play'); });
+test('ouvir o riassunto não apaga o ponto no texto', function () { limpo(); VoceUI.apri(); VoceUI.alterna(); fim(); VoceUI.chiudi(); vista = 'riass'; VoceUI.apri(); VoceUI.alterna(); VoceUI.chiudi(); vista = 'testo'; VoceUI.apri(); eq(textoDaBarra().indexOf('terzina 2 di') >= 0, true); });
+test('sem posição salva começa do que está na tela', function () {
+  limpo(); var um = document.querySelector('.terz[data-t="1"]'), dois = document.querySelector('.terz[data-t="2"]'); um.style.cssText = 'position:fixed;top:-500px;height:40px'; dois.style.cssText = 'position:fixed;top:300px;height:40px';
+  VoceUI.apri(); var t = textoDaBarra(); um.style.cssText = ''; dois.style.cssText = ''; eq(t.indexOf('terzina 2 di') >= 0, true);
+});
 limpo();
 </script>
 <script>
