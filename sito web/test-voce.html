@@ -49,11 +49,24 @@ function novoLettore() { fila.length = 0; return Voce.creaLettore({ synth: synth
 test('tutto avança sozinho', function () { var L = novoLettore(); L.carica(tre); L.play(); fim(); eq(L.stato(), { s: 'leggendo', i: 1 }); eq(fila[fila.length - 1].text, 'due'); eq(fila[0].lang, 'it-IT'); });
 test('passi espera o toque', function () { var L = novoLettore(); L.imposta({ modo: 'passi' }); L.carica(tre); L.play(); fim(); eq(L.stato(), { s: 'attesa', i: 0 }); L.play(); eq(L.stato(), { s: 'leggendo', i: 1 }); });
 test('fim atrasado de fala cancelada é ignorado', function () { var L = novoLettore(); L.carica(tre); L.play(); var velha = fila[fila.length - 1]; L.successivo(); velha.onend(); eq(L.stato().i, 1); });
-test('pausa recomeça o trecho', function () { var L = novoLettore(); L.carica(tre, 1); L.play(); L.pausa(); eq(L.stato(), { s: 'fermo', i: 1 }); L.play(); eq(fila[fila.length - 1].text, 'due'); });
+test('pausa antes da primeira palavra recomeça o trecho', function () { var L = novoLettore(); L.carica(tre, 1); L.play(); L.pausa(); eq(L.stato(), { s: 'fermo', i: 1 }); L.play(); eq(fila[fila.length - 1].text, 'due'); });
 test('limites e fim', function () { var L = novoLettore(); L.carica(tre); L.precedente(); eq(L.stato().i, 0); L.vai(2); fim(); eq(L.stato().s, 'fine'); L.play(); eq(L.stato().i, 0); });
 test('trecho longo é falado frase por frase', function () { var L = novoLettore(); L.carica([{ testo: 'a. '.repeat(150) }, { testo: 'b' }]); L.play(); eq(L.stato().i, 0); fim(); eq(L.stato().i, 0); eq(fila.length, 2); });
 test('velocidade e voz vão para a fala', function () { var L = novoLettore(); var v = { name: 'x' }; L.imposta({ rate: 1.2, voce: v }); L.carica(tre); L.play(); eq(fila[0].rate, 1.2); eq(fila[0].voice, v); });
 test('erro de fala para e avisa', function () { var visto; var L = Voce.creaLettore({ synth: synth, Utterance: Fala, onStato: function (s) { visto = s; } }); L.carica(tre); L.play(); fila[fila.length - 1].onerror({ error: 'network' }); eq(visto, { s: 'fermo', i: 0, errore: 'network' }); });
+/* ---------- retomada no meio do trecho ---------- */
+var hora = 0, verso = 'Nel mezzo del cammin di nostra vita mi ritrovai';
+function comRelogio() { fila.length = 0; hora = 0; return Voce.creaLettore({ synth: synth, Utterance: Fala, adesso: function () { return hora; }, onStato: function () {} }); }
+function ultima() { return fila[fila.length - 1]; }
+function pausaERetoma(L) { L.pausa(); L.play(); return ultima().text; }
+test('com aviso de palavra retoma exatamente dela', function () { var L = comRelogio(); L.carica([{ testo: verso }]); L.play(); ultima().onstart(); ultima().onboundary({ name: 'word', charIndex: 14 }); eq(pausaERetoma(L), 'cammin di nostra vita mi ritrovai'); });
+test('sem aviso estima pelo tempo e volta uma palavra', function () { var L = comRelogio(); L.carica([{ testo: verso }]); L.play(); ultima().onstart(); hora = 2000; eq(pausaERetoma(L), 'di nostra vita mi ritrovai'); });
+test('a estimativa considera a velocidade', function () { var L = comRelogio(); L.imposta({ rate: 2 }); L.carica([{ testo: verso }]); L.play(); ultima().onstart(); hora = 1000; eq(pausaERetoma(L), 'di nostra vita mi ritrovai'); });
+test('estimativa além do fim não pula o trecho', function () { var L = comRelogio(); L.carica([{ testo: verso }, { testo: 'due' }]); L.play(); ultima().onstart(); hora = 100000; eq(pausaERetoma(L), 'mi ritrovai'); eq(L.stato().i, 0); });
+test('duas pausas seguidas acumulam', function () { var L = comRelogio(); L.carica([{ testo: verso }]); L.play(); ultima().onboundary({ name: 'word', charIndex: 14 }); pausaERetoma(L); ultima().onboundary({ name: 'word', charIndex: 10 }); eq(pausaERetoma(L), 'nostra vita mi ritrovai'); });
+test('pausa na segunda frase fica na segunda frase', function () { var L = comRelogio(); var um = 'a'.repeat(150) + '.', duo = 'b'.repeat(100) + ' fine.'; L.carica([{ testo: um + ' ' + duo }, { testo: 'x' }]); L.play(); fim(); ultima().onboundary({ name: 'word', charIndex: 101 }); eq(pausaERetoma(L), 'fine.'); fim(); eq(L.stato().i, 1); });
+test('o ritmo é aprendido com as falas completas', function () { var L = comRelogio(); L.carica([{ testo: verso }, { testo: verso }]); L.play(); ultima().onstart(); hora = 4700; fim(); ultima().onstart(); hora += 1900; eq(pausaERetoma(L), 'del cammin di nostra vita mi ritrovai'); });
+test('mudar de trecho esquece o ponto', function () { var L = comRelogio(); L.carica([{ testo: verso }, { testo: 'due' }]); L.play(); ultima().onboundary({ name: 'word', charIndex: 14 }); L.pausa(); L.successivo(); L.precedente(); eq(ultima().text, verso); });
 </script>
 <script>
 /* ---------- barra ---------- */

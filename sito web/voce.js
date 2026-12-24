@@ -98,10 +98,14 @@
     });
   }
 
-  /* Il lettore: legge un tratto alla volta, frase per frase. La pausa annulla e al play il tratto ricomincia. */
+  function inizioParola(testo, p) { return testo.lastIndexOf(' ', p) + 1; }
+
+  /* Il lettore: legge un tratto alla volta, frase per frase. La pausa annulla la lettura e ricorda
+     il punto raggiunto: al play riparte da lì. La pausa nativa del browser non è affidabile. */
   function creaLettore(o) {
-    var synth = o.synth, Utterance = o.Utterance;
-    var lista = [], i = 0, s = 'fermo', gen = 0, corrente = null;
+    var synth = o.synth, Utterance = o.Utterance, adesso = o.adesso || Date.now;
+    var lista = [], i = 0, s = 'fermo', gen = 0, corrente = null, ripresa = null;
+    var cps = 14;   /* caratteri al secondo a velocità 1: corretto dopo ogni frase ascoltata per intero */
     var opz = { rate: 1, voce: null, modo: 'tutto' };
 
     function stato() { return { s: s, i: i }; }
@@ -109,24 +113,43 @@
     /* ogni annullamento apre una nuova generazione: gli eventi in ritardo della precedente si ignorano */
     function zitto() { gen++; corrente = null; synth.cancel(); }
 
-    function parla() {
-      zitto();
+    /* Il punto raggiunto: la parola annunciata dal browser; se la voce non la annuncia (quelle online),
+       una stima dal tempo trascorso, indietro di una parola per non saltare niente. */
+    function punto() {
+      var c = corrente; if (!c) return null;
+      var p = c.parola;
+      if (p === null) {
+        p = Math.min(Math.floor((adesso() - c.inizio) / 1000 * cps * c.u.rate), c.u.text.length - 1);
+        p = inizioParola(c.u.text, p);
+        if (p > 0) p = inizioParola(c.u.text, p - 2);
+      }
+      return { k: c.k, da: c.base + p };
+    }
+
+    function parla(dove) {
+      zitto(); ripresa = null;
       if (!lista.length) return;
-      var mia = gen, parti = frasi(lista[i].testo), k = 0;
+      var mia = gen, parti = frasi(lista[i].testo), k = dove ? dove.k : 0, base = dove ? dove.da : 0;
       s = 'leggendo'; segnala();
       (function prossima() {
-        var u = new Utterance(parti[k]);
+        var u = new Utterance(parti[k].slice(base));
+        var qui = { u: u, k: k, base: base, inizio: adesso(), parola: null };
+        base = 0;
         u.lang = 'it-IT'; u.rate = opz.rate;
         if (opz.voce) u.voice = opz.voce;
+        u.onstart = function () { qui.inizio = adesso(); };
+        u.onboundary = function (ev) { if (!ev.name || ev.name === 'word') qui.parola = ev.charIndex; };
         u.onend = function () {
           if (mia !== gen) return;
+          var secondi = (adesso() - qui.inizio) / 1000;
+          if (u.text.length >= 40 && secondi > 0) cps = u.text.length / secondi / u.rate;
           if (++k < parti.length) prossima(); else finito();
         };
         u.onerror = function (ev) {
           if (mia !== gen) return;
           gen++; corrente = null; s = 'fermo'; segnala((ev && ev.error) || 'errore');
         };
-        corrente = u;   /* senza un riferimento Chrome può perdere gli eventi */
+        corrente = qui;   /* senza un riferimento Chrome può perdere gli eventi */
         synth.speak(u);
       })();
     }
@@ -139,13 +162,13 @@
     function vai(n) { if (!lista.length) return; i = limita(n); parla(); }
 
     return {
-      carica: function (tratti, n) { zitto(); lista = tratti; i = limita(n || 0); s = 'fermo'; segnala(); },
+      carica: function (tratti, n) { zitto(); ripresa = null; lista = tratti; i = limita(n || 0); s = 'fermo'; segnala(); },
       play: function () {
         if (s === 'leggendo') return;
         if (s === 'attesa') i = limita(i + 1); else if (s === 'fine') i = 0;
-        parla();
+        parla(ripresa);
       },
-      pausa: function () { if (s !== 'leggendo') return; zitto(); s = 'fermo'; segnala(); },
+      pausa: function () { if (s !== 'leggendo') return; ripresa = punto(); zitto(); s = 'fermo'; segnala(); },
       vai: vai,
       precedente: function () { vai(i - 1); },
       successivo: function () { vai(i + 1); },

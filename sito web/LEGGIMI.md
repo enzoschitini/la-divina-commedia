@@ -42,7 +42,7 @@ Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LO
 ## Ascolto
 
 - Il pulsante «Ascolta» (tasto `o`) nella pagina di un canto apre una barra che legge con la voce italiana del browser (`speechSynthesis`). File: `voce.js` (tratti e lettore), `voce-ui.js` (barra, evidenziazione, memoria), `voce.css`.
-- Si legge ciò che è sullo schermo: terzine, paragrafi di parafrasi, entrambi (vista affiancata) o il riassunto. `Spazio` fa play e pausa.
+- Si legge ciò che è sullo schermo: terzine, paragrafi di parafrasi, entrambi (vista affiancata) o il riassunto. `Spazio` fa play e pausa. Dopo una pausa si riparte dal punto raggiunto: dalla parola esatta se la voce la segnala, altrimenti (voci «online») da una stima sul tempo, una parola indietro. Chiudendo la barra si ricorda solo il tratto.
 - Punto raggiunto, velocità e modo restano nel browser (`localStorage`, chiave `dc-voce`); non si sincronizzano con il profilo.
 - Limiti: la qualità dipende dalle voci del dispositivo; con lo schermo bloccato di solito la lettura si ferma. Le voci «online» richiedono internet.
 - Test: aprire `test-voce.html` nel browser; in alto deve comparire `RESULT: PASS`.
