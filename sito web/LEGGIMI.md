@@ -19,7 +19,7 @@ Il sito (`index.html`) è una pagina statica: si apre con il doppio clic, senza 
    `python genera-dati.py inferno 4`
 
    Se il canto non è ancora in `canti.json`, il comando aggiunge la riga con un titolo ricavato dal titolo del commento: correggilo a mano se vuoi un titolo più breve. Per fissarlo subito: `python genera-dati.py inferno 4 --titolo "Il titolo"`.
-3. Se il riassunto del commento ha un numero di tappe diverso dagli episodi dell'estrazione, il generatore si ferma e chiede di aggiungere in `canti.json` il campo `"riassunto_episodi": [1, 2, 2, 3, 4]` (per ogni tappa del riassunto, il numero dell'episodio a cui appartiene).
+3. La vista «Riassunto» mostra la narrazione completa del commento (una tappa per ogni sezione `## N. Titolo`), con in testa e in coda l'introduzione e la chiusura di `## Riassunto`, poi «Il senso del canto». Se le sezioni sono in numero diverso dagli episodi dell'estrazione, il generatore si ferma e chiede di aggiungere in `canti.json` il campo `"riassunto_episodi": [1, 2, 2, 3, 4]` (per ogni sezione, il numero dell'episodio a cui appartiene).
 4. Ricarica la pagina: il canto compare come «Disponibile» nella home, nel selettore, nella cronologia e nella ricerca.
 
 `python genera-dati.py` senza argomenti rigenera tutti i canti elencati in `canti.json`.

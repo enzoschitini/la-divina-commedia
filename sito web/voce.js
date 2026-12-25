@@ -57,7 +57,7 @@
         if (t.episodio !== e.n) return;
         var k = 0;
         t.blocchi.forEach(function (b) {
-          (b.tipo === 'p' ? [b.testo] : b.voci).forEach(function (x) {
+          (b.tipo === 'p' ? [b.testo] : b.tipo === 'q' ? [b.voci.join('\n')] : b.voci).forEach(function (x) {
             metti(k === 0 ? t.titolo + '.\n' + x : x, '#col .rs-t .rs-b, #col .rs-t li', blocco++); k++;
           });
         });

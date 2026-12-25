@@ -96,6 +96,47 @@ def parse_riassunto(txt):
     flush()
     return {'intro': st['intro'], 'tappe': st['tappe'], 'chiusa': st['chiusa']}
 
+def parse_blocchi(righe):
+    """Markdown del commento -> blocchi: p (testo), h / q / ul / ol / table (voci)."""
+    blocchi, cur = [], None
+    for r in righe:
+        x = r.strip()
+        if not x or x == '---' or x.startswith('!'): cur = None; continue   # le righe '!file' sono immagini non presenti
+        if x.startswith('#'): blocchi.append({'tipo': 'h', 'voci': [x.lstrip('#').replace('*', '').strip()]}); cur = None; continue
+        if x.startswith('>'): tipo, t = 'q', x[1:].strip()
+        elif re.match(r'- ', x): tipo, t = 'ul', x[2:].strip()
+        elif re.match(r'\d+\. ', x): tipo, t = 'ol', x.split(' ', 1)[1].strip()
+        elif x.startswith('|'):
+            if re.fullmatch(r'[|:\- ]+', x): continue
+            tipo, t = 'table', ' | '.join(c.strip() for c in x.strip('|').split('|'))
+        else: tipo, t = 'p', x
+        if not t: continue
+        if cur and cur['tipo'] == tipo:
+            if tipo == 'p': cur['testo'] += ' ' + t
+            else: cur['voci'].append(t)
+        else:
+            cur = {'tipo': tipo, 'testo': t} if tipo == 'p' else {'tipo': tipo, 'voci': [t]}
+            blocchi.append(cur)
+    return blocchi
+
+def parse_narrazione(md):
+    """La narrazione completa del commento: una tappa per ogni sezione "## N. Titolo". Le sezioni senza numero
+    che precedono la prima restano in testa a quella; le "###" scritte dopo il riassunto vanno in coda all'ultima."""
+    fine = re.search(r'^## (Il senso del canto|Riassunto)\s*$', md, re.M)
+    corpo = md[:fine.start()] if fine else md
+    parti = re.split(r'^## +(.+?)\s*$', corpo, flags=re.M)
+    tappe, testa = [], []
+    for titolo, testo in zip(parti[1::2], parti[2::2]):
+        m = re.match(r'(\d+)\. +(.+)$', titolo)
+        if m:
+            tappe.append({'n': len(tappe) + 1, 'titolo': m.group(2).replace('*', ''), 'blocchi': testa + parse_blocchi(testo.split('\n'))}); testa = []
+        else: testa += parse_blocchi(['### ' + titolo] + testo.split('\n'))
+    r = re.search(r'^## Riassunto\s*$', md, re.M)
+    if r and tappe:
+        coda = re.search(r'^### ', md[r.end():], re.M)
+        if coda: tappe[-1]['blocchi'] += parse_blocchi(md[r.end() + coda.start():].split('\n'))
+    return tappe
+
 def genera(cfg, elenco_tutti):
     cantica, num = cfg['cantica'], cfg['numero']
     key = cantica + '-' + str(num)
@@ -129,21 +170,24 @@ def genera(cfg, elenco_tutti):
     else:   # commento senza "Il senso del canto"/"Riassunto" (Canto V): niente senso, introduzione = sintesi verbatim dell'estrazione
         senso = []
         riassunto = {'intro': [arg['sintesi']], 'tappe': [], 'chiusa': []}
-    ne = len(epi)
-    mappa = cfg.get('riassunto_episodi') or (list(range(1, ne + 1)) if len(riassunto['tappe']) == ne else None)
-    if not riassunto['tappe']: mappa = []
-    assert mappa is not None and len(mappa) == len(riassunto['tappe']), (key, 'serve "riassunto_episodi" in canti.json: una voce per tappa del riassunto (%d tappe, %d episodi)' % (len(riassunto['tappe']), ne))
+    # le tappe della vista Riassunto sono la narrazione completa; del "## Riassunto" breve restano introduzione e chiusura
+    narrazione = parse_narrazione(md_raw)
+    if narrazione: riassunto['tappe'] = narrazione
+    ne = len(epi); nt = len(riassunto['tappe'])
+    mappa = cfg.get('riassunto_episodi') or (list(range(1, ne + 1)) if nt == ne else None)
+    if not nt: mappa = []
+    assert mappa is not None and len(mappa) == nt, (key, 'serve "riassunto_episodi" in canti.json: una voce per sezione "## N." del commento (%d sezioni, %d episodi)' % (nt, ne))
     assert riassunto['intro'], (key, 'riassunto senza introduzione')
     if not riassunto['chiusa']: print('nota', key, ': riassunto senza paragrafo di chiusura', file=sys.stderr)
-    for t in riassunto['tappe']: t['episodio'] = mappa[t['n'] - 1]
-    _norm = lambda x: re.sub(r'\s+', ' ', x)
-    _all = _norm(md_raw)
-    if da_md:   # verbatim dal commento (il Canto V usa la sintesi dell'estrazione, non il commento)
-        for b in senso + riassunto['intro'] + riassunto['chiusa']: assert _norm(b) in _all, b[:60]
-    for t in riassunto['tappe']:
-        assert _norm(t['titolo']) in _all
-        for b in t['blocchi']:
-            for x in ([b['testo']] if b['tipo'] == 'p' else b['voci']): assert _norm(x) in _all, x[:60]
+    for t, e in zip(riassunto['tappe'], mappa): t['episodio'] = e
+    # controllo: nessuna riga della narrazione va persa per strada
+    _norm = lambda x: re.sub(r'[\s>*#|]+', '', x)
+    _out = _norm(''.join(riassunto['intro'] + riassunto['chiusa'] + senso +
+                         [t['titolo'] + ''.join(b['testo'] if b['tipo'] == 'p' else ''.join(b['voci']) for b in t['blocchi']) for t in riassunto['tappe']]))
+    for r in re.split(r'^## (?:Il senso del canto|Riassunto)\s*$', md_raw, flags=re.M)[0].split('\n'):
+        x = re.sub(r'^\s*(#+ +(\d+\. )?|- |\d+\. )', '', r).strip()
+        if x.startswith(('!', '# ')) or r.startswith('# ') or re.fullmatch(r'[|:\- ]*', x): continue
+        assert _norm(x) in _out, (key, 'riga del commento assente dal sito', x[:80])
 
     terzine = [{'n': t['n'], 'da': t['da'], 'a': t['a'], 'versi': [[v['n'], v['testo']] for v in t['versi']]} for t in testo['terzine']]
     t2p = {i + 1: p - 1 for i, p in enumerate(para['terzina_to_paragrafo'])}

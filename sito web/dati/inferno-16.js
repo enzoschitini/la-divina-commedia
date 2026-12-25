@@ -1788,55 +1788,315 @@ window.CANTI["inferno-16"] = {
   "tappe": [
    {
     "n": 1,
-    "titolo": "Le tre ombre che si staccano dalla schiera",
+    "titolo": "Il rombo dell'acqua e le tre ombre che corrono",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Vicino al punto in cui si ode il rimbombo del Flegetonte che cade nel Cerchio sottostante — simile al ronzio delle api nell'arnia — tre dannati si staccano di corsa dalla loro schiera gridando a Dante di fermarsi, avendolo riconosciuto fiorentino dall'abito. Sono coperti di piaghe vecchie e recenti aperte dalle fiamme, e Dante ne prova un dolore che dura ancora nel ricordo. Virgilio lo invita a fermarsi, dichiarando che sono personaggi degni di rispetto e che la fretta si addirebbe più a lui che a loro. Giunti all'argine, i tre non possono arrestarsi e girano in tondo tenendo lo sguardo fisso sul poeta, come gli antichi lottatori nudi e unti d'olio che si studiano prima della presa."
+      "testo": "È ancora l'alba di sabato 9 aprile (o, secondo un'altra datazione, il 26 marzo) del 1300. Dante e Virgilio continuano a camminare sull'argine di pietra del Flegetonte, dentro il terzo girone del settimo Cerchio, dove sotto la pioggia di fiamme scontano la loro pena i violenti contro Dio e, tra loro, i sodomiti. Ma qualcosa nel paesaggio sonoro è cambiato: da qualche punto più avanti sale un rimbombo, il rumore dell'acqua che precipita nel Cerchio sottostante. Dante lo paragona a un ronzio — quello che fanno le api dentro l'arnia:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Già era in loco onde s'udìa 'l rimbombo",
+       "de l'acqua che cadea ne l'altro giro,",
+       "simile a quel che l'arnie fanno rombo,"
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "È il primo annuncio di un salto verticale nel viaggio, e per ora resta soltanto un suono lontano."
+     },
+     {
+      "tipo": "p",
+      "testo": "Proprio in quel momento tre ombre si staccano insieme, di corsa, da una schiera che sta passando sotto la pioggia dell'«aspro martiro». Vengono verso i due viandanti e gridano tutte e tre la stessa cosa: che Dante si fermi, perché dall'abito lo hanno riconosciuto come uno della loro «terra prava» — Firenze, la patria malvagia. Non è la schiera di Brunetto Latini, quella lasciata nel canto precedente; e a quale gruppo appartengano di preciso questi tre non è detto: si è pensato che sia la schiera degli uomini politici, ma Dante non lo esplicita."
+     },
+     {
+      "tipo": "p",
+      "testo": "Quando li ha davanti, il poeta vede su di loro ciò che il fuoco ha fatto in secoli di caduta ininterrotta, e la memoria di quella vista gli fa ancora male mentre scrive:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Ahimè, che piaghe vidi ne' lor membri",
+       "ricenti e vecchie, da le fiamme incese!",
+       "Ancor men duol pur ch'i' me ne rimembri."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Piaghe vecchie e piaghe nuove, sovrapposte: la ferita non fa in tempo a chiudersi che un'altra falda infuocata la riapre."
+     },
+     {
+      "tipo": "p",
+      "testo": "È Virgilio a fermarsi per primo e a voltarsi verso il discepolo: «Or aspetta», gli dice, «a costor si vuole esser cortese». Sono personaggi di riguardo, e a loro va usata cortesia. Anzi, aggiunge il maestro, se non fosse per il fuoco che saetta dalla natura di questo luogo — e che costringe i dannati a non fermarsi mai — sarebbe stato Dante a doversi affrettare verso di loro, non il contrario. È un'osservazione che vale come un giudizio: correre non si addice a chi ha dignità, e la fretta è cosa da discepolo, non da uomini illustri (lo stesso principio tornerà nel *Purgatorio*, III, 10-11)."
+     },
+     {
+      "tipo": "p",
+      "testo": "Appena i due si fermano, i tre riprendono «l'antico verso»: forse il lamento e il pianto che emettevano prima, forse il gesto continuo delle mani per schermarsi dal fuoco — il verso di Dante resta ambiguo. E quando li raggiungono, invece di arrestarsi, fanno di sé una ruota: girano in tondo tutti e tre, perché fermarsi in quel girone è vietato."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Qual sogliono i campion far nudi e unti,",
+       "avvisando lor presa e lor vantaggio,",
+       "prima che sien tra lor battuti e punti,",
+       "così, rotando, ciascuno il visaggio",
+       "drizzava a me, sì che 'n contraro il collo",
+       "faceva ai piè continuo viaggio."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Il paragone è con i lottatori antichi, quelli greco-romani che si affrontavano nudi e cosparsi d'olio e che, prima di tentare la presa, si studiavano tenendo lo sguardo inchiodato sull'avversario. Anche i tre dannati tengono gli occhi fissi su Dante — ma poiché i piedi li portano in cerchio, il collo deve torcersi di continuo nella direzione opposta ai passi. È un'immagine quasi meccanica, e insieme dolorosa: per guardare in faccia un vivo devono torcersi il collo all'infinito."
      }
     ],
     "episodio": 1
    },
    {
     "n": 2,
-    "titolo": "I tre fiorentini si presentano",
+    "titolo": "Guido Guerra, Tegghiaio Aldobrandi, Iacopo Rusticucci",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Uno di loro chiede a Dante di dire chi sia e quale privilegio lo conduca vivo all'Inferno, e presenta i compagni: - **Guido Guerra**, nipote della buona Gualdrada (figlia di Bellincion Berti e moglie di Guido il Vecchio dei conti Guidi), che in vita «fece col senno assai e con la spada»; - **Tegghiaio Aldobrandi**, la cui voce nel mondo avrebbe meritato maggiore ascolto; - **Iacopo Rusticucci**, che parla, e che attribuisce la propria rovina alla moglie intrattabile. Dante vorrebbe gettarsi nel sabbione per abbracciarli, ma la paura del fuoco vince il desiderio; dichiara allora che il loro aspetto gli ispira dolore e non disprezzo, si presenta come concittadino e dice di aver sempre ascoltato con affetto i loro nomi onorati. La dannazione di Tegghiaio e di Iacopo era già stata annunciata da Ciacco nel Canto VI."
+      "testo": "Uno dei tre prende la parola, e comincia con una premessa che è già una richiesta di rispetto: se la miseria di questo luogo *sollo* — la sabbia molle, cedevole, in cui affondano i piedi — e il loro aspetto annerito e spellato inducono a disprezzare loro e le loro preghiere, allora sia la loro fama a piegare l'animo di Dante e a convincerlo a dire chi è, lui che cammina vivo e così sicuro attraverso l'Inferno."
+     },
+     {
+      "tipo": "p",
+      "testo": "Poi presenta i compagni, uno per uno, seguendo l'ordine del cerchio che stanno percorrendo. Quello di cui Dante lo vede calpestare le orme, anche se cammina nudo e spellato dal fuoco, fu di grado più alto di quanto si possa credere:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "nepote fu de la buona Gualdrada;",
+       "Guido Guerra ebbe nome, e in sua vita",
+       "fece col senno assai e con la spada."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "**Guido Guerra** — uomo di consiglio e di guerra insieme, «col senno assai e con la spada» — era nipote della buona Gualdrada, figura quasi proverbiale di virtù femminile: figlia di Bellincion Berti (Dante la ricorderà nel *Paradiso*, XV, 112), andata sposa nel 1180 a Guido il Vecchio dei conti Guidi, e dunque nonna del dannato che qui gli sta davanti."
+     },
+     {
+      "tipo": "p",
+      "testo": "L'altro, che calpesta la sabbia dietro chi parla, è **Tegghiaio Aldobrandi**, «la cui voce / nel mondo sù dovrìa esser gradita»: la sua parola avrebbe meritato di essere ascoltata più di quanto non fu."
+     },
+     {
+      "tipo": "p",
+      "testo": "E infine si nomina chi sta parlando:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "E io, che posto son con loro in croce,",
+       "Iacopo Rusticucci fui; e certo",
+       "la fiera moglie più ch'altro mi nuoce»."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "**Iacopo Rusticucci** attribuisce la propria rovina alla moglie: se ne diceva che fosse bisbetica e intrattabile, e sarebbe stata lei — secondo questa spiegazione tutta terrena — a spingerlo al peccato per cui ora brucia. La dannazione di Tegghiaio e di Iacopo Dante l'aveva già saputa dalla bocca di Ciacco, nel Canto VI, quando aveva chiesto notizie dei Fiorentini «ch'a ben far puoser li 'ngegni»; qui a quei due si aggiunge Guido Guerra."
+     },
+     {
+      "tipo": "p",
+      "testo": "Dante avrebbe voluto gettarsi giù nel sabbione per abbracciarli, e crede che Virgilio glielo avrebbe perfino permesso; ma si sarebbe bruciato e cotto, e la paura vinse la sua «buona voglia». Allora risponde con le parole, e sono parole d'affetto: la loro condizione non gli ha ispirato disprezzo ma dolore, un dolore che ci vorrà molto tempo a smaltire, e che è cominciato nell'istante stesso in cui Virgilio gli ha annunciato l'arrivo di gente come loro."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Di vostra terra sono, e sempre mai",
+       "l'ovra di voi e li onorati nomi",
+       "con affezion ritrassi e ascoltai."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Anche lui è fiorentino, e le loro opere e i loro nomi onorati li ha sempre ripetuti e ascoltati con affetto — o, forse, «appresi ascoltando»: l'espressione *ritrassi e ascoltai* è discussa, e potrebbe essere un *hysteron pròteron*, cioè l'inversione che mette per prima l'azione che in realtà viene dopo. Poi spiega il proprio viaggio con un'immagine agraria: lascia il fiele e va verso i dolci frutti promessi dal «verace duca», la sua guida sincera; ma prima deve scendere «'nfino al centro», fino al fondo dell'Inferno."
      }
     ],
     "episodio": 2
    },
    {
     "n": 3,
-    "titolo": "La corruzione di Firenze",
+    "titolo": "«La gente nuova e i sùbiti guadagni»",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Iacopo augura a Dante lunga vita e lunga fama, poi gli chiede se a Firenze albergano ancora cortesia e valore, dato che **Guglielmo Borsiere**, giunto da poco nel girone, ha portato brutte notizie. Dante risponde gridando con il viso levato che la *gente nuova* venuta dal contado e i *sùbiti guadagni* hanno generato orgoglio e dismisura nella città, che già ne piange le conseguenze. I tre si guardano stupiti «com'al ver si guata», ringraziano per la risposta schietta e lo pregano di parlare di loro tra i vivi quando sarà tornato; poi rompono la ruota e fuggono così veloci che le gambe sembrano ali."
+      "testo": "Iacopo riprende la parola e formula la domanda che è il cuore politico del canto. La introduce con due auguri — costruiti con quel *se* che in fiorentino antico vale «possa tu», e non «qualora» — perché nell'Inferno il solo dono che un dannato possa offrire è la buona sorte di un vivo: che l'anima di Dante resti a lungo legata alle sue membra, e che la sua fama risplenda dopo di lui."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "cortesia e valor dì se dimora",
+       "ne la nostra città sì come suole,",
+       "o se del tutto se n'è gita fora;"
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Vogliono sapere se a Firenze albergano ancora cortesia e valore, o se se ne sono andati del tutto. Non è una curiosità astratta: **Guglielmo Borsiere**, arrivato da poco nel girone e che cammina là con gli altri, li ha molto crucciati con i suoi racconti. Di lui si sa pochissimo — un fiorentino, forse uomo di corte, che Boccaccio farà protagonista di una novella del *Decameron* (I, 8) — ma la sua morte dev'essere avvenuta poco prima del 1300, se il Rusticucci lo dice appena giunto."
+     },
+     {
+      "tipo": "p",
+      "testo": "La risposta di Dante non è un dialogo: è un grido, con il viso levato verso l'alto, rivolto non ai tre dannati ma alla città stessa."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "«La gente nuova e i sùbiti guadagni",
+       "orgoglio e dismisura han generata,",
+       "Fiorenza, in te, sì che tu già ten piagni»."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "La *gente nuova* sono i nuovi fiorentini inurbatisi dal contado; i *sùbiti guadagni* sono le ricchezze rapide fatte con il commercio e con l'usura. Da questi due fatti — l'uno demografico, l'altro economico — sono nati l'orgoglio e la dismisura, cioè la superbia e l'eccesso, e Firenze ne piange già le conseguenze. Dietro l'accusa c'è tutta la nostalgia di Dante per i valori della vecchia nobiltà feudale, la cavalleria e la cortesia, a cui riteneva di appartenere lui stesso, e che nella città dei mercanti e dei banchieri non trovano più posto."
+     },
+     {
+      "tipo": "p",
+      "testo": "I tre si guardano l'un l'altro «com'al ver si guata»: come si guarda in faccia una verità che non si voleva sentire e che pure si riconosce subito. Poi rispondono a una voce sola, e la loro replica è un complimento e una preghiera insieme:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "«Se l'altre volte sì poco ti costa»,",
+       "rispuoser tutti «il satisfare altrui,",
+       "felice te se sì parli a tua posta!"
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Felice lui, se gli costa così poco rispondere agli altri, e se può parlare con questa schiettezza quando vuole. E allora, se scamperà da questi luoghi bui e tornerà a rivedere le belle stelle, quando gli farà piacere dire «io fui laggiù», parli di loro alla gente. È l'unica cosa che chiedono: essere ricordati."
+     },
+     {
+      "tipo": "p",
+      "testo": "Detto questo, rompono la ruota e fuggono. Le loro gambe snelle sembrano ali; non si sarebbe fatto in tempo a dire un *amen* che erano già spariti. E a Virgilio parve di ripartire."
      }
     ],
     "episodio": 3
    },
    {
     "n": 4,
-    "titolo": "La cascata e la corda gettata nel burrato",
+    "titolo": "La cascata dell'Acquacheta e la corda",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Ripreso il cammino, i due arrivano dove il fragore dell'acqua copre le voci: il Flegetonte precipita nell'alto burrato come l'**Acquacheta** sopra San Benedetto dell'Alpe, in un unico salto là dove potrebbe cadere in mille cascatelle, per poi cambiare nome in Montone presso Forlì. Dante porta ai fianchi una corda con cui un tempo aveva pensato di catturare la lonza dalla pelle screziata: la scioglie su ordine di Virgilio e gliela porge annodata e aggrovigliata, e il maestro la getta nel precipizio. Il gesto è un segnale convenuto, di cui però nessuna interpretazione ha mai convinto del tutto."
+      "testo": "Dante segue il maestro, e dopo poca strada il suono dell'acqua è così vicino che due persone che parlassero si sentirebbero appena. Per far capire di che fragore si tratti, il poeta ricorre a un paragone preso dalla geografia reale dell'Italia che conosceva, e lo costruisce con una lunga perifrasi."
+     },
+     {
+      "tipo": "p",
+      "testo": "C'è un fiume che nasce sul versante sinistro dell'Appennino e che ha per primo un corso proprio, verso levante; in alto si chiama **Acquacheta**, e prima di scendere a valle, sopra **San Benedetto dell'Alpe**, rimbomba precipitando in un unico salto là dove — dice Dante — avrebbe potuto essere accolto da mille cascatelle: una sola caduta con gran fragore, invece di molte con poco rumore. Poi, arrivato in pianura presso Forlì, il fiume perde quel nome e diventa il Montone."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "così, giù d'una ripa discoscesa,",
+       "trovammo risonar quell'acqua tinta,",
+       "sì che 'n poc'ora avria l'orecchia offesa."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "L'«acqua tinta» è il Flegetonte, il fiume di sangue, che qui si getta giù per la *ripa discoscesa*: l'alto burrato, il precipizio che separa il settimo Cerchio dall'ottavo. Il rumore è tale che in poco tempo farebbe male alle orecchie."
+     },
+     {
+      "tipo": "p",
+      "testo": "È a questo punto che Dante si accorge di un oggetto che ha portato con sé fin dall'inizio del viaggio senza che il lettore ne sapesse nulla."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Io avea una corda intorno cinta,",
+       "e con essa pensai alcuna volta",
+       "prender la lonza a la pelle dipinta."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Una corda cinta ai fianchi, con cui un tempo aveva pensato di catturare la lonza dalla pelle screziata — la fiera incontrata nel primo canto, quella che gli sbarrava la salita del colle. La scioglie tutta, come Virgilio gli ha comandato, e gliela porge «aggroppata e ravvolta», annodata e aggrovigliata. Il maestro si volta verso destra, si scosta un poco dall'orlo e la getta giù nell'alto burrato."
+     },
+     {
+      "tipo": "p",
+      "testo": "Dante non capisce, ma intuisce che quel gesto è un segnale:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "'E' pur convien che novità risponda'",
+       "dicea fra me medesmo, 'al novo cenno",
+       "che 'l maestro con l'occhio sì seconda'."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Qualcosa di nuovo deve rispondere a quel cenno nuovo, che Virgilio accompagna con lo sguardo fisso nel vuoto. E da qui nasce una piccola riflessione del poeta, quasi un avvertimento rivolto a chiunque legga: quanto devono essere prudenti gli uomini accanto a coloro che non vedono soltanto le azioni esteriori, ma con il loro senno guardano dentro i pensieri. Perché Virgilio, senza che Dante dica una parola, ha già letto il suo dubbio, e risponde:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "El disse a me: «Tosto verrà di sovra",
+       "ciò ch'io attendo e che il tuo pensier sogna:",
+       "tosto convien ch'al tuo viso si scovra»."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Presto salirà dal basso ciò che lui aspetta e che Dante sta immaginando; presto dovrà mostrarsi ai suoi occhi."
+     },
+     {
+      "tipo": "p",
+      "testo": "Che cosa significhi esattamente quel rituale — la corda, il nodo, il lancio — nessuno è mai riuscito a stabilirlo. Che la corda dovesse servire a catturare la lonza fa pensare che valga a dominare la lussuria; oppure la frode, dato che è la frode a rispondere al richiamo. Qualcuno ha ipotizzato che Dante fosse un terziario francescano e portasse per questo la corda ai fianchi, ma è un'illazione azzardata e senza riscontri. Quel che è certo è che si tratta di un segnale convenuto, e che il segnale funziona."
      }
     ],
     "episodio": 4
    },
    {
     "n": 5,
-    "titolo": "L'apparizione senza nome",
+    "titolo": "La figura che nuota nell'aria buia",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Virgilio legge nel pensiero il dubbio del discepolo e gli annuncia che presto salirà dal basso ciò che sta aspettando. Dante avverte allora il lettore che l'uomo saggio dovrebbe tacere le verità che sembrano menzogne, ma qui non può, e giura sulle «note di questa comedìa» di aver visto una figura enorme salire nuotando nell'aria scura e densa, come un marinaio che risale dopo essersi immerso a liberare l'ancora, stendendo le braccia in alto e ritraendo le gambe per darsi la spinta."
+      "testo": "Prima di dire che cosa ha visto, Dante si ferma un'ultima volta a parlare al lettore, e lo fa con una massima e poi con un giuramento. La massima: davanti a una verità che ha faccia di menzogna, l'uomo dovrebbe tenere le labbra chiuse finché può, perché rischia di coprirsi di vergogna senza averne colpa. Ma qui tacere non è possibile."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "ma qui tacer nol posso; e per le note",
+       "di questa comedìa, lettor, ti giuro,",
+       "s'elle non sien di lunga grazia vòte,"
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "È uno dei pochi luoghi in cui Dante nomina il proprio poema: *comedìa*, come farà ancora nel Canto XXI, 2; e le *note* sono le parole, i versi. Giura sul proprio libro — augurandosi che non resti privo di lunga fama — di aver visto una cosa vera."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "ch'i' vidi per quell'aere grosso e scuro",
+       "venir notando una figura in suso,",
+       "maravigliosa ad ogne cor sicuro,"
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Attraverso l'aria spessa e buia del burrato, una figura sale nuotando: qualcosa che farebbe meravigliare anche il cuore più saldo. E l'ultima terzina del canto la mostra nel modo più concreto possibile, con un paragone marinaresco:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "sì come torna colui che va giuso",
+       "talora a solver l'àncora ch'aggrappa",
+       "o scoglio o altro che nel mare è chiuso,",
+       "che 'n sù si stende, e da piè si rattrappa."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "È il gesto del marinaio che si è immerso per liberare l'ancora impigliata in uno scoglio o in un altro ostacolo del fondo, e che risale distendendo le braccia verso l'alto e ritraendo le gambe per darsi la spinta. La creatura sale così, con quel movimento raccolto e poi disteso, dentro un'aria che si comporta come acqua."
+     },
+     {
+      "tipo": "p",
+      "testo": "Il canto finisce qui, con la figura ancora senza nome. È **Gerione**, il mostro che custodisce le Malebolge e che sulla sua groppa porterà i due poeti fino al fondo dell'alto burrato, ma Dante non lo dice: rimanda tutto al canto seguente, e lascia il lettore sospeso davanti a una sagoma che emerge dal buio."
      }
     ],
     "episodio": 4

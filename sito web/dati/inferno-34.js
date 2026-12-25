@@ -1998,78 +1998,196 @@ window.CANTI["inferno-34"] = {
   "tappe": [
    {
     "n": 1,
-    "titolo": "I vessilli del re dell'Inferno",
+    "titolo": "I vessilli del re",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Virgilio annuncia l'avvicinarsi di Lucifero parafrasando l'inno alla Croce di Venanzio Fortunato. Dante intravede nel buio qualcosa che somiglia a un mulino a vento e si ripara dietro la guida. I dannati della Giudecca sono interamente sepolti nel ghiaccio, in diverse posizioni, come pagliuzze nel vetro."
+      "testo": "È il pomeriggio di sabato 9 aprile del 1300 — o, secondo un'altra datazione, del 26 marzo —, verso le sette. Dante e Virgilio stanno avanzando sul ghiaccio di Cocito, e il primo a parlare è il maestro:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "«Vexilla regis prodeunt inferni",
+       "verso di noi; però dinanzi mira»,",
+       "disse 'l maestro mio «se tu 'l discerni»."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "«Avanzano i vessilli del re dell'Inferno»: Virgilio riprende l'inizio dell'inno alla Croce di Venanzio Fortunato, poeta cristiano del VI secolo e vescovo di Poitiers, che lo scrisse quando da Costantinopoli arrivò alla regina santa Radegonda una reliquia del legno della Croce. L'inno, cantato nei riti del venerdì santo, diceva *Vexilla regis prodeunt*, «si avvicinano i vessilli del sovrano», e quel sovrano era Cristo. Basta l'aggiunta di una parola, *inferni*, e il re che si annuncia è il principe dei demoni."
+     },
+     {
+      "tipo": "p",
+      "testo": "Dante guarda davanti a sé. Nella semioscurità, come quando si spande una nebbia fitta o quando nel nostro emisfero scende la notte, gli sembra di distinguere in lontananza una costruzione enorme, simile a un mulino che il vento fa girare. Poi il vento si fa sentire, gelido, lo stesso già avvertito poco prima: non c'è nessun riparo, nessuna grotta, e il poeta si stringe dietro la sua guida."
+     },
+     {
+      "tipo": "p",
+      "testo": "Intanto sono entrati nella quarta e ultima zona di Cocito, la **Giudecca**, dove sono puniti i traditori dei benefattori. Dante lo mette in versi con paura. Qui i dannati non sporgono nemmeno con il capo: sono interamente sepolti nel ghiaccio e traspaiono come pagliuzze nel vetro. Alcuni giacciono distesi, altri stanno dritti, chi con la testa in alto e chi con i piedi, altri ancora sono piegati ad arco, con il volto verso i piedi. Sono forse gradi diversi di una stessa colpa, ma il poeta non lo spiega, e nessuno di loro dice una parola."
+     },
+     {
+      "tipo": "p",
+      "testo": "I due procedono finché a Virgilio pare il momento di mostrare al discepolo «la creatura ch'ebbe il bel sembiante», l'angelo che fu il più bello di tutti. Si sposta, lo fa fermare e dice:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "«Ecco Dite», dicendo, «ed ecco il loco",
+       "ove convien che di fortezza t'armi»."
+      ]
      }
     ],
     "episodio": 1
    },
    {
     "n": 2,
-    "titolo": "Lucifero",
+    "titolo": "L'imperatore del doloroso regno",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Dante, raggelato, rimane come sospeso tra la vita e la morte. Il mostro, smisurato, emerge dal ghiaccio dal petto in su e ha una testa con tre facce: rossa al centro, giallastra a destra, nera a sinistra. Le sue sei ali di pipistrello producono i tre venti che congelano Cocito, mentre dai sei occhi scendono lacrime miste a bava sanguinosa. È una parodia della Trinità."
+      "testo": "Che cosa provi in quel momento, Dante non lo vuole dire: qualunque parola sarebbe troppo poco. Diventa gelato, senza voce."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Io non mori' e non rimasi vivo:",
+       "pensa oggimai per te, s'hai fior d'ingegno,",
+       "qual io divenni, d'uno e d'altro privo."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Sospeso tra la morte e la vita, privo dell'una e dell'altra: al lettore che abbia un po' d'ingegno il compito di immaginarlo."
+     },
+     {
+      "tipo": "p",
+      "testo": "Eccolo, **Lucifero**. Lo «'mperador del doloroso regno» esce dal ghiaccio dal petto in su. La sua mole è tale che c'è più proporzione tra Dante e un gigante che tra un gigante e una sola delle braccia del mostro: da quella parte si può calcolare quanto dev'essere grande il tutto. E se un tempo fu tanto bello quanto ora è brutto, e nonostante questo osò alzare gli occhi contro il suo creatore, è giusto che da lui venga ogni male."
+     },
+     {
+      "tipo": "p",
+      "testo": "Poi la meraviglia più grande: su un'unica testa ci sono tre facce. Quella davanti è rossa. Le altre due partono dalla metà di ciascuna spalla, si affiancano alla prima e si congiungono in cima, dove starebbe la cresta. La destra è di un colore tra il bianco e il giallo; la sinistra è nera, come la pelle di chi viene dall'Etiopia, là dove il Nilo scende a valle verso l'Egitto. Sul significato di quei colori si è discusso molto: c'è chi vi ha visto i continenti allora conosciuti, chi Roma, Firenze e la Francia."
+     },
+     {
+      "tipo": "p",
+      "testo": "Sotto ogni faccia escono due ali immense, proporzionate a un simile «uccello»: Dante non ha mai visto vele di nave altrettanto grandi. Ma non hanno penne. Sono ali di *vispistrello*, di pipistrello — dal latino *vespertilio*, da *vesper*, «sera», perché è un animale notturno —, e Lucifero le agita senza sosta, mandando fuori tre venti. È quel soffio che congela tutto Cocito. Ecco da dove veniva il vento."
+     },
+     {
+      "tipo": "p",
+      "testo": "E il re piange. Piange con sei occhi, e le lacrime gli colano giù per i tre menti insieme a una bava sanguinolenta."
      }
     ],
     "episodio": 2
    },
    {
     "n": 3,
-    "titolo": "Giuda, Bruto e Cassio",
+    "titolo": "Tre bocche, tre traditori",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Nelle tre bocche sono maciullati i supremi traditori:"
+      "testo": "In ognuna delle tre bocche il mostro stritola con i denti un peccatore, come fa la *maciulla*, la gramola di legno che serve a frantumare gli steli della canapa: tre dannati tormentati insieme. Per quello che sta nella bocca di mezzo, però, i morsi sono niente in confronto ai graffi: gli artigli gli lavorano la schiena, che a volte resta completamente scorticata."
      },
      {
-      "tipo": "ul",
+      "tipo": "p",
+      "testo": "Virgilio li indica uno per uno:"
+     },
+     {
+      "tipo": "q",
       "voci": [
-       "**Giuda**, al centro, con il capo dentro e le gambe fuori, anche scorticato dagli artigli;",
-       "**Bruto**, che pende dalla faccia nera e si contorce in silenzio;",
-       "**Cassio**, dal corpo robusto."
+       "«Quell'anima là sù c'ha maggior pena»,",
+       "disse 'l maestro, «è Giuda Scariotto,",
+       "che 'l capo ha dentro e fuor le gambe mena»."
       ]
      },
      {
       "tipo": "p",
-      "testo": "Virgilio avverte che è ora di partire, perché hanno visto tutto."
+      "testo": "È **Giuda Iscariota**, che tradì Cristo: ha la testa tra le fauci e agita fuori le gambe. Gli altri due pendono al contrario, con il capo in giù. Quello che penzola dal muso nero è **Bruto**: si contorce e non emette un lamento. L'altro è **Cassio**, che appare così *membruto*, robusto. I due uccisero Cesare. Perché Dante immagini Cassio tanto massiccio non è chiaro: forse confonde Cassio Longino, il congiurato, con Lucio Cassio, seguace di Catilina, di cui Cicerone ricorda la pinguedine."
+     },
+     {
+      "tipo": "p",
+      "testo": "Non c'è altro da guardare. Sta tornando la notte, e il maestro taglia corto: bisogna partire, «ché tutto avem veduto». Tutto l'Inferno è stato visto."
      }
     ],
     "episodio": 3
    },
    {
     "n": 4,
-    "titolo": "La discesa lungo il mostro",
+    "titolo": "La scala di pelo",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Con Dante aggrappato al collo, Virgilio scende tra il pelo di Lucifero e il ghiaccio. All'altezza dell'anca si capovolge con fatica e comincia a salire, tanto che il discepolo crede di tornare nell'Inferno. Escono dal foro di una roccia."
+      "testo": "Per uscirne c'è una sola via, e passa sul corpo del mostro. Dante, come vuole Virgilio, gli si avvinghia al collo. La guida aspetta il momento e il punto giusto, e quando le ali sono abbastanza aperte si aggrappa ai fianchi pelosi di Lucifero. Poi comincia a scendere, di ciuffo in ciuffo, tra il folto del pelo e la crosta di ghiaccio."
+     },
+     {
+      "tipo": "p",
+      "testo": "Arrivato dove la coscia si articola con l'anca, Virgilio compie con fatica e affanno una manovra strana: porta la testa dove aveva le gambe e si attacca al pelo come uno che salga. Dante è convinto che stiano tornando nell'Inferno."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "«Attienti ben, ché per cotali scale»,",
+       "disse 'l maestro, ansando com'uom lasso,",
+       "«conviensi dipartir da tanto male»."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "Non c'è altra scala per allontanarsi da tanto male. Infine Virgilio esce attraverso il foro di una roccia, mette il discepolo a sedere sull'orlo dell'apertura e poi lo raggiunge con un balzo."
      }
     ],
     "episodio": 4
    },
    {
     "n": 5,
-    "titolo": "Oltre il centro della Terra",
+    "titolo": "Il mondo capovolto",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Dante vede Lucifero a gambe in su e chiede dov'è il ghiaccio, perché il mostro è capovolto e come mai è già mattina. Virgilio spiega che hanno superato il centro della Terra, verso cui tendono tutti i pesi, e sono passati nell'emisfero australe, opposto a quello in cui fu crocifisso Gesù. Sono circa le sette e mezza."
+      "testo": "Dante alza gli occhi aspettandosi di rivedere Lucifero come l'ha lasciato, e invece gli vede le gambe per aria. Resta confuso, e invita a immaginare il suo sconcerto la «gente grossa», chi non capisce quale punto egli abbia appena attraversato."
+     },
+     {
+      "tipo": "p",
+      "testo": "Virgilio non gli lascia il tempo di riposare:"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "«Lèvati sù», disse 'l maestro, «in piede:",
+       "la via è lunga e 'l cammino è malvagio,",
+       "e già il sole a mezza terza riede»."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "La *terza* è lo spazio che va dalle sei alle nove del mattino: a metà terza sono circa le sette e mezza. E il luogo in cui si trovano non è certo una *camminata di palagio*, l'ampio corridoio di un palazzo, ma una *natural burella*, un budello sotterraneo scavato nella roccia, dal suolo accidentato e con pochissima luce."
+     },
+     {
+      "tipo": "p",
+      "testo": "Prima di muoversi, però, Dante vuole essere tolto dall'errore. Dov'è finito il ghiaccio? Come mai Lucifero è piantato sottosopra? E come ha potuto il sole passare in così poco tempo dalla sera al mattino?"
+     },
+     {
+      "tipo": "p",
+      "testo": "La risposta di Virgilio, che torna a fare pienamente il maestro, rovescia tutto. Dante crede di essere ancora di là dal centro della Terra, dove lui si è aggrappato al pelo del «vermo reo che 'l mondo fóra», il mostro malvagio che trapassa il mondo. Finché scendevano erano di là; ma quando Virgilio si è capovolto, hanno superato"
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "'l punto",
+       "al qual si traggon d'ogne parte i pesi."
+      ]
+     },
+     {
+      "tipo": "p",
+      "testo": "È il centro della Terra, verso il quale, secondo la fisica aristotelica, tendono tutti i corpi pesanti. Ora sono sotto l'emisfero celeste australe, opposto a quello boreale che copre le terre emerse, la «gran secca», e sotto il cui culmine, a Gerusalemme, fu ucciso l'uomo che nacque e visse senza peccato, **Gesù**. I piedi di Dante poggiano su una piccola sfera, la cui altra faccia è la Giudecca. Qui è mattina quando di là è sera; e Lucifero, che con il suo pelo ha fatto loro da scala, è confitto esattamente come prima. Nell'emisfero australe è dunque il mattino di domenica 10 aprile (o 27 marzo)."
      }
     ],
     "episodio": 5
    },
    {
     "n": 6,
-    "titolo": "La caduta di Lucifero",
+    "titolo": "Come nacquero l'abisso e la montagna",
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "L'angelo ribelle precipitò dal cielo nella parte australe: la terra, per paura, si ritirò sotto il mare ed emerse nell'emisfero boreale. Forse quella che fuggì dal centro, lasciando la cavità, formò la montagna del Purgatorio."
+      "testo": "Virgilio racconta ancora che cosa accadde quando Lucifero fu scacciato. Precipitò giù dal cielo da questa parte, dalla parte australe. La terra, che allora qui emergeva, per paura di lui si nascose sotto il velo del mare e passò nell'emisfero boreale. E forse, per sfuggirgli, anche la terra che riempiva il luogo dove ora si trovano lasciò quel vuoto e corse verso l'alto, formando ciò che da questa parte si vede: la montagna del Purgatorio. Dall'altra parte era rimasta aperta la voragine dell'Inferno. Il mondo ha preso la sua forma da quella caduta."
      }
     ],
     "episodio": 5
@@ -2080,7 +2198,23 @@ window.CANTI["inferno-34"] = {
     "blocchi": [
      {
       "tipo": "p",
-      "testo": "Guidati dal suono di un ruscelletto, probabilmente lo scarico del Lete, i due risalgono senza riposo la natural burella. Da un'apertura rotonda Dante scorge finalmente il cielo, ed escono «a riveder le stelle»."
+      "testo": "Laggiù, all'estremità della cavità che da Belzebù si estende per tutta la sua lunghezza — la «tomba», cioè con ogni probabilità la natural burella —, c'è un luogo che non si può vedere, ma si riconosce dal suono: un ruscelletto scende attraverso il foro che ha scavato nella roccia, con un corso tortuoso e poco inclinato. Con ogni probabilità è lo scarico del Lete, il fiume dell'Eden che cancella la memoria dei peccati e la riporta nel luogo dove si raccoglie tutto il male del mondo."
+     },
+     {
+      "tipo": "p",
+      "testo": "Virgilio e Dante imboccano quel cammino nascosto per tornare «nel chiaro mondo». Non si concedono un istante di riposo: salgono, lui davanti e il discepolo dietro, finché da un'apertura tonda Dante scorge le cose belle che il cielo porta con sé."
+     },
+     {
+      "tipo": "q",
+      "voci": [
+       "Lo duca e io per quel cammino ascoso",
+       "intrammo a ritornar nel chiaro mondo;",
+       "e sanza cura aver d'alcun riposo,",
+       "salimmo sù, el primo e io secondo,",
+       "tanto ch'i' vidi de le cose belle",
+       "che porta 'l ciel, per un pertugio tondo.",
+       "E quindi uscimmo a riveder le stelle."
+      ]
      }
     ],
     "episodio": 6
