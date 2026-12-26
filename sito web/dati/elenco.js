@@ -221,6 +221,11 @@ window.ELENCO_CANTI = [
   "titolo": "Il visibile parlare"
  },
  {
+  "key": "purgatorio-11",
+  "file": "dati/purgatorio-11.js",
+  "titolo": "La vana gloria"
+ },
+ {
   "key": "paradiso-1",
   "file": "dati/paradiso-01.js",
   "titolo": "Trasumanar"

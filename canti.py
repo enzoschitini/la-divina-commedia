@@ -12,6 +12,9 @@ Uso:  canti                                   fa le domande una alla volta
 import json, re, shutil, subprocess, sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+import canti_grafica as grafica
+
 ROOT = Path(__file__).resolve().parent
 CANTICHE = {'inferno': 34, 'purgatorio': 33, 'paradiso': 33}
 MODELLI = ('sonnet', 'opus')
@@ -68,6 +71,11 @@ def leggi_modello(testo):
     raise ValueError('scrivi sonnet o opus (oppure 1, 2), o premi Invio per il predefinito.')
 
 
+def pubblicati():
+    with open(ROOT / 'sito web' / 'canti.json', encoding='utf8') as f:
+        return [(c['cantica'], c['numero']) for c in json.load(f)]
+
+
 def chiedi(domanda, leggi):
     """Ripete la domanda finché la risposta è valida."""
     while True:
@@ -91,8 +99,11 @@ def main(argv):
     resto = ' '.join(a for a in argv if a not in (cantica, modello))
     interattivo = not (cantica and resto and modello)
 
+    grafica.intestazione()
     if not cantica:
-        cantica = chiedi('Quale cantica? 1) Inferno  2) Purgatorio  3) Paradiso: ', leggi_cantica)
+        fatti = [c for c, _ in pubblicati()]
+        grafica.menu_cantiche({c: fatti.count(c) for c in CANTICHE}, CANTICHE)
+        cantica = chiedi('Quale cantica? (1, 2, 3 o il nome): ', leggi_cantica)
     ultimo = CANTICHE[cantica]
     if resto:
         try:
@@ -100,12 +111,12 @@ def main(argv):
         except ValueError as e:
             errore(str(e))
     else:
+        grafica.mappa(cantica)
         canti = chiedi('Quali canti? (es. 11 | 11,12,15 | 11-20): ', lambda t: leggi_canti(t, ultimo))
     if not modello and interattivo:
         modello = chiedi('Quale modello? 1) Sonnet  2) Opus  (Invio = predefinito): ', leggi_modello)
 
-    with open(ROOT / 'sito web' / 'canti.json', encoding='utf8') as f:
-        nel_sito = {c['numero'] for c in json.load(f) if c['cantica'] == cantica}
+    nel_sito = {n for c, n in pubblicati() if c == cantica}
     saltati = [n for n in canti if n in nel_sito]
     canti = [n for n in canti if n not in nel_sito]
     if saltati:
@@ -117,6 +128,7 @@ def main(argv):
     elenco = ', '.join(map(str, canti))
     richiesta = RICHIESTA.format(quali=('il canto ' if len(canti) == 1 else 'i canti ') + elenco,
                                  cantica=cantica.capitalize(), slug=cantica)
+    grafica.schede(cantica, canti)
     print('\n%s, canti %s, modello %s' % (cantica.capitalize(), elenco, modello or 'predefinito'))
     if prova:
         print('\n' + richiesta)
@@ -131,12 +143,15 @@ def main(argv):
     comando = [claude, '-p', '--permission-mode', 'auto']
     if modello:
         comando += ['--model', modello]
-    return subprocess.run(comando, cwd=ROOT, input=richiesta, encoding='utf8').returncode
+    esito = subprocess.run(comando, cwd=ROOT, input=richiesta, encoding='utf8').returncode
+    if esito == 0:
+        grafica.congedo(cantica)
+    return esito
 
 
 if __name__ == '__main__':
     for flusso in (sys.stdout, sys.stderr):
-        flusso.reconfigure(errors='replace')
+        flusso.reconfigure(encoding='utf8', errors='replace')
     try:
         sys.exit(main(sys.argv[1:]))
     except (KeyboardInterrupt, EOFError):
