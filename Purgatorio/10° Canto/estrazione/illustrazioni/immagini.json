@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      345,
+      364
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1931193.jpg?346",
+      "didascalia": "L. Signorelli, Ingresso nella I Cornice",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        345,
+        349
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_signorelli-ingresso-nella-cornice.jpg",
+        "width": 344,
+        "height": 277,
+        "size_bytes": 38346,
+        "sha256": "76d8204c978ff501a9e06a1177c3326a874d86b865a7ac8a7384a19a6f330d02",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4541000.jpg",
+      "didascalia": "F. Zuccari, Esempi della I Cornice",
+      "alt": "Picture",
+      "sezione": "Esempi di umiltà: Maria (28-45)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        350,
+        354
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Esempi di umiltà: Maria"
+      },
+      "sezione_pagina": "Esempi di umiltà: Maria",
+      "aggiunti": {
+        "file": "02_zuccari-esempi-della-cornice.jpg",
+        "width": 250,
+        "height": 181,
+        "size_bytes": 20106,
+        "sha256": "35b7d2823686db124f924956b868cbf3dc16336ddc0c6d02bb6523fb63765b5d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452865.jpg",
+      "didascalia": "G. Doré, Traiano",
+      "alt": "Picture",
+      "sezione": "Esempi di umiltà: Traiano e la vedova (70-96)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        355,
+        359
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Esempi di umiltà: Traiano e la vedova"
+      },
+      "sezione_pagina": "Esempi di umiltà: Traiano e la vedova",
+      "aggiunti": {
+        "file": "03_dore-traiano.jpg",
+        "width": 197,
+        "height": 204,
+        "size_bytes": 25655,
+        "sha256": "1069f98f9c87ff2de8352c60925375be006f079bfb0119e4ef4c516cae37979d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4667869.jpg",
+      "didascalia": "Due cariatidi di palazzo Puoti, Verona",
+      "alt": "Picture",
+      "sezione": "Incontro con i superbi (97-139)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        360,
+        364
+      ],
+      "riga_didascalia_nel_testo": 44,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Incontro con i superbi"
+      },
+      "sezione_pagina": "Incontro con i superbi",
+      "aggiunti": {
+        "file": "04_due-cariatidi-di-palazzo-puoti-verona.jpg",
+        "width": 250,
+        "height": 187,
+        "size_bytes": 26331,
+        "sha256": "5463121c048811f97155e0cd2c1b7f6f9e44e9d809e68c7a5c95cbdde361c719",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -672,7 +672,12 @@ window.APPROFONDIMENTI = [
     ],
     "spiegazione": [
      "Celebre invettiva politica: Dante si scaglia contro l'Italia del suo tempo, \"serva\" perché priva di una guida (l'imperatore), lacerata dalle lotte tra guelfi e ghibellini e dai comuni in conflitto tra loro, paragonata a una nave senza timoniere in mezzo alla tempesta."
-    ]
+    ],
+    "collegamento": {
+     "canto": "purgatorio-6",
+     "da": 76,
+     "a": 78
+    }
    },
    {
     "id": "pur-5",
@@ -684,7 +689,12 @@ window.APPROFONDIMENTI = [
     "terzina": [],
     "spiegazione": [
      "Ammonimento contro la superbia: l'uomo sulla terra è come un \"verme\", una creatura ancora imperfetta, destinata però a trasformarsi (come il bruco in farfalla) in una creatura angelica attraverso la purificazione. Non ha quindi senso vantarsi della propria condizione terrena, che è solo una fase transitoria."
-    ]
+    ],
+    "collegamento": {
+     "canto": "purgatorio-10",
+     "da": 124,
+     "a": 125
+    }
    },
    {
     "id": "pur-6",

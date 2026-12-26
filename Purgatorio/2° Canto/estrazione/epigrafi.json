@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Vedi che sdegna li argomenti umani,",
+        "sì che remo non vuol, né altro velo",
+        "che l'ali sue, tra liti sì lontani...\""
+      ],
+      "testo": "\"...Vedi che sdegna li argomenti umani,\nsì che remo non vuol, né altro velo\nche l'ali sue, tra liti sì lontani...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "\"...Vedi",
+          "testo_verso": "Vedi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "l'ali",
+          "testo_verso": "l’ali"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "lontani...\"",
+          "testo_verso": "lontani."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ohi ombre vane, fuor che ne l'aspetto!",
+        "tre volte dietro a lei le mani avvinsi,",
+        "e tante mi tornai con esse al petto..."
+      ],
+      "testo": "Ohi ombre vane, fuor che ne l'aspetto!\ntre volte dietro a lei le mani avvinsi,\ne tante mi tornai con esse al petto...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 79,
+        "a": 81
+      },
+      "terzina": 27,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 79,
+          "tipo": "replace",
+          "epigrafe": "l'aspetto!",
+          "testo_verso": "l’aspetto!"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 81,
+          "tipo": "replace",
+          "epigrafe": "petto...",
+          "testo_verso": "petto."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "'Amor che ne la mente mi ragiona'",
+        "cominciò elli allor sì dolcemente,",
+        "che la dolcezza ancor dentro mi suona..."
+      ],
+      "testo": "'Amor che ne la mente mi ragiona'\ncominciò elli allor sì dolcemente,\nche la dolcezza ancor dentro mi suona...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "'Amor",
+          "testo_verso": "Amor"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 112,
+          "tipo": "replace",
+          "epigrafe": "ragiona'",
+          "testo_verso": "ragiona"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "suona...",
+          "testo_verso": "suona."
+        }
+      ]
+    }
+  ]
+}

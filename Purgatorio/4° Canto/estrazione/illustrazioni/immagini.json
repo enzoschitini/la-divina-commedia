@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      343,
+      357
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309451973.jpg",
+      "didascalia": "G. Doré, Ascesa al primo balzo",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        343,
+        347
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-ascesa-al-primo-balzo.jpg",
+        "width": 265,
+        "height": 338,
+        "size_bytes": 61605,
+        "sha256": "a893b7fc43794fe0ffc618419329fb57c0842ffc22f4aacf44487067c35cd7ea",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9952018.jpg?274",
+      "didascalia": "Antica stampa del sistema tolemaico",
+      "alt": "Picture",
+      "sezione": "Virgilio spiega a Dante il corso del sole (55-84)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        348,
+        352
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Virgilio spiega a Dante il corso del sole"
+      },
+      "sezione_pagina": "Virgilio spiega a Dante il corso del sole",
+      "aggiunti": {
+        "file": "02_antica-stampa-del-sistema-tolemaico.jpg",
+        "width": 274,
+        "height": 232,
+        "size_bytes": 19179,
+        "sha256": "4ef77faa46c40b3370df7f335a262471080053f8daa63a8080a892115f5aabca",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452011.jpg",
+      "didascalia": "G. Doré, Belacqua",
+      "alt": "Picture",
+      "sezione": "Incontro con Belacqua. I pigri a pentirsi (97-139)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        353,
+        357
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Incontro con Belacqua. I pigri a pentirsi"
+      },
+      "sezione_pagina": "Incontro con Belacqua. I pigri a pentirsi",
+      "aggiunti": {
+        "file": "03_dore-belacqua.jpg",
+        "width": 232,
+        "height": 268,
+        "size_bytes": 45351,
+        "sha256": "3f4f1153f3580c2c3aa0ef9ab9a06c67dc11c77a3975803e0f2d0f1adddae2d3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

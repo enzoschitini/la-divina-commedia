@@ -176,6 +176,51 @@ window.ELENCO_CANTI = [
   "titolo": "Il custode della libertà"
  },
  {
+  "key": "purgatorio-2",
+  "file": "dati/purgatorio-02.js",
+  "titolo": "Il canto di Casella"
+ },
+ {
+  "key": "purgatorio-3",
+  "file": "dati/purgatorio-03.js",
+  "titolo": "Il perdono di Manfredi"
+ },
+ {
+  "key": "purgatorio-4",
+  "file": "dati/purgatorio-04.js",
+  "titolo": "La pigrizia di Belacqua"
+ },
+ {
+  "key": "purgatorio-5",
+  "file": "dati/purgatorio-05.js",
+  "titolo": "I morti per forza"
+ },
+ {
+  "key": "purgatorio-6",
+  "file": "dati/purgatorio-06.js",
+  "titolo": "Sordello e la serva Italia"
+ },
+ {
+  "key": "purgatorio-7",
+  "file": "dati/purgatorio-07.js",
+  "titolo": "La valletta dei principi"
+ },
+ {
+  "key": "purgatorio-8",
+  "file": "dati/purgatorio-08.js",
+  "titolo": "Gli angeli e il serpente"
+ },
+ {
+  "key": "purgatorio-9",
+  "file": "dati/purgatorio-09.js",
+  "titolo": "La porta del Purgatorio"
+ },
+ {
+  "key": "purgatorio-10",
+  "file": "dati/purgatorio-10.js",
+  "titolo": "Il visibile parlare"
+ },
+ {
   "key": "paradiso-1",
   "file": "dati/paradiso-01.js",
   "titolo": "Trasumanar"

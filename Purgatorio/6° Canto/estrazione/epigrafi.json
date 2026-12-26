@@ -1,0 +1,123 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Tal era io in quella turba spessa,",
+        "volgendo a loro, e qua e là, la faccia,",
+        "e promettendo mi sciogliea da essa..."
+      ],
+      "testo": "Tal era io in quella turba spessa,\nvolgendo a loro, e qua e là, la faccia,\ne promettendo mi sciogliea da essa...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 10,
+        "a": 12
+      },
+      "terzina": 4,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "essa...",
+          "testo_verso": "essa."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Venimmo a lei: o anima lombarda,",
+        "come ti stavi altera e disdegnosa",
+        "e nel mover de li occhi onesta e tarda! ..."
+      ],
+      "testo": "Venimmo a lei: o anima lombarda,\ncome ti stavi altera e disdegnosa\ne nel mover de li occhi onesta e tarda! ...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 61,
+        "a": 63
+      },
+      "terzina": 21,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "delete",
+          "epigrafe": "...",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "E se licito m'è, o sommo Giove",
+        "che fusti in terra per noi crucifisso,",
+        "son li giusti occhi tuoi rivolti altrove? ..."
+      ],
+      "testo": "E se licito m'è, o sommo Giove\nche fusti in terra per noi crucifisso,\nson li giusti occhi tuoi rivolti altrove? ...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 118,
+        "a": 120
+      },
+      "terzina": 40,
+      "verifica": {
+        "similarita": 0.989,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 118,
+          "tipo": "replace",
+          "epigrafe": "m'è,",
+          "testo_verso": "m’è,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 119,
+          "tipo": "replace",
+          "epigrafe": "fusti",
+          "testo_verso": "fosti"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "delete",
+          "epigrafe": "...",
+          "testo_verso": ""
+        }
+      ]
+    }
+  ]
+}

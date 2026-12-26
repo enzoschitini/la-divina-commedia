@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Io son Virgilio; e per null'altro rio",
+        "lo ciel perdei che per non aver fé\".",
+        "Così rispuose allora il duca mio..."
+      ],
+      "testo": "\"...Io son Virgilio; e per null'altro rio\nlo ciel perdei che per non aver fé\".\nCosì rispuose allora il duca mio...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 7,
+        "a": 9
+      },
+      "terzina": 3,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 7,
+          "tipo": "replace",
+          "epigrafe": "\"...Io",
+          "testo_verso": "Io"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 7,
+          "tipo": "replace",
+          "epigrafe": "null'altro",
+          "testo_verso": "null’altro"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 8,
+          "tipo": "replace",
+          "epigrafe": "fé\".",
+          "testo_verso": "fé»."
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 9,
+          "tipo": "replace",
+          "epigrafe": "mio...",
+          "testo_verso": "mio."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Anime sono a destra qua remote;",
+        "se mi consenti, io ti merrò ad esse,",
+        "e non sanza diletto ti fier note...\""
+      ],
+      "testo": "\"...Anime sono a destra qua remote;\nse mi consenti, io ti merrò ad esse,\ne non sanza diletto ti fier note...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 46,
+        "a": 48
+      },
+      "terzina": 16,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "\"...Anime",
+          "testo_verso": "Anime"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "remote;",
+          "testo_verso": "remote:"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 48,
+          "tipo": "replace",
+          "epigrafe": "note...\"",
+          "testo_verso": "note»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Non avea pur natura ivi dipinto,",
+        "ma di soavità di mille odori",
+        "vi facea uno incognito e indistinto..."
+      ],
+      "testo": "Non avea pur natura ivi dipinto,\nma di soavità di mille odori\nvi facea uno incognito e indistinto...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 79,
+        "a": 81
+      },
+      "terzina": 27,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 81,
+          "tipo": "replace",
+          "epigrafe": "indistinto...",
+          "testo_verso": "indistinto."
+        }
+      ]
+    }
+  ]
+}

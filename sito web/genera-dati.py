@@ -148,7 +148,9 @@ def genera(cfg, elenco_tutti):
 
     testo = J('testo.json'); para = J('parafrasi.json'); epi = J('episodi.json')
     note = J('note.json'); appr = J('approfondimenti.json'); epig = J('epigrafi.json')
-    pers = J('personaggi.json'); vid = J('video.json'); lnk = J('link.json')
+    pers = J('personaggi.json'); lnk = J('link.json')
+    # pagine di origine senza video (es. Purgatorio VII-X): l'estrazione non crea video.json
+    vid = J('video.json') if os.path.exists(os.path.join(SRC, 'video.json')) else {'video': []}
     imm = J('immagini.json', 'illustrazioni'); arg = J('argomento.json'); meta = J('metadati.json')
     with open(os.path.join(SRC, 'interpretazione.md'), encoding='utf8') as f: interp_raw = f.read()
 
@@ -209,7 +211,7 @@ def genera(cfg, elenco_tutti):
         src = os.path.join(SRC, 'illustrazioni', fn)
         assert os.path.exists(src), src
         shutil.copyfile(src, os.path.join(dest, fn))
-        immagini.append({'n': i['n'], 'file': 'img/' + cartella + '/' + fn, 'didascalia': i['didascalia'],
+        immagini.append({'n': i['n'], 'file': 'img/' + cartella + '/' + fn, 'didascalia': i['didascalia'] or 'Illustrazione del Canto ' + rom,   # didascalia assente nella fonte (Purgatorio VIII)
                          'w': i['aggiunti']['width'], 'h': i['aggiunti']['height'],
                          'episodio': (i['episodio'] or {}).get('indice'), 'sezione': i.get('sezione_pagina')})
     video = []

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      382,
+      401
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452315.jpg",
+      "didascalia": "G. Doré, Sordello e Virgilio",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        382,
+        386
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-sordello-virgilio.jpg",
+        "width": 264,
+        "height": 353,
+        "size_bytes": 58268,
+        "sha256": "4bbee89ebbb8f49469af0088170e548e459e927f4250d51d8972ea87d163100f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9375956.jpg",
+      "didascalia": "S. Botticelli, Esordio del Canto VI",
+      "alt": "Picture",
+      "sezione": "I morti per forza si affollano intorno a Dante (1-24)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        387,
+        391
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "I morti per forza si affollano intorno a Dante"
+      },
+      "sezione_pagina": "I morti per forza si affollano intorno a Dante",
+      "aggiunti": {
+        "file": "02_botticelli-esordio-del-canto-vi.jpg",
+        "width": 250,
+        "height": 165,
+        "size_bytes": 21884,
+        "sha256": "42ae9474288c22284c172c192d71f818a09750888f66fb9981ebe8ca6e9de277",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5240179.jpg?213",
+      "didascalia": "C. Zocchi, Sordello davanti a Virgilio",
+      "alt": "Picture",
+      "sezione": "Incontro con Sordello da Goito (58-75)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        392,
+        396
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Incontro con Sordello da Goito"
+      },
+      "sezione_pagina": "Incontro con Sordello da Goito",
+      "aggiunti": {
+        "file": "03_zocchi-sordello-davanti-virgilio.jpg",
+        "width": 212,
+        "height": 192,
+        "size_bytes": 10250,
+        "sha256": "5088fefea8c78d0d241ddebcc0de1fe5a512fd829ac83e55d997861be098e01d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6628635.jpg?235",
+      "didascalia": "Alberto I d'Asburgo (stampa nel 1450)",
+      "alt": "Picture",
+      "sezione": "Invettiva contro l'Italia (76-126)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        397,
+        401
+      ],
+      "riga_didascalia_nel_testo": 41,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Invettiva contro l'Italia"
+      },
+      "sezione_pagina": "Invettiva contro l'Italia",
+      "aggiunti": {
+        "file": "04_alberto-asburgo-stampa-nel-1450.jpg",
+        "width": 235,
+        "height": 291,
+        "size_bytes": 26160,
+        "sha256": "6aadec66c3534c17e3766a54d2516dcc5d5cee97581bc8124fcd9a8aaeb787a2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

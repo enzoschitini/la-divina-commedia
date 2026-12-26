@@ -1,0 +1,134 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 56,
+      "testo": "Il meridian cerchio (v. 2) è il meridiano, il cui arco sovrasta Gerusalemme con lo zenit, il suo punto più alto. Il v. 6 indica invece che la Notte tiene in mano la Bilancia, cioè è in congiunzione con essa, quando è più corta del giorno, mentre dopo l'equinozio d'autunno nella costellazione entra il sole e alla Notte le bilance cadono di mano.",
+      "riferimento_nel_testo": "v. 2",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        2
+      ],
+      "versi": [
+        2
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 57,
+      "testo": "Nel v. 13 sorpreso significa «offuscato», «velato» (cfr. I, 97: l'occhio sorpriso / d'alcuna nebbia); alcuni mss. leggono sul presso del mattino, ma è lezione poco probabile.",
+      "riferimento_nel_testo": "v. 13",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        13
+      ],
+      "versi": [
+        13
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 58,
+      "testo": "La descrizione dell'angelo fatta da Virgilio (vv. 31-36) è stilisticamente elevata e contiene l'anafora Vedi...che all'inizio e alla fine delle due terzine.",
+      "riferimento_nel_testo": "vv. 31-36",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 31,
+          "a": 36
+        }
+      ],
+      "versi": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "n": 4,
+      "riga_fonte": 59,
+      "testo": "Alcuni mss. leggono il v. 44 tal che faria beato per iscripto, «tale che la sua beatitudine pareva scritta sul suo volto», ed entrambe le lezioni sono accettabili.",
+      "riferimento_nel_testo": "v. 44",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        44
+      ],
+      "versi": [
+        44
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 60,
+      "testo": "Il salmo intonato dalle anime (v. 46) è il 113, che veniva cantato accompagnando il defunto al cimitero in quanto libero dai vincoli terreni.",
+      "riferimento_nel_testo": "v. 46",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        46
+      ],
+      "versi": [
+        46
+      ]
+    },
+    {
+      "n": 6,
+      "riga_fonte": 61,
+      "testo": "Il messaggero che porta notizie di pace con in mano un ramoscello d'ulivo (vv. 70-72) non è solo reminiscenza classica, ma corrisponde a un uso del tempo di Dante testimoniato, fra gli altri, da G. Villani (Cron., XII, 105).",
+      "riferimento_nel_testo": "vv. 70-72",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 70,
+          "a": 72
+        }
+      ],
+      "versi": [
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "n": 7,
+      "riga_fonte": 62,
+      "testo": "I vv. 80-81 si rifanno quasi letteralemente a Aen., II, 792-793; VI, 700-701 (ter conatus ibi collo dare bracchia circum; / ter frustra comprensa manus effugit imago, «per tre volte tentò di abbracciarlo al collo e per tre volte lo spirito, vanamente afferrato, sfuggì le mani»); i due episodi virgiliani raccontano l'incontro di Enea con la moglie morta Creusa e con l'ombra del padre Anchise.",
+      "riferimento_nel_testo": "vv. 80-81",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 80,
+          "a": 81
+        }
+      ],
+      "versi": [
+        80,
+        81
+      ]
+    },
+    {
+      "n": 8,
+      "riga_fonte": 63,
+      "testo": "I vv. 98-99 alludono al Giubileo dell'anno 1300, indetto da papa Bonifacio VIII il 22 febbraio ma valevole a partire dal 24 dicembre del 1299; ciò fa supporre che Casella sia morto poco prima e sollevano la questione del perché egli giunga solo ora in Purgatorio. Si è ipotizzato che le anime chiedano di salire sulla barca dell'angelo solo quando si sentono pronte, analogamente alla fine della loro purificazione.",
+      "riferimento_nel_testo": "vv. 98-99",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 98,
+          "a": 99
+        }
+      ],
+      "versi": [
+        98,
+        99
+      ]
+    }
+  ]
+}

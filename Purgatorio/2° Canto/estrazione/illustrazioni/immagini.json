@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      336,
+      350
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309451711.jpg",
+      "didascalia": "G. Doré, Arrivo dell'angelo nocchiero",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        336,
+        340
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-arrivo-dell-angelo-nocchiero.jpg",
+        "width": 251,
+        "height": 339,
+        "size_bytes": 50780,
+        "sha256": "ff46b6e26c166160fbed00551e508ce499b5b5aafe8762a4694d8526847ef1cc",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8010535.jpg?210",
+      "didascalia": "G. Doré, Le anime dei penitenti",
+      "alt": "Picture",
+      "sezione": "Incontro con le anime dei penitenti (37-75)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        341,
+        345
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con le anime dei penitenti"
+      },
+      "sezione_pagina": "Incontro con le anime dei penitenti",
+      "aggiunti": {
+        "file": "02_dore-le-anime-dei-penitenti.jpg",
+        "width": 210,
+        "height": 234,
+        "size_bytes": 11027,
+        "sha256": "b3569b0bba62fc58410b1becf407c715e9273f3d31f3db2957683d43b6b3c8a2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/668930.jpg?198",
+      "didascalia": "S. Martini, Musici (B. Inf. Assisi)",
+      "alt": "Picture",
+      "sezione": "Il canto di Casella. Rimprovero di Catone (112-133)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        346,
+        350
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Il canto di Casella. Rimprovero di Catone"
+      },
+      "sezione_pagina": "Il canto di Casella. Rimprovero di Catone",
+      "aggiunti": {
+        "file": "03_martini-musici-inf-assisi.jpg",
+        "width": 198,
+        "height": 243,
+        "size_bytes": 17984,
+        "sha256": "3bbec324271c4323dd80ce9aefe91bda32001fb04d12d43b4e6a7a349f1e0f0f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

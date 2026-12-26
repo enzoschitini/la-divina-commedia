@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      353,
+      372
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452553.jpg",
+      "didascalia": "",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        353,
+        357
+      ],
+      "riga_didascalia_nel_testo": null,
+      "episodio": null,
+      "sezione_pagina": null,
+      "aggiunti": {
+        "file": "01_immagine.jpg",
+        "width": 252,
+        "height": 347,
+        "size_bytes": 68929,
+        "sha256": "3553a1a1381632c24522e7ca544b7e02a87cd3c73e6ac67f1b37ce0bd855d43d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4929942.png",
+      "didascalia": "Lo stemma visconteo (Milano)",
+      "alt": "Picture",
+      "sezione": "Incontro con Nino Visconti (43-84)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        358,
+        362
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Incontro con Nino Visconti"
+      },
+      "sezione_pagina": "Incontro con Nino Visconti",
+      "aggiunti": {
+        "file": "02_lo-stemma-visconteo-milano.png",
+        "width": 186,
+        "height": 247,
+        "size_bytes": 31030,
+        "sha256": "ab8f292db7b8a1a0ecfb5017f6752039c2597b3f6a05cd3f4c7b1e68f30f1d69",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/219569.jpg?161",
+      "didascalia": "L'arc. Michele uccide il drago",
+      "alt": "Picture",
+      "sezione": "Le tre stelle. Gli angeli mettono in fuga il serpente (85-108)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        363,
+        367
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Le tre stelle. Gli angeli mettono in fuga il serpente"
+      },
+      "sezione_pagina": "Le tre stelle. Gli angeli mettono in fuga il serpente",
+      "aggiunti": {
+        "file": "03_arc-michele-uccide-il-drago.jpg",
+        "width": 161,
+        "height": 214,
+        "size_bytes": 11664,
+        "sha256": "3cf9f698f5598171615712f09a606190746117dfc422d8c451052d78605b7eaf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/163561.png?161",
+      "didascalia": "Lo stemma dei Malaspina",
+      "alt": "Picture",
+      "sezione": "Colloquio con Corrado Malaspina (109-139)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        368,
+        372
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Colloquio con Corrado Malaspina"
+      },
+      "sezione_pagina": "Colloquio con Corrado Malaspina",
+      "aggiunti": {
+        "file": "04_lo-stemma-dei-malaspina.png",
+        "width": 160,
+        "height": 214,
+        "size_bytes": 100344,
+        "sha256": "d721604c1bddcbd5c96580a556bc6d3a4e565154dd163a045eed331733813cbe",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

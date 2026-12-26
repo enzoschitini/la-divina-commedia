@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      3,
+      13
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Aguzza qui, lettor, ben gli occhi al vero,",
+        "ché il velo è ora ben tanto sottile",
+        "certo che 'l trapassar dentro è leggero..."
+      ],
+      "testo": "Aguzza qui, lettor, ben gli occhi al vero,\nché il velo è ora ben tanto sottile\ncerto che 'l trapassar dentro è leggero...",
+      "righe_fonte": [
+        3,
+        5
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 0.978,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "gli",
+          "testo_verso": "li"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "ché il",
+          "testo_verso": "chè ‘l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "sottile",
+          "testo_verso": "sottile,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "leggero...",
+          "testo_verso": "leggero."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ver' me si fece, e io ver' lui mi fei:",
+        "giudice Nin gentil, quanto mi piacque",
+        "quando ti vidi non esser tra' rei! ..."
+      ],
+      "testo": "Ver' me si fece, e io ver' lui mi fei:\ngiudice Nin gentil, quanto mi piacque\nquando ti vidi non esser tra' rei! ...",
+      "righe_fonte": [
+        7,
+        9
+      ],
+      "versi_riferimento": {
+        "da": 52,
+        "a": 54
+      },
+      "terzina": 18,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "Ver'",
+          "testo_verso": "Ver’"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 52,
+          "tipo": "replace",
+          "epigrafe": "ver'",
+          "testo_verso": "ver’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "replace",
+          "epigrafe": "tra'",
+          "testo_verso": "tra ‘"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 54,
+          "tipo": "delete",
+          "epigrafe": "...",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Da quella parte onde non ha riparo",
+        "la picciola vallea, era una biscia,",
+        "forse qual diede ad Eva il cibo amaro..."
+      ],
+      "testo": "Da quella parte onde non ha riparo\nla picciola vallea, era una biscia,\nforse qual diede ad Eva il cibo amaro...",
+      "righe_fonte": [
+        11,
+        13
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "amaro...",
+          "testo_verso": "amaro."
+        }
+      ]
+    }
+  ]
+}
