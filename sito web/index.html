@@ -1253,14 +1253,16 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:2rem">Questa pagina richiede JavaScript per mostrare il canto.</p></noscript>
 
-<script src="dati/elenco.js"></script>
-<script src="dati/approfondimenti.js"></script>
-<script src="dati/dellotto.js"></script>
+<script>
+/* I file generati in dati/ cambiano a ogni canto pubblicato: il suffisso ?v= impedisce al browser di riusare la copia in cache. */
+window.DATI_V = '?v=' + Date.now();
+['elenco', 'approfondimenti', 'dellotto'].forEach(function (n) { document.write('<script src="dati/' + n + '.js' + window.DATI_V + '"><\/script>'); });
+</script>
 <script src="gioco-dati.js"></script>
 <script src="gioco.js"></script>
 <script>
 /* Carica i file dati dei canti elencati in dati/elenco.js (funziona anche da file://, senza fetch). */
-(function () { (window.ELENCO_CANTI || []).forEach(function (c) { document.write('<script src="' + c.file + '"><\/script>'); }); })();
+(function () { (window.ELENCO_CANTI || []).forEach(function (c) { document.write('<script src="' + c.file + window.DATI_V + '"><\/script>'); }); })();
 </script>
 <script src="cronologia.js"></script>
 <script src="voce.js"></script>

@@ -1,0 +1,132 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      363,
+      382
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9848152.jpg",
+      "didascalia": "A. Nattini, I superbi",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        363,
+        367
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_nattini-superbi.jpg",
+        "width": 250,
+        "height": 344,
+        "size_bytes": 47450,
+        "sha256": "ce37786313a89caa59027d5a4cf1a8b97fda7bde210afdbb607542b6c23ccb11",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5123668.jpg?191",
+      "didascalia": "Miniatura attribuita a Oderisi",
+      "alt": "Picture",
+      "sezione": "Incontro con Oderisi da Gubbio (73-117)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        368,
+        372
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Incontro con Oderisi da Gubbio"
+      },
+      "sezione_pagina": "Incontro con Oderisi da Gubbio",
+      "aggiunti": {
+        "file": "02_miniatura-attribuita-oderisi.jpg",
+        "width": 190,
+        "height": 268,
+        "size_bytes": 15174,
+        "sha256": "3c50e5cf8bb6ce34bdce9cc0444d4581f4e7ac77e01d229df4a6411fda382264",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6031172.gif",
+      "didascalia": "Morte di P. Salvani (min. XIV sec.)",
+      "alt": "Picture",
+      "sezione": "Provenzan Salvani (118-142)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        373,
+        377
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Provenzan Salvani"
+      },
+      "sezione_pagina": "Provenzan Salvani",
+      "aggiunti": {
+        "file": "03_morte-di-salvani-min-xiv-sec.gif",
+        "width": 250,
+        "height": 196,
+        "size_bytes": 48031,
+        "sha256": "2b1da07f87ddc5c5ba0ab548e497f52ca6756b75c1b6e49600c0c45990b852e4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6485812.jpg?240",
+      "didascalia": "Ritratto di Giotto (anonimo del XVI sec.)",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        378,
+        382
+      ],
+      "riga_didascalia_nel_testo": 53,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "04_ritratto-di-giotto-anonimo-del-xvi-sec.jpg",
+        "width": 240,
+        "height": 356,
+        "size_bytes": 23243,
+        "sha256": "db3479e1f8cfb62bb9b9168b0e4b91a7319a5f4d62f0115f4e829e5355ef1f3a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
