@@ -1,0 +1,193 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "...in sogno mi parea veder sospesa",
+        "un'aguglia nel ciel con penne d'oro,",
+        "con l'ali aperte e a calare intesa..."
+      ],
+      "testo": "...in sogno mi parea veder sospesa\nun'aguglia nel ciel con penne d'oro,\ncon l'ali aperte e a calare intesa...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "...in",
+          "testo_verso": "in"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "un'aguglia",
+          "testo_verso": "un’aguglia"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "d'oro,",
+          "testo_verso": "d’oro,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "l'ali",
+          "testo_verso": "l’ali"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "intesa...",
+          "testo_verso": "intesa;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Tu se' omai al purgatorio giunto:",
+        "vedi là il balzo che 'l chiude dintorno;",
+        "vedi l'entrata là 've par digiunto...\""
+      ],
+      "testo": "\"...Tu se' omai al purgatorio giunto:\nvedi là il balzo che 'l chiude dintorno;\nvedi l'entrata là 've par digiunto...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "\"...Tu se'",
+          "testo_verso": "Tu se’"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 50,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "l'entrata",
+          "testo_verso": "l’entrata"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "'ve",
+          "testo_verso": "‘ve"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "digiunto...\"",
+          "testo_verso": "digiunto."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Sette P ne la fronte mi descrisse",
+        "col punto de la spada e \"Fa che lavi,",
+        "quando se' dentro, queste piaghe\" disse..."
+      ],
+      "testo": "Sette P ne la fronte mi descrisse\ncol punto de la spada e \"Fa che lavi,\nquando se' dentro, queste piaghe\" disse...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "punto",
+          "testo_verso": "punton"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "spada",
+          "testo_verso": "spada,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 113,
+          "tipo": "replace",
+          "epigrafe": "\"Fa",
+          "testo_verso": "«Fa"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "se'",
+          "testo_verso": "se’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "piaghe\" disse...",
+          "testo_verso": "piaghe», disse."
+        }
+      ]
+    }
+  ]
+}

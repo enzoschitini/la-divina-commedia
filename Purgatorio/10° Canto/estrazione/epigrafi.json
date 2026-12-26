@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Giurato si saria ch'el dicesse 'Ave!';",
+        "perché iv'era imaginata quella",
+        "ch'ad aprir l'alto amor volse la chiave..."
+      ],
+      "testo": "Giurato si saria ch'el dicesse 'Ave!';\nperché iv'era imaginata quella\nch'ad aprir l'alto amor volse la chiave...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 40,
+        "a": 42
+      },
+      "terzina": 14,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 40,
+          "tipo": "replace",
+          "epigrafe": "ch'el",
+          "testo_verso": "ch’el"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 41,
+          "tipo": "replace",
+          "epigrafe": "iv'era",
+          "testo_verso": "iv’era"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 42,
+          "tipo": "replace",
+          "epigrafe": "ch'ad",
+          "testo_verso": "ch’ad"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 42,
+          "tipo": "replace",
+          "epigrafe": "l'alto",
+          "testo_verso": "l’alto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 42,
+          "tipo": "replace",
+          "epigrafe": "chiave...",
+          "testo_verso": "chiave;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Quiv'era storiata l'alta gloria",
+        "del roman principato, il cui valore",
+        "mosse Gregorio a la sua gran vittoria..."
+      ],
+      "testo": "Quiv'era storiata l'alta gloria\ndel roman principato, il cui valore\nmosse Gregorio a la sua gran vittoria...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 73,
+        "a": 75
+      },
+      "terzina": 25,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "Quiv'era",
+          "testo_verso": "Quiv’era"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "l'alta",
+          "testo_verso": "l’alta"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "vittoria...",
+          "testo_verso": "vittoria;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Non vo' però, lettor, che tu ti smaghi",
+        "di buon proponimento per udire",
+        "come Dio vuol che 'l debito si paghi..."
+      ],
+      "testo": "Non vo' però, lettor, che tu ti smaghi\ndi buon proponimento per udire\ncome Dio vuol che 'l debito si paghi...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 106,
+        "a": 108
+      },
+      "terzina": 36,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 106,
+          "tipo": "replace",
+          "epigrafe": "vo'",
+          "testo_verso": "vo’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "paghi...",
+          "testo_verso": "paghi."
+        }
+      ]
+    }
+  ]
+}

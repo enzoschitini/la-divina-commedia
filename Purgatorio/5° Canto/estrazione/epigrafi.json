@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Vien dietro a me, e lascia dir le genti:",
+        "sta come torre ferma, che non crolla",
+        "già mai la cima per soffiar di venti...\""
+      ],
+      "testo": "\"...Vien dietro a me, e lascia dir le genti:\nsta come torre ferma, che non crolla\ngià mai la cima per soffiar di venti...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 13,
+          "tipo": "replace",
+          "epigrafe": "\"...Vien",
+          "testo_verso": "Vien"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "venti...\"",
+          "testo_verso": "venti;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Io fui di Montefeltro, io son Bonconte;",
+        "Giovanna o altri non ha di me cura;",
+        "per ch'io vo tra costor con bassa fronte\"..."
+      ],
+      "testo": "\"...Io fui di Montefeltro, io son Bonconte;\nGiovanna o altri non ha di me cura;\nper ch'io vo tra costor con bassa fronte\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 88,
+        "a": 90
+      },
+      "terzina": 30,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 88,
+          "tipo": "replace",
+          "epigrafe": "\"...Io",
+          "testo_verso": "Io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 90,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 90,
+          "tipo": "replace",
+          "epigrafe": "fronte\"...",
+          "testo_verso": "fronte»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Siena mi fé, disfecemi Maremma:",
+        "salsi colui che 'nnanellata pria",
+        "disposando m'avea con la sua gemma\"."
+      ],
+      "testo": "\"...Siena mi fé, disfecemi Maremma:\nsalsi colui che 'nnanellata pria\ndisposando m'avea con la sua gemma\".",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 134,
+        "a": 136
+      },
+      "terzina": 45,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 134,
+          "tipo": "replace",
+          "epigrafe": "\"...Siena",
+          "testo_verso": "Siena"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 135,
+          "tipo": "replace",
+          "epigrafe": "'nnanellata",
+          "testo_verso": "‘nnanellata"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 136,
+          "tipo": "replace",
+          "epigrafe": "m'avea",
+          "testo_verso": "m’avea"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 136,
+          "tipo": "replace",
+          "epigrafe": "gemma\".",
+          "testo_verso": "gemma»."
+        }
+      ]
+    }
+  ]
+}

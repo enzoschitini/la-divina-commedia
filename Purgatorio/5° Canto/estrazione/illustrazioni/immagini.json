@@ -1,0 +1,132 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      355,
+      374
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4526460.jpg?330",
+      "didascalia": "D. Gabriel Rossetti, Pia de' Tolomei",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        355,
+        359
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_gabriel-rossetti-pia-de-tolomei.jpg",
+        "width": 330,
+        "height": 293,
+        "size_bytes": 13288,
+        "sha256": "8adab57519b8200f9d2869d224853599b0ec216e221173adfcf0b0aa701ba8f6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452121.jpg",
+      "didascalia": "G. Doré, I morti per forza",
+      "alt": "Picture",
+      "sezione": "Incontro con le anime dei morti per forza (22-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        360,
+        364
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con le anime dei morti per forza"
+      },
+      "sezione_pagina": "Incontro con le anime dei morti per forza",
+      "aggiunti": {
+        "file": "02_dore-morti-per-forza.jpg",
+        "width": 206,
+        "height": 268,
+        "size_bytes": 37109,
+        "sha256": "a8d32fff035ebb9b6ef5b146349aaa12cf30378e42e2cc92240bf24aedb9a0f6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452197.jpg",
+      "didascalia": "G. Doré, Morte di Bonconte",
+      "alt": "Picture",
+      "sezione": "Colloquio con Bonconte da Montefeltro (85-129)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        365,
+        369
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Colloquio con Bonconte da Montefeltro"
+      },
+      "sezione_pagina": "Colloquio con Bonconte da Montefeltro",
+      "aggiunti": {
+        "file": "03_dore-morte-di-bonconte.jpg",
+        "width": 234,
+        "height": 280,
+        "size_bytes": 42270,
+        "sha256": "60569cb977bd8c196dccb215ccc045d111760b2f012f261e7d9ff7db26f2466c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452228.jpg",
+      "didascalia": "G. Doré, Pia de' Tolomei",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 54,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "04_dore-pia-de-tolomei.jpg",
+        "width": 177,
+        "height": 253,
+        "size_bytes": 31269,
+        "sha256": "14cfcea4994bda312148ce54a09542542649f70f8b7029e58e0dc3283cf6cdf6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

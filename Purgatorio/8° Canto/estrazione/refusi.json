@@ -1,0 +1,269 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 48,
+      "colonna": 1451,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "sospetto_refuso",
+      "originale": "risposata",
+      "contesto": " pensi più a lui dopo essersi risposata, per cui Dante dovrà rivolger",
+      "correzione_suggerita": "risposta",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 2,
+      "riga_fonte": 56,
+      "colonna": 88,
+      "sezione": "Note e passi controversi",
+      "categoria": "sospetto_refuso",
+      "originale": "allegorica",
+      "contesto": "l vero della rappresentazione allegorica, perché il velo dell'allegori",
+      "correzione_suggerita": "allegoria",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 250,
+      "dettaglio": "verso 138 (fine terzina 46) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 392,
+      "dettaglio": "'Canto VI' -> Purgatorio VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 395,
+      "dettaglio": "'Canto XXXIII' -> Inferno XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 402,
+      "dettaglio": "'IX' -> Inferno IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 406,
+      "dettaglio": "'I' -> Purgatorio I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 407,
+      "dettaglio": "'II' -> Purgatorio II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 408,
+      "dettaglio": "'III' -> Purgatorio III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 409,
+      "dettaglio": "'IV' -> Purgatorio IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 410,
+      "dettaglio": "'V' -> Purgatorio V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 411,
+      "dettaglio": "'VI' -> Purgatorio VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 412,
+      "dettaglio": "'VII' -> Purgatorio VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 413,
+      "dettaglio": "'IX' -> Purgatorio IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 414,
+      "dettaglio": "'X' -> Purgatorio X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 415,
+      "dettaglio": "'XI' -> Purgatorio XI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 416,
+      "dettaglio": "'XII' -> Purgatorio XII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 417,
+      "dettaglio": "'XIII' -> Purgatorio XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 418,
+      "dettaglio": "'XIV' -> Purgatorio XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 419,
+      "dettaglio": "'XV' -> Purgatorio XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 420,
+      "dettaglio": "'XVI' -> Purgatorio XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 421,
+      "dettaglio": "'XVII' -> Purgatorio XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 422,
+      "dettaglio": "'XVIII' -> Purgatorio XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 423,
+      "dettaglio": "'XIX -' -> Purgatorio XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 424,
+      "dettaglio": "'XX' -> Purgatorio XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 425,
+      "dettaglio": "'XXI' -> Purgatorio XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 426,
+      "dettaglio": "'XXII' -> Purgatorio XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 427,
+      "dettaglio": "'XXIII' -> Purgatorio XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 428,
+      "dettaglio": "'XXIV' -> Purgatorio XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 429,
+      "dettaglio": "'XXV' -> Purgatorio XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 430,
+      "dettaglio": "'XXVI' -> Purgatorio XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 431,
+      "dettaglio": "'XXVII' -> Purgatorio XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 432,
+      "dettaglio": "'XXVIII' -> Purgatorio XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 433,
+      "dettaglio": "'XXIX' -> Purgatorio XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 434,
+      "dettaglio": "'XXX' -> Purgatorio XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 435,
+      "dettaglio": "'XXXI' -> Purgatorio XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 436,
+      "dettaglio": "'XXXII' -> Purgatorio XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 437,
+      "dettaglio": "'XXXIII' -> Purgatorio XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 3,
+      "dettaglio": "epigrafe 'gli' contro Testo (v. 19) 'li'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 4,
+      "dettaglio": "epigrafe 'ché il' contro Testo (v. 20) 'chè ‘l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 4,
+      "dettaglio": "epigrafe 'sottile' contro Testo (v. 20) 'sottile,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 21) '‘l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'leggero...' contro Testo (v. 21) 'leggero.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'Ver'' contro Testo (v. 52) 'Ver’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'ver'' contro Testo (v. 52) 'ver’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe 'tra'' contro Testo (v. 54) 'tra ‘'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '...' contro Testo (v. 54) ''"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe 'amaro...' contro Testo (v. 99) 'amaro.'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

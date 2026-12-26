@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...State contenti, umana gente, al 'quia',",
+        "ché, se potuto aveste veder tutto,",
+        "mestier non era parturir Maria...\""
+      ],
+      "testo": "\"...State contenti, umana gente, al 'quia',\nché, se potuto aveste veder tutto,\nmestier non era parturir Maria...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 37,
+        "a": 39
+      },
+      "terzina": 13,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 37,
+          "tipo": "replace",
+          "epigrafe": "\"...State",
+          "testo_verso": "State"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 37,
+          "tipo": "replace",
+          "epigrafe": "'quia',",
+          "testo_verso": "quia;"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 38,
+          "tipo": "replace",
+          "epigrafe": "ché,",
+          "testo_verso": "ché"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 39,
+          "tipo": "replace",
+          "epigrafe": "Maria...\"",
+          "testo_verso": "Maria;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Io mi volsi ver' lui e guardail fiso:",
+        "biondo era e bello e di gentile aspetto,",
+        "ma l'un de' cigli un colpo avea diviso..."
+      ],
+      "testo": "Io mi volsi ver' lui e guardail fiso:\nbiondo era e bello e di gentile aspetto,\nma l'un de' cigli un colpo avea diviso...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 106,
+        "a": 108
+      },
+      "terzina": 36,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 106,
+          "tipo": "replace",
+          "epigrafe": "ver'",
+          "testo_verso": "ver"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "l'un de'",
+          "testo_verso": "l’un de’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "diviso...",
+          "testo_verso": "diviso."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Orribil furon li peccati miei;",
+        "ma la bontà infinita ha sì gran braccia,",
+        "che prende ciò che si rivolge a lei...\""
+      ],
+      "testo": "\"...Orribil furon li peccati miei;\nma la bontà infinita ha sì gran braccia,\nche prende ciò che si rivolge a lei...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 121,
+        "a": 123
+      },
+      "terzina": 41,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 121,
+          "tipo": "replace",
+          "epigrafe": "\"...Orribil",
+          "testo_verso": "Orribil"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 123,
+          "tipo": "replace",
+          "epigrafe": "lei...\"",
+          "testo_verso": "lei."
+        }
+      ]
+    }
+  ]
+}

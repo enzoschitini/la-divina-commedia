@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      342,
+      356
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4158517.jpg",
+      "didascalia": "S. Dalì, Sordello da Goito",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        342,
+        346
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dali-sordello-da-goito.jpg",
+        "width": 250,
+        "height": 322,
+        "size_bytes": 36581,
+        "sha256": "269107486f2117c9e9d8f0329dbe9d52a2f29063499753e0d54fba3bc3617d52",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309452408.jpg",
+      "didascalia": "G. Doré, La valletta dei principi",
+      "alt": "Picture",
+      "sezione": "La valletta dei principi (64-90)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        347,
+        351
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 3,
+        "titolo": "La valletta dei principi"
+      },
+      "sezione_pagina": "La valletta dei principi",
+      "aggiunti": {
+        "file": "02_dore-la-valletta-dei-principi.jpg",
+        "width": 211,
+        "height": 230,
+        "size_bytes": 31607,
+        "sha256": "7a7bcea9ecac4e708ad6b98e356d5335a38c61925d6f7ed23d88ccd06489daaf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6473298.jpg?210",
+      "didascalia": "L. Minnigerode, Rodolfo I d'Asburgo",
+      "alt": "Picture",
+      "sezione": "I principi negligenti (91-136)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        352,
+        356
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "I principi negligenti"
+      },
+      "sezione_pagina": "I principi negligenti",
+      "aggiunti": {
+        "file": "03_minnigerode-rodolfo-asburgo.jpg",
+        "width": 209,
+        "height": 336,
+        "size_bytes": 35042,
+        "sha256": "a998389194a42a56630dab76cbef5fb16a98f82364361ea7f236bfc56779a13f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

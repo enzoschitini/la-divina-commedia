@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      370,
+      389
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8557826.jpg",
+      "didascalia": "W. Blake, La porta del Purgatorio",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-la-porta-del-purgatorio.jpg",
+        "width": 250,
+        "height": 343,
+        "size_bytes": 43993,
+        "sha256": "010b08ab16f0e868d1c8d37eaa8b326152754f6545288c1fefbded64de08ed64",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1308822119.jpg",
+      "didascalia": "G. Doré, L'aquila ghermisce Dante",
+      "alt": "Picture",
+      "sezione": "Dante si addormenta e sogna (1-33)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Dante si addormenta e sogna"
+      },
+      "sezione_pagina": "Dante si addormenta e sogna",
+      "aggiunti": {
+        "file": "02_dore-aquila-ghermisce-dante.jpg",
+        "width": 208,
+        "height": 268,
+        "size_bytes": 37136,
+        "sha256": "b6afe04ceb806b6d5a9e00c729cfccbec4f469cf698941b18ef4fb8b32f7495c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1308822275.jpg",
+      "didascalia": "G. Doré, L'angelo guardiano",
+      "alt": "Picture",
+      "sezione": "La porta del Purgatorio. L'angelo guardiano (70-93)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        380,
+        384
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 3,
+        "titolo": "La porta del Purgatorio. L'angelo guardiano"
+      },
+      "sezione_pagina": "La porta del Purgatorio. L'angelo guardiano",
+      "aggiunti": {
+        "file": "03_dore-angelo-guardiano.jpg",
+        "width": 160,
+        "height": 198,
+        "size_bytes": 17578,
+        "sha256": "ca86c8cccc4dd6e85b1aa71eb4e613b64707e932b5dbc402fa54ad176b5dcee5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2060258.jpg?294",
+      "didascalia": "La porta del Purgatorio (min. XIV sec.)",
+      "alt": "Picture",
+      "sezione": "Le sette P sulla fronte di Dante. Accesso al Purgatorio (94-145)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Le sette P sulla fronte di Dante. Accesso al Purgatorio"
+      },
+      "sezione_pagina": "Le sette P sulla fronte di Dante. Accesso al Purgatorio",
+      "aggiunti": {
+        "file": "04_la-porta-del-purgatorio-min-xiv-sec.jpg",
+        "width": 293,
+        "height": 172,
+        "size_bytes": 10705,
+        "sha256": "9ddb368d61a9a9045f5545f1a477d2aefa8672cd0310e447c83e7305455f1c11",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

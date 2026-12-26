@@ -1,0 +1,186 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 59,
+      "testo": "Il v. 15 indica che il sole ha percorso cinquanta gradi sull'orizzonte, quindi sono passate circa tre ore e venti minuti dall'alba (il sole compie quindici gradi in un'ora); poiché in questa stagione il sole sorge circa alle 6 antimeridiane, sono circa le 9.20 del mattino.",
+      "riferimento_nel_testo": "v. 15",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        15
+      ],
+      "versi": [
+        15
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 60,
+      "testo": "La calla del v. 22 indica probabilmente un'apertura nella roccia, più che semplicemente un sentiero.",
+      "riferimento_nel_testo": "v. 22",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        22
+      ],
+      "versi": [
+        22
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 61,
+      "testo": "Le località citate ai vv. 25-26 sono luoghi montani difficili da scalare: Sanleo è un piccolo borgo presso S. Marino, arroccato su un alto e scosceso colle; Noli è una cittadina della Liguria di ponente, circondata da monti alti e di difficile accesso; il Bismantova è un monte dell'Appennino emiliano, dalle pareti a strapiombo; il Cacume è una cima del gruppo dei Lepini, vicino a Frosinone (alcuni mss. leggono in cacume, «sulla vetta», riferito al Bismantova).",
+      "riferimento_nel_testo": "vv. 25-26",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 25,
+          "a": 26
+        }
+      ],
+      "versi": [
+        25,
+        26
+      ]
+    },
+    {
+      "n": 4,
+      "riga_fonte": 62,
+      "testo": "Condotto (v. 29) è prob. sostantivo e indica probabilmente la guida, Virgilio (altri lo interpretano come participio riferito a Dante: «io guidato dietro a quello...»).",
+      "riferimento_nel_testo": "v. 29",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        29
+      ],
+      "versi": [
+        29
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 63,
+      "testo": "L'espressione al v. 37 (nessun tuo passo caggia) non è molto chiara e potrebbe voler dire «nessun tuo passo cada a vuoto», oppure «nessun tuo passo vada in discesa», come raccomandazione a proseguire l'ascesa.",
+      "riferimento_nel_testo": "v. 37",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        37
+      ],
+      "versi": [
+        37
+      ]
+    },
+    {
+      "n": 6,
+      "riga_fonte": 64,
+      "testo": "Il v. 42 indica che la pendenza era maggiore di 45 gradi: il quadrante era uno strumento usato dagli astronomi per determinare l'altezza degli astri, con un quarto di cerchio graduato e un'asticciola fissa al centro, qui detta lista.",
+      "riferimento_nel_testo": "v. 42",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        42
+      ],
+      "versi": [
+        42
+      ]
+    },
+    {
+      "n": 7,
+      "riga_fonte": 65,
+      "testo": "Il v. 54 può voler dire che guardare il percorso compiuto fa piacere, ma anche che guardare il levante, cioè il sole nascente, è di buon auspicio.",
+      "riferimento_nel_testo": "v. 54",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        54
+      ],
+      "versi": [
+        54
+      ]
+    },
+    {
+      "n": 8,
+      "riga_fonte": 66,
+      "testo": "Aquilone (v. 60) indica il settentrione, da dove spira quel vento: Dante intende dire che, rivolto a est, ha il sole alla sua sinistra, cioè verso nord come è consueto nell'emisfero australe, e non a destra come accadrebbe nell'emisfero boreale.",
+      "riferimento_nel_testo": "v. 60",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        60
+      ],
+      "versi": [
+        60
+      ]
+    },
+    {
+      "n": 9,
+      "riga_fonte": 67,
+      "testo": "I vv. 61-66 indicano che se la costellazione dei Gemelli (Castore e Poluce) fosse in congiunzione con il sole (lo specchio / che sù e giù del suo lume conduce), cioè se fosse il solstizio d'estate, Dante vedrebbe il sole stesso (il Zodiaco rubecchio, ovvero la parte dello Zodiaco rosseggiante per il sole) che ruota ancora più vicino alle Orse, quindi con una più forte componente nord.",
+      "riferimento_nel_testo": "vv. 61-66",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 61,
+          "a": 66
+        }
+      ],
+      "versi": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "n": 10,
+      "riga_fonte": 68,
+      "testo": "I vv. 71-72 (la strada / che mal non seppe carreggiar Fetòn) alludono al mito di Fetonte, che ottenne dal padre Apollo di guidare il carro del sole: per la sua imperizia non seppe trattenere la foga dei cavalli, uscì dal percorso tracciato incendiando il cielo (da qui l'origine leggendaria della Via Lattea) e venne fulminato da Giove, che lo precipitò nel fiume Eridano (che venne identificato col Po).",
+      "riferimento_nel_testo": "vv. 71-72",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 71,
+          "a": 72
+        }
+      ],
+      "versi": [
+        71,
+        72
+      ]
+    },
+    {
+      "n": 11,
+      "riga_fonte": 69,
+      "testo": "Il mezzo cerchio del moto superno (v. 79) è il cerchio meridiano del Primo Mobile, che corrisponde all'Equatore celeste.",
+      "riferimento_nel_testo": "v. 79",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        79
+      ],
+      "versi": [
+        79
+      ]
+    },
+    {
+      "n": 12,
+      "riga_fonte": 70,
+      "testo": "I versi finali (137-139) indicano che il sole tocca il meridiano, quindi è mezzogiorno, e nell'esmisfero boreale la notte copre ormai col suo piede il Marocco, cioè l'estremo occidente.",
+      "riferimento_nel_testo": "(137-139)",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 137,
+          "a": 139
+        }
+      ],
+      "versi": [
+        137,
+        138,
+        139
+      ]
+    }
+  ]
+}

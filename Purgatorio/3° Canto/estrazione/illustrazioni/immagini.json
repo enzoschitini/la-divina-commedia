@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      358,
+      372
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9063075.jpg",
+      "didascalia": "Busto di Manfedi di Svevia",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        358,
+        362
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_busto-di-manfedi-di-svevia.jpg",
+        "width": 250,
+        "height": 334,
+        "size_bytes": 33842,
+        "sha256": "4b0cf6e039fea5e552afe7c412f47d0505cf810ee26e1f858d7e17d8dcb9db4d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309451853.jpg",
+      "didascalia": "G. Doré, Le anime dei contumaci",
+      "alt": "Picture",
+      "sezione": "Incontro coi contumaci (46-102)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        363,
+        367
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Incontro coi contumaci"
+      },
+      "sezione_pagina": "Incontro coi contumaci",
+      "aggiunti": {
+        "file": "02_dore-le-anime-dei-contumaci.jpg",
+        "width": 231,
+        "height": 312,
+        "size_bytes": 39161,
+        "sha256": "a2681645360c884c3e1625d63a928cf9273377c27ff8c29e7a27778cb1403169",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2550869.jpg?241",
+      "didascalia": "Battaglia di Benevento, min. del XIV sec.",
+      "alt": "Picture",
+      "sezione": "Incontro con Manfredi (103-145)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        368,
+        372
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Incontro con Manfredi"
+      },
+      "sezione_pagina": "Incontro con Manfredi",
+      "aggiunti": {
+        "file": "03_battaglia-di-benevento-min-del-xiv-sec.jpg",
+        "width": 241,
+        "height": 319,
+        "size_bytes": 21092,
+        "sha256": "40cfcfa299de40ddc2b12d14104eccdbfab6fd7161c84bfdbbcda6c309342a27",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
