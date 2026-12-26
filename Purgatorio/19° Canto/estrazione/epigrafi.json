@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"Io son\", cantava, \"io son dolce serena,",
+        "che' marinari in mezzo mar dismago;",
+        "tanto son di piacere a sentir piena! ...\""
+      ],
+      "testo": "\"Io son\", cantava, \"io son dolce serena,\nche' marinari in mezzo mar dismago;\ntanto son di piacere a sentir piena! ...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "\"Io son\",",
+          "testo_verso": "«Io son»,"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "\"io",
+          "testo_verso": "«io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 20,
+          "tipo": "replace",
+          "epigrafe": "che'",
+          "testo_verso": "che’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Com'io nel quinto giro fui dischiuso,",
+        "vidi gente per esso che piangea,",
+        "giacendo a terra tutta volta in giuso..."
+      ],
+      "testo": "Com'io nel quinto giro fui dischiuso,\nvidi gente per esso che piangea,\ngiacendo a terra tutta volta in giuso...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 70,
+        "a": 72
+      },
+      "terzina": 24,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 70,
+          "tipo": "replace",
+          "epigrafe": "Com'io",
+          "testo_verso": "Com’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "giuso...",
+          "testo_verso": "giuso."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Ed elli a me: \"Perché i nostri diretri",
+        "rivolga il cielo a sé, saprai; ma prima",
+        "'scias quod ego fui successor Petri' ...\""
+      ],
+      "testo": "Ed elli a me: \"Perché i nostri diretri\nrivolga il cielo a sé, saprai; ma prima\n'scias quod ego fui successor Petri' ...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 97,
+          "tipo": "replace",
+          "epigrafe": "\"Perché",
+          "testo_verso": "«Perché"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "'scias",
+          "testo_verso": "scias"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "Petri' ...\"",
+          "testo_verso": "Petri."
+        }
+      ]
+    }
+  ]
+}

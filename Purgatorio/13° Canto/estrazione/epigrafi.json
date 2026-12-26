@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "La prima voce che passò volando",
+        "'Vinum non habent' altamente disse,",
+        "e dietro a noi l'andò reiterando..."
+      ],
+      "testo": "La prima voce che passò volando\n'Vinum non habent' altamente disse,\ne dietro a noi l'andò reiterando...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 28,
+        "a": 30
+      },
+      "terzina": 10,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 29,
+          "tipo": "replace",
+          "epigrafe": "'Vinum",
+          "testo_verso": "‘Vinum"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 29,
+          "tipo": "replace",
+          "epigrafe": "habent'",
+          "testo_verso": "habent’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 30,
+          "tipo": "replace",
+          "epigrafe": "l'andò reiterando...",
+          "testo_verso": "l’andò reiterando."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Di vil ciliccio mi parean coperti,",
+        "e l'un sofferia l'altro con la spalla,",
+        "e tutti da la ripa eran sofferti..."
+      ],
+      "testo": "Di vil ciliccio mi parean coperti,\ne l'un sofferia l'altro con la spalla,\ne tutti da la ripa eran sofferti...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 58,
+        "a": 60
+      },
+      "terzina": 20,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 59,
+          "tipo": "replace",
+          "epigrafe": "l'un",
+          "testo_verso": "l’un"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 59,
+          "tipo": "replace",
+          "epigrafe": "l'altro",
+          "testo_verso": "l’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 60,
+          "tipo": "replace",
+          "epigrafe": "sofferti...",
+          "testo_verso": "sofferti."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Savia non fui, avvegna che Sapìa",
+        "fossi chiamata, e fui de li altrui danni",
+        "più lieta assai che di ventura mia...\""
+      ],
+      "testo": "\"...Savia non fui, avvegna che Sapìa\nfossi chiamata, e fui de li altrui danni\npiù lieta assai che di ventura mia...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 109,
+        "a": 111
+      },
+      "terzina": 37,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 109,
+          "tipo": "replace",
+          "epigrafe": "\"...Savia",
+          "testo_verso": "Savia"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 111,
+          "tipo": "replace",
+          "epigrafe": "mia...\"",
+          "testo_verso": "mia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"Non ti maravigliar s'ancor t'abbaglia",
+        "la famiglia del cielo\", a me rispuose:",
+        "\"messo è che viene ad invitar ch'om saglia...\""
+      ],
+      "testo": "\"Non ti maravigliar s'ancor t'abbaglia\nla famiglia del cielo\", a me rispuose:\n\"messo è che viene ad invitar ch'om saglia...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 28,
+        "a": 30
+      },
+      "terzina": 10,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 28,
+          "tipo": "replace",
+          "epigrafe": "\"Non",
+          "testo_verso": "«Non"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 28,
+          "tipo": "replace",
+          "epigrafe": "s'ancor t'abbaglia",
+          "testo_verso": "s’ancor t’abbaglia"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 29,
+          "tipo": "replace",
+          "epigrafe": "cielo\",",
+          "testo_verso": "cielo»,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 30,
+          "tipo": "replace",
+          "epigrafe": "\"messo",
+          "testo_verso": "«messo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 30,
+          "tipo": "replace",
+          "epigrafe": "ch'om saglia...\"",
+          "testo_verso": "ch’om saglia."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"Quello infinito e ineffabil bene",
+        "che là sù è, così corre ad amore",
+        "com'a lucido corpo raggio vene...\""
+      ],
+      "testo": "\"Quello infinito e ineffabil bene\nche là sù è, così corre ad amore\ncom'a lucido corpo raggio vene...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "\"Quello",
+          "testo_verso": "Quello"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "com'a",
+          "testo_verso": "com’a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "vene...\"",
+          "testo_verso": "vene."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Poi vidi genti accese in foco d'ira",
+        "con pietre un giovinetto ancider, forte",
+        "gridando a sé pur: \"Martira, martira!\"..."
+      ],
+      "testo": "Poi vidi genti accese in foco d'ira\ncon pietre un giovinetto ancider, forte\ngridando a sé pur: \"Martira, martira!\"...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 106,
+        "a": 108
+      },
+      "terzina": 36,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 106,
+          "tipo": "replace",
+          "epigrafe": "d'ira",
+          "testo_verso": "d’ira"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "\"Martira, martira!\"...",
+          "testo_verso": "«Martira, martira!»."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...L'animo, ch'è creato ad amar presto,",
+        "ad ogne cosa è mobile che piace,",
+        "tosto che dal piacere in atto è desto...\""
+      ],
+      "testo": "\"...L'animo, ch'è creato ad amar presto,\nad ogne cosa è mobile che piace,\ntosto che dal piacere in atto è desto...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "\"...L'animo, ch'è",
+          "testo_verso": "L’animo, ch’è"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "desto...\"",
+          "testo_verso": "desto."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Io fui abate in San Zeno a Verona",
+        "sotto lo 'mperio del buon Barbarossa,",
+        "di cui dolente ancor Milan ragiona...\""
+      ],
+      "testo": "\"...Io fui abate in San Zeno a Verona\nsotto lo 'mperio del buon Barbarossa,\ndi cui dolente ancor Milan ragiona...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 118,
+        "a": 120
+      },
+      "terzina": 40,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 118,
+          "tipo": "replace",
+          "epigrafe": "\"...Io",
+          "testo_verso": "Io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 119,
+          "tipo": "replace",
+          "epigrafe": "'mperio",
+          "testo_verso": "‘mperio"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "replace",
+          "epigrafe": "ragiona...\"",
+          "testo_verso": "ragiona."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Poi quando fuor da noi tanto divise",
+        "quell'ombre, che veder più non potiersi,",
+        "novo pensiero dentro a me si mise..."
+      ],
+      "testo": "Poi quando fuor da noi tanto divise\nquell'ombre, che veder più non potiersi,\nnovo pensiero dentro a me si mise...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 140,
+          "tipo": "replace",
+          "epigrafe": "quell'ombre,",
+          "testo_verso": "quell’ombre,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "mise...",
+          "testo_verso": "mise,"
+        }
+      ]
+    }
+  ]
+}

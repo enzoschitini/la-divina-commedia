@@ -226,6 +226,51 @@ window.ELENCO_CANTI = [
   "titolo": "La vana gloria"
  },
  {
+  "key": "purgatorio-12",
+  "file": "dati/purgatorio-12.js",
+  "titolo": "La superbia calpestata"
+ },
+ {
+  "key": "purgatorio-13",
+  "file": "dati/purgatorio-13.js",
+  "titolo": "Gli occhi cuciti"
+ },
+ {
+  "key": "purgatorio-14",
+  "file": "dati/purgatorio-14.js",
+  "titolo": "Il pianto di Guido del Duca"
+ },
+ {
+  "key": "purgatorio-15",
+  "file": "dati/purgatorio-15.js",
+  "titolo": "Il bene condiviso"
+ },
+ {
+  "key": "purgatorio-16",
+  "file": "dati/purgatorio-16.js",
+  "titolo": "Marco Lombardo"
+ },
+ {
+  "key": "purgatorio-17",
+  "file": "dati/purgatorio-17.js",
+  "titolo": "L'amore seme di tutto"
+ },
+ {
+  "key": "purgatorio-18",
+  "file": "dati/purgatorio-18.js",
+  "titolo": "La corsa degli accidiosi"
+ },
+ {
+  "key": "purgatorio-19",
+  "file": "dati/purgatorio-19.js",
+  "titolo": "La femmina balba"
+ },
+ {
+  "key": "purgatorio-20",
+  "file": "dati/purgatorio-20.js",
+  "titolo": "La mala pianta"
+ },
+ {
   "key": "paradiso-1",
   "file": "dati/paradiso-01.js",
   "titolo": "Trasumanar"

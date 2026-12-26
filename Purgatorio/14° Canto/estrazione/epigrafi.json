@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "E io: \"Per mezza Toscana si spazia",
+        "un fiumicel che nasce in Falterona,",
+        "e cento miglia di corso nol sazia...\""
+      ],
+      "testo": "E io: \"Per mezza Toscana si spazia\nun fiumicel che nasce in Falterona,\ne cento miglia di corso nol sazia...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 16,
+        "a": 18
+      },
+      "terzina": 6,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 16,
+          "tipo": "replace",
+          "epigrafe": "\"Per",
+          "testo_verso": "«Per"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "sazia...\"",
+          "testo_verso": "sazia."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Io veggio tuo nepote che diventa",
+        "cacciator di quei lupi in su la riva",
+        "del fiero fiume, e tutti li sgomenta...\""
+      ],
+      "testo": "\"...Io veggio tuo nepote che diventa\ncacciator di quei lupi in su la riva\ndel fiero fiume, e tutti li sgomenta...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 58,
+        "a": 60
+      },
+      "terzina": 20,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 58,
+          "tipo": "replace",
+          "epigrafe": "\"...Io",
+          "testo_verso": "Io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 60,
+          "tipo": "replace",
+          "epigrafe": "sgomenta...\"",
+          "testo_verso": "sgomenta."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Ma va via, Tosco, omai; ch'or mi diletta",
+        "troppo di pianger più che di parlare,",
+        "sì m'ha nostra ragion la mente stretta\"..."
+      ],
+      "testo": "\"...Ma va via, Tosco, omai; ch'or mi diletta\ntroppo di pianger più che di parlare,\nsì m'ha nostra ragion la mente stretta\"...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 124,
+        "a": 126
+      },
+      "terzina": 42,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 124,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 124,
+          "tipo": "replace",
+          "epigrafe": "ch'or",
+          "testo_verso": "ch’or"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "m'ha",
+          "testo_verso": "m’ha"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "stretta\"...",
+          "testo_verso": "stretta»."
+        }
+      ]
+    }
+  ]
+}

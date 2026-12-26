@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Maladetta sie tu, antica lupa,",
+        "che più di tutte l'altre bestie hai preda",
+        "per la tua fame sanza fine cupa! ..."
+      ],
+      "testo": "Maladetta sie tu, antica lupa,\nche più di tutte l'altre bestie hai preda\nper la tua fame sanza fine cupa! ...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 10,
+        "a": 12
+      },
+      "terzina": 4,
+      "verifica": {
+        "similarita": 0.97,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 11,
+          "tipo": "replace",
+          "epigrafe": "di",
+          "testo_verso": "che"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 11,
+          "tipo": "replace",
+          "epigrafe": "l'altre",
+          "testo_verso": "l’altre"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "delete",
+          "epigrafe": "...",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Chiamato fui di là Ugo Ciappetta;",
+        "di me son nati i Filippi e i Luigi",
+        "per cui novellamente Francia è retta...\""
+      ],
+      "testo": "\"...Chiamato fui di là Ugo Ciappetta;\ndi me son nati i Filippi e i Luigi\nper cui novellamente Francia è retta...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "\"...Chiamato",
+          "testo_verso": "Chiamato"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "insert",
+          "epigrafe": "",
+          "testo_verso": "è"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "è retta...\"",
+          "testo_verso": "retta."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "No' istavamo immobili e sospesi",
+        "come i pastor che prima udir quel canto,",
+        "fin che 'l tremar cessò ed el compiési..."
+      ],
+      "testo": "No' istavamo immobili e sospesi\ncome i pastor che prima udir quel canto,\nfin che 'l tremar cessò ed el compiési...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "No'",
+          "testo_verso": "No’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "compiési...",
+          "testo_verso": "compiési."
+        }
+      ]
+    }
+  ]
+}
