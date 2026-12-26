@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Poi piovve dentro a l'alta fantasia",
+        "un crucifisso, dispettoso e fero",
+        "ne la sua vista, e cotal si moria..."
+      ],
+      "testo": "Poi piovve dentro a l'alta fantasia\nun crucifisso, dispettoso e fero\nne la sua vista, e cotal si moria...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 25,
+        "a": 27
+      },
+      "terzina": 9,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 25,
+          "tipo": "replace",
+          "epigrafe": "l'alta",
+          "testo_verso": "l’alta"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "crucifisso,",
+          "testo_verso": "crucifisso"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 27,
+          "tipo": "replace",
+          "epigrafe": "moria...",
+          "testo_verso": "morìa;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Noi eravam dove più non saliva",
+        "la scala sù, ed eravamo affissi,",
+        "pur come nave ch'a la piaggia arriva..."
+      ],
+      "testo": "Noi eravam dove più non saliva\nla scala sù, ed eravamo affissi,\npur come nave ch'a la piaggia arriva...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 76,
+        "a": 78
+      },
+      "terzina": 26,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 78,
+          "tipo": "replace",
+          "epigrafe": "ch'a",
+          "testo_verso": "ch’a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 78,
+          "tipo": "replace",
+          "epigrafe": "arriva...",
+          "testo_verso": "arriva."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Quindi comprender puoi ch'esser convene",
+        "amor sementa in voi d'ogne virtute",
+        "e d'ogne operazion che mera pene...\""
+      ],
+      "testo": "\"...Quindi comprender puoi ch'esser convene\namor sementa in voi d'ogne virtute\ne d'ogne operazion che mera pene...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 0.983,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "\"...Quindi",
+          "testo_verso": "Quinci"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "ch'esser",
+          "testo_verso": "ch’esser"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "d'ogne",
+          "testo_verso": "d’ogne"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "d'ogne",
+          "testo_verso": "d’ogne"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "mera pene...\"",
+          "testo_verso": "merta pene."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 50,
+      "testo": "Al v. 3 talpe è sing. arcaico per «talpa».",
+      "riferimento_nel_testo": "v. 3",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        3
+      ],
+      "versi": [
+        3
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 51,
+      "testo": "L'imagine del v. 7 indica la facoltà dell'immaginazione, proprio come l'imaginativa del v. 13 e la fantasia del v. 25. Tale concezione è tratta dalla filosofia scolastica, in particolare da san Tommaso (Summa Theologiae, I, qq. 12 e 78).",
+      "riferimento_nel_testo": "v. 7",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        7
+      ],
+      "versi": [
+        7
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 52,
+      "testo": "L'esempio di Progne che, per vendicarsi del marito Tereo che aveva violentato la sorella Filomela, uccise il figlioletto Iti e ne imbandì le carni al padre, è lo stesso citato nel Canto IX, 13-15. Secondo il mito Progne fu mutata in rondine e Filomela in usignolo, ma in entrambi i passi Dante sembra affermare il contrario (Progne sarebbe stata trasformata in usignolo), anche perché le fonti a lui note (Ovidio, Virgilio...) non sono chiare.",
+      "riferimento_nel_testo": null,
+      "tipo_riferimento": "assente",
+      "riferimenti": [],
+      "versi": []
+    },
+    {
+      "n": 4,
+      "riga_fonte": 53,
+      "testo": "Aman (vv. 25-30) era il ministro del re persiano Assuero, da identificare con Serse I, che essendo adirato contro Mardocheo, zio della regina Ester, volle crocifiggerlo; Ester rivelò i suoi piani al re e questi fece crocifiggere a sua volta Aman. L'episodio è tratto da Est., III-VII, dove tuttavia il re non è definito grande, né Mardocheo giusto, né l'atteggiamento di Aman è dispettoso e fero una volta posto in croce (forse Dante si rifà a un testo diverso dalla Vulgata).",
+      "riferimento_nel_testo": "vv. 25-30",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 25,
+          "a": 30
+        }
+      ],
+      "versi": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 54,
+      "testo": "Il verbo lutto (v. 38) vuol dire «piangere», «essere in lutto», pur non essendo di uso frequente.",
+      "riferimento_nel_testo": "v. 38",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        38
+      ],
+      "versi": [
+        38
+      ]
+    },
+    {
+      "n": 6,
+      "riga_fonte": 55,
+      "testo": "La rima del v. 55, ne la, è composta (cfr. Inf., VII, 28).",
+      "riferimento_nel_testo": "v. 55",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        55
+      ],
+      "versi": [
+        55
+      ]
+    },
+    {
+      "n": 7,
+      "riga_fonte": 56,
+      "testo": "Al v. 58 sego vuol dire «con se stesso» (da seco).",
+      "riferimento_nel_testo": "v. 58",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        58
+      ],
+      "versi": [
+        58
+      ]
+    },
+    {
+      "n": 8,
+      "riga_fonte": 57,
+      "testo": "I vv. 68-69 citano la settima beatitudine evangelica, Beati pacifici, quoniam filii Dei vocabuntur («Beati i mansueti, perché saranno chiamati figli di Dio»); Dante modifica la seconda parte introducendo la distinzione tra ira buona e cattiva, che trae da san Tommaso (Summa Theol., II-IIaa, q. 168).",
+      "riferimento_nel_testo": "vv. 68-69",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 68,
+          "a": 69
+        }
+      ],
+      "versi": [
+        68,
+        69
+      ]
+    },
+    {
+      "n": 9,
+      "riga_fonte": 58,
+      "testo": "Il primo ben citato al v. 97 è Dio, mentre i secondi (v. 98) sono i beni terreni.",
+      "riferimento_nel_testo": "v. 97",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        97
+      ],
+      "versi": [
+        97
+      ]
+    }
+  ]
+}

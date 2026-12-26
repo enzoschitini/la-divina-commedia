@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      385,
+      409
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2906461.jpg",
+      "didascalia": "S. Dalì, Gli invidiosi della II Cornice",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dali-gli-invidiosi-della-ii-cornice.jpg",
+        "width": 245,
+        "height": 333,
+        "size_bytes": 13629,
+        "sha256": "82e1e4ac9cad83606fe88492f14f2b2982139120ce48e5aa3c6b47d754bfd147",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2591555.jpg?207",
+      "didascalia": "La sorgente dell'Arno, sul Falterona",
+      "alt": "Picture",
+      "sezione": "Corruzione degli abitanti di Valdarno (22-54)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        394
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Corruzione degli abitanti di Valdarno"
+      },
+      "sezione_pagina": "Corruzione degli abitanti di Valdarno",
+      "aggiunti": {
+        "file": "02_la-sorgente-dell-arno-sul-falterona.jpg",
+        "width": 207,
+        "height": 276,
+        "size_bytes": 21041,
+        "sha256": "d63a28e3a01e81f26660966f8f4073611d483b2aaeed97b149bd79c46675a057",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6406067.jpg?273",
+      "didascalia": "Una mappa medievale di Firenze",
+      "alt": "Picture",
+      "sezione": "Profezia su Fulcieri da Calboli (55-72)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        395,
+        399
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Profezia su Fulcieri da Calboli"
+      },
+      "sezione_pagina": "Profezia su Fulcieri da Calboli",
+      "aggiunti": {
+        "file": "03_una-mappa-medievale-di-firenze.jpg",
+        "width": 273,
+        "height": 228,
+        "size_bytes": 26237,
+        "sha256": "8288e3de56453434ff0e50af13313a85fe308d4761f60f3af02a3df42f3a1c52",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1462579.jpg",
+      "didascalia": "Immagine medievale di Bologna",
+      "alt": "Picture",
+      "sezione": "Corruzione morale della Romagna (97-126)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        400,
+        404
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Corruzione morale della Romagna"
+      },
+      "sezione_pagina": "Corruzione morale della Romagna",
+      "aggiunti": {
+        "file": "04_immagine-medievale-di-bologna.jpg",
+        "width": 250,
+        "height": 129,
+        "size_bytes": 27744,
+        "sha256": "c70d10d13125e8f8b1b12ecf9cbd0f3110973280851a96d99a5275c9a17a4c57",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8544069.jpg?231",
+      "didascalia": "Mercurio e Erse (vaso del IV sec. a.C.)",
+      "alt": "Picture",
+      "sezione": "Esempi di invidia punita. Ammonimento di Virgilio (127-151)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        405,
+        409
+      ],
+      "riga_didascalia_nel_testo": 53,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Esempi di invidia punita. Ammonimento di Virgilio"
+      },
+      "sezione_pagina": "Esempi di invidia punita. Ammonimento di Virgilio",
+      "aggiunti": {
+        "file": "05_mercurio-erse-vaso-del-iv-sec.jpg",
+        "width": 231,
+        "height": 210,
+        "size_bytes": 11060,
+        "sha256": "148e5ed518969e955ddb867280dc018579decb3a6d271c269a402ec8dfe362e8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

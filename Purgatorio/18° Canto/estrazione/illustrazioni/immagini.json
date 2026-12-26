@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      363,
+      377
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309454188.jpg",
+      "didascalia": "G. Doré, Gli accidiosi",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        363,
+        367
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-gli-accidiosi.jpg",
+        "width": 249,
+        "height": 339,
+        "size_bytes": 56229,
+        "sha256": "6f4d5421f3abdbdabaa79c8f6ae1ded246f9fca95ad8976e2e18f34853d514e5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1180476.jpg?186",
+      "didascalia": "Busto di G. Giulio Cesare",
+      "alt": "Picture",
+      "sezione": "Sonnolenza di Dante. Esempi di sollecitudine (76-105)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        368,
+        372
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Sonnolenza di Dante. Esempi di sollecitudine"
+      },
+      "sezione_pagina": "Sonnolenza di Dante. Esempi di sollecitudine",
+      "aggiunti": {
+        "file": "02_busto-di-giulio-cesare.jpg",
+        "width": 184,
+        "height": 270,
+        "size_bytes": 10403,
+        "sha256": "7d1a5d235113740568a2b6f83d80e035d6e63c2286524b3bac0382014d685672",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7525088.jpg",
+      "didascalia": "Basilica di S. Zeno (Verona)",
+      "alt": "Picture",
+      "sezione": "L'abate di San Zeno (106-129)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        373,
+        377
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "L'abate di San Zeno"
+      },
+      "sezione_pagina": "L'abate di San Zeno",
+      "aggiunti": {
+        "file": "03_basilica-di-zeno-verona.jpg",
+        "width": 250,
+        "height": 165,
+        "size_bytes": 22922,
+        "sha256": "83f7aafa62cc977323bca4f21a8837150a4cbf4239edc020e00253af3ff14694",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

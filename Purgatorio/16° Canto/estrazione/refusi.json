@@ -1,0 +1,292 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 29,
+      "colonna": 532,
+      "sezione": "Incontro con Marco Lombardo",
+      "categoria": "sospetto_refuso",
+      "originale": "mortale",
+      "contesto": " Purgatorio col proprio corpo mortale dopo aver attraversato l'Infe",
+      "correzione_suggerita": "morale",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 2,
+      "riga_fonte": 58,
+      "colonna": 986,
+      "sezione": "I tre vecchi, simbolo di antica virtù",
+      "categoria": "sospetto_refuso",
+      "originale": "pocihé",
+      "contesto": "uzzica per fargli dire altro, pocihé il poeta parla toscano e affe",
+      "correzione_suggerita": "poiché",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 3,
+      "riga_fonte": 58,
+      "colonna": 1057,
+      "sezione": "I tre vecchi, simbolo di antica virtù",
+      "categoria": "sospetto_refuso",
+      "originale": "saprebbe",
+      "contesto": "i non conoscere Gherardo. Non saprebbe indicarlo con altro soprannom",
+      "correzione_suggerita": "sarebbe",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 4,
+      "riga_fonte": 278,
+      "colonna": 238,
+      "sezione": "Parafrasi",
+      "categoria": "sospetto_refuso",
+      "originale": "poterli",
+      "contesto": "itò gli occhi al punto da non poterli tenere aperti; allora la mia ",
+      "correzione_suggerita": "poteri",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 272,
+      "dettaglio": "verso 144 (fine terzina 48) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 28,
+      "dettaglio": "Incontro con Marco Lombardo (25-51)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 398,
+      "dettaglio": "'XIV' -> Purgatorio XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 401,
+      "dettaglio": "'Canto VI' -> Purgatorio VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 402,
+      "dettaglio": "'Canto XIX' -> Paradiso XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 406,
+      "dettaglio": "'I' -> Purgatorio I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 407,
+      "dettaglio": "'II' -> Purgatorio II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 408,
+      "dettaglio": "'III' -> Purgatorio III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 409,
+      "dettaglio": "'IV' -> Purgatorio IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 410,
+      "dettaglio": "'V' -> Purgatorio V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 411,
+      "dettaglio": "'VI' -> Purgatorio VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 412,
+      "dettaglio": "'VII' -> Purgatorio VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 413,
+      "dettaglio": "'VIII' -> Purgatorio VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 414,
+      "dettaglio": "'IX' -> Purgatorio IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 415,
+      "dettaglio": "'X' -> Purgatorio X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 416,
+      "dettaglio": "'XI' -> Purgatorio XI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 417,
+      "dettaglio": "'XII' -> Purgatorio XII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 418,
+      "dettaglio": "'XIII' -> Purgatorio XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 419,
+      "dettaglio": "'XV' -> Purgatorio XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 420,
+      "dettaglio": "'XVII' -> Purgatorio XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 421,
+      "dettaglio": "'XVIII' -> Purgatorio XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 422,
+      "dettaglio": "'XIX -' -> Purgatorio XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 423,
+      "dettaglio": "'XX' -> Purgatorio XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 424,
+      "dettaglio": "'XXI' -> Purgatorio XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 425,
+      "dettaglio": "'XXII' -> Purgatorio XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 426,
+      "dettaglio": "'XXIII' -> Purgatorio XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 427,
+      "dettaglio": "'XXIV' -> Purgatorio XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 428,
+      "dettaglio": "'XXV' -> Purgatorio XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 429,
+      "dettaglio": "'XXVI' -> Purgatorio XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 430,
+      "dettaglio": "'XXVII' -> Purgatorio XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 431,
+      "dettaglio": "'XXVIII' -> Purgatorio XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 432,
+      "dettaglio": "'XXIX' -> Purgatorio XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 433,
+      "dettaglio": "'XXX' -> Purgatorio XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 434,
+      "dettaglio": "'XXXI' -> Purgatorio XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 435,
+      "dettaglio": "'XXXII' -> Purgatorio XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 436,
+      "dettaglio": "'XXXIII' -> Purgatorio XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'l'Agnel' contro Testo (v. 18) 'l’Agnel'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'leva...' contro Testo (v. 18) 'leva.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"Lombardo' contro Testo (v. 46) '«Lombardo'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe 'fu'' contro Testo (v. 46) 'fu’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'l'arco...\"' contro Testo (v. 48) 'l’arco.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '\"...Le' contro Testo (v. 97) 'Le'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 98) '’l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'l'unghie fesse...\"' contro Testo (v. 99) 'l’unghie fesse;'"
+    },
+    {
+      "tipo": "nota_senza_riferimento_ai_versi",
+      "riga_fonte": 70,
+      "dettaglio": "nessun 'v./vv. N' né '(N)' trovato"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

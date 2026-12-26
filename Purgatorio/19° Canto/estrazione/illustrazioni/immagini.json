@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      362,
+      386
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4271748.jpg?234",
+      "didascalia": "Amos Nattini, Gli avari e i prodighi",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        362,
+        366
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_amos-nattini-gli-avari-prodighi.jpg",
+        "width": 234,
+        "height": 332,
+        "size_bytes": 24580,
+        "sha256": "8978c7b3b6d020b6fd8f34ce3ef785f557a4facea03408dfbf0d51c1b7109624",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/513854.jpg?169",
+      "didascalia": "S. Dalì, La femmina balba",
+      "alt": "Picture",
+      "sezione": "Il sogno di Dante: la femmina balba (1-33)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        367,
+        371
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Il sogno di Dante: la femmina balba"
+      },
+      "sezione_pagina": "Il sogno di Dante: la femmina balba",
+      "aggiunti": {
+        "file": "02_dali-la-femmina-balba.jpg",
+        "width": 169,
+        "height": 232,
+        "size_bytes": 5239,
+        "sha256": "b196cee08a3be64afab2d7cf0a0b5af06f0b6ee665bab1bd30929ab7fd24c296",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309454314.jpg",
+      "didascalia": "G. Dorè, L'angelo della sollecitudine",
+      "alt": "Picture",
+      "sezione": "L'angelo della sollecitudine (34-51)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        372,
+        376
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "L'angelo della sollecitudine"
+      },
+      "sezione_pagina": "L'angelo della sollecitudine",
+      "aggiunti": {
+        "file": "03_dore-angelo-della-sollecitudine.jpg",
+        "width": 213,
+        "height": 292,
+        "size_bytes": 36723,
+        "sha256": "85987c4732068eaf51a421180ae8e9559eb55770708f33c085feb1dc5e60a566",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309454350.jpg",
+      "didascalia": "G. Doré, Avari e prodighi",
+      "alt": "Picture",
+      "sezione": "Gli avari e i prodighi. Incontro con papa Adriano V (70-114)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        377,
+        381
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Gli avari e i prodighi. Incontro con papa Adriano V"
+      },
+      "sezione_pagina": "Gli avari e i prodighi. Incontro con papa Adriano V",
+      "aggiunti": {
+        "file": "04_dore-avari-prodighi.jpg",
+        "width": 220,
+        "height": 261,
+        "size_bytes": 40749,
+        "sha256": "3f6c684270e8e0e21bb03726d613c33f13ae5f9e8e2532768fff05a3191412f4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4098431.jpg?134",
+      "didascalia": "Papa Adriano V",
+      "alt": "Picture",
+      "sezione": "Adriano spiega la pena degli avari. Le sue ultime parole (115-145)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        382,
+        386
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Adriano spiega la pena degli avari. Le sue ultime parole"
+      },
+      "sezione_pagina": "Adriano spiega la pena degli avari. Le sue ultime parole",
+      "aggiunti": {
+        "file": "05_papa-adriano.jpg",
+        "width": 133,
+        "height": 196,
+        "size_bytes": 15328,
+        "sha256": "4fbd1fe2b52765dc3de9e793cf3f23ec4539d3a545a76be7201ec94dd550d270",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

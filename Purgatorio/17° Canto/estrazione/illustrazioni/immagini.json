@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      343,
+      357
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7129639.jpg?281",
+      "didascalia": "Struttura morale del Purgatorio",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        343,
+        347
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_struttura-morale-del-purgatorio.jpg",
+        "width": 280,
+        "height": 308,
+        "size_bytes": 15168,
+        "sha256": "6457fd613de5a512fece3197a1d6e7317d5a4d5f39e44f69f09cb680b1f57e62",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9631265.jpg",
+      "didascalia": "P. P. Rubens, Progne e Tereo",
+      "alt": "Picture",
+      "sezione": "Uscita dal fumo della III Cornice. Esempi di ira punita (1-39)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        348,
+        352
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Uscita dal fumo della III Cornice. Esempi di ira punita"
+      },
+      "sezione_pagina": "Uscita dal fumo della III Cornice. Esempi di ira punita",
+      "aggiunti": {
+        "file": "02_rubens-progne-tereo.jpg",
+        "width": 250,
+        "height": 193,
+        "size_bytes": 23164,
+        "sha256": "146a33e038ab988f3adee9c8d2e420e9c16a04d85ca10ded9c69bd9024fe8796",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3086673.jpg?248",
+      "didascalia": "Fra Bartolomeo, S. Tommaso d'Aquino",
+      "alt": "Picture",
+      "sezione": "Ordinamento morale del Purgatorio (91-139)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        353,
+        357
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Ordinamento morale del Purgatorio"
+      },
+      "sezione_pagina": "Ordinamento morale del Purgatorio",
+      "aggiunti": {
+        "file": "03_fra-bartolomeo-tommaso-aquino.jpg",
+        "width": 248,
+        "height": 331,
+        "size_bytes": 70128,
+        "sha256": "a3734cf2a164cb6bc04886a686220dd0ff16c52745c0845f825af7ebdbf931bd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

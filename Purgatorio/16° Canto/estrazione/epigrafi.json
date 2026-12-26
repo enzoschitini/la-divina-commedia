@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Io sentia voci, e ciascuna pareva",
+        "pregar per pace e per misericordia",
+        "l'Agnel di Dio che le peccata leva..."
+      ],
+      "testo": "Io sentia voci, e ciascuna pareva\npregar per pace e per misericordia\nl'Agnel di Dio che le peccata leva...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 16,
+        "a": 18
+      },
+      "terzina": 6,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "l'Agnel",
+          "testo_verso": "l’Agnel"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "leva...",
+          "testo_verso": "leva."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"Lombardo fui, e fu' chiamato Marco;",
+        "del mondo seppi, e quel valore amai",
+        "al quale ha or ciascun disteso l'arco...\""
+      ],
+      "testo": "\"Lombardo fui, e fu' chiamato Marco;\ndel mondo seppi, e quel valore amai\nal quale ha or ciascun disteso l'arco...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 46,
+        "a": 48
+      },
+      "terzina": 16,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "\"Lombardo",
+          "testo_verso": "«Lombardo"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "fu'",
+          "testo_verso": "fu’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 48,
+          "tipo": "replace",
+          "epigrafe": "l'arco...\"",
+          "testo_verso": "l’arco."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Le leggi son, ma chi pon mano ad esse?",
+        "Nullo, però che 'l pastor che procede,",
+        "rugumar può, ma non ha l'unghie fesse...\""
+      ],
+      "testo": "\"...Le leggi son, ma chi pon mano ad esse?\nNullo, però che 'l pastor che procede,\nrugumar può, ma non ha l'unghie fesse...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 97,
+          "tipo": "replace",
+          "epigrafe": "\"...Le",
+          "testo_verso": "Le"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 98,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "’l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "l'unghie fesse...\"",
+          "testo_verso": "l’unghie fesse;"
+        }
+      ]
+    }
+  ]
+}

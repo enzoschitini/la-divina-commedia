@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      373,
+      387
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309453937.jpg",
+      "didascalia": "G. Doré, Marco Lombardo",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        373,
+        377
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-marco-lombardo.jpg",
+        "width": 261,
+        "height": 338,
+        "size_bytes": 56763,
+        "sha256": "d7085d9fc93e3f4a9f570326b8bfd87705c742170fb2f587f63264b9534cac2b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1089971.jpg?163",
+      "didascalia": "S. Dalì, Gli iracondi",
+      "alt": "Picture",
+      "sezione": "Il fumo della III Cornice. Preghiera degli iracondi (1-24)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        378,
+        382
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Il fumo della III Cornice. Preghiera degli iracondi"
+      },
+      "sezione_pagina": "Il fumo della III Cornice. Preghiera degli iracondi",
+      "aggiunti": {
+        "file": "02_dali-gli-iracondi.jpg",
+        "width": 162,
+        "height": 237,
+        "size_bytes": 4785,
+        "sha256": "ebfc27cca4f8d3959ff751a1d1a78bca9efe4486a5d2bfe593bbd16e8c9c288a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309453994.jpg",
+      "didascalia": "G. Doré, Uscita dalla III Cornice",
+      "alt": "Picture",
+      "sezione": "I tre vecchi, simbolo di antica virtù (115-145)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        383,
+        387
+      ],
+      "riga_didascalia_nel_testo": 56,
+      "episodio": {
+        "indice": 5,
+        "titolo": "I tre vecchi, simbolo di antica virtù"
+      },
+      "sezione_pagina": "I tre vecchi, simbolo di antica virtù",
+      "aggiunti": {
+        "file": "03_dore-uscita-dalla-iii-cornice.jpg",
+        "width": 227,
+        "height": 280,
+        "size_bytes": 38244,
+        "sha256": "6bbe0f32bf0d7b481f852a8c510c83e5b59d3769f4f34099f34af1a48038989f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

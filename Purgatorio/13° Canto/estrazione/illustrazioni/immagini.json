@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      391,
+      410
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309453511.jpg",
+      "didascalia": "G. Doré, Sapìa senese",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        391,
+        395
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-sapia-senese.jpg",
+        "width": 257,
+        "height": 338,
+        "size_bytes": 54583,
+        "sha256": "60dd0261c49e0d02477b1dee7605555f4dcdbf300f61d0dcd6884c38c2c098fc",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9757291.jpg?203",
+      "didascalia": "Giotto, le nozze di Cana (Scrovegni)",
+      "alt": "Picture",
+      "sezione": "Esempi di carità (22-42)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        396,
+        400
+      ],
+      "riga_didascalia_nel_testo": 29,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Esempi di carità"
+      },
+      "sezione_pagina": "Esempi di carità",
+      "aggiunti": {
+        "file": "02_giotto-le-nozze-di-cana-scrovegni.jpg",
+        "width": 202,
+        "height": 190,
+        "size_bytes": 13586,
+        "sha256": "ee640fe21e63189c84289b7c2b5ca3dc2fc56c66517d7f74a1a35ec9afdbd68c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309453556.jpg",
+      "didascalia": "G. Doré, Gli invidiosi",
+      "alt": "Picture",
+      "sezione": "Incontro con gli invidiosi (43-72)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        401,
+        405
+      ],
+      "riga_didascalia_nel_testo": 35,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Incontro con gli invidiosi"
+      },
+      "sezione_pagina": "Incontro con gli invidiosi",
+      "aggiunti": {
+        "file": "03_dore-gli-invidiosi.jpg",
+        "width": 183,
+        "height": 212,
+        "size_bytes": 25237,
+        "sha256": "ae83530d72fb508ed9befaa39f9e05ca64bdec531c8aa1bbafd20a74882ef419",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304353440.jpg",
+      "didascalia": "Un'immagine di Siena",
+      "alt": "Picture",
+      "sezione": "Incontro con Sapìa (100-132)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        406,
+        410
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Incontro con Sapìa"
+      },
+      "sezione_pagina": "Incontro con Sapìa",
+      "aggiunti": {
+        "file": "04_un-immagine-di-siena.jpg",
+        "width": 230,
+        "height": 246,
+        "size_bytes": 42708,
+        "sha256": "8f10905e1d4ae1e2ba28707ea283d4edb826a5b69babafd6d3f3bc802be4b2ec",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

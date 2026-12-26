@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      374,
+      393
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309454445.jpg",
+      "didascalia": "G. Doré, Avari e prodighi",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        374,
+        378
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-avari-prodighi.jpg",
+        "width": 268,
+        "height": 347,
+        "size_bytes": 62589,
+        "sha256": "d6473514b285c47a064f22e13ba43d4c299eec9ca0ab86269a21f7edf45c5c4a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5209611.jpg?226",
+      "didascalia": "Giotto, Natività (Cappella Scrovegni)",
+      "alt": "Picture",
+      "sezione": "Maledizione contro l'avarizia. Esempi di liberalità (1-33)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        379,
+        383
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Maledizione contro l'avarizia. Esempi di liberalità"
+      },
+      "sezione_pagina": "Maledizione contro l'avarizia. Esempi di liberalità",
+      "aggiunti": {
+        "file": "02_giotto-nativita-cappella-scrovegni.jpg",
+        "width": 225,
+        "height": 228,
+        "size_bytes": 20719,
+        "sha256": "bafdc20dc09a51e4f5d480e7b01ec89728aa62a0d53ef7bd0cc6e569a850751b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4557986.jpg",
+      "didascalia": "Ugo Capeto (ritr. XIX sec.)",
+      "alt": "Picture",
+      "sezione": "Colloquio con Ugo Capeto (34-96)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        384,
+        388
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Colloquio con Ugo Capeto"
+      },
+      "sezione_pagina": "Colloquio con Ugo Capeto",
+      "aggiunti": {
+        "file": "03_ugo-capeto-ritr-xix-sec.jpg",
+        "width": 200,
+        "height": 248,
+        "size_bytes": 10111,
+        "sha256": "3bd5b2f8b014d7d61b731521fae1ebc982882d975aa92b787d7dcaae0931a00a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/388660.jpg?166",
+      "didascalia": "Busto di Crasso (Louvre)",
+      "alt": "Picture",
+      "sezione": "Esempi di avarizia punita (97-123)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        389,
+        393
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Esempi di avarizia punita"
+      },
+      "sezione_pagina": "Esempi di avarizia punita",
+      "aggiunti": {
+        "file": "04_busto-di-crasso-louvre.jpg",
+        "width": 166,
+        "height": 269,
+        "size_bytes": 12326,
+        "sha256": "974990b0e854ed12b13ba6c8db54288f6cd7d0707ecf3af985a1c52eb3de8c98",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

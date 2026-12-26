@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      357,
+      371
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309453814.jpg",
+      "didascalia": "G. Doré, Martirio di S. Stefano",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        357,
+        361
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-martirio-di-stefano.jpg",
+        "width": 237,
+        "height": 327,
+        "size_bytes": 67226,
+        "sha256": "f7bf07fc15d4a2e06676f55352d2662531bec4d334d82a79e5250cabe0477cb2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8178143.jpg?205",
+      "didascalia": "S. Dalì, L'angelo della misericordia",
+      "alt": "Picture",
+      "sezione": "L'angelo della misericordia (1-39)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        362,
+        366
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "L'angelo della misericordia"
+      },
+      "sezione_pagina": "L'angelo della misericordia",
+      "aggiunti": {
+        "file": "02_dali-angelo-della-misericordia.jpg",
+        "width": 205,
+        "height": 328,
+        "size_bytes": 9183,
+        "sha256": "786370c1538c8b6b6a33556a05d580c648f9568e9d286f97e15b0758bb0c5f01",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7919139.jpg?181",
+      "didascalia": "Giotto, S. Stefano protomartire",
+      "alt": "Picture",
+      "sezione": "Esempi di mansuetudine: Maria, Pisistrato, S. Stefano (82-114)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        367,
+        371
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Esempi di mansuetudine: Maria, Pisistrato, S. Stefano"
+      },
+      "sezione_pagina": "Esempi di mansuetudine: Maria, Pisistrato, S. Stefano",
+      "aggiunti": {
+        "file": "03_giotto-stefano-protomartire.jpg",
+        "width": 181,
+        "height": 285,
+        "size_bytes": 19662,
+        "sha256": "f574ca49e7936acadc74f57091c3f1881d88ddcd48e6fcf16deb880e7495e646",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

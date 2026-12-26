@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      357,
+      381
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3995007.jpg?337",
+      "didascalia": "A. Bloemart, Niobe e i suoi figli (1591)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        357,
+        361
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_bloemart-niobe-suoi-figli-1591.jpg",
+        "width": 335,
+        "height": 275,
+        "size_bytes": 33313,
+        "sha256": "445a38f407eb30c5c197bd72aaf020723c6443d75a904f3855aef07e39f1df88",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309453203.jpg",
+      "didascalia": "G. Doré, Aracne",
+      "alt": "Picture",
+      "sezione": "Esempi di superbia punita (25-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        362,
+        366
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Esempi di superbia punita"
+      },
+      "sezione_pagina": "Esempi di superbia punita",
+      "aggiunti": {
+        "file": "02_dore-aracne.jpg",
+        "width": 242,
+        "height": 258,
+        "size_bytes": 39942,
+        "sha256": "f8dca0ae884e6da25065192775b79e7565e3bae9faa3618572dfe63e25439f57",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3376075.jpg?214",
+      "didascalia": "G. Doré, Lucifero cacciato dal Cielo",
+      "alt": "Picture",
+      "sezione": "Ammonimento agli uomini (64-72)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        367,
+        371
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Ammonimento agli uomini"
+      },
+      "sezione_pagina": "Ammonimento agli uomini",
+      "aggiunti": {
+        "file": "03_dore-lucifero-cacciato-dal-cielo.jpg",
+        "width": 214,
+        "height": 264,
+        "size_bytes": 11988,
+        "sha256": "0a6f61188429d28e6bdcbe7fdb1ed15e334236001faf7bd99646c9c70cc32fc1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8993089.jpg",
+      "didascalia": "San Miniato al Monte (Firenze)",
+      "alt": "Picture",
+      "sezione": "Salita alla II Cornice (100-136)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        372,
+        376
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Salita alla II Cornice"
+      },
+      "sezione_pagina": "Salita alla II Cornice",
+      "aggiunti": {
+        "file": "04_san-miniato-al-monte-firenze.jpg",
+        "width": 250,
+        "height": 187,
+        "size_bytes": 24886,
+        "sha256": "be87ae8c0fd80c14d290cb4ec867c157a98b819bf58e7087acd1cb05cbaf588c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9976414.jpg",
+      "didascalia": "W. Blake, Gli esempi della I Cornice",
+      "alt": "Picture",
+      "sezione": "La concezione dell'arte nel Purgatorio.",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        377,
+        381
+      ],
+      "riga_didascalia_nel_testo": 57,
+      "episodio": null,
+      "sezione_pagina": "La concezione dell'arte nel Purgatorio.",
+      "aggiunti": {
+        "file": "05_blake-gli-esempi-della-cornice.jpg",
+        "width": 250,
+        "height": 353,
+        "size_bytes": 37126,
+        "sha256": "70d574abb4ae60d3799d57155ccd35e2e28c6b0ce026110a12c578beffbdae16",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
