@@ -1,0 +1,230 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 242,
+      "dettaglio": "verso 135 (fine terzina 45) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 369,
+      "dettaglio": "'VI' -> Paradiso VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 370,
+      "dettaglio": "'Canto XXII' -> Purgatorio XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 377,
+      "dettaglio": "'I' -> Purgatorio I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 378,
+      "dettaglio": "'II' -> Purgatorio II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 379,
+      "dettaglio": "'III' -> Purgatorio III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 380,
+      "dettaglio": "'IV' -> Purgatorio IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 381,
+      "dettaglio": "'V' -> Purgatorio V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 382,
+      "dettaglio": "'VI' -> Purgatorio VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 383,
+      "dettaglio": "'VII' -> Purgatorio VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 384,
+      "dettaglio": "'VIII' -> Purgatorio VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 385,
+      "dettaglio": "'IX' -> Purgatorio IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 386,
+      "dettaglio": "'X' -> Purgatorio X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 387,
+      "dettaglio": "'XI' -> Purgatorio XI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 388,
+      "dettaglio": "'XII' -> Purgatorio XII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 389,
+      "dettaglio": "'XIII' -> Purgatorio XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 390,
+      "dettaglio": "'XIV' -> Purgatorio XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 391,
+      "dettaglio": "'XV' -> Purgatorio XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 392,
+      "dettaglio": "'XVI' -> Purgatorio XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 393,
+      "dettaglio": "'XVII' -> Purgatorio XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 394,
+      "dettaglio": "'XVIII' -> Purgatorio XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 395,
+      "dettaglio": "'XIX -' -> Purgatorio XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 396,
+      "dettaglio": "'XX' -> Purgatorio XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 397,
+      "dettaglio": "'XXII' -> Purgatorio XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 398,
+      "dettaglio": "'XXIII' -> Purgatorio XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 399,
+      "dettaglio": "'XXIV' -> Purgatorio XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 400,
+      "dettaglio": "'XXV' -> Purgatorio XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 401,
+      "dettaglio": "'XXVI' -> Purgatorio XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 402,
+      "dettaglio": "'XXVII' -> Purgatorio XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 403,
+      "dettaglio": "'XXVIII' -> Purgatorio XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 404,
+      "dettaglio": "'XXIX' -> Purgatorio XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 405,
+      "dettaglio": "'XXX' -> Purgatorio XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 406,
+      "dettaglio": "'XXXI' -> Purgatorio XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 407,
+      "dettaglio": "'XXXII' -> Purgatorio XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 408,
+      "dettaglio": "'XXXIII' -> Purgatorio XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '...ci' contro Testo (v. 10) 'ci'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'un'ombra,' contro Testo (v. 10) 'un’ombra,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'pria...' contro Testo (v. 12) 'pria,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"...Stazio' contro Testo (v. 91) 'Stazio'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'soma...\"' contro Testo (v. 93) 'soma.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '\"...Questi' contro Testo (v. 124) 'Questi'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'forte' contro Testo (v. 126) 'forza'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'd'i dèi...\"' contro Testo (v. 126) 'd’i dèi.'"
+    },
+    {
+      "tipo": "nota_senza_riferimento_ai_versi",
+      "riga_fonte": 55,
+      "dettaglio": "nessun 'v./vv. N' né '(N)' trovato"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

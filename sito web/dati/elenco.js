@@ -271,6 +271,56 @@ window.ELENCO_CANTI = [
   "titolo": "La mala pianta"
  },
  {
+  "key": "purgatorio-21",
+  "file": "dati/purgatorio-21.js",
+  "titolo": "Stazio ai piedi di Virgilio"
+ },
+ {
+  "key": "purgatorio-22",
+  "file": "dati/purgatorio-22.js",
+  "titolo": "Il lume di Stazio"
+ },
+ {
+  "key": "purgatorio-23",
+  "file": "dati/purgatorio-23.js",
+  "titolo": "Forese Donati"
+ },
+ {
+  "key": "purgatorio-24",
+  "file": "dati/purgatorio-24.js",
+  "titolo": "Il dolce stil novo"
+ },
+ {
+  "key": "purgatorio-25",
+  "file": "dati/purgatorio-25.js",
+  "titolo": "Il corpo d'aria"
+ },
+ {
+  "key": "purgatorio-26",
+  "file": "dati/purgatorio-26.js",
+  "titolo": "Il miglior fabbro"
+ },
+ {
+  "key": "purgatorio-27",
+  "file": "dati/purgatorio-27.js",
+  "titolo": "Il muro di fuoco"
+ },
+ {
+  "key": "purgatorio-28",
+  "file": "dati/purgatorio-28.js",
+  "titolo": "Matelda e il Lete"
+ },
+ {
+  "key": "purgatorio-29",
+  "file": "dati/purgatorio-29.js",
+  "titolo": "Il carro e il grifone"
+ },
+ {
+  "key": "purgatorio-30",
+  "file": "dati/purgatorio-30.js",
+  "titolo": "L'apparizione di Beatrice"
+ },
+ {
   "key": "paradiso-1",
   "file": "dati/paradiso-01.js",
   "titolo": "Trasumanar"

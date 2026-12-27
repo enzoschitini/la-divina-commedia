@@ -1,0 +1,323 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 62,
+      "testo": "Al v. 6 cilestro indica il colore azzurro del cielo, che diventa bianco quando è illuminato dal sole.",
+      "riferimento_nel_testo": "v. 6",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        6
+      ],
+      "versi": [
+        6
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 63,
+      "testo": "I vv. 7-8 vogliono dire che Dante, proiettando la propria ombra sulla fiamma, la rende di un rosso più cupo, mentre essa era sbiadita dalla luce del sole; ciò induce le anime ad accorgersi che Dante è vivo.",
+      "riferimento_nel_testo": "vv. 7-8",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 7,
+          "a": 8
+        }
+      ],
+      "versi": [
+        7,
+        8
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 64,
+      "testo": "La sete citata al v. 18 è sicuramente la sete di sapere (come al v. 20), anche se alcuni commentatori hanno pensato che l'ardere della fiamma provochi nelle anime la sete come aggiunta di pena, cosa di cui non ci sono conferme.",
+      "riferimento_nel_testo": "v. 18",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        18
+      ],
+      "versi": [
+        18
+      ]
+    },
+    {
+      "n": 4,
+      "riga_fonte": 65,
+      "testo": "La similitudine ai vv. 34-36 relativa alle formiche che si toccano il muso a vicenda è tratta da Ovidio, Met., VII, 624-626, anche se si è visto un richiamo a Plinio il Vecchio (Nat. Hist., XI, 39). La schiera bruna rimanda a Aen., IV, 404 (nigrum agmen).",
+      "riferimento_nel_testo": "vv. 34-36",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 34,
+          "a": 36
+        }
+      ],
+      "versi": [
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 66,
+      "testo": "Soddoma e Gomorra sono ovviamente le due città bibliche (Gen., XVIII, 20 ss.) dedite al vizio della sodomia e per questo distrutte da Dio con una pioggia di fuoco.",
+      "riferimento_nel_testo": null,
+      "tipo_riferimento": "assente",
+      "riferimenti": [],
+      "versi": []
+    },
+    {
+      "n": 6,
+      "riga_fonte": 67,
+      "testo": "La similitudine delle gru (vv. 43-45) che si dividono in due schiere dirette ai monti Rifei, a nord, e ai deserti del sud, è ovviamente ipotetica e lo dimostra il verbo al congiuntivo (come grue ch[e]... volasser); forse Dante ha voluto sottolineare il peccato contro natura dei sodomiti, così come innaturale sarebbe il volo delle gru verso i paesi freddi.",
+      "riferimento_nel_testo": "vv. 43-45",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 43,
+          "a": 45
+        }
+      ],
+      "versi": [
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "n": 7,
+      "riga_fonte": 68,
+      "testo": "Il senso del v. 48 (e al gridar che più lor si convene) non è chiarissimo e si può forse riferire agli esempi di castità che tutti i lussuriosi gridano alternandoli al canto dell'inno Summae Deus clementiae, come descritto nel Canto XXV. I penitenti griderebbero gli esempi di lussuria punita solo quando le due schiere si incontrano, come descritto qui.",
+      "riferimento_nel_testo": "v. 48",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        48
+      ],
+      "versi": [
+        48
+      ]
+    },
+    {
+      "n": 8,
+      "riga_fonte": 69,
+      "testo": "Al v. 73 marche indica il regno del Purgatorio, come in XIX, 45.",
+      "riferimento_nel_testo": "v. 73",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        73
+      ],
+      "versi": [
+        73
+      ]
+    },
+    {
+      "n": 9,
+      "riga_fonte": 70,
+      "testo": "I vv. 76-78 alludono a un aneddoto riportato, tra gli altri da Svetonio, secondo cui Cesare venne apostrofato da un certo Ottavio con l'epiteto di",
+      "riferimento_nel_testo": "vv. 76-78",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 76,
+          "a": 78
+        }
+      ],
+      "versi": [
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "n": 10,
+      "riga_fonte": 71,
+      "testo": "«regina» per via dei rapporti che il dittatore avrebbe avuto con Nicomede, re di Bitinia (Caes., 49). Dante cita probabilmente da Uguccione da Pisa (Magnae derivationes, s.v. Triumphus) che in proposito dice: Caesari triumphanti fertur quidam dixisse... \"Aperite portas regi calvo et reginae Bitiniae\"... et alius de eodem vitio: \"Ave rex et regina!\" («Si narra che un tale disse a Cesare, al momento del trionfo: \"Aprite le porte al re calvo e alla regina di Bitinia\" e un altro sullo stesso vizio: \"Salute, re e regina!»). Dante non credeva sicuramente a questa taccia, altrimenti non avrebbe posto Cesare nel Limbo.",
+      "riferimento_nel_testo": null,
+      "tipo_riferimento": "assente",
+      "riferimenti": [],
+      "versi": []
+    },
+    {
+      "n": 11,
+      "riga_fonte": 72,
+      "testo": "Ermafrodito (v. 82) fu il mitico figlio di Mercurio e Venere, che si unì alla ninfa Salmace così strettamente da formare un solo corpo con gli attributi di entrambi i sessi (Ovidio, Met., IV, 288 ss.). Guido intende dire che il suo peccato fu di natura eterosessuale.",
+      "riferimento_nel_testo": "v. 82",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        82
+      ],
+      "versi": [
+        82
+      ]
+    },
+    {
+      "n": 12,
+      "riga_fonte": 73,
+      "testo": "Il v. 91 (Farotti ben di me volere scemo) non è chiarissimo nella costruzione e vuol dire forse «farò mancante il tuo volere di me», cioè soddisferò la tua volontà di sapere chi sono.",
+      "riferimento_nel_testo": "v. 91",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        91
+      ],
+      "versi": [
+        91
+      ]
+    },
+    {
+      "n": 13,
+      "riga_fonte": 74,
+      "testo": "I vv. 94-96 alludono all'episodio della Tebaide (V, 720 ss.) in cui si narra che la schiava Isifile aveva ricevuto da Licurgo, re di Nemea, l'incarico di badare al figlioletto Ofelte; l'aveva lasciato incustodito per mostrare ai Greci la fonte di Langia e il piccolo era stato ucciso dal morso di un serpente. Licurgo aveva condannato a morte Isifile, ma i suoi figli Toante e Euneo l'avevano sottratta ai soldati e tratta in salvo.",
+      "riferimento_nel_testo": "vv. 94-96",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 94,
+          "a": 96
+        }
+      ],
+      "versi": [
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "n": 14,
+      "riga_fonte": 75,
+      "testo": "Al v. 98 li altri miei miglior significa «gli altri (poeti) migliori di me».",
+      "riferimento_nel_testo": "v. 98",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        98
+      ],
+      "versi": [
+        98
+      ]
+    },
+    {
+      "n": 15,
+      "riga_fonte": 76,
+      "testo": "Il v. 105 indica una formula di giuramento, con cui Dante rende credibili le sue parole a Guinizelli.",
+      "riferimento_nel_testo": "v. 105",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        105
+      ],
+      "versi": [
+        105
+      ]
+    },
+    {
+      "n": 16,
+      "riga_fonte": 77,
+      "testo": "I vv. 118-119 sono stati interpretati nel senso che Arnaut avrebbe scritto egli stesso prose di romanzi, ma ciò non ha conferme dirette; si pensa dunque che Dante intenda dire che il trovatore primeggiò nella letteratura in lingua d'oc e d'oïl, quest'ultima indicata attraverso le opere narrative come i romanzi cortesi, che in realtà erano scritti in versi (Dante li conosceva attraverso tardi volgarizzamenti in prosa).",
+      "riferimento_nel_testo": "vv. 118-119",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 118,
+          "a": 119
+        }
+      ],
+      "versi": [
+        118,
+        119
+      ]
+    },
+    {
+      "n": 17,
+      "riga_fonte": 78,
+      "testo": "Il chiostro / nel quale Cristo è abate del collegio (vv. 128-129) è naturalmente il Paradiso. Il v. 131 allude forse al fatto che del Pater noster non dovrà essere recitato l'ultimo versetto, come fanno i superbi in XI, 19-24.",
+      "riferimento_nel_testo": "vv. 128-129",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 128,
+          "a": 129
+        }
+      ],
+      "versi": [
+        128,
+        129
+      ]
+    },
+    {
+      "n": 18,
+      "riga_fonte": 79,
+      "testo": "L'espressione ai vv. 133-134 è poco chiara e indica forse che Guido cede il passo ad Arnaut che gli è vicino.",
+      "riferimento_nel_testo": "vv. 133-134",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 133,
+          "a": 134
+        }
+      ],
+      "versi": [
+        133,
+        134
+      ]
+    },
+    {
+      "n": 19,
+      "riga_fonte": 80,
+      "testo": "I versi in volgare occitanico di Arnaut iniziano con un'espressione (v. 140) che è ripresa da una canzone di Folchetto di Marsiglia, Tan m'abeliis l'amoros pensamen. Anche il v. 142 ne ricorda uno di Arnaut, Ieu sui Arnautz qu'amas l'aura.",
+      "riferimento_nel_testo": "v. 140",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        140
+      ],
+      "versi": [
+        140
+      ]
+    },
+    {
+      "n": 20,
+      "riga_fonte": 81,
+      "testo": "Al v. 143 folor è termine tecnico della poesia provenzale, per indicare l'amore sensuale.",
+      "riferimento_nel_testo": "v. 143",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        143
+      ],
+      "versi": [
+        143
+      ]
+    },
+    {
+      "n": 21,
+      "riga_fonte": 82,
+      "testo": "Alcuni mss. leggono al v. 144 jorn al posto di joi, mentre l'accostamento jausen / joi è decisamente più ricercato.",
+      "riferimento_nel_testo": "v. 144",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        144
+      ],
+      "versi": [
+        144
+      ]
+    },
+    {
+      "n": 22,
+      "riga_fonte": 83,
+      "testo": "Al v. 145 valor può indicare Dio, ma anche la virtù rappresentata da Beatrice che attende Dante al som de l'escalina.",
+      "riferimento_nel_testo": "v. 145",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        145
+      ],
+      "versi": [
+        145
+      ]
+    }
+  ]
+}

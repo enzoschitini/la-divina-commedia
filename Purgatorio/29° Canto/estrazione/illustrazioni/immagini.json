@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      394,
+      418
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309463774.jpg",
+      "didascalia": "G. Doré, I ventiquattro seniori",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        394,
+        398
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-ventiquattro-seniori.jpg",
+        "width": 257,
+        "height": 345,
+        "size_bytes": 50889,
+        "sha256": "6fac5b37c1a19f6aca35240bd286efac459937c289081830d4bb07221f184c91",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7509063.jpg",
+      "didascalia": "S. Vouet, Urania e Calliope (1634)",
+      "alt": "Picture",
+      "sezione": "Invocazione alle Muse. La processione simbolica: i sette candelabri (37-60)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        399,
+        403
+      ],
+      "riga_didascalia_nel_testo": 32,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Invocazione alle Muse. La processione simbolica: i sette candelabri"
+      },
+      "sezione_pagina": "Invocazione alle Muse. La processione simbolica: i sette candelabri",
+      "aggiunti": {
+        "file": "02_vouet-urania-calliope-1634.jpg",
+        "width": 250,
+        "height": 159,
+        "size_bytes": 20736,
+        "sha256": "b4ab22faf9c9c7357932dd5f0ea0a6842c4f756f54c80524024311507b3d7ae3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303998119.jpg",
+      "didascalia": "Cristo e gli Evangelisti (cod. Amiatinus)",
+      "alt": "Picture",
+      "sezione": "Le genti biancovestite: le sette liste luminose (61-81)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        404,
+        408
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Le genti biancovestite: le sette liste luminose"
+      },
+      "sezione_pagina": "Le genti biancovestite: le sette liste luminose",
+      "aggiunti": {
+        "file": "03_cristo-gli-evangelisti-cod-amiatinus.jpg",
+        "width": 233,
+        "height": 344,
+        "size_bytes": 94721,
+        "sha256": "1c6cd9448b8d3aa4ecc4fc66a94b984cf0deb8b578795ffcb4329637f911fa28",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3840686.jpg",
+      "didascalia": "W. Blake, Il carro trionfale",
+      "alt": "Picture",
+      "sezione": "Il carro trainato dal grifone (106-120)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        409,
+        413
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Il carro trainato dal grifone"
+      },
+      "sezione_pagina": "Il carro trainato dal grifone",
+      "aggiunti": {
+        "file": "04_blake-il-carro-trionfale.jpg",
+        "width": 250,
+        "height": 176,
+        "size_bytes": 28532,
+        "sha256": "b5cbe52317dbd52a688f9bcbbd70b6eac8bc88da1a5a68f6b08dfa0df6c5f5d1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9577643.jpg?183",
+      "didascalia": "G. Doré, Le virtù teologali",
+      "alt": "Picture",
+      "sezione": "Le sette donne e i sette personaggi. Il carro si arresta (121-154)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        414,
+        418
+      ],
+      "riga_didascalia_nel_testo": 53,
+      "episodio": {
+        "indice": 7,
+        "titolo": "Le sette donne e i sette personaggi. Il carro si arresta"
+      },
+      "sezione_pagina": "Le sette donne e i sette personaggi. Il carro si arresta",
+      "aggiunti": {
+        "file": "05_dore-le-virtu-teologali.jpg",
+        "width": 182,
+        "height": 241,
+        "size_bytes": 20091,
+        "sha256": "4895bc191d8ea929ff8669c7b07a4867bd3171891d39b4a130046cea2fc9c9d8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

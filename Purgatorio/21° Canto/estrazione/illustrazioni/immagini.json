@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      339,
+      353
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1206620.jpg",
+      "didascalia": "A. Nattini, Stazio",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        339,
+        343
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_nattini-stazio.jpg",
+        "width": 250,
+        "height": 349,
+        "size_bytes": 35117,
+        "sha256": "3fe569aaeddf5bcfd4c2a3a4fb42d418f83d9beace7d4dc0d1a62b8bb79d648b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2635368.jpg?162",
+      "didascalia": "S. Dalì, La samaritana",
+      "alt": "Picture",
+      "sezione": "Apparizione di Stazio (1-36)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        344,
+        348
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Apparizione di Stazio"
+      },
+      "sezione_pagina": "Apparizione di Stazio",
+      "aggiunti": {
+        "file": "02_dali-la-samaritana.jpg",
+        "width": 161,
+        "height": 258,
+        "size_bytes": 5926,
+        "sha256": "32c3bcc26b3c81ae6f00a04aa6a1dc5cff730e933b3821cabe12604e4b4360bd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6329176.jpg",
+      "didascalia": "Beato Angelico, La Tebaide",
+      "alt": "Picture",
+      "sezione": "Stazio si presenta ed esalta l'Eneide (76-93)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        349,
+        353
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Stazio si presenta ed esalta l'Eneide"
+      },
+      "sezione_pagina": "Stazio si presenta ed esalta l'Eneide",
+      "aggiunti": {
+        "file": "03_beato-angelico-la-tebaide.jpg",
+        "width": 250,
+        "height": 214,
+        "size_bytes": 36059,
+        "sha256": "311d9ff47d986522826b56972205c474347dcf0af3c989824523826e21ffa477",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

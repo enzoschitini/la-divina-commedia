@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Ma perché dentro a tuo voler t'adage,",
+        "ecco qui Stazio; e io lui chiamo e prego",
+        "che sia or sanator de le tue piage\"..."
+      ],
+      "testo": "\"...Ma perché dentro a tuo voler t'adage,\necco qui Stazio; e io lui chiamo e prego\nche sia or sanator de le tue piage\"...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 28,
+        "a": 30
+      },
+      "terzina": 10,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 28,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 28,
+          "tipo": "replace",
+          "epigrafe": "t'adage,",
+          "testo_verso": "t’adage,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 30,
+          "tipo": "replace",
+          "epigrafe": "piage\"...",
+          "testo_verso": "piage»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Ma come d'animal divegna fante,",
+        "non vedi tu ancor: quest'è quel punto,",
+        "che più savio di te fé già errante...\""
+      ],
+      "testo": "\"...Ma come d'animal divegna fante,\nnon vedi tu ancor: quest'è quel punto,\nche più savio di te fé già errante...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 61,
+        "a": 63
+      },
+      "terzina": 21,
+      "verifica": {
+        "similarita": 0.969,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "d'animal",
+          "testo_verso": "d’animal"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 62,
+          "tipo": "replace",
+          "epigrafe": "quest'è quel",
+          "testo_verso": "quest’è tal"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "errante...\"",
+          "testo_verso": "errante,"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Quivi la ripa fiamma in fuor balestra,",
+        "e la cornice spira fiato in suso",
+        "che la reflette e via da lei sequestra..."
+      ],
+      "testo": "Quivi la ripa fiamma in fuor balestra,\ne la cornice spira fiato in suso\nche la reflette e via da lei sequestra...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 112,
+        "a": 114
+      },
+      "terzina": 38,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 114,
+          "tipo": "replace",
+          "epigrafe": "sequestra...",
+          "testo_verso": "sequestra;"
+        }
+      ]
+    }
+  ]
+}

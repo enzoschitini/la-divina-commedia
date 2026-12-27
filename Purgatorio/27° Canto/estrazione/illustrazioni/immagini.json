@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      367,
+      391
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5268925.jpg?225",
+      "didascalia": "W. Blake, Il muro di fiamme",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        367,
+        371
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_blake-il-muro-di-fiamme.jpg",
+        "width": 225,
+        "height": 319,
+        "size_bytes": 28673,
+        "sha256": "0923a1db9ac739d8dfbb93c16659ea492cf3aca18a6694a2e555abcc9319d33e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2781022.jpg",
+      "didascalia": "G. Doré, Il fuoco della VII Cornice",
+      "alt": "Picture",
+      "sezione": "Paura ed esitazione di Dante (16-45)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        372,
+        376
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Paura ed esitazione di Dante"
+      },
+      "sezione_pagina": "Paura ed esitazione di Dante",
+      "aggiunti": {
+        "file": "02_dore-il-fuoco-della-vii-cornice.jpg",
+        "width": 250,
+        "height": 331,
+        "size_bytes": 45091,
+        "sha256": "12ca474fe3b5afedc3dff216d21cee9f7b5526ebd8f2eedcdad4fdf76ff3caba",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4047449.jpg?164",
+      "didascalia": "W. Blake, Sosta notturna",
+      "alt": "Picture",
+      "sezione": "Inizio della salita e sosta al calar della notte (64-93)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        377,
+        381
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Inizio della salita e sosta al calar della notte"
+      },
+      "sezione_pagina": "Inizio della salita e sosta al calar della notte",
+      "aggiunti": {
+        "file": "03_blake-sosta-notturna.jpg",
+        "width": 164,
+        "height": 231,
+        "size_bytes": 19343,
+        "sha256": "dcdf1cca3b0100a5a013b214e0fd7c7054bd26b8abf6270ce2d6ad0d7c803bc2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4030867.jpg?161",
+      "didascalia": "G. Doré, Lia",
+      "alt": "Picture",
+      "sezione": "Il sogno di Dante: Lia (94-114)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        382,
+        386
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Il sogno di Dante: Lia"
+      },
+      "sezione_pagina": "Il sogno di Dante: Lia",
+      "aggiunti": {
+        "file": "04_dore-lia.jpg",
+        "width": 160,
+        "height": 203,
+        "size_bytes": 14847,
+        "sha256": "83156b9ca0bd922d00100cb395b8295612c927bac8e9e00457a80ae749459f69",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1129180.jpg?197",
+      "didascalia": "S. Dalì, Ultime parole di Virgilio",
+      "alt": "Picture",
+      "sezione": "Salita al Paradiso Terrestre. Discorso di Virgilio (115-142)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        387,
+        391
+      ],
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Salita al Paradiso Terrestre. Discorso di Virgilio"
+      },
+      "sezione_pagina": "Salita al Paradiso Terrestre. Discorso di Virgilio",
+      "aggiunti": {
+        "file": "05_dali-ultime-parole-di-virgilio.jpg",
+        "width": 196,
+        "height": 276,
+        "size_bytes": 8830,
+        "sha256": "672d06800b7d14a693086a1860f6e7cae4d4a0b609946ff7e78a8bd6c2523b67",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

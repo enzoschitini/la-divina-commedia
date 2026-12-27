@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      364,
+      378
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3350683.jpg?231",
+      "didascalia": "Amos Nattini, Matelda",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        364,
+        368
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_amos-nattini-matelda.jpg",
+        "width": 230,
+        "height": 326,
+        "size_bytes": 33943,
+        "sha256": "117f38a34302a9d35995fbc96f22b9963be77071a6c83aa80b7b5d5fb6b3cff7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9684966.jpg?157",
+      "didascalia": "S. Dalì, La divina foresta",
+      "alt": "Picture",
+      "sezione": "Dante entra nel giardino dell'Eden (1-21)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        369,
+        373
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Dante entra nel giardino dell'Eden"
+      },
+      "sezione_pagina": "Dante entra nel giardino dell'Eden",
+      "aggiunti": {
+        "file": "02_dali-la-divina-foresta.jpg",
+        "width": 157,
+        "height": 218,
+        "size_bytes": 7542,
+        "sha256": "464bfec7bd9db794c8c432a717b55e8d6870b602eb9d3f6b0971776f4d32da85",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2191980.jpg",
+      "didascalia": "G. Doré, Il fiume Lete",
+      "alt": "Picture",
+      "sezione": "Matelda spiega l'origine del vento e dei fiumi (85-133)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        374,
+        378
+      ],
+      "riga_didascalia_nel_testo": 38,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Matelda spiega l'origine del vento e dei fiumi"
+      },
+      "sezione_pagina": "Matelda spiega l'origine del vento e dei fiumi",
+      "aggiunti": {
+        "file": "03_dore-il-fiume-lete.jpg",
+        "width": 250,
+        "height": 338,
+        "size_bytes": 47855,
+        "sha256": "bf03109b7473a2bbf8e10e809d077d5760d5c0960aeab207b28c1fbcc2456f99",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

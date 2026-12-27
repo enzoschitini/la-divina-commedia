@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      382,
+      406
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309462943.jpg",
+      "didascalia": "G. Doré, I golosi della VI Cornice",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        382,
+        386
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-golosi-della-vi-cornice.jpg",
+        "width": 250,
+        "height": 334,
+        "size_bytes": 57336,
+        "sha256": "b16d4422a1f80c606600af7b8722ab747f9f534132a10a3c8e7b8ca52f1306ce",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6910981.jpg?197",
+      "didascalia": "Simone de Brie (papa Martino IV)",
+      "alt": "Picture",
+      "sezione": "Forese parla di Piccarda e indica altri golosi (1-33)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        387,
+        391
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Forese parla di Piccarda e indica altri golosi"
+      },
+      "sezione_pagina": "Forese parla di Piccarda e indica altri golosi",
+      "aggiunti": {
+        "file": "02_simone-de-brie-papa-martino-iv.jpg",
+        "width": 197,
+        "height": 249,
+        "size_bytes": 13470,
+        "sha256": "ee94e059dfafafaef4e3835b5df9a9d67ec5283fa915e6e37152f1442bba093e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1372684.gif?243",
+      "didascalia": "La città di Lucca",
+      "alt": "Picture",
+      "sezione": "Incontro con Bonagiunta Orbicciani (34-63)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        392,
+        396
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con Bonagiunta Orbicciani"
+      },
+      "sezione_pagina": "Incontro con Bonagiunta Orbicciani",
+      "aggiunti": {
+        "file": "03_la-citta-di-lucca.gif",
+        "width": 243,
+        "height": 170,
+        "size_bytes": 46021,
+        "sha256": "a439c4e7dddaa28396f1627de30a08f2b3f2cd6fa0f2f1ab55b275debbf112a3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3446564.jpg",
+      "didascalia": "Morte di Corso Donati (min. XIV sec.)",
+      "alt": "Picture",
+      "sezione": "Profezia della morte di Corso Donati (64-93)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        397,
+        401
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Profezia della morte di Corso Donati"
+      },
+      "sezione_pagina": "Profezia della morte di Corso Donati",
+      "aggiunti": {
+        "file": "04_morte-di-corso-donati-min-xiv-sec.jpg",
+        "width": 250,
+        "height": 176,
+        "size_bytes": 38487,
+        "sha256": "22adecf4e931ddc60ccc4040d0f17d7a4597481734df5e01d5eeb90a865ea213",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9050716.jpg?188",
+      "didascalia": "G. Doré, L'albero dei golosi",
+      "alt": "Picture",
+      "sezione": "Arrivo al secondo albero (94-120)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        402,
+        406
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Arrivo al secondo albero"
+      },
+      "sezione_pagina": "Arrivo al secondo albero",
+      "aggiunti": {
+        "file": "05_dore-albero-dei-golosi.jpg",
+        "width": 188,
+        "height": 253,
+        "size_bytes": 25271,
+        "sha256": "d50adab5bebfbfae0c818c6487ebdae219a5282d2aab804df18a4b7390042ca8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

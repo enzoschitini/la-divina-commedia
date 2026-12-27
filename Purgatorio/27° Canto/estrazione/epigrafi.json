@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Sì com' fui dentro, in un bogliente vetro",
+        "gittato mi sarei per rinfrescarmi,",
+        "tant'era ivi lo 'ncendio sanza metro..."
+      ],
+      "testo": "Sì com' fui dentro, in un bogliente vetro\ngittato mi sarei per rinfrescarmi,\ntant'era ivi lo 'ncendio sanza metro...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "com' fui",
+          "testo_verso": "com’fui"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "tant'era",
+          "testo_verso": "tant’era"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "'ncendio",
+          "testo_verso": "‘ncendio"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "metro...",
+          "testo_verso": "metro."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"Sappia qualunque il mio nome dimanda",
+        "ch'i' mi son Lia, e vo movendo intorno",
+        "le belle mani a farmi una ghirlanda...\""
+      ],
+      "testo": "\"Sappia qualunque il mio nome dimanda\nch'i' mi son Lia, e vo movendo intorno\nle belle mani a farmi una ghirlanda...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 100,
+        "a": 102
+      },
+      "terzina": 34,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 100,
+          "tipo": "replace",
+          "epigrafe": "\"Sappia",
+          "testo_verso": "«Sappia"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 101,
+          "tipo": "replace",
+          "epigrafe": "ch'i'",
+          "testo_verso": "ch’i’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 102,
+          "tipo": "replace",
+          "epigrafe": "ghirlanda...\"",
+          "testo_verso": "ghirlanda."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Non aspettar mio dir più né mio cenno;",
+        "libero, dritto, sano è tuo arbitrio,",
+        "e fallo fora non fare a suo senno...\""
+      ],
+      "testo": "\"...Non aspettar mio dir più né mio cenno;\nlibero, dritto, sano è tuo arbitrio,\ne fallo fora non fare a suo senno...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "\"...Non",
+          "testo_verso": "Non"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 140,
+          "tipo": "replace",
+          "epigrafe": "dritto,",
+          "testo_verso": "dritto e"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "senno...\"",
+          "testo_verso": "senno:"
+        }
+      ]
+    }
+  ]
+}
