@@ -1,0 +1,194 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      386,
+      415
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6561669.jpg?277",
+      "didascalia": "Le Egloghe di Virgilio (antico ms.)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        386,
+        390
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_le-egloghe-di-virgilio-antico-ms.jpg",
+        "width": 276,
+        "height": 292,
+        "size_bytes": 32038,
+        "sha256": "1625e04c3c928d95e2b425fdf607aac41cdabff29e9566a40a5fcc7c8f827e4c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3312826.jpg?264",
+      "didascalia": "J.W. Bauer, Polinestore uccide Polidoro",
+      "alt": "Picture",
+      "sezione": "Stazio rivela il suo peccato di prodigalità (25-54)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        391,
+        395
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Stazio rivela il suo peccato di prodigalità"
+      },
+      "sezione_pagina": "Stazio rivela il suo peccato di prodigalità",
+      "aggiunti": {
+        "file": "02_bauer-polinestore-uccide-polidoro.jpg",
+        "width": 262,
+        "height": 181,
+        "size_bytes": 23934,
+        "sha256": "f9bd7ea7ac4e5b972f74c67af9a7160010950c7bd6ed135d356ce1a50eb747c1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/911956.jpg?283",
+      "didascalia": "Affresco delle Catacombe di Domitilla (IV sec.)",
+      "alt": "Picture",
+      "sezione": "Il Cristianesimo di Stazio (55-93)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        396,
+        400
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Il Cristianesimo di Stazio"
+      },
+      "sezione_pagina": "Il Cristianesimo di Stazio",
+      "aggiunti": {
+        "file": "03_affresco-delle-catacombe-di-domitilla-iv-sec.jpg",
+        "width": 282,
+        "height": 180,
+        "size_bytes": 24020,
+        "sha256": "feba0a0281af9134024ce2046cf734049881700e6cf4c82a1dc725e0f437f8f6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2826486.jpg?193",
+      "didascalia": "Manto (miniatura del XV sec.)",
+      "alt": "Picture",
+      "sezione": "Stazio nomina personaggi del Limbo (94-114)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        401,
+        405
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Stazio nomina personaggi del Limbo"
+      },
+      "sezione_pagina": "Stazio nomina personaggi del Limbo",
+      "aggiunti": {
+        "file": "04_manto-miniatura-del-xv-sec.jpg",
+        "width": 191,
+        "height": 189,
+        "size_bytes": 33983,
+        "sha256": "f26d04e54dd55b90f3b2b2175950f8f4931666f61d7253e2cf8c088b33b29f50",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7166742.jpg?237",
+      "didascalia": "Giotto, Le nozze di Cana (Scrovegni)",
+      "alt": "Picture",
+      "sezione": "Ingresso nella VI Cornice. Esempi di temperanza (115-154)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        406,
+        410
+      ],
+      "riga_didascalia_nel_testo": 46,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Ingresso nella VI Cornice. Esempi di temperanza"
+      },
+      "sezione_pagina": "Ingresso nella VI Cornice. Esempi di temperanza",
+      "aggiunti": {
+        "file": "05_giotto-le-nozze-di-cana-scrovegni.jpg",
+        "width": 237,
+        "height": 222,
+        "size_bytes": 17952,
+        "sha256": "0492dd4a8e912a0696e5ea58fc88b4d1615fd98f05e9fa3483993a35956950db",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 6,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1955099.jpg?153",
+      "didascalia": "J.H. Fuessli, Tiresia",
+      "alt": "Picture",
+      "sezione": "L'enigma di Manto, tra anime del Limbo e indovini",
+      "og_image": {
+        "n": 6,
+        "marcatore": "candidata copertina (og:image n.6)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        411,
+        415
+      ],
+      "riga_didascalia_nel_testo": 58,
+      "episodio": null,
+      "sezione_pagina": "L'enigma di Manto, tra anime del Limbo e indovini",
+      "aggiunti": {
+        "file": "06_fuessli-tiresia.jpg",
+        "width": 152,
+        "height": 222,
+        "size_bytes": 9749,
+        "sha256": "059d9cc5e901b205be702ed8894554f7f9377348ab2a3d20963806d771a2b619",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

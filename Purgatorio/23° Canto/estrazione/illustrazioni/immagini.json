@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      330,
+      349
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309462853.jpg",
+      "didascalia": "G. Doré, Forese Donati",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        330,
+        334
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-forese-donati.jpg",
+        "width": 246,
+        "height": 334,
+        "size_bytes": 58334,
+        "sha256": "4735384d1d7c74581f04c010e67bb2d6c70b57ff72f67560fe491198fcf4f52d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1302275442.jpg",
+      "didascalia": "La 'Emme' gotica",
+      "alt": "Picture",
+      "sezione": "Arrivo di una schiera di golosi (1-36)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        335,
+        339
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Arrivo di una schiera di golosi"
+      },
+      "sezione_pagina": "Arrivo di una schiera di golosi",
+      "aggiunti": {
+        "file": "02_la-emme-gotica.jpg",
+        "width": 157,
+        "height": 160,
+        "size_bytes": 7569,
+        "sha256": "de404260663d6a4a1c52dfab7f065bd4a47bfac7feea7c7163ae25e1ab05bb8b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5978949.jpg?161",
+      "didascalia": "S. Dalì, L'albero dei golosi",
+      "alt": "Picture",
+      "sezione": "Incontro con Forese Donati (37-75)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        340,
+        344
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con Forese Donati"
+      },
+      "sezione_pagina": "Incontro con Forese Donati",
+      "aggiunti": {
+        "file": "03_dali-albero-dei-golosi.jpg",
+        "width": 161,
+        "height": 253,
+        "size_bytes": 7076,
+        "sha256": "a882e29ebaea3a2ba0e10767c5f72e0e8cc9a47a2e1f1e771f4c5469389d67d7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5385791.jpg",
+      "didascalia": "Un'immagine di Firenze medievale",
+      "alt": "Picture",
+      "sezione": "Esaltazione di Nella. Condanna delle donne di Firenze (76-114)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        345,
+        349
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Esaltazione di Nella. Condanna delle donne di Firenze"
+      },
+      "sezione_pagina": "Esaltazione di Nella. Condanna delle donne di Firenze",
+      "aggiunti": {
+        "file": "04_un-immagine-di-firenze-medievale.jpg",
+        "width": 250,
+        "height": 170,
+        "size_bytes": 27933,
+        "sha256": "5314aec62b1bf53bd9e379bac9ba4b82e519cfb76715c4dce614eea8c8cdcd14",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

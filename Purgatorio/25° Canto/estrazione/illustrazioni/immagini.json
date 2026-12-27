@@ -1,0 +1,132 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      352,
+      371
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309463047.jpg",
+      "didascalia": "G. Doré, Il muro di fiamme",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        352,
+        356
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-il-muro-di-fiamme.jpg",
+        "width": 246,
+        "height": 341,
+        "size_bytes": 51765,
+        "sha256": "f1ca9552ce11aa58dc09ededc4e4b706f8d6edbd0018908eb71b5ed2f1f4ba20",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4891612.jpg?230",
+      "didascalia": "S.Tommaso trionfa su Averroè (XV sec.)",
+      "alt": "Picture",
+      "sezione": "Stazio spiega la generazione dell'anima (31-78)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        357,
+        361
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Stazio spiega la generazione dell'anima"
+      },
+      "sezione_pagina": "Stazio spiega la generazione dell'anima",
+      "aggiunti": {
+        "file": "02_tommaso-trionfa-su-averroe-xv-sec.jpg",
+        "width": 230,
+        "height": 253,
+        "size_bytes": 19777,
+        "sha256": "f817d28552b1bb952bad5665468a102b8dfaca5a86d6d92f4564257069ae298e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309463088.jpg",
+      "didascalia": "G. Doré, Le anime dei lussuriosi",
+      "alt": "Picture",
+      "sezione": "Ingresso nella VII Cornice. Esempi di castità (109-139)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        362,
+        366
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Ingresso nella VII Cornice. Esempi di castità"
+      },
+      "sezione_pagina": "Ingresso nella VII Cornice. Esempi di castità",
+      "aggiunti": {
+        "file": "03_dore-le-anime-dei-lussuriosi.jpg",
+        "width": 202,
+        "height": 222,
+        "size_bytes": 29224,
+        "sha256": "20a0b8aede090746cc0ab3e684a6a31646b5f7336ea72402e65fbfaa8cfd2a29",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6780055.jpg",
+      "didascalia": "I traditori della patria (min. XV sec.)",
+      "alt": "Picture",
+      "sezione": "Trattando l'ombre come cosa salda: la fisicità delle anime",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        367,
+        371
+      ],
+      "riga_didascalia_nel_testo": 51,
+      "episodio": null,
+      "sezione_pagina": "Trattando l'ombre come cosa salda: la fisicità delle anime",
+      "aggiunti": {
+        "file": "04_traditori-della-patria-min-xv-sec.jpg",
+        "width": 250,
+        "height": 328,
+        "size_bytes": 39497,
+        "sha256": "40bf37be49d4f16d2e5cfbdf65d1cc71e8428f9bee0edf35be75a2fb07a78691",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

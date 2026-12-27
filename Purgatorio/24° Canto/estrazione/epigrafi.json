@@ -1,0 +1,193 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"La mia sorella, che tra bella e buona",
+        "non so qual fosse più, triunfa lieta",
+        "ne l'alto Olimpo già di sua corona\"..."
+      ],
+      "testo": "\"La mia sorella, che tra bella e buona\nnon so qual fosse più, triunfa lieta\nne l'alto Olimpo già di sua corona\"...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 13,
+          "tipo": "replace",
+          "epigrafe": "\"La",
+          "testo_verso": "«La"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "l'alto",
+          "testo_verso": "l’alto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "corona\"...",
+          "testo_verso": "corona»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"O frate, issa vegg'io\", diss'elli, \"il nodo",
+        "che 'l Notaro e Guittone e me ritenne",
+        "di qua dal dolce stil novo ch'i' odo! ...\""
+      ],
+      "testo": "\"O frate, issa vegg'io\", diss'elli, \"il nodo\nche 'l Notaro e Guittone e me ritenne\ndi qua dal dolce stil novo ch'i' odo! ...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "\"O",
+          "testo_verso": "«O"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "vegg'io\", diss'elli, \"il",
+          "testo_verso": "vegg’io», diss’elli, «il"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 56,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "ch'i'",
+          "testo_verso": "ch’i’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"Or va\", diss'el, \"che quei che n'ha più colpa,",
+        "vegg'io a coda d'una bestia tratto",
+        "inver' la valle ove mai non si scolpa...\""
+      ],
+      "testo": "\"Or va\", diss'el, \"che quei che n'ha più colpa,\nvegg'io a coda d'una bestia tratto\ninver' la valle ove mai non si scolpa...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 82,
+        "a": 84
+      },
+      "terzina": 28,
+      "verifica": {
+        "similarita": 0.966,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 82,
+          "tipo": "replace",
+          "epigrafe": "\"Or va\", diss'el, \"che",
+          "testo_verso": "«Or va», diss’el; «che"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 82,
+          "tipo": "delete",
+          "epigrafe": "n'ha",
+          "testo_verso": ""
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 82,
+          "tipo": "insert",
+          "epigrafe": "",
+          "testo_verso": "n’ha"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 83,
+          "tipo": "replace",
+          "epigrafe": "vegg'io",
+          "testo_verso": "vegg’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 83,
+          "tipo": "replace",
+          "epigrafe": "d'una",
+          "testo_verso": "d’una"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "replace",
+          "epigrafe": "inver'",
+          "testo_verso": "inver’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "replace",
+          "epigrafe": "scolpa...\"",
+          "testo_verso": "scolpa."
+        }
+      ]
+    }
+  ]
+}

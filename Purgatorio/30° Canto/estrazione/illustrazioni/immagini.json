@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      369,
+      393
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/22971.jpg",
+      "didascalia": "A. Nattini, Apparizione di Beatrice",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        369,
+        373
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_nattini-apparizione-di-beatrice.jpg",
+        "width": 250,
+        "height": 357,
+        "size_bytes": 50161,
+        "sha256": "878b123ebb249c988f6fee3bd255ba74ea76be93c29f77f0f52694fdb1251a1e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1299780078.jpg",
+      "didascalia": "G. Doré, Trionfo di Beatrice",
+      "alt": "Picture",
+      "sezione": "Apparizione di Beatrice. Scomparsa di Virgilio (22-54)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        374,
+        378
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Apparizione di Beatrice. Scomparsa di Virgilio"
+      },
+      "sezione_pagina": "Apparizione di Beatrice. Scomparsa di Virgilio",
+      "aggiunti": {
+        "file": "02_dore-trionfo-di-beatrice.jpg",
+        "width": 211,
+        "height": 240,
+        "size_bytes": 30980,
+        "sha256": "67951d4f94f438cd8c8f076a483f7fbe6bba9d44eddac91ad7269a0e259f5c22",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9842902.jpg?178",
+      "didascalia": "S. Dalì, Pentimento di Dante",
+      "alt": "Picture",
+      "sezione": "Duro rimprovero di Beatrice (55-81)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        379,
+        383
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Duro rimprovero di Beatrice"
+      },
+      "sezione_pagina": "Duro rimprovero di Beatrice",
+      "aggiunti": {
+        "file": "03_dali-pentimento-di-dante.jpg",
+        "width": 176,
+        "height": 246,
+        "size_bytes": 22267,
+        "sha256": "79ae3e9470a8112fe2f7a7f04d632bc90b01ca4f8303a99a091823c3a803aa5e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8685300.jpg?226",
+      "didascalia": "D. G. Rossetti, Dantis amor",
+      "alt": "Picture",
+      "sezione": "Beatrice accusa Dante di traviamento (100-145)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        384,
+        388
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Beatrice accusa Dante di traviamento"
+      },
+      "sezione_pagina": "Beatrice accusa Dante di traviamento",
+      "aggiunti": {
+        "file": "04_rossetti-dantis-amor.jpg",
+        "width": 225,
+        "height": 213,
+        "size_bytes": 17114,
+        "sha256": "a733de2d1688ec12a18b03a92e7973614d0d703bb76d85ba67383aed28782fdd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2888878.jpg?184",
+      "didascalia": "S. Robertson, Dante nella selva",
+      "alt": "Picture",
+      "sezione": "Il «traviamento» di Dante: peccato morale o intellettuale?",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        389,
+        393
+      ],
+      "riga_didascalia_nel_testo": 59,
+      "episodio": null,
+      "sezione_pagina": "Il «traviamento» di Dante: peccato morale o intellettuale?",
+      "aggiunti": {
+        "file": "05_robertson-dante-nella-selva.jpg",
+        "width": 183,
+        "height": 228,
+        "size_bytes": 25779,
+        "sha256": "d7be8cc8246c978b528281decec44a040b58c3adddee5dfe85e3679bb8f3af47",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

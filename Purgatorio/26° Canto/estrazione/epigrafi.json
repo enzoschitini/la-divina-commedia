@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"O tu che vai, non per esser più tardo,",
+        "ma forse reverente, a li altri dopo,",
+        "rispondi a me che 'n sete e 'n foco ardo...\""
+      ],
+      "testo": "\"O tu che vai, non per esser più tardo,\nma forse reverente, a li altri dopo,\nrispondi a me che 'n sete e 'n foco ardo...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 16,
+        "a": 18
+      },
+      "terzina": 6,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 16,
+          "tipo": "replace",
+          "epigrafe": "\"O",
+          "testo_verso": "«O"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "'n",
+          "testo_verso": "’n"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "'n",
+          "testo_verso": "’n"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "ardo...\"",
+          "testo_verso": "ardo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Farotti ben di me volere scemo:",
+        "son Guido Guinizzelli, e già mi purgo",
+        "per ben dolermi prima ch'a lo stremo...\""
+      ],
+      "testo": "\"...Farotti ben di me volere scemo:\nson Guido Guinizzelli, e già mi purgo\nper ben dolermi prima ch'a lo stremo...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 91,
+        "a": 93
+      },
+      "terzina": 31,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 91,
+          "tipo": "replace",
+          "epigrafe": "\"...Farotti",
+          "testo_verso": "Farotti"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 92,
+          "tipo": "replace",
+          "epigrafe": "Guinizzelli,",
+          "testo_verso": "Guinizzelli;"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 93,
+          "tipo": "replace",
+          "epigrafe": "ch'a",
+          "testo_verso": "ch’a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 93,
+          "tipo": "replace",
+          "epigrafe": "stremo...\"",
+          "testo_verso": "stremo»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Così fer molti antichi di Guittone,",
+        "di grido in grido pur lui dando pregio,",
+        "fin che l'ha vinto il ver con più persone...\""
+      ],
+      "testo": "\"...Così fer molti antichi di Guittone,\ndi grido in grido pur lui dando pregio,\nfin che l'ha vinto il ver con più persone...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 124,
+        "a": 126
+      },
+      "terzina": 42,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 124,
+          "tipo": "replace",
+          "epigrafe": "\"...Così",
+          "testo_verso": "Così"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "l'ha",
+          "testo_verso": "l’ha"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "persone...\"",
+          "testo_verso": "persone."
+        }
+      ]
+    }
+  ]
+}

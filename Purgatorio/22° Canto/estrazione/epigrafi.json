@@ -1,0 +1,137 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Or sappi ch'avarizia fu partita",
+        "troppo da me, e questa dismisura",
+        "migliaia di lunari hanno punita...\""
+      ],
+      "testo": "\"...Or sappi ch'avarizia fu partita\ntroppo da me, e questa dismisura\nmigliaia di lunari hanno punita...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 34,
+        "a": 36
+      },
+      "terzina": 12,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 34,
+          "tipo": "replace",
+          "epigrafe": "\"...Or",
+          "testo_verso": "Or"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 34,
+          "tipo": "replace",
+          "epigrafe": "ch'avarizia",
+          "testo_verso": "ch’avarizia"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 36,
+          "tipo": "replace",
+          "epigrafe": "punita...\"",
+          "testo_verso": "punita."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Per te poeta fui, per te cristiano:",
+        "ma perché veggi mei ciò ch'io disegno,",
+        "a colorare stenderò la mano...\""
+      ],
+      "testo": "\"...Per te poeta fui, per te cristiano:\nma perché veggi mei ciò ch'io disegno,\na colorare stenderò la mano...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 73,
+        "a": 75
+      },
+      "terzina": 25,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "\"...Per",
+          "testo_verso": "Per"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 74,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "mano...\"",
+          "testo_verso": "mano."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Ma tosto ruppe le dolci ragioni",
+        "un alber che trovammo in mezza strada,",
+        "con pomi a odorar soavi e buoni..."
+      ],
+      "testo": "Ma tosto ruppe le dolci ragioni\nun alber che trovammo in mezza strada,\ncon pomi a odorar soavi e buoni...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 130,
+        "a": 132
+      },
+      "terzina": 44,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 132,
+          "tipo": "replace",
+          "epigrafe": "buoni...",
+          "testo_verso": "buoni;"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Un'aura dolce, sanza mutamento",
+        "avere in sé, mi ferìa per la fronte",
+        "non di più colpo che soave vento..."
+      ],
+      "testo": "Un'aura dolce, sanza mutamento\navere in sé, mi ferìa per la fronte\nnon di più colpo che soave vento...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 7,
+        "a": 9
+      },
+      "terzina": 3,
+      "verifica": {
+        "similarita": 0.987,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 7,
+          "tipo": "replace",
+          "epigrafe": "Un'aura",
+          "testo_verso": "Un’aura"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 8,
+          "tipo": "replace",
+          "epigrafe": "ferìa",
+          "testo_verso": "feria"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 9,
+          "tipo": "replace",
+          "epigrafe": "vento...",
+          "testo_verso": "vento;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "...volsesi in su i vermigli e in su i gialli",
+        "fioretti verso me, non altrimenti",
+        "che vergine che li occhi onesti avvalli..."
+      ],
+      "testo": "...volsesi in su i vermigli e in su i gialli\nfioretti verso me, non altrimenti\nche vergine che li occhi onesti avvalli...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 55,
+        "a": 57
+      },
+      "terzina": 19,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 55,
+          "tipo": "replace",
+          "epigrafe": "...volsesi",
+          "testo_verso": "volsesi"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 57,
+          "tipo": "replace",
+          "epigrafe": "avvalli...",
+          "testo_verso": "avvalli;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Quelli ch'anticamente poetaro",
+        "l'età de l'oro e suo stato felice,",
+        "forse in Parnaso esto loco sognaro...\""
+      ],
+      "testo": "\"...Quelli ch'anticamente poetaro\nl'età de l'oro e suo stato felice,\nforse in Parnaso esto loco sognaro...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "\"...Quelli ch'anticamente",
+          "testo_verso": "Quelli ch’anticamente"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 140,
+          "tipo": "replace",
+          "epigrafe": "l'età",
+          "testo_verso": "l’età"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 140,
+          "tipo": "replace",
+          "epigrafe": "l'oro",
+          "testo_verso": "l’oro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "sognaro...\"",
+          "testo_verso": "sognaro."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Ma Virgilio n'avea lasciati scemi",
+        "di sé, Virgilio, dolcissimo patre,",
+        "Virgilio a cui per mia salute die'mi..."
+      ],
+      "testo": "Ma Virgilio n'avea lasciati scemi\ndi sé, Virgilio, dolcissimo patre,\nVirgilio a cui per mia salute die'mi...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "n'avea",
+          "testo_verso": "n’avea"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 50,
+          "tipo": "replace",
+          "epigrafe": "Virgilio,",
+          "testo_verso": "Virgilio"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "die'mi...",
+          "testo_verso": "die’mi;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"Guardaci ben! Ben son, ben son Beatrice!",
+        "Come degnasti d'accedere al monte?",
+        "non sapei tu che qui è l'uom felice?\"..."
+      ],
+      "testo": "\"Guardaci ben! Ben son, ben son Beatrice!\nCome degnasti d'accedere al monte?\nnon sapei tu che qui è l'uom felice?\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 73,
+        "a": 75
+      },
+      "terzina": 25,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "\"Guardaci",
+          "testo_verso": "«Guardaci"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "Beatrice!",
+          "testo_verso": "Beatrice."
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 74,
+          "tipo": "replace",
+          "epigrafe": "d'accedere",
+          "testo_verso": "d’accedere"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "l'uom felice?\"...",
+          "testo_verso": "l’uom felice?»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Tanto giù cadde, che tutti argomenti",
+        "a la salute sua eran già corti,",
+        "fuor che mostrarli le perdute genti...\""
+      ],
+      "testo": "\"...Tanto giù cadde, che tutti argomenti\na la salute sua eran già corti,\nfuor che mostrarli le perdute genti...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 136,
+        "a": 138
+      },
+      "terzina": 46,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 136,
+          "tipo": "replace",
+          "epigrafe": "\"...Tanto",
+          "testo_verso": "Tanto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 138,
+          "tipo": "replace",
+          "epigrafe": "genti...\"",
+          "testo_verso": "genti."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Ed ecco un lustro sùbito trascorse",
+        "da tutte parti per la gran foresta,",
+        "tal che di balenar mi mise in forse..."
+      ],
+      "testo": "Ed ecco un lustro sùbito trascorse\nda tutte parti per la gran foresta,\ntal che di balenar mi mise in forse...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 16,
+        "a": 18
+      },
+      "terzina": 6,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 18,
+          "tipo": "replace",
+          "epigrafe": "forse...",
+          "testo_verso": "forse."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Sotto così bel ciel com'io diviso,",
+        "ventiquattro seniori, a due a due,",
+        "coronati venien di fiordaliso..."
+      ],
+      "testo": "Sotto così bel ciel com'io diviso,\nventiquattro seniori, a due a due,\ncoronati venien di fiordaliso...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 82,
+        "a": 84
+      },
+      "terzina": 28,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 82,
+          "tipo": "replace",
+          "epigrafe": "com'io",
+          "testo_verso": "com’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "replace",
+          "epigrafe": "fiordaliso...",
+          "testo_verso": "fiordaliso."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Lo spazio dentro a lor quattro contenne",
+        "un carro, in su due rote, triunfale,",
+        "ch'al collo d'un grifon tirato venne..."
+      ],
+      "testo": "Lo spazio dentro a lor quattro contenne\nun carro, in su due rote, triunfale,\nch'al collo d'un grifon tirato venne...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 106,
+        "a": 108
+      },
+      "terzina": 36,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "ch'al",
+          "testo_verso": "ch’al"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "d'un",
+          "testo_verso": "d’un"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "venne...",
+          "testo_verso": "venne."
+        }
+      ]
+    }
+  ]
+}

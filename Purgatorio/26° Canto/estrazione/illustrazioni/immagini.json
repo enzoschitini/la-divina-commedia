@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      384,
+      408
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2811451.jpg",
+      "didascalia": "G. Doré, I lussuriosi",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        384,
+        388
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-lussuriosi.jpg",
+        "width": 250,
+        "height": 333,
+        "size_bytes": 41959,
+        "sha256": "60c2b78007d1f3cd73b1cccfba869b6d5897eae32df183399594e6da3b7715e8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/670419.jpg?158",
+      "didascalia": "W. Blake, La VII Cornice",
+      "alt": "Picture",
+      "sezione": "Incontro con le anime dei lussuriosi (1-24)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        389,
+        393
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Incontro con le anime dei lussuriosi"
+      },
+      "sezione_pagina": "Incontro con le anime dei lussuriosi",
+      "aggiunti": {
+        "file": "02_blake-la-vii-cornice.jpg",
+        "width": 158,
+        "height": 222,
+        "size_bytes": 9299,
+        "sha256": "9f7d56ce96c419873ee37c6838fe8b3af3fa81f639d24df239ea0f8b311a2301",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5951770.jpg?207",
+      "didascalia": "Teseo e il Minotauro (VI sec. a.C.)",
+      "alt": "Picture",
+      "sezione": "Le due schiere di lussuriosi. Esempi di lussuria punita (25-51)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        394,
+        398
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Le due schiere di lussuriosi. Esempi di lussuria punita"
+      },
+      "sezione_pagina": "Le due schiere di lussuriosi. Esempi di lussuria punita",
+      "aggiunti": {
+        "file": "03_teseo-il-minotauro-vi-sec.jpg",
+        "width": 207,
+        "height": 338,
+        "size_bytes": 23602,
+        "sha256": "c47f40ac540e5b44477ba976121ff524838195b159ba3bee05e862f2685564c3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8923279.jpg?226",
+      "didascalia": "Ms. della canz. 'Al cor gentil' (XIII sec.)",
+      "alt": "Picture",
+      "sezione": "Guido Guinizelli si rivela a Dante (88-132)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        399,
+        403
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Guido Guinizelli si rivela a Dante"
+      },
+      "sezione_pagina": "Guido Guinizelli si rivela a Dante",
+      "aggiunti": {
+        "file": "04_ms-della-canz-al-cor-gentil-xiii-sec.jpg",
+        "width": 225,
+        "height": 339,
+        "size_bytes": 21590,
+        "sha256": "f77763ca79c0c573d2c8219aa654b5da18d95f765b9f536e9cf6ca3f4d74a4ef",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1299062315.jpg",
+      "didascalia": "Arnaut Daniel (min. XIII sec.)",
+      "alt": "Picture",
+      "sezione": "Incontro con Arnaut Daniel (133-148)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        404,
+        408
+      ],
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Incontro con Arnaut Daniel"
+      },
+      "sezione_pagina": "Incontro con Arnaut Daniel",
+      "aggiunti": {
+        "file": "05_arnaut-daniel-min-xiii-sec.jpg",
+        "width": 162,
+        "height": 213,
+        "size_bytes": 14253,
+        "sha256": "666f212189b0313936bc2096e70486de8e2f2556571d7dd0089bd3ba35188cdd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
