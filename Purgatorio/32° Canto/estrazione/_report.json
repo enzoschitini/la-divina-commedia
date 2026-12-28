@@ -1,0 +1,266 @@
+{
+  "fonte": "C:\\Users\\schit\\_repositories\\la-divina-commedia\\Purgatorio\\32° Canto\\content.txt",
+  "fonte_sha256": "b58032f8e2160a76b40c2be397f486b114c4e94732ab05c7b84bf1557531860b",
+  "esito": "OK_CON_AVVISI",
+  "n_controlli": 29,
+  "n_gravi": 0,
+  "n_avvisi": 2,
+  "versi": 160,
+  "terzine": 54,
+  "verso_senza_numero": [
+    159
+  ],
+  "paragrafi_parafrasi": 45,
+  "mappa_parafrasi": "stimata (euristica)",
+  "note": 13,
+  "epigrafi": 3,
+  "episodi": [
+    [
+      "La processione torna indietro",
+      1,
+      33
+    ],
+    [
+      "Arrivo all'albero simbolico",
+      34,
+      63
+    ],
+    [
+      "Sonno e risveglio di Dante",
+      64,
+      99
+    ],
+    [
+      "Missione di Dante",
+      100,
+      108
+    ],
+    [
+      "Vicende allegoriche del carro: l'aquila e la volpe",
+      109,
+      123
+    ],
+    [
+      "L'aquila dona al carro le sue penne. Il drago",
+      124,
+      141
+    ],
+    [
+      "Trasformazione del carro. La meretrice e il gigante",
+      142,
+      160
+    ]
+  ],
+  "approfondimenti": [],
+  "immagini": 4,
+  "immagini_scaricate_ora": [],
+  "errori_download": [],
+  "video": 1,
+  "link_interni": 56,
+  "link_esterni": 1,
+  "refusi": 0,
+  "refusi_da_verificare": 0,
+  "anomalie_formali": 46,
+  "osservazioni_di_contenuto": 0,
+  "formato_rilevato": {
+    "intestazioni": [
+      "hash",
+      "nuda"
+    ],
+    "titolo_con_hash": true,
+    "terzine_con_righe_vuote": true,
+    "riga_picture": false,
+    "sezioni_assenti": [],
+    "ordine_blocchi_risorse": [
+      "Metadati",
+      "Immagini",
+      "Video",
+      "Link interni",
+      "Link esterni"
+    ]
+  },
+  "avvisi_estrazione": [],
+  "opzioni": {
+    "scarica_immagini": true,
+    "oembed": true,
+    "euristica_refusi": true,
+    "override_mappa": false,
+    "refusi_noti": false
+  },
+  "controlli": [
+    {
+      "controllo": "160 versi identici alla fonte (riga per riga)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "160 versi ricostruiti, 160 righe di fonte"
+    },
+    {
+      "controllo": "versi consecutivi 1-160, terzine che li coprono tutti senza buchi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "numeri di verso della fonte coerenti con la posizione e a fine terzina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "errati=[] su_non_fine=[]"
+    },
+    {
+      "controllo": "numeri di verso mancanti nella fonte (segnalati, non inventati)",
+      "esito": "FALLITO",
+      "gravita": "avviso",
+      "dettaglio": "versi: [159]"
+    },
+    {
+      "controllo": "terzine: tutte di 3 versi, l'ultima di 1-4 versi (il verso finale isolato o accorpato)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "terzine anomale: []; ultima di 1 versi"
+    },
+    {
+      "controllo": "testo.md identico alla fonte (nessun numero aggiunto)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi: 45 paragrafi identici alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "parafrasi.md identica alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: copertura 1-160 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: ogni paragrafo marcato 'stimata', confini di terzina",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa terzine: ogni terzina in un solo paragrafo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "mappa parafrasi: nessun paragrafo a confidenza bassa",
+      "esito": "FALLITO",
+      "gravita": "avviso",
+      "dettaglio": "paragrafi: [2, 4, 15, 22, 25, 34, 42]"
+    },
+    {
+      "controllo": "13 note identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "note: tutte con riferimento ai versi esistenti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza riferimento: []; fuori range: []"
+    },
+    {
+      "controllo": "epigrafi: 3, righe identiche alla fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "epigrafi: ognuna trova una finestra di versi simile (>= 0.6)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "similarità: [1.0, 1.0, 1.0]"
+    },
+    {
+      "controllo": "episodi: testo narrativo = paragrafi identici della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "episodi: coprono 1-160 senza buchi né sovrapposizioni",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "7 episodi"
+    },
+    {
+      "controllo": "episodi: nessuna didascalia o descrizione video rimasta nel testo narrativo",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "episodi: []"
+    },
+    {
+      "controllo": "video: descrizioni riga per riga = righe della fonte",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "video: ogni video ha una descrizione e un episodio",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "video senza descrizione/episodio: []"
+    },
+    {
+      "controllo": "video: id YouTube ricavato per tutti",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: dati della fonte presenti, dati calcolati solo in 'aggiunti'",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "immagini: didascalia ritrovata nel testo della pagina",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "mancanti: []"
+    },
+    {
+      "controllo": "immagini: file scaricati per tutte (--scarica-immagini)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "senza file: []"
+    },
+    {
+      "controllo": "link: ogni link interno ed esterno ha testo e URL",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": ""
+    },
+    {
+      "controllo": "titolo della fonte coerente con la cartella (Purgatorio/32° Canto)",
+      "esito": "OK",
+      "gravita": "avviso",
+      "dettaglio": "titolo: Purgatorio, Canto XXXII"
+    },
+    {
+      "controllo": "tutti i JSON sono validi",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": "14 file; errori: []"
+    },
+    {
+      "controllo": "fonte non modificata (hash invariato)",
+      "esito": "OK",
+      "gravita": "grave",
+      "dettaglio": ""
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      400,
+      419
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303997086.jpg",
+      "didascalia": "G. Doré, Il gigante e la meretrice",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        400,
+        404
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-il-gigante-la-meretrice.jpg",
+        "width": 234,
+        "height": 324,
+        "size_bytes": 51358,
+        "sha256": "f5c1ef6d5bc71475cbcfff9af64119a6d5cf360c39ec693025d3fc21abd2edd7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7802368.jpg?142",
+      "didascalia": "S. Dalì, L'albero dell'Eden",
+      "alt": "Picture",
+      "sezione": "Arrivo all'albero simbolico (34-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        405,
+        409
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Arrivo all'albero simbolico"
+      },
+      "sezione_pagina": "Arrivo all'albero simbolico",
+      "aggiunti": {
+        "file": "02_dali-albero-dell-eden.jpg",
+        "width": 141,
+        "height": 213,
+        "size_bytes": 4883,
+        "sha256": "b383026540948f108146b4202cade9415bf87ada8e7df35949ec14e1d37f888e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7897973.jpg?202",
+      "didascalia": "A. Vellutello, Allegoria del carro",
+      "alt": "Picture",
+      "sezione": "Sonno e risveglio di Dante (64-99)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        410,
+        414
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Sonno e risveglio di Dante"
+      },
+      "sezione_pagina": "Sonno e risveglio di Dante",
+      "aggiunti": {
+        "file": "03_vellutello-allegoria-del-carro.jpg",
+        "width": 201,
+        "height": 250,
+        "size_bytes": 29880,
+        "sha256": "617c8cc6c01446ed978594d8791065d28dc91a6cedb7ac11c445e3d043f0e0d7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7962591.jpg?231",
+      "didascalia": "L'aquila imperiale di Federico II (cameo)",
+      "alt": "Picture",
+      "sezione": "Vicende allegoriche del carro: l'aquila e la volpe (109-123)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        415,
+        419
+      ],
+      "riga_didascalia_nel_testo": 44,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Vicende allegoriche del carro: l'aquila e la volpe"
+      },
+      "sezione_pagina": "Vicende allegoriche del carro: l'aquila e la volpe",
+      "aggiunti": {
+        "file": "04_aquila-imperiale-di-federico-ii-cameo.jpg",
+        "width": 231,
+        "height": 231,
+        "size_bytes": 15202,
+        "sha256": "abe9af7c50fcb1789b4c04cf1c73524cdd424e09019f791ab0243e2e7e4d5667",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

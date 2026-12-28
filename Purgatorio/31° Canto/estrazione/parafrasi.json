@@ -1,0 +1,946 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Parafrasi",
+    "righe": [
+      279,
+      357
+    ]
+  },
+  "regola": "I paragrafi (una riga della fonte ciascuno) sono identici alla fonte. La mappa verso -> paragrafo NON è presente nella fonte: è sempre 'stimata'.",
+  "metodo_mappa": "La fonte ha 40 paragrafi di parafrasi contro 49 terzine, senza indicazione dei versi. Metodo: override manuale da parafrasi_mappa.json. 32 paragrafi = 1 terzina, 7 = 2 terzine, 1 = 3 o più terzine.",
+  "n_paragrafi": 40,
+  "paragrafi": [
+    {
+      "n": 1,
+      "testo": "Beatrice, rivolgendo direttamente a me le sue parole che, anche indirettamente, mi erano sembrate aspre, ricominciò a parlare senza frapporre indugio: «O tu che sei al di là del fiume sacro, dimmi, dimmi se questo è vero: a una tale accusa è necessario che sia unita la tua confessione».",
+      "riga_fonte": 279,
+      "versi": {
+        "da": 1,
+        "a": 6
+      },
+      "terzine": {
+        "da": 1,
+        "a": 2,
+        "indici": [
+          1,
+          2
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 2,
+      "testo": "La mia virtù era così confusa che la mia voce si mosse, e si fermò prima che fosse emessa dagli organi preposti alla parola.",
+      "riga_fonte": 281,
+      "versi": {
+        "da": 7,
+        "a": 9
+      },
+      "terzine": {
+        "da": 3,
+        "a": 3,
+        "indici": [
+          3
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 3,
+      "testo": "Lei pazientò un poco, poi disse: «Cosa pensi? Rispondimi, poiché il ricordo del peccato non è stato ancora cancellato in te dall'acqua del Lete».",
+      "riga_fonte": 283,
+      "versi": {
+        "da": 10,
+        "a": 12
+      },
+      "terzine": {
+        "da": 4,
+        "a": 4,
+        "indici": [
+          4
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 4,
+      "testo": "La confusione e la paura, mescolate insieme, mi spinsero fuori dalla bocca un «sì» così debole che, per capirlo, fu necessaria la vista e non l'udito.",
+      "riga_fonte": 285,
+      "versi": {
+        "da": 13,
+        "a": 15
+      },
+      "terzine": {
+        "da": 5,
+        "a": 5,
+        "indici": [
+          5
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 5,
+      "testo": "Come una balestra spezza la corda e l'arco, quando scocca una freccia con eccessiva tensione, e il dardo arriva a bersaglio con poca forza, così io scoppiai sotto il peso dell'angoscia e buttai fuori lacrime e sospiri, e la voce fu emessa con minore vigoria.",
+      "riga_fonte": 287,
+      "versi": {
+        "da": 16,
+        "a": 21
+      },
+      "terzine": {
+        "da": 6,
+        "a": 7,
+        "indici": [
+          6,
+          7
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 6,
+      "testo": "Allora lei mi disse: «Seguendo il desiderio che ti ispiravo e che ti spingeva ad amare il bene, oltre il quale non c'è nulla a cui aspirare, quali fossati posti di traverso o quali catene trovasti, per cui dovessi lasciare la speranza di oltrepassarli?",
+      "riga_fonte": 289,
+      "versi": {
+        "da": 22,
+        "a": 27
+      },
+      "terzine": {
+        "da": 8,
+        "a": 9,
+        "indici": [
+          8,
+          9
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 7,
+      "testo": "E quali facilità, quali vantaggi ti si mostrarono nell'aspetto degli altri beni, per cui dovessi vagheggiarli?»",
+      "riga_fonte": 291,
+      "versi": {
+        "da": 28,
+        "a": 30
+      },
+      "terzine": {
+        "da": 10,
+        "a": 10,
+        "indici": [
+          10
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 8,
+      "testo": "Dopo aver tratto un amaro sospiro, a malapena trovai la voce per rispondere e le labbra parlarono a fatica.",
+      "riga_fonte": 293,
+      "versi": {
+        "da": 31,
+        "a": 33
+      },
+      "terzine": {
+        "da": 11,
+        "a": 11,
+        "indici": [
+          11
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 9,
+      "testo": "Dissi piangendo: «I beni che avevo di fronte, col loro aspetto piacevole, distolsero i miei passi non appena il vostro viso fu nascosto a me (dopo la vostra morte)».",
+      "riga_fonte": 295,
+      "versi": {
+        "da": 34,
+        "a": 36
+      },
+      "terzine": {
+        "da": 12,
+        "a": 12,
+        "indici": [
+          12
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(dopo la vostra morte)"
+      ]
+    },
+    {
+      "n": 10,
+      "testo": "E lei: «Se anche tu tacessi o negassi ciò che confessi, la tua colpa non sarebbe meno evidente: la apprendo da un giudice così infallibile! (Dio)",
+      "riga_fonte": 297,
+      "versi": {
+        "da": 37,
+        "a": 39
+      },
+      "terzine": {
+        "da": 13,
+        "a": 13,
+        "indici": [
+          13
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(Dio)"
+      ]
+    },
+    {
+      "n": 11,
+      "testo": "Ma quando l'accusa del peccato viene pronunciata da chi l'ha commesso, nel nostro tribunale la mola rivolge se stessa contro il taglio (la giustizia divina è meno severa).",
+      "riga_fonte": 299,
+      "versi": {
+        "da": 40,
+        "a": 42
+      },
+      "terzine": {
+        "da": 14,
+        "a": 14,
+        "indici": [
+          14
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(la giustizia divina è meno severa)"
+      ]
+    },
+    {
+      "n": 12,
+      "testo": "Tuttavia, perché tu ti vergogni meno del tuo errore e perché un'altra volta tu sia più forte ascoltando le sirene, cessa la ragione del tuo pianto e ascolta: così sentirai come la mia morte terrena avrebbe dovuto condurti su una strada opposta a quella che hai seguito.",
+      "riga_fonte": 301,
+      "versi": {
+        "da": 43,
+        "a": 48
+      },
+      "terzine": {
+        "da": 15,
+        "a": 16,
+        "indici": [
+          15,
+          16
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 13,
+      "testo": "La natura o l'arte non ti mostrò mai una bellezza paragonabile a quella del corpo mortale in cui io fui rinchiusa, e che ora è sparso sottoterra;",
+      "riga_fonte": 303,
+      "versi": {
+        "da": 49,
+        "a": 51
+      },
+      "terzine": {
+        "da": 17,
+        "a": 17,
+        "indici": [
+          17
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 14,
+      "testo": "e se quella meravigliosa bellezza ti venne meno con la mia morte, quale altra cosa terrena poteva poi suscitare il tuo desiderio?",
+      "riga_fonte": 305,
+      "versi": {
+        "da": 52,
+        "a": 54
+      },
+      "terzine": {
+        "da": 18,
+        "a": 18,
+        "indici": [
+          18
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 15,
+      "testo": "Avresti dovuto, dopo quella prima delusione dei beni fugaci, sollevarti in alto dietro a me che non ero più terrena e passeggera.",
+      "riga_fonte": 307,
+      "versi": {
+        "da": 55,
+        "a": 57
+      },
+      "terzine": {
+        "da": 19,
+        "a": 19,
+        "indici": [
+          19
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 16,
+      "testo": "Non avrebbe dovuto farti volare in basso, aspettando altri colpi della sorte, una giovane donna o un altro bene terreno vano e effimero.",
+      "riga_fonte": 309,
+      "versi": {
+        "da": 58,
+        "a": 60
+      },
+      "terzine": {
+        "da": 20,
+        "a": 20,
+        "indici": [
+          20
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 17,
+      "testo": "Un giovane uccellino aspetta due o tre colpi; ma di fronte ai volatili adulti il cacciatore dispiega le reti o scaglia le frecce invano».",
+      "riga_fonte": 311,
+      "versi": {
+        "da": 61,
+        "a": 63
+      },
+      "terzine": {
+        "da": 21,
+        "a": 21,
+        "indici": [
+          21
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 18,
+      "testo": "Come i fanciulli, vergognandosi, se ne stanno muti con gli occhi a terra, ascoltando e ammettendo la propria colpa, pentiti, così stavo io; e lei disse: «Poiché ascoltando le mie parole provi dolore, alza la barba (il mento) e ne proverai di più guardandomi».",
+      "riga_fonte": 313,
+      "versi": {
+        "da": 64,
+        "a": 69
+      },
+      "terzine": {
+        "da": 22,
+        "a": 23,
+        "indici": [
+          22,
+          23
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(il mento)"
+      ]
+    },
+    {
+      "n": 19,
+      "testo": "Un robusto cerro (quercia) è sradicato da un vento della nostra terra o da quello che soffia dall'Africa (libeccio) con minore resistenza di quanto io non sollevai il mento al suo comando; e quando mi ordinò di alzare il viso con la parola «barba», compresi subito il suo amaro rimprovero.",
+      "riga_fonte": 315,
+      "versi": {
+        "da": 70,
+        "a": 75
+      },
+      "terzine": {
+        "da": 24,
+        "a": 25,
+        "indici": [
+          24,
+          25
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(quercia)",
+        "(libeccio)"
+      ]
+    },
+    {
+      "n": 20,
+      "testo": "E non appena io sollevai il viso, l'occhio capì che gli angeli avevano cessato di spargere i fiori;",
+      "riga_fonte": 317,
+      "versi": {
+        "da": 76,
+        "a": 78
+      },
+      "terzine": {
+        "da": 26,
+        "a": 26,
+        "indici": [
+          26
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 21,
+      "testo": "e i miei occhi, ancora poco sicuri, videro Beatrice rivolta alla fiera (grifone) che è una sola persona con due nature.",
+      "riga_fonte": 319,
+      "versi": {
+        "da": 79,
+        "a": 81
+      },
+      "terzine": {
+        "da": 27,
+        "a": 27,
+        "indici": [
+          27
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(grifone)"
+      ]
+    },
+    {
+      "n": 22,
+      "testo": "Anche se Beatrice era velata e al di là del fiume, pure mi sembrava superare in bellezza lei stessa da viva, più di quanto lei, da viva, superasse tutte le altre donne.",
+      "riga_fonte": 321,
+      "versi": {
+        "da": 82,
+        "a": 84
+      },
+      "terzine": {
+        "da": 28,
+        "a": 28,
+        "indici": [
+          28
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 23,
+      "testo": "L'ortica del pentimento mi punse a tal punto, che, rispetto a tutte le altre cose, quella che più mi distolse dall'amore per Beatrice mi si fece più odiosa.",
+      "riga_fonte": 323,
+      "versi": {
+        "da": 85,
+        "a": 87
+      },
+      "terzine": {
+        "da": 29,
+        "a": 29,
+        "indici": [
+          29
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 24,
+      "testo": "Questo riconoscimento mi colpì il cuore a tal punto che caddi svenuto; e come divenni allora, lo sa colei (Beatrice) che me ne fornì la causa (col rimprovero).",
+      "riga_fonte": 325,
+      "versi": {
+        "da": 88,
+        "a": 90
+      },
+      "terzine": {
+        "da": 30,
+        "a": 30,
+        "indici": [
+          30
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(Beatrice)",
+        "(col rimprovero)"
+      ]
+    },
+    {
+      "n": 25,
+      "testo": "Poi, quando il cuore mi restituì la forza vitale nelle membra esterne (rinvenni), vidi la donna (Matelda) che avevo incontrato da sola stare sopra di me, dicendo: «Aggrappati a me!»",
+      "riga_fonte": 327,
+      "versi": {
+        "da": 91,
+        "a": 93
+      },
+      "terzine": {
+        "da": 31,
+        "a": 31,
+        "indici": [
+          31
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(rinvenni)",
+        "(Matelda)"
+      ]
+    },
+    {
+      "n": 26,
+      "testo": "Mi aveva immerso nel fiume sino alla gola, e tirandosi dietro me se ne andava sull'acqua, scivolando leggera come una gondola.",
+      "riga_fonte": 329,
+      "versi": {
+        "da": 94,
+        "a": 96
+      },
+      "terzine": {
+        "da": 32,
+        "a": 32,
+        "indici": [
+          32
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 27,
+      "testo": "Quando fui vicino alla sponda opposta, sentii gli angeli cantare 'Mi aspergerai' con tale dolcezza che non solo non so descriverlo, ma neppure me lo ricordo.",
+      "riga_fonte": 331,
+      "versi": {
+        "da": 97,
+        "a": 99
+      },
+      "terzine": {
+        "da": 33,
+        "a": 33,
+        "indici": [
+          33
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 28,
+      "testo": "La bella donna aprì le braccia, mi abbracciò la testa e mi immerse al punto da costringermi a inghiottire l'acqua.",
+      "riga_fonte": 333,
+      "versi": {
+        "da": 100,
+        "a": 102
+      },
+      "terzine": {
+        "da": 34,
+        "a": 34,
+        "indici": [
+          34
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 29,
+      "testo": "Poi mi tirò fuori e mi affidò, bagnato, alla danza delle quattro donne, ciascuna delle quali mi coprì col suo braccio.",
+      "riga_fonte": 335,
+      "versi": {
+        "da": 103,
+        "a": 105
+      },
+      "terzine": {
+        "da": 35,
+        "a": 35,
+        "indici": [
+          35
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 30,
+      "testo": "«Noi qui siamo ninfe e in cielo siamo stelle: prima che Beatrice venisse al mondo, fummo create come sue ancelle.",
+      "riga_fonte": 337,
+      "versi": {
+        "da": 106,
+        "a": 108
+      },
+      "terzine": {
+        "da": 36,
+        "a": 36,
+        "indici": [
+          36
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 31,
+      "testo": "Ti condurremo ai suoi occhi; ma saranno le altre tre donne ad aguzzare i tuoi occhi perché tu possa osservare il lume che c'è al loro interno, poiché esse hanno la vista più profonda».",
+      "riga_fonte": 339,
+      "versi": {
+        "da": 109,
+        "a": 111
+      },
+      "terzine": {
+        "da": 37,
+        "a": 37,
+        "indici": [
+          37
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 32,
+      "testo": "Così iniziarono a cantare; e poi mi portarono con sé al petto del grifone, dove Beatrice stava rivolta verso di noi.",
+      "riga_fonte": 341,
+      "versi": {
+        "da": 112,
+        "a": 114
+      },
+      "terzine": {
+        "da": 38,
+        "a": 38,
+        "indici": [
+          38
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 33,
+      "testo": "Dissero: «Guarda i suoi occhi senza risparmio: ti abbiamo posto davanti agli smeraldi (i suoi occhi verdi) da cui Amore ti lanciò i suoi dardi (che ti fecero innamorare)».",
+      "riga_fonte": 343,
+      "versi": {
+        "da": 115,
+        "a": 117
+      },
+      "terzine": {
+        "da": 39,
+        "a": 39,
+        "indici": [
+          39
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(i suoi occhi verdi)",
+        "(che ti fecero innamorare)"
+      ]
+    },
+    {
+      "n": 34,
+      "testo": "Mille desideri, più caldi della fiamma, strinsero i miei occhi agli occhi splendenti di Beatrice, che erano fissi sul grifone.",
+      "riga_fonte": 345,
+      "versi": {
+        "da": 118,
+        "a": 120
+      },
+      "terzine": {
+        "da": 40,
+        "a": 40,
+        "indici": [
+          40
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 35,
+      "testo": "Come il sole in uno specchio, non diversamente la fiera duplice vi si rifletteva dentro, ora con un atteggiamento, ora con un altro (vi si riflettevano separate le sue due nature, umana e divina).",
+      "riga_fonte": 347,
+      "versi": {
+        "da": 121,
+        "a": 123
+      },
+      "terzine": {
+        "da": 41,
+        "a": 41,
+        "indici": [
+          41
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(vi si riflettevano separate le sue due nature, umana e divina)"
+      ]
+    },
+    {
+      "n": 36,
+      "testo": "Pensa, lettore, quale era la mia meraviglia, quando vedevo il grifone restare uguale a se stesso e trasmutarsi nell'immagine riflessa.",
+      "riga_fonte": 349,
+      "versi": {
+        "da": 124,
+        "a": 126
+      },
+      "terzine": {
+        "da": 42,
+        "a": 42,
+        "indici": [
+          42
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 37,
+      "testo": "Mentre la mia anima, piena di stupore e lieta, gustava quel cibo che, saziandola, la rendeva sempre più assetata, le altre tre donne, dimostrando nei propri atti di appartenere a una condizione più elevata, si fecero avanti ballando nella loro danza angelica.",
+      "riga_fonte": 351,
+      "versi": {
+        "da": 127,
+        "a": 132
+      },
+      "terzine": {
+        "da": 43,
+        "a": 44,
+        "indici": [
+          43,
+          44
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 38,
+      "testo": "Il loro canto diceva: «Beatrice, volgi i tuoi occhi santi al tuo fedele che, per vederti, ha percorso tanta strada!",
+      "riga_fonte": 353,
+      "versi": {
+        "da": 133,
+        "a": 135
+      },
+      "terzine": {
+        "da": 45,
+        "a": 45,
+        "indici": [
+          45
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 39,
+      "testo": "Per tua grazia, concedi a noi di svelare a lui il tuo sorriso, così che possa vedere la seconda bellezza che tu celi».",
+      "riga_fonte": 355,
+      "versi": {
+        "da": 136,
+        "a": 138
+      },
+      "terzine": {
+        "da": 46,
+        "a": 46,
+        "indici": [
+          46
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": []
+    },
+    {
+      "n": 40,
+      "testo": "O splendore di viva luce eterna, chi si fece pallido sotto l'ombra di Parnaso o bevve alla sua fonte (si esercitò nella poesia) a tal punto, da non sembrare di avere la mente offuscata, tentando di descrivere come apparisti là dove le sfere celesti con la loro armonia ti circondano, quando ti svelasti nell'aria aperta?",
+      "riga_fonte": 357,
+      "versi": {
+        "da": 139,
+        "a": 145
+      },
+      "terzine": {
+        "da": 47,
+        "a": 49,
+        "indici": [
+          47,
+          48,
+          49
+        ]
+      },
+      "mappa": "stimata",
+      "origine_mappa": "override_manuale (parafrasi_mappa.json)",
+      "confidenza": "alta",
+      "criterio": "Corrispondenza riletta a mano confrontando paragrafo e terzine.",
+      "glosse_tra_parentesi": [
+        "(si esercitò nella poesia)"
+      ]
+    }
+  ],
+  "terzina_to_paragrafo": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    18,
+    19,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    37,
+    38,
+    39,
+    40,
+    40,
+    40
+  ],
+  "copertura": {
+    "versi_coperti": "1-145",
+    "buchi": [],
+    "sovrapposizioni": []
+  }
+}

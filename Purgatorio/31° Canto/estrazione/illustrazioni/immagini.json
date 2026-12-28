@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      370,
+      394
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309463975.jpg",
+      "didascalia": "G. Doré, Immersione nel Lete",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-immersione-nel-lete.jpg",
+        "width": 235,
+        "height": 332,
+        "size_bytes": 48461,
+        "sha256": "570e6613bd0e198dbcb3f0aea52becc1159b327620d9f4191fee88e53ddd292e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6853126.jpg?249",
+      "didascalia": "J. Flaxman, Pentimento di Dante",
+      "alt": "Picture",
+      "sezione": "Nuovi rimproveri di Beatrice (37-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Nuovi rimproveri di Beatrice"
+      },
+      "sezione_pagina": "Nuovi rimproveri di Beatrice",
+      "aggiunti": {
+        "file": "02_flaxman-pentimento-di-dante.jpg",
+        "width": 247,
+        "height": 173,
+        "size_bytes": 13275,
+        "sha256": "424e75af0a3805a3bf95a33236279d9a3389179160d5a7761906c4c85878f318",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4273411.jpg",
+      "didascalia": "J. Flaxman, Immersione nel Lete",
+      "alt": "Picture",
+      "sezione": "Pentimento e svenimento di Dante (64-90)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        380,
+        384
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Pentimento e svenimento di Dante"
+      },
+      "sezione_pagina": "Pentimento e svenimento di Dante",
+      "aggiunti": {
+        "file": "03_flaxman-immersione-nel-lete.jpg",
+        "width": 215,
+        "height": 150,
+        "size_bytes": 28610,
+        "sha256": "24a37054648ccf6244d9b48c62c68832210a1742418e40d462be446f0a0883b7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303997645.jpg",
+      "didascalia": "Sassetta, Le virtù teologali",
+      "alt": "Picture",
+      "sezione": "Dante è condotto davanti a Beatrice (103-126)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Dante è condotto davanti a Beatrice"
+      },
+      "sezione_pagina": "Dante è condotto davanti a Beatrice",
+      "aggiunti": {
+        "file": "04_sassetta-le-virtu-teologali.jpg",
+        "width": 212,
+        "height": 221,
+        "size_bytes": 32074,
+        "sha256": "7e9a48ab03a753e8fd5843d3c95c483c1fc7b4d8c7eca9aa40cc54ef146121ee",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309464060.jpg",
+      "didascalia": "J. Flaxman, Beatrice si svela",
+      "alt": "Picture",
+      "sezione": "Beatrice si svela (127-145)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        394
+      ],
+      "riga_didascalia_nel_testo": 49,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Beatrice si svela"
+      },
+      "sezione_pagina": "Beatrice si svela",
+      "aggiunti": {
+        "file": "05_flaxman-beatrice-si-svela.jpg",
+        "width": 335,
+        "height": 238,
+        "size_bytes": 37736,
+        "sha256": "da59d4d53e59b8bb4679ce83f08c0b6cf7ddd48e5b5f20e5936f705a40b5290f",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

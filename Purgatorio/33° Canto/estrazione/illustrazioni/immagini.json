@@ -1,0 +1,160 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      378,
+      402
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309464423.jpg",
+      "didascalia": "G. Doré, Dante nell'Eunoè",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        378,
+        382
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-dante-nell-eunoe.jpg",
+        "width": 240,
+        "height": 332,
+        "size_bytes": 49814,
+        "sha256": "bc2e64b11895fb4b713b5c92914612d0f8d6b6e60a2e972cc67132759ed09cdb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/532170.jpg?289",
+      "didascalia": "W. Blake, Il gigante e la meretrice",
+      "alt": "Picture",
+      "sezione": "Beatrice profetizza la venuta del «DXV» (13-51)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        383,
+        387
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Beatrice profetizza la venuta del «DXV»"
+      },
+      "sezione_pagina": "Beatrice profetizza la venuta del «DXV»",
+      "aggiunti": {
+        "file": "02_blake-il-gigante-la-meretrice.jpg",
+        "width": 288,
+        "height": 205,
+        "size_bytes": 26233,
+        "sha256": "9d12ec397354112b37159243da9d3d727ccc53206f374abe21ddee26871aca80",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6588703.jpg",
+      "didascalia": "J. Flaxman, Approccio all'Eunoè",
+      "alt": "Picture",
+      "sezione": "Matelda conduce Dante e Stazio all'Eunoè (103-135)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        388,
+        392
+      ],
+      "riga_didascalia_nel_testo": 42,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Matelda conduce Dante e Stazio all'Eunoè"
+      },
+      "sezione_pagina": "Matelda conduce Dante e Stazio all'Eunoè",
+      "aggiunti": {
+        "file": "03_flaxman-approccio-all-eunoe.jpg",
+        "width": 250,
+        "height": 174,
+        "size_bytes": 21056,
+        "sha256": "fa65090d321221967a5d280582a547c151c4cc146568a3bbcec32be836250348",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8561342.jpg?147",
+      "didascalia": "S. Dalì, Dante purificato",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        393,
+        397
+      ],
+      "riga_didascalia_nel_testo": 57,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "04_dali-dante-purificato.jpg",
+        "width": 146,
+        "height": 205,
+        "size_bytes": 6139,
+        "sha256": "306f6487417365a550ec1fab107115113b46fe43c0a7a13606c1d203653c436c",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7235873.jpg",
+      "didascalia": "Incoronazione di Arrigo VII (XIV sec.)",
+      "alt": "Picture",
+      "sezione": "La profezia del «DXV»",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        398,
+        402
+      ],
+      "riga_didascalia_nel_testo": 66,
+      "episodio": null,
+      "sezione_pagina": "La profezia del «DXV»",
+      "aggiunti": {
+        "file": "05_incoronazione-di-arrigo-vii-xiv-sec.jpg",
+        "width": 250,
+        "height": 171,
+        "size_bytes": 28447,
+        "sha256": "a3bc64ce74dc340815d9c55a554317356dc7283b41dc66623a0b8c0591a319bf",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
