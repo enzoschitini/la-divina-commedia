@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Sappi che 'l vaso che 'l serpente ruppe",
+        "fu e non è; ma chi n'ha colpa, creda",
+        "che vendetta di Dio non teme suppe...\""
+      ],
+      "testo": "\"...Sappi che 'l vaso che 'l serpente ruppe\nfu e non è; ma chi n'ha colpa, creda\nche vendetta di Dio non teme suppe...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 34,
+        "a": 36
+      },
+      "terzina": 12,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 34,
+          "tipo": "replace",
+          "epigrafe": "\"...Sappi",
+          "testo_verso": "Sappi"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 34,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 34,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 35,
+          "tipo": "replace",
+          "epigrafe": "n'ha",
+          "testo_verso": "n’ha"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 36,
+          "tipo": "replace",
+          "epigrafe": "suppe...\"",
+          "testo_verso": "suppe."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Ma perché tanto sovra mia veduta",
+        "vostra parola disiata vola,",
+        "che più la perde quanto più s'aiuta?\"..."
+      ],
+      "testo": "\"...Ma perché tanto sovra mia veduta\nvostra parola disiata vola,\nche più la perde quanto più s'aiuta?\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 82,
+        "a": 84
+      },
+      "terzina": 28,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 82,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 84,
+          "tipo": "replace",
+          "epigrafe": "s'aiuta?\"...",
+          "testo_verso": "s’aiuta?»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "S'io avessi, lettor, più lungo spazio",
+        "da scrivere, i' pur cantere' in parte",
+        "lo dolce ber, che mai non m'avria sazio..."
+      ],
+      "testo": "S'io avessi, lettor, più lungo spazio\nda scrivere, i' pur cantere' in parte\nlo dolce ber, che mai non m'avria sazio...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 136,
+        "a": 138
+      },
+      "terzina": 46,
+      "verifica": {
+        "similarita": 0.989,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 136,
+          "tipo": "replace",
+          "epigrafe": "S'io",
+          "testo_verso": "S’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 137,
+          "tipo": "replace",
+          "epigrafe": "i'",
+          "testo_verso": "i’"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 137,
+          "tipo": "replace",
+          "epigrafe": "cantere'",
+          "testo_verso": "cantere’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 138,
+          "tipo": "replace",
+          "epigrafe": "ber,",
+          "testo_verso": "ber"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 138,
+          "tipo": "replace",
+          "epigrafe": "m'avria sazio...",
+          "testo_verso": "m’avrìa sazio;"
+        }
+      ]
+    }
+  ]
+}

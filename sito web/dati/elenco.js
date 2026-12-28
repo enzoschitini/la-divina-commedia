@@ -321,6 +321,21 @@ window.ELENCO_CANTI = [
   "titolo": "L'apparizione di Beatrice"
  },
  {
+  "key": "purgatorio-31",
+  "file": "dati/purgatorio-31.js",
+  "titolo": "L'immersione nel Lete"
+ },
+ {
+  "key": "purgatorio-32",
+  "file": "dati/purgatorio-32.js",
+  "titolo": "La meretrice e il gigante"
+ },
+ {
+  "key": "purgatorio-33",
+  "file": "dati/purgatorio-33.js",
+  "titolo": "L'acqua dell'Eunoè"
+ },
+ {
   "key": "paradiso-1",
   "file": "dati/paradiso-01.js",
   "titolo": "Trasumanar"

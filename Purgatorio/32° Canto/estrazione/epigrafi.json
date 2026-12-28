@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Io senti' mormorare a tutti \"Adamo\";",
+        "poi cerchiaro una pianta dispogliata",
+        "di foglie e d'altra fronda in ciascun ramo..."
+      ],
+      "testo": "Io senti' mormorare a tutti \"Adamo\";\npoi cerchiaro una pianta dispogliata\ndi foglie e d'altra fronda in ciascun ramo...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 37,
+        "a": 39
+      },
+      "terzina": 13,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 37,
+          "tipo": "replace",
+          "epigrafe": "senti'",
+          "testo_verso": "senti’"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 37,
+          "tipo": "replace",
+          "epigrafe": "\"Adamo\";",
+          "testo_verso": "«Adamo»;"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 39,
+          "tipo": "replace",
+          "epigrafe": "d'altra",
+          "testo_verso": "d’altra"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 39,
+          "tipo": "replace",
+          "epigrafe": "ramo...",
+          "testo_verso": "ramo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Però, in pro del mondo che mal vive,",
+        "al carro tieni or li occhi, e quel che vedi,",
+        "ritornato di là, fa che tu scrive\"..."
+      ],
+      "testo": "\"...Però, in pro del mondo che mal vive,\nal carro tieni or li occhi, e quel che vedi,\nritornato di là, fa che tu scrive\"...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "\"...Però,",
+          "testo_verso": "Però,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "scrive\"...",
+          "testo_verso": "scrive»."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Sicura, quasi rocca in alto monte,",
+        "seder sovresso una puttana sciolta",
+        "m'apparve con le ciglia intorno pronte..."
+      ],
+      "testo": "Sicura, quasi rocca in alto monte,\nseder sovresso una puttana sciolta\nm'apparve con le ciglia intorno pronte...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 148,
+        "a": 150
+      },
+      "terzina": 50,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 150,
+          "tipo": "replace",
+          "epigrafe": "m'apparve",
+          "testo_verso": "m’apparve"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 150,
+          "tipo": "replace",
+          "epigrafe": "pronte...",
+          "testo_verso": "pronte;"
+        }
+      ]
+    }
+  ]
+}

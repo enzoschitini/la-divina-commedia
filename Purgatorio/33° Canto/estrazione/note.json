@@ -1,0 +1,214 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "Note e passi controversi"
+  },
+  "regola": "'testo' è identico alla fonte. 'riferimenti' elenca versi singoli (numeri) e intervalli ({da,a}) come scritti nella nota (primo riferimento 'v./vv. ...' oppure '(N)'); 'versi' è l'espansione piatta (es. 'vv. 76, 78' -> [76, 78], senza 77).",
+  "note": [
+    {
+      "n": 1,
+      "riga_fonte": 73,
+      "testo": "Il v. 1 cita il versetto iniziale del Salmo LXXVIII, Deus, venerunt gentes in hereditatem tuam, polluerunt templum sanctum tuum («O Dio, i Gentili sono penetrati nella tua eredità, hanno profanato il tuo sacro Tempio»); Dante paragona la distruzione del Tempio di Gerusalemme ad opera del re babilonese Nabucodonosor del 587 a.C. alla cattività avignonese.",
+      "riferimento_nel_testo": "v. 1",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        1
+      ],
+      "versi": [
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "riga_fonte": 74,
+      "testo": "I vv. 10-12 attribuiscono a Beatrice le parole pronunciate da Gesù nell'Ultima Cena (Ioann., XVI, 16): Modicum, et iam non videbitis me, et iterum modicum, et videbitis me quia vado ad Patrem («Ancora un poco, e non mi vedrete più; e un altro poco, poi mi vedrete di nuovo, poiché vado al Padre mio»). I vv. 10 e 12 hanno una scansione irregolare, a meno di non accentare fortemente et.",
+      "riferimento_nel_testo": "vv. 10-12",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 10,
+          "a": 12
+        }
+      ],
+      "versi": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "n": 3,
+      "riga_fonte": 75,
+      "testo": "Il savio che ristette (v. 15) è Stazio, rimasto con Dante a differenza di Virgilio che se ne è andato.",
+      "riferimento_nel_testo": "v. 15",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        15
+      ],
+      "versi": [
+        15
+      ]
+    },
+    {
+      "n": 4,
+      "riga_fonte": 76,
+      "testo": "I vv. 16-18 indicano che Beatrice si rivolge a Dante prima di compiere il decimo passo, quindi dopo averne fatti nove (il numero è simbolico e forse rimanda alla Vita nuova in cui nove è il numero di Beatrice).",
+      "riferimento_nel_testo": "vv. 16-18",
+      "tipo_riferimento": "intervallo",
+      "riferimenti": [
+        {
+          "da": 16,
+          "a": 18
+        }
+      ],
+      "versi": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "n": 5,
+      "riga_fonte": 77,
+      "testo": "L'espressione fu e non è (v. 35) è ripresa da Apoc., XVII, 8: bestia, quam vidisti, fuit et non est, dove la «bestia» è lo stesso mostro in cui si è tramutato il carro della Chiesa nel Canto XXXII. Dante intende dire che la Chiesa, pervasa dalla corruzione, è come inesistente.",
+      "riferimento_nel_testo": "v. 35",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        35
+      ],
+      "versi": [
+        35
+      ]
+    },
+    {
+      "n": 6,
+      "riga_fonte": 78,
+      "testo": "Il v. 36 (che vendetta di Dio non teme suppe) è stato interpretato nei modi più vari, per il senso non chiaro di suppe: i commentatori antichi citavano un'usanza per cui l'omicida che avesse mangiato una zuppa sulla tomba dell'ucciso per nove giorni consecutivi era certo di scampare la punizione; altri hanno pensato a un rito dei re francesi che si facevano giurare fedeltà dai vassalli con un pezzo di pane intriso nel vino; altri ancora, tra cui Pietro di Dante, hanno inteso suppa come offa e hanno interpretato il messo di Dio come il veltro, che non potrà essere ammansito con una focaccia come nel caso di Cerbero (il veltro era appunto un cane da caccia). Il senso generale è che la punizione divina non può essere evitata.",
+      "riferimento_nel_testo": "v. 36",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        36
+      ],
+      "versi": [
+        36
+      ]
+    },
+    {
+      "n": 7,
+      "riga_fonte": 79,
+      "testo": "Al v. 44 fuia significa propriamente «ladra» ed è riferito alla prostituta, con allusione alla Curia papale corrotta e degenere.",
+      "riferimento_nel_testo": "v. 44",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        44
+      ],
+      "versi": [
+        44
+      ]
+    },
+    {
+      "n": 8,
+      "riga_fonte": 80,
+      "testo": "Al v. 48 il vb. attuia vuol dire probabilmente «affatica l'intelletto».",
+      "riferimento_nel_testo": "v. 48",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        48
+      ],
+      "versi": [
+        48
+      ]
+    },
+    {
+      "n": 9,
+      "riga_fonte": 81,
+      "testo": "Le Naiade del v. 49 sono le Naiadi, le ninfe boscherecce del mito classico che non sono mai descritte come scioglitrici di enigmi. Qui Dante segue un passo di Ovidio (Met., VII, 759 ss.) in cui si legge Carmina Laiades non intellecta priorum / solverat ingeniis («Edipo, figlio di Laio, aveva risolto l'enigma prima non compreso da alcun ingegno»), ma che alcuni codd. medievali corrotti leggevano Carmina Naiades, da cui l'equivoco. Nel testo ovidiano, poi, Temi (dea della giustizia) vendica la morte della Sfinge determinata dallo scioglimento dell'enigma inviando una belva che fa strage delle greggi tebane: nel Medioevo, invece, Temi era stata identificata con una profetessa in gara con la Sfinge, che si sarebbe vendicata del disprezzo dei Tebani che si rivolgevano appunto alle Naiadi per sciogliere gli enigmi.",
+      "riferimento_nel_testo": "v. 49",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        49
+      ],
+      "versi": [
+        49
+      ]
+    },
+    {
+      "n": 10,
+      "riga_fonte": 82,
+      "testo": "Al v. 67 Beatrice cita l'acqua del fiume Elsa, affluente dell'Arno, che è particolarmente calcarea e incrosta gli oggetti che vi restano immersi; la donna intende dire che i pensier vani seguiti da Dante hanno offuscato e indurito il suo ingegno.",
+      "riferimento_nel_testo": "v. 67",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        67
+      ],
+      "versi": [
+        67
+      ]
+    },
+    {
+      "n": 11,
+      "riga_fonte": 83,
+      "testo": "L'agg. smorta (v. 109) può significare «attenutata», in quanto in quel punto i raggi del sole penetrano debolmente tra i rami, oppure «cupa».",
+      "riferimento_nel_testo": "v. 109",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        109
+      ],
+      "versi": [
+        109
+      ]
+    },
+    {
+      "n": 12,
+      "riga_fonte": 84,
+      "testo": "I fiumi Tigri ed Eufrate (v. 112) scorrevano insieme al Gehon e al Phison nell'Eden, secondo Gen., II, 10-14, tutti nati da una stessa fonte; qui servono a Dante solo come paragone.",
+      "riferimento_nel_testo": "v. 112",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        112
+      ],
+      "versi": [
+        112
+      ]
+    },
+    {
+      "n": 13,
+      "riga_fonte": 85,
+      "testo": "Al v. 119 Matelda è direttamente nominata per la prima e unica volta nella Cantica.",
+      "riferimento_nel_testo": "v. 119",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        119
+      ],
+      "versi": [
+        119
+      ]
+    },
+    {
+      "n": 14,
+      "riga_fonte": 86,
+      "testo": "Al v. 135 l'avv. donnescamente vuol dire «con grazia signorile» ed è l'unica occorrenza del poema.",
+      "riferimento_nel_testo": "v. 135",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        135
+      ],
+      "versi": [
+        135
+      ]
+    },
+    {
+      "n": 15,
+      "riga_fonte": 87,
+      "testo": "Il v. 145 che chiude il Purgatorio termina con la parola stelle, come l'ultimo di Inferno (XXXIV, 139) e Paradiso (XXXIII, 145).",
+      "riferimento_nel_testo": "v. 145",
+      "tipo_riferimento": "singolo",
+      "riferimenti": [
+        145
+      ],
+      "versi": [
+        145
+      ]
+    }
+  ]
+}

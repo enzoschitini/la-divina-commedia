@@ -1,0 +1,137 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Piangendo dissi: \"Le presenti cose",
+        "col falso lor piacer volser miei passi,",
+        "tosto che 'l vostro viso si nascose\"..."
+      ],
+      "testo": "Piangendo dissi: \"Le presenti cose\ncol falso lor piacer volser miei passi,\ntosto che 'l vostro viso si nascose\"...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 34,
+        "a": 36
+      },
+      "terzina": 12,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 34,
+          "tipo": "replace",
+          "epigrafe": "\"Le",
+          "testo_verso": "«Le"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 36,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 36,
+          "tipo": "replace",
+          "epigrafe": "nascose\"...",
+          "testo_verso": "nascose»."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Tratto m'avea nel fiume infin la gola,",
+        "e tirandosi me dietro sen giva",
+        "sovresso l'acqua lieve come scola..."
+      ],
+      "testo": "Tratto m'avea nel fiume infin la gola,\ne tirandosi me dietro sen giva\nsovresso l'acqua lieve come scola...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 94,
+        "a": 96
+      },
+      "terzina": 32,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "m'avea",
+          "testo_verso": "m’avea"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "l'acqua",
+          "testo_verso": "l’acqua"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "scola...",
+          "testo_verso": "scola."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Come in lo specchio il sol, non altrimenti",
+        "la doppia fiera dentro vi raggiava,",
+        "or con altri, or con altri reggimenti..."
+      ],
+      "testo": "Come in lo specchio il sol, non altrimenti\nla doppia fiera dentro vi raggiava,\nor con altri, or con altri reggimenti...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 121,
+        "a": 123
+      },
+      "terzina": 41,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 3,
+          "verso": 123,
+          "tipo": "replace",
+          "epigrafe": "reggimenti...",
+          "testo_verso": "reggimenti."
+        }
+      ]
+    }
+  ]
+}
