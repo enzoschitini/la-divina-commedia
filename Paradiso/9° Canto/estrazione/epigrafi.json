@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...D'una radice nacqui e io ed ella:",
+        "Cunizza fui chiamata, e qui refulgo",
+        "perché mi vinse il lume d'esta stella...\""
+      ],
+      "testo": "\"...D'una radice nacqui e io ed ella:\nCunizza fui chiamata, e qui refulgo\nperché mi vinse il lume d'esta stella...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "\"...D'una",
+          "testo_verso": "D’una"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "d'esta stella...\"",
+          "testo_verso": "d’esta stella;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Folco mi disse quella gente a cui",
+        "fu noto il nome mio; e questo cielo",
+        "di me s'imprenta, com'io fe' di lui...\""
+      ],
+      "testo": "\"...Folco mi disse quella gente a cui\nfu noto il nome mio; e questo cielo\ndi me s'imprenta, com'io fe' di lui...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 94,
+        "a": 96
+      },
+      "terzina": 32,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 94,
+          "tipo": "replace",
+          "epigrafe": "\"...Folco",
+          "testo_verso": "Folco"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "s'imprenta, com'io fe'",
+          "testo_verso": "s’imprenta, com’io fe’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 96,
+          "tipo": "replace",
+          "epigrafe": "lui...\"",
+          "testo_verso": "lui;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Per questo l'Evangelio e i dottor magni",
+        "son derelitti, e solo ai Decretali",
+        "si studia, sì che pare a' lor vivagni...\""
+      ],
+      "testo": "\"...Per questo l'Evangelio e i dottor magni\nson derelitti, e solo ai Decretali\nsi studia, sì che pare a' lor vivagni...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 133,
+        "a": 135
+      },
+      "terzina": 45,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 133,
+          "tipo": "replace",
+          "epigrafe": "\"...Per",
+          "testo_verso": "Per"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 133,
+          "tipo": "replace",
+          "epigrafe": "l'Evangelio",
+          "testo_verso": "l’Evangelio"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 135,
+          "tipo": "replace",
+          "epigrafe": "a'",
+          "testo_verso": "a’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 135,
+          "tipo": "replace",
+          "epigrafe": "vivagni...\"",
+          "testo_verso": "vivagni."
+        }
+      ]
+    }
+  ]
+}

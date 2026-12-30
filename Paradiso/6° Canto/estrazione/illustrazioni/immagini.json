@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      387,
+      411
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1316115.jpg?255",
+      "didascalia": "Giustiniano, Mosaico di Ravenna (VI sec.)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        387,
+        391
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_giustiniano-mosaico-di-ravenna-vi-sec.jpg",
+        "width": 255,
+        "height": 335,
+        "size_bytes": 37537,
+        "sha256": "8e6b996887790d423bc96dc29a4139ff768b0a867c9d61196906fbaf57346233",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1302033105.jpg",
+      "didascalia": "Bassorilievo raff. Giustinano (VI sec.)",
+      "alt": "Picture",
+      "sezione": "Giustiniano narra la sua vita (1-27)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        392,
+        396
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Giustiniano narra la sua vita"
+      },
+      "sezione_pagina": "Giustiniano narra la sua vita",
+      "aggiunti": {
+        "file": "02_bassorilievo-raff-giustinano-vi-sec.jpg",
+        "width": 221,
+        "height": 224,
+        "size_bytes": 42567,
+        "sha256": "a989a74ef9b5c468ea621911e7b92f41cf162b80c66acca37fa487bb9b1dc594",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1345562.jpg?164",
+      "didascalia": "Effigie di Scipione (moneta)",
+      "alt": "Picture",
+      "sezione": "Storia dell'aquila: dai re alla Repubblica (37-54)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        397,
+        401
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Storia dell'aquila: dai re alla Repubblica"
+      },
+      "sezione_pagina": "Storia dell'aquila: dai re alla Repubblica",
+      "aggiunti": {
+        "file": "03_effigie-di-scipione-moneta.jpg",
+        "width": 164,
+        "height": 186,
+        "size_bytes": 10658,
+        "sha256": "73860ab0b01ef62c5fdb8fe58d8b4f0beead1f8aedf34b46f69e1942ac7f1bc2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5631079.jpg?125",
+      "didascalia": "Busto di Tiberio",
+      "alt": "Picture",
+      "sezione": "Storia dell'aquila: l'età imperiale (55-96)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        402,
+        406
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Storia dell'aquila: l'età imperiale"
+      },
+      "sezione_pagina": "Storia dell'aquila: l'età imperiale",
+      "aggiunti": {
+        "file": "04_busto-di-tiberio.jpg",
+        "width": 124,
+        "height": 162,
+        "size_bytes": 5168,
+        "sha256": "754de544a26ef2e90c17b743727a45f97e7047f4298317408f5b98c1659346ee",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1302035443.jpg",
+      "didascalia": "A. Vellutello, Dante e Giustiniano",
+      "alt": "Picture",
+      "sezione": "Condizione degli spiriti nel II Cielo (112-126)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        407,
+        411
+      ],
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Condizione degli spiriti nel II Cielo"
+      },
+      "sezione_pagina": "Condizione degli spiriti nel II Cielo",
+      "aggiunti": {
+        "file": "05_vellutello-dante-giustiniano.jpg",
+        "width": 224,
+        "height": 209,
+        "size_bytes": 32228,
+        "sha256": "fbf4ff28e54ae58ad89ab55b102d1dddeb9aed6153da3e261b13018e193e4620",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Però d'un atto uscir cose diverse:",
+        "ch'a Dio e a' Giudei piacque una morte;",
+        "per lei tremò la terra e 'l ciel s'aperse...\""
+      ],
+      "testo": "\"...Però d'un atto uscir cose diverse:\nch'a Dio e a' Giudei piacque una morte;\nper lei tremò la terra e 'l ciel s'aperse...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 46,
+        "a": 48
+      },
+      "terzina": 16,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "\"...Però d'un",
+          "testo_verso": "Però d’un"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 47,
+          "tipo": "replace",
+          "epigrafe": "ch'a",
+          "testo_verso": "ch’a"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 47,
+          "tipo": "replace",
+          "epigrafe": "a'",
+          "testo_verso": "a’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 48,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 48,
+          "tipo": "replace",
+          "epigrafe": "s'aperse...\"",
+          "testo_verso": "s’aperse."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...ché più largo fu Dio a dar sé stesso",
+        "per far l'uom sufficiente a rilevarsi,",
+        "che s'elli avesse sol da sé dimesso...\""
+      ],
+      "testo": "\"...ché più largo fu Dio a dar sé stesso\nper far l'uom sufficiente a rilevarsi,\nche s'elli avesse sol da sé dimesso...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 115,
+        "a": 117
+      },
+      "terzina": 39,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 115,
+          "tipo": "replace",
+          "epigrafe": "\"...ché",
+          "testo_verso": "ché"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 116,
+          "tipo": "replace",
+          "epigrafe": "l'uom",
+          "testo_verso": "l’uom"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 117,
+          "tipo": "replace",
+          "epigrafe": "s'elli",
+          "testo_verso": "s’elli"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 117,
+          "tipo": "replace",
+          "epigrafe": "dimesso...\"",
+          "testo_verso": "dimesso;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...ma vostra vita sanza mezzo spira",
+        "la somma beninanza, e la innamora",
+        "di sé sì che poi sempre la disira...\""
+      ],
+      "testo": "\"...ma vostra vita sanza mezzo spira\nla somma beninanza, e la innamora\ndi sé sì che poi sempre la disira...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 142,
+        "a": 144
+      },
+      "terzina": 48,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 142,
+          "tipo": "replace",
+          "epigrafe": "\"...ma",
+          "testo_verso": "ma"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 144,
+          "tipo": "replace",
+          "epigrafe": "disira...\"",
+          "testo_verso": "disira."
+        }
+      ]
+    }
+  ]
+}

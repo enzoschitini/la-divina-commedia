@@ -339,5 +339,50 @@ window.ELENCO_CANTI = [
   "key": "paradiso-1",
   "file": "dati/paradiso-01.js",
   "titolo": "Trasumanar"
+ },
+ {
+  "key": "paradiso-2",
+  "file": "dati/paradiso-02.js",
+  "titolo": "Le macchie lunari"
+ },
+ {
+  "key": "paradiso-3",
+  "file": "dati/paradiso-03.js",
+  "titolo": "Piccarda Donati"
+ },
+ {
+  "key": "paradiso-4",
+  "file": "dati/paradiso-04.js",
+  "titolo": "I due dubbi"
+ },
+ {
+  "key": "paradiso-5",
+  "file": "dati/paradiso-05.js",
+  "titolo": "Il valore del voto"
+ },
+ {
+  "key": "paradiso-6",
+  "file": "dati/paradiso-06.js",
+  "titolo": "Il volo dell'aquila"
+ },
+ {
+  "key": "paradiso-7",
+  "file": "dati/paradiso-07.js",
+  "titolo": "La giusta vendetta"
+ },
+ {
+  "key": "paradiso-8",
+  "file": "dati/paradiso-08.js",
+  "titolo": "Carlo Martello"
+ },
+ {
+  "key": "paradiso-9",
+  "file": "dati/paradiso-09.js",
+  "titolo": "Il maladetto fiore"
+ },
+ {
+  "key": "paradiso-10",
+  "file": "dati/paradiso-10.js",
+  "titolo": "La corona dei sapienti"
  }
 ];

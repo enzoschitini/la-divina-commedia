@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Così fatta, mi disse: \"Il mondo m'ebbe",
+        "giù poco tempo; e se più fosse stato,",
+        "molto sarà di mal che non sarebbe...\""
+      ],
+      "testo": "Così fatta, mi disse: \"Il mondo m'ebbe\ngiù poco tempo; e se più fosse stato,\nmolto sarà di mal che non sarebbe...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "\"Il",
+          "testo_verso": "«Il"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "m'ebbe",
+          "testo_verso": "m’ebbe"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "mal",
+          "testo_verso": "mal,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "sarebbe...\"",
+          "testo_verso": "sarebbe."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...E se mio frate questo antivedesse,",
+        "l'avara povertà di Catalogna",
+        "già fuggeria, perché non li offendesse...\""
+      ],
+      "testo": "\"...E se mio frate questo antivedesse,\nl'avara povertà di Catalogna\ngià fuggeria, perché non li offendesse...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 76,
+        "a": 78
+      },
+      "terzina": 26,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 76,
+          "tipo": "replace",
+          "epigrafe": "\"...E",
+          "testo_verso": "E"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 77,
+          "tipo": "replace",
+          "epigrafe": "l'avara",
+          "testo_verso": "l’avara"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 78,
+          "tipo": "replace",
+          "epigrafe": "offendesse...\"",
+          "testo_verso": "offendesse;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...per ch'un nasce Solone e altro Serse,",
+        "altro Melchisedèch e altro quello",
+        "che, volando per l'aere, il figlio perse...\""
+      ],
+      "testo": "\"...per ch'un nasce Solone e altro Serse,\naltro Melchisedèch e altro quello\nche, volando per l'aere, il figlio perse...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 124,
+        "a": 126
+      },
+      "terzina": 42,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 124,
+          "tipo": "replace",
+          "epigrafe": "\"...per ch'un",
+          "testo_verso": "per ch’un"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "l'aere,",
+          "testo_verso": "l’aere,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 126,
+          "tipo": "replace",
+          "epigrafe": "perse...\"",
+          "testo_verso": "perse."
+        }
+      ]
+    }
+  ]
+}

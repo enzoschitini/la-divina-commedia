@@ -1,0 +1,132 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      385,
+      404
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8019333.jpg?215",
+      "didascalia": "C. Crivelli, S. Tommaso d'Aquino",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_crivelli-tommaso-aquino.jpg",
+        "width": 215,
+        "height": 327,
+        "size_bytes": 22835,
+        "sha256": "30c898354b3cef8b8364a09f83d82a0a41eda6dc288be78d4193367bc6c0e199",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309469638.jpg",
+      "didascalia": "J. Flaxman, Gli spiriti sapienti",
+      "alt": "Picture",
+      "sezione": "Ascesa al Cielo del Sole e apparizione delle anime (28-54)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        394
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Ascesa al Cielo del Sole e apparizione delle anime"
+      },
+      "sezione_pagina": "Ascesa al Cielo del Sole e apparizione delle anime",
+      "aggiunti": {
+        "file": "02_flaxman-gli-spiriti-sapienti.jpg",
+        "width": 336,
+        "height": 238,
+        "size_bytes": 26106,
+        "sha256": "f6dd9186621b6ce02957f096873b7fc7c2de695d3452ac7bb6f2705d0442cac6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6098384.jpg?219",
+      "didascalia": "A. Vellutello, La prima corona",
+      "alt": "Picture",
+      "sezione": "La prima corona di spiriti sapienti (54-81)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        395,
+        399
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "La prima corona di spiriti sapienti"
+      },
+      "sezione_pagina": "La prima corona di spiriti sapienti",
+      "aggiunti": {
+        "file": "03_vellutello-la-prima-corona.jpg",
+        "width": 218,
+        "height": 273,
+        "size_bytes": 52807,
+        "sha256": "c15db894973d075a78c22753188b9aebba14a8dfe716bf075197c794cfa245f2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303072912.jpg",
+      "didascalia": "B. Angelico, Ritratto di san Tommaso",
+      "alt": "Picture",
+      "sezione": "Interpretazione complessiva",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        400,
+        404
+      ],
+      "riga_didascalia_nel_testo": 55,
+      "episodio": null,
+      "sezione_pagina": "Interpretazione complessiva",
+      "aggiunti": {
+        "file": "04_angelico-ritratto-di-san-tommaso.jpg",
+        "width": 216,
+        "height": 342,
+        "size_bytes": 39309,
+        "sha256": "797e7e0c70cf3a0e59b02679249a29ef440fec2291540712c5491f017f0caf37",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

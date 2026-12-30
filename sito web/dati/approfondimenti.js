@@ -760,7 +760,12 @@ window.APPROFONDIMENTI = [
     "terzina": [],
     "spiegazione": [
      "Piccarda Donati spiega a Dante perché tutte le anime del Paradiso sono felici, anche quelle collocate nei gradi \"più bassi\" di beatitudine: la pace consiste proprio nell'accettare pienamente la volontà di Dio, senza desiderare una condizione diversa da quella assegnata. È una delle affermazioni più celebri sulla natura della beatitudine celeste."
-    ]
+    ],
+    "collegamento": {
+     "canto": "paradiso-3",
+     "da": 85,
+     "a": 85
+    }
    },
    {
     "id": "par-4",
