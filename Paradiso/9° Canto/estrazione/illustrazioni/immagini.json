@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      371,
+      395
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7589970.jpg?265",
+      "didascalia": "A. Vellutello, Folchetto e Raab",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        371,
+        375
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_vellutello-folchetto-raab.jpg",
+        "width": 264,
+        "height": 324,
+        "size_bytes": 54324,
+        "sha256": "1d2c1df44b0c44184cebdf39774854cba98ea091e60b83ee11c46e865a9e991e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309469520.jpg",
+      "didascalia": "J. Flaxman, Cunizza da Romano",
+      "alt": "Picture",
+      "sezione": "Incontro con Cunizza da Romano (13-36)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        376,
+        380
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Incontro con Cunizza da Romano"
+      },
+      "sezione_pagina": "Incontro con Cunizza da Romano",
+      "aggiunti": {
+        "file": "02_flaxman-cunizza-da-romano.jpg",
+        "width": 303,
+        "height": 209,
+        "size_bytes": 23226,
+        "sha256": "2754bd0f2378a8b06b3772bd7c0ec9d7e0d0cb9dfbca3c9cd8a160779825c42a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/140026.jpg?272",
+      "didascalia": "Palazzo dei Trecento a Treviso (1889)",
+      "alt": "Picture",
+      "sezione": "Profezie di Cunizza (37-63)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        381,
+        385
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Profezie di Cunizza"
+      },
+      "sezione_pagina": "Profezie di Cunizza",
+      "aggiunti": {
+        "file": "03_palazzo-dei-trecento-treviso-1889.jpg",
+        "width": 272,
+        "height": 190,
+        "size_bytes": 10816,
+        "sha256": "215a5a5cff0381cd28425dbd1779b080e8adff6173c3d0c2eae6fa10d0304ef7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4873276.jpg",
+      "didascalia": "Immagine della città di Marsiglia",
+      "alt": "Picture",
+      "sezione": "Incontro con Folchetto di Marsiglia (64-108)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        386,
+        390
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Incontro con Folchetto di Marsiglia"
+      },
+      "sezione_pagina": "Incontro con Folchetto di Marsiglia",
+      "aggiunti": {
+        "file": "04_immagine-della-citta-di-marsiglia.jpg",
+        "width": 250,
+        "height": 166,
+        "size_bytes": 21957,
+        "sha256": "55e4f58566ca327d5b658f60da2049d41f8b16fb5b492cbcb945a739fe2597e5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6124108.jpg?233",
+      "didascalia": "Recto e verso di un fiorino (1332-48)",
+      "alt": "Picture",
+      "sezione": "Folchetto condanna l'avarizia dei religiosi (127-142)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        391,
+        395
+      ],
+      "riga_didascalia_nel_testo": 50,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Folchetto condanna l'avarizia dei religiosi"
+      },
+      "sezione_pagina": "Folchetto condanna l'avarizia dei religiosi",
+      "aggiunti": {
+        "file": "05_recto-verso-di-un-fiorino-1332-48.jpg",
+        "width": 233,
+        "height": 113,
+        "size_bytes": 43008,
+        "sha256": "c8427fea64ec0013228d19c0cb5c3fae9ed92598f5787900bd4065805596f005",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

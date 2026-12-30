@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Apri la mente a quel ch'io ti paleso",
+        "e fermalvi entro; ché non fa scienza,",
+        "sanza lo ritenere, avere inteso...\""
+      ],
+      "testo": "\"...Apri la mente a quel ch'io ti paleso\ne fermalvi entro; ché non fa scienza,\nsanza lo ritenere, avere inteso...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 40,
+        "a": 42
+      },
+      "terzina": 14,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 40,
+          "tipo": "replace",
+          "epigrafe": "\"...Apri",
+          "testo_verso": "Apri"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 40,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 42,
+          "tipo": "replace",
+          "epigrafe": "inteso...\"",
+          "testo_verso": "inteso."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Se mala cupidigia altro vi grida,",
+        "uomini siate, e non pecore matte,",
+        "sì che 'l Giudeo di voi tra voi non rida! ...\""
+      ],
+      "testo": "\"...Se mala cupidigia altro vi grida,\nuomini siate, e non pecore matte,\nsì che 'l Giudeo di voi tra voi non rida! ...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 79,
+        "a": 81
+      },
+      "terzina": 27,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 79,
+          "tipo": "replace",
+          "epigrafe": "\"...Se",
+          "testo_verso": "Se"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 81,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 81,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "...sì vid'io ben più di mille splendori",
+        "trarsi ver' noi, e in ciascun s'udia:",
+        "\"Ecco chi crescerà li nostri amori\"..."
+      ],
+      "testo": "...sì vid'io ben più di mille splendori\ntrarsi ver' noi, e in ciascun s'udia:\n\"Ecco chi crescerà li nostri amori\"...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "...sì vid'io",
+          "testo_verso": "sì vid’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "ver'",
+          "testo_verso": "ver’"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 104,
+          "tipo": "replace",
+          "epigrafe": "s'udia:",
+          "testo_verso": "s’udìa:"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "\"Ecco",
+          "testo_verso": "«Ecco"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "amori\"...",
+          "testo_verso": "amori»."
+        }
+      ]
+    }
+  ]
+}

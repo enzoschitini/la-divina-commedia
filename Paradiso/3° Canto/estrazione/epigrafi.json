@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Sùbito sì com'io di lor m'accorsi,",
+        "quelle stimando specchiati sembianti,",
+        "per veder di cui fosser, li occhi torsi..."
+      ],
+      "testo": "Sùbito sì com'io di lor m'accorsi,\nquelle stimando specchiati sembianti,\nper veder di cui fosser, li occhi torsi...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 19,
+        "a": 21
+      },
+      "terzina": 7,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "com'io",
+          "testo_verso": "com’io"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 19,
+          "tipo": "replace",
+          "epigrafe": "m'accorsi,",
+          "testo_verso": "m’accorsi,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 21,
+          "tipo": "replace",
+          "epigrafe": "torsi...",
+          "testo_verso": "torsi;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"Frate, la nostra volontà quieta",
+        "virtù di carità, che fa volerne",
+        "sol quel ch'avemo, e d'altro non ci asseta...\""
+      ],
+      "testo": "\"Frate, la nostra volontà quieta\nvirtù di carità, che fa volerne\nsol quel ch'avemo, e d'altro non ci asseta...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 70,
+        "a": 72
+      },
+      "terzina": 24,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 70,
+          "tipo": "replace",
+          "epigrafe": "\"Frate,",
+          "testo_verso": "«Frate,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "ch'avemo,",
+          "testo_verso": "ch’avemo,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "d'altro",
+          "testo_verso": "d’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "asseta...\"",
+          "testo_verso": "asseta."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Uomini poi, a mal più ch'a bene usi,",
+        "fuor mi rapiron de la dolce chiostra:",
+        "Iddio si sa qual poi mia vita fusi...\""
+      ],
+      "testo": "\"...Uomini poi, a mal più ch'a bene usi,\nfuor mi rapiron de la dolce chiostra:\nIddio si sa qual poi mia vita fusi...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 106,
+        "a": 108
+      },
+      "terzina": 36,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 106,
+          "tipo": "replace",
+          "epigrafe": "\"...Uomini",
+          "testo_verso": "Uomini"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 106,
+          "tipo": "replace",
+          "epigrafe": "ch'a",
+          "testo_verso": "ch’a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 108,
+          "tipo": "replace",
+          "epigrafe": "fusi...\"",
+          "testo_verso": "fusi."
+        }
+      ]
+    }
+  ]
+}

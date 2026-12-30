@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Fé sì Beatrice qual fé Daniello,",
+        "Nabuccodonosor levando d'ira,",
+        "che l'avea fatto ingiustamente fello..."
+      ],
+      "testo": "Fé sì Beatrice qual fé Daniello,\nNabuccodonosor levando d'ira,\nche l'avea fatto ingiustamente fello...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 14,
+          "tipo": "replace",
+          "epigrafe": "d'ira,",
+          "testo_verso": "d’ira,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "l'avea",
+          "testo_verso": "l’avea"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "fello...",
+          "testo_verso": "fello;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Quel che Timeo de l'anime argomenta",
+        "non è simile a ciò che qui si vede,",
+        "però che, come dice, par che senta...\""
+      ],
+      "testo": "\"...Quel che Timeo de l'anime argomenta\nnon è simile a ciò che qui si vede,\nperò che, come dice, par che senta...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "\"...Quel",
+          "testo_verso": "Quel"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "l'anime",
+          "testo_verso": "l’anime"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "senta...\"",
+          "testo_verso": "senta."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Se violenza è quando quel che pate",
+        "niente conferisce a quel che sforza,",
+        "non fuor quest'alme per essa scusate...\""
+      ],
+      "testo": "\"...Se violenza è quando quel che pate\nniente conferisce a quel che sforza,\nnon fuor quest'alme per essa scusate...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 73,
+        "a": 75
+      },
+      "terzina": 25,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 73,
+          "tipo": "replace",
+          "epigrafe": "\"...Se",
+          "testo_verso": "Se"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "quest'alme",
+          "testo_verso": "quest’alme"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 75,
+          "tipo": "replace",
+          "epigrafe": "scusate...\"",
+          "testo_verso": "scusate;"
+        }
+      ]
+    }
+  ]
+}

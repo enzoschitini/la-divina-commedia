@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      364,
+      388
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4622684.jpg",
+      "didascalia": "S. Dalì, Spiegazione di Beatrice",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        364,
+        368
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dali-spiegazione-di-beatrice.jpg",
+        "width": 226,
+        "height": 316,
+        "size_bytes": 9169,
+        "sha256": "51dc3beddd90aa482db6df283bd45512f609902d85e7dea6bea0ce5f976f7774",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6679342.jpg?133",
+      "didascalia": "Il profeta Daniele",
+      "alt": "Picture",
+      "sezione": "Beatrice intuisce i due dubbi di Dante (1-27)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        369,
+        373
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Beatrice intuisce i due dubbi di Dante"
+      },
+      "sezione_pagina": "Beatrice intuisce i due dubbi di Dante",
+      "aggiunti": {
+        "file": "02_il-profeta-daniele.jpg",
+        "width": 132,
+        "height": 187,
+        "size_bytes": 8719,
+        "sha256": "092ffde5c5952bd9e40ae6c01c348913e64a896734a758dfb9e325e89a4e1921",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4373524.jpg",
+      "didascalia": "L'accademia platonica (mos. I sec. a.C.)",
+      "alt": "Picture",
+      "sezione": "Beatrice risolve il secondo dubbio sulla sede dei beati (28-63)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        374,
+        378
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Beatrice risolve il secondo dubbio sulla sede dei beati"
+      },
+      "sezione_pagina": "Beatrice risolve il secondo dubbio sulla sede dei beati",
+      "aggiunti": {
+        "file": "03_accademia-platonica-mos-sec.jpg",
+        "width": 250,
+        "height": 271,
+        "size_bytes": 44414,
+        "sha256": "2f95a8c508a8738fcdfa183fc520297b44c8bc00c1a3da5f4a238b58378f2680",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3782998.jpg",
+      "didascalia": "Martirio di s. Lorenzo (XIV sec.)",
+      "alt": "Picture",
+      "sezione": "Beatrice risolve il primo dubbio sui voti inadempiuti (64-90)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        379,
+        383
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Beatrice risolve il primo dubbio sui voti inadempiuti"
+      },
+      "sezione_pagina": "Beatrice risolve il primo dubbio sui voti inadempiuti",
+      "aggiunti": {
+        "file": "04_martirio-di-lorenzo-xiv-sec.jpg",
+        "width": 250,
+        "height": 446,
+        "size_bytes": 57620,
+        "sha256": "6c9361a68994b78dabb61935a5b5e6e871b2ba5ac0a293cc9f50358df8487924",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6159430.jpg",
+      "didascalia": "J. Flaxman, Il Cielo della Luna",
+      "alt": "Picture",
+      "sezione": "Nuovo dubbio di Dante (118-142)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        384,
+        388
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Nuovo dubbio di Dante"
+      },
+      "sezione_pagina": "Nuovo dubbio di Dante",
+      "aggiunti": {
+        "file": "05_flaxman-il-cielo-della-luna.jpg",
+        "width": 250,
+        "height": 174,
+        "size_bytes": 11002,
+        "sha256": "97fbf7ca83cb05ba3758bc9f3cdfa6335536c959c6aa8395c23fe81d139e0bae",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

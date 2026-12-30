@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      336,
+      350
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303995923.jpg",
+      "didascalia": "G. Doré, Gli spiriti difettivi",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        336,
+        340
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-gli-spiriti-difettivi.jpg",
+        "width": 257,
+        "height": 325,
+        "size_bytes": 55638,
+        "sha256": "84bb2ade17389f9c2e64866e556070837394722f71245aafbb624893edd2e983",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7066295.jpg?150",
+      "didascalia": "S. Dalì, Piccarda",
+      "alt": "Picture",
+      "sezione": "Piccarda Donati (34-57)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        341,
+        345
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Piccarda Donati"
+      },
+      "sezione_pagina": "Piccarda Donati",
+      "aggiunti": {
+        "file": "02_dali-piccarda.jpg",
+        "width": 149,
+        "height": 202,
+        "size_bytes": 4599,
+        "sha256": "5e68a52e6381bb65ed07c3ca2d94999621b418b7d9fa1a08240fe3576915b684",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6103242.jpg?283",
+      "didascalia": "A. Vellutello, Piccarda e Costanza",
+      "alt": "Picture",
+      "sezione": "L'inadempienza del voto. Costanza d'Altavilla (91-120)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        346,
+        350
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "L'inadempienza del voto. Costanza d'Altavilla"
+      },
+      "sezione_pagina": "L'inadempienza del voto. Costanza d'Altavilla",
+      "aggiunti": {
+        "file": "03_vellutello-piccarda-costanza.jpg",
+        "width": 282,
+        "height": 352,
+        "size_bytes": 61332,
+        "sha256": "f08ce170be8a83bbd07ae77ca38bdfa908a5160ae6e342fdb4875d09227d8e66",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

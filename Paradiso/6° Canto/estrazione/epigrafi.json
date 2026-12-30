@@ -1,0 +1,172 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Cesare fui e son Iustiniano,",
+        "che, per voler del primo amor ch'i' sento,",
+        "d'entro le leggi trassi il troppo e 'l vano...\""
+      ],
+      "testo": "\"...Cesare fui e son Iustiniano,\nche, per voler del primo amor ch'i' sento,\nd'entro le leggi trassi il troppo e 'l vano...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 10,
+        "a": 12
+      },
+      "terzina": 4,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 10,
+          "tipo": "replace",
+          "epigrafe": "\"...Cesare",
+          "testo_verso": "Cesare"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 11,
+          "tipo": "replace",
+          "epigrafe": "ch'i'",
+          "testo_verso": "ch’i’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "d'entro",
+          "testo_verso": "d’entro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 12,
+          "tipo": "replace",
+          "epigrafe": "'l vano...\"",
+          "testo_verso": "‘l vano."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...L'uno al pubblico segno i gigli gialli",
+        "oppone, e l'altro appropria quello a parte,",
+        "sì ch'è forte a veder chi più si falli...\""
+      ],
+      "testo": "\"...L'uno al pubblico segno i gigli gialli\noppone, e l'altro appropria quello a parte,\nsì ch'è forte a veder chi più si falli...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 100,
+        "a": 102
+      },
+      "terzina": 34,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 100,
+          "tipo": "replace",
+          "epigrafe": "\"...L'uno",
+          "testo_verso": "L’uno"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 101,
+          "tipo": "replace",
+          "epigrafe": "l'altro",
+          "testo_verso": "l’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 102,
+          "tipo": "replace",
+          "epigrafe": "ch'è",
+          "testo_verso": "ch’è"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 102,
+          "tipo": "replace",
+          "epigrafe": "falli...\"",
+          "testo_verso": "falli."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...E dentro la presente margarita",
+        "luce la luce di Romeo, di cui",
+        "fu l'ovra grande e bella mal gradita...\""
+      ],
+      "testo": "\"...E dentro la presente margarita\nluce la luce di Romeo, di cui\nfu l'ovra grande e bella mal gradita...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 127,
+        "a": 129
+      },
+      "terzina": 43,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 127,
+          "tipo": "replace",
+          "epigrafe": "\"...E",
+          "testo_verso": "E"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 127,
+          "tipo": "insert",
+          "epigrafe": "",
+          "testo_verso": "a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 129,
+          "tipo": "replace",
+          "epigrafe": "l'ovra",
+          "testo_verso": "l’ovra"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 129,
+          "tipo": "replace",
+          "epigrafe": "gradita...\"",
+          "testo_verso": "gradita."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      375,
+      394
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6131767.jpg?226",
+      "didascalia": "A. Nattini, Il Cielo della Luna",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_nattini-il-cielo-della-luna.jpg",
+        "width": 225,
+        "height": 328,
+        "size_bytes": 20861,
+        "sha256": "3da7f5fb461338f1b17560f725c603ea4aea04c436be0894bc3dd7f55faa8ae1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2943612.jpg",
+      "didascalia": "S. Botticelli, Ascesa alla Luna",
+      "alt": "Picture",
+      "sezione": "Ascesa di Dante e Beatrice al Cielo della Luna (19-45)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        380,
+        384
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Ascesa di Dante e Beatrice al Cielo della Luna"
+      },
+      "sezione_pagina": "Ascesa di Dante e Beatrice al Cielo della Luna",
+      "aggiunti": {
+        "file": "02_botticelli-ascesa-alla-luna.jpg",
+        "width": 224,
+        "height": 150,
+        "size_bytes": 33556,
+        "sha256": "91d10e61152451695e3d3d33bb86f2839bb5a9d2ea9b7ff4c7928ab148de85f2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4176276.gif",
+      "didascalia": "G. Galilei, La Luna (Sidereus Nuncius)",
+      "alt": "Picture",
+      "sezione": "La teoria di Dante sulle macchie lunari (46-63)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "La teoria di Dante sulle macchie lunari"
+      },
+      "sezione_pagina": "La teoria di Dante sulle macchie lunari",
+      "aggiunti": {
+        "file": "03_galilei-la-luna-sidereus-nuncius.gif",
+        "width": 250,
+        "height": 117,
+        "size_bytes": 23825,
+        "sha256": "1d9e45ff3dcee91d5af85a1a1655f9670a8af4b1a42269dd896ba54d0322ac46",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8440743.jpg?197",
+      "didascalia": "S. Botticelli, Dante e Beatrice",
+      "alt": "Picture",
+      "sezione": "Beatrice spiega la vera origine delle macchie lunari (106-148)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        394
+      ],
+      "riga_didascalia_nel_testo": 45,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Beatrice spiega la vera origine delle macchie lunari"
+      },
+      "sezione_pagina": "Beatrice spiega la vera origine delle macchie lunari",
+      "aggiunti": {
+        "file": "04_botticelli-dante-beatrice.jpg",
+        "width": 197,
+        "height": 132,
+        "size_bytes": 9642,
+        "sha256": "bcdbb9e0f72ea843616be78f153c1662a7e624c5ed355101a4f9d1d004454646",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      351,
+      370
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309468764.jpg",
+      "didascalia": "G. Doré, Spiriti del II Cielo",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        351,
+        355
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-spiriti-del-ii-cielo.jpg",
+        "width": 243,
+        "height": 330,
+        "size_bytes": 53699,
+        "sha256": "2b717dafeb4fe4ab886cad5a2e8bf30c069e0549bd524d731b0c3ff1137acbb1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309469012.jpg",
+      "didascalia": "J. Flaxman, Dante e Beatrice",
+      "alt": "Picture",
+      "sezione": "Possibilità di permutare la materia del voto (34-63)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        356,
+        360
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Possibilità di permutare la materia del voto"
+      },
+      "sezione_pagina": "Possibilità di permutare la materia del voto",
+      "aggiunti": {
+        "file": "02_flaxman-dante-beatrice.jpg",
+        "width": 300,
+        "height": 206,
+        "size_bytes": 18394,
+        "sha256": "5c996c15d8dc7601d312da7b4b38c9b796d74c5d425888939d4ec0ea0d45b87a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4948230.jpg?272",
+      "didascalia": "L. Bramer, Sacrificio di Ifigenia (XVII sec.)",
+      "alt": "Picture",
+      "sezione": "Ammonimento agli uomini sul voto (64-84)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        361,
+        365
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Ammonimento agli uomini sul voto"
+      },
+      "sezione_pagina": "Ammonimento agli uomini sul voto",
+      "aggiunti": {
+        "file": "03_bramer-sacrificio-di-ifigenia-xvii-sec.jpg",
+        "width": 272,
+        "height": 201,
+        "size_bytes": 17475,
+        "sha256": "75b61e1bb77fad4681a1bea744e18938343602ee837bc21105fcafe49044c8c8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7721819.jpg?178",
+      "didascalia": "S. Dalì, Gli spiriti del II Cielo",
+      "alt": "Picture",
+      "sezione": "Incontro con gli spiriti del II Cielo (100-139)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        366,
+        370
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Incontro con gli spiriti del II Cielo"
+      },
+      "sezione_pagina": "Incontro con gli spiriti del II Cielo",
+      "aggiunti": {
+        "file": "04_dali-gli-spiriti-del-ii-cielo.jpg",
+        "width": 177,
+        "height": 238,
+        "size_bytes": 19983,
+        "sha256": "ea4f2d9b2781e7e796ca98524d89f9edfd356d04649ed393e2caa89221210cd5",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

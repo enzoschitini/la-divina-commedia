@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      374,
+      398
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5543656.jpg?235",
+      "didascalia": "A. Nattini, Il peccato originale",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        374,
+        378
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_nattini-il-peccato-originale.jpg",
+        "width": 234,
+        "height": 338,
+        "size_bytes": 23351,
+        "sha256": "0f7467ca864e59287dd1da1a1fb31aa7eb4a0fee7b190e2b72b1149e46eb60f9",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4048768.jpg?175",
+      "didascalia": "S. Dalì, Dubbio di Dante",
+      "alt": "Picture",
+      "sezione": "Beatrice spiega perché fu giusto punire la crocifissione di Cristo (10-51)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        379,
+        383
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Beatrice spiega perché fu giusto punire la crocifissione di Cristo"
+      },
+      "sezione_pagina": "Beatrice spiega perché fu giusto punire la crocifissione di Cristo",
+      "aggiunti": {
+        "file": "02_dali-dubbio-di-dante.jpg",
+        "width": 175,
+        "height": 235,
+        "size_bytes": 6323,
+        "sha256": "432c547511dcbf27762baa8c4ee7af9401e0533e03bd054be744e03ba2ed1906",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303995717.jpg",
+      "didascalia": "D. di Buoninsegna, La crocifissione",
+      "alt": "Picture",
+      "sezione": "Beatrice spiega perché Dio scelse quel modo per redimere l'umanità (52-120)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        384,
+        388
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Beatrice spiega perché Dio scelse quel modo per redimere l'umanità"
+      },
+      "sezione_pagina": "Beatrice spiega perché Dio scelse quel modo per redimere l'umanità",
+      "aggiunti": {
+        "file": "03_di-buoninsegna-la-crocifissione.jpg",
+        "width": 211,
+        "height": 310,
+        "size_bytes": 55256,
+        "sha256": "30ba5e9124d99ba13283a4ce4280bc52f0aaf2931b5ce7a8c46f2cf7f3cebfdd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9635224.jpg?368",
+      "didascalia": "G. Di Paolo, Il Canto VII del 'Paradiso'",
+      "alt": "Picture",
+      "sezione": "Beatrice spiega la corruttibilità dei corpi (121-148)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        389,
+        393
+      ],
+      "riga_didascalia_nel_testo": 41,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Beatrice spiega la corruttibilità dei corpi"
+      },
+      "sezione_pagina": "Beatrice spiega la corruttibilità dei corpi",
+      "aggiunti": {
+        "file": "04_di-paolo-il-canto-vii-del-paradiso.jpg",
+        "width": 366,
+        "height": 168,
+        "size_bytes": 11447,
+        "sha256": "8fb6fcd26e2a886b6db614566d5f5ca7c9bd974da4f43a1060cc531686951287",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/705061.jpg?272",
+      "didascalia": "Un Ebreo inchioda Gesù sulla croce, XIV sec.",
+      "alt": "Picture",
+      "sezione": "Poscia con Tito a far vendetta corse: l'antigiudaismo in Dante",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        394,
+        398
+      ],
+      "riga_didascalia_nel_testo": 52,
+      "episodio": null,
+      "sezione_pagina": "Poscia con Tito a far vendetta corse: l'antigiudaismo in Dante",
+      "aggiunti": {
+        "file": "05_un-ebreo-inchioda-gesu-sulla-croce-xiv-sec.jpg",
+        "width": 272,
+        "height": 238,
+        "size_bytes": 16910,
+        "sha256": "6ff3348510d65ea5038aa29dfdb4625bd91ecdea29d690ff482d5b5e8915cb0d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

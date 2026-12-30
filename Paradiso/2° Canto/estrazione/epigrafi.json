@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Parv'a me che nube ne coprisse",
+        "lucida, spessa, solida e pulita,",
+        "quasi adamante che lo sol ferisse..."
+      ],
+      "testo": "Parv'a me che nube ne coprisse\nlucida, spessa, solida e pulita,\nquasi adamante che lo sol ferisse...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "Parv'a",
+          "testo_verso": "Parev’a"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "ferisse...",
+          "testo_verso": "ferisse."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ed ella: \"Certo assai vedrai sommerso",
+        "nel falso il creder tuo, se bene ascolti",
+        "l'argomentar ch'io li farò avverso...\""
+      ],
+      "testo": "Ed ella: \"Certo assai vedrai sommerso\nnel falso il creder tuo, se bene ascolti\nl'argomentar ch'io li farò avverso...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 61,
+        "a": 63
+      },
+      "terzina": 21,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 61,
+          "tipo": "replace",
+          "epigrafe": "\"Certo",
+          "testo_verso": "«Certo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "l'argomentar ch'io",
+          "testo_verso": "l’argomentar ch’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 63,
+          "tipo": "replace",
+          "epigrafe": "avverso...\"",
+          "testo_verso": "avverso."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Virtù diversa fa diversa lega",
+        "col prezioso corpo ch'ella avviva,",
+        "la qual, sì come vita in voi, si lega...\""
+      ],
+      "testo": "\"...Virtù diversa fa diversa lega\ncol prezioso corpo ch'ella avviva,\nla qual, sì come vita in voi, si lega...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 0.981,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "\"...Virtù",
+          "testo_verso": "Virtù"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 140,
+          "tipo": "replace",
+          "epigrafe": "ch'ella",
+          "testo_verso": "ch’ella"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "la",
+          "testo_verso": "nel"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "lega...\"",
+          "testo_verso": "lega."
+        }
+      ]
+    }
+  ]
+}

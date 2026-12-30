@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      365,
+      384
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309469315.jpg",
+      "didascalia": "G. Doré, Carlo Martello",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        365,
+        369
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-carlo-martello.jpg",
+        "width": 244,
+        "height": 333,
+        "size_bytes": 39096,
+        "sha256": "def8c868a05b695a0db8fafe383de272f8b95f8d886162a317d7d5dc50c6f75e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2666919.jpg?169",
+      "didascalia": "S. Dalì, Il Cielo di Venere",
+      "alt": "Picture",
+      "sezione": "Ascesa al III Cielo di Venere. Gli spiriti amanti (1-30)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Ascesa al III Cielo di Venere. Gli spiriti amanti"
+      },
+      "sezione_pagina": "Ascesa al III Cielo di Venere. Gli spiriti amanti",
+      "aggiunti": {
+        "file": "02_dali-il-cielo-di-venere.jpg",
+        "width": 168,
+        "height": 234,
+        "size_bytes": 4482,
+        "sha256": "dabf3958d2dc2cd38d1953dc2c030a46b39ec8fe5fcdabbbe82a54be4c38c247",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7846971.jpg",
+      "didascalia": "J. Flaxman, Carlo Martello",
+      "alt": "Picture",
+      "sezione": "Carlo Martello si presenta (49-84)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Carlo Martello si presenta"
+      },
+      "sezione_pagina": "Carlo Martello si presenta",
+      "aggiunti": {
+        "file": "03_flaxman-carlo-martello.jpg",
+        "width": 250,
+        "height": 174,
+        "size_bytes": 27157,
+        "sha256": "23b5b0c878eafd76368990e97e2a3f0a11933ad58a888b1b8038bf6081f292f0",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4770618.jpg?276",
+      "didascalia": "N. Mignard, Romolo e Remo (1654)",
+      "alt": "Picture",
+      "sezione": "Spiegazione sulle diverse inclinazioni umane (85-135)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        380,
+        384
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Spiegazione sulle diverse inclinazioni umane"
+      },
+      "sezione_pagina": "Spiegazione sulle diverse inclinazioni umane",
+      "aggiunti": {
+        "file": "04_mignard-romolo-remo-1654.jpg",
+        "width": 275,
+        "height": 282,
+        "size_bytes": 16814,
+        "sha256": "3c1a31842bb506adfa48f4930703f46cd0bd0efca765b623fe81934d8190f19d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
