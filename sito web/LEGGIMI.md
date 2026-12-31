@@ -55,7 +55,8 @@ Il profilo «Enzo Schitini» richiede un PIN all'ingresso (fisso nel codice, `LO
 - Il sito li mostra in Studio, nel lettore `#/approfondimenti/<id>` (indice, tempo di lettura, dimensione testo, ripresa dal punto lasciato: `localStorage`, chiave `dc-appr`) e nella ricerca. Le citazioni hanno filtro per cantica e ricerca.
 - Non compaiono nel sito (restano nei .md): la nota dell'autore «AGGIUNGERE: ...» e le immagini `notion-file-block://`.
 - **Nuovo approfondimento**: copia il .md in `contenuti/notion/`, aggiungi una voce in `ELENCO` di `genera-approfondimenti.py` (id, file, tipo `testo`, titolo breve, sottotitolo) e rilancia lo script. Per mostrarne il titolo breve nelle card di Studio non serve toccare `index.html`; le etichette editoriali opzionali (`APPR_KICK`, `APPR_SHORT`) sono in `index.html`.
-- `mappe/cammino-inferno.html` (schermo intero, sempre scura: si apre in una nuova scheda dalla card «Il cammino dell'Inferno») e `mappe/cerchi-inferno.html` (mostrata in un iframe in `#/mappa/cerchi`, con link «Apri a schermo intero»). I due file sono originali e non vanno modificati.
+- «I cerchi dell'Inferno» (`#/mappa/cerchi`, oppure `#/mappa/cerchi/13` per un canto) è una pagina del sito (`renderCerchi()` in `index.html`): in alto i cerchi, sotto le tappe del cerchio scelto, poi la scheda del canto (dove, dannati, peccato, pena, riassunto, da ricordare). Frecce ← → per cambiare canto. I testi sono in `cerchi-dati.js`, scritto a mano.
+- `mappe/cammino-inferno.html` (schermo intero, sempre scura: si apre in una nuova scheda dalla card «Il cammino dell'Inferno») è originale e non va modificato. `mappe/cerchi-inferno.html` è la vecchia linea del tempo: resta come originale, il sito non la usa più.
 - Scorciatoie nuove: `a` (Studio), `m` (Mappa), `+`/`-` anche nel lettore, `Esc` torna alla home.
 
 ## Il gioco «La sfida dei tre regni»
