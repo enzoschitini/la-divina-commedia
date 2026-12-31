@@ -981,19 +981,48 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 .cq .lnk { margin-top: .9rem; display: inline-flex; font-family: var(--sans); font-size: .84rem; font-weight: 600; text-decoration: none; padding: .3rem .8rem; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--kc) 60%, transparent); }
 .cq .lnk:hover { background: color-mix(in srgb, var(--kc) 16%, transparent); }
 .cq-none { margin-top: 2rem; font-family: var(--sans); color: var(--mute); }
-.mapv { --gut: clamp(1rem, 4vw, 3rem); padding: .8rem var(--gut) 3rem; }
-.mapv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; margin-bottom: .8rem; font-family: var(--sans); }
-.mapv-bar h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.1; margin-right: auto; }
-.mapv-bar .btn { padding: .45rem .95rem; font-size: .86rem; text-decoration: none; }
-.mapv-frame { width: 100%; height: calc(100vh - var(--head-h) - 8rem); height: calc(100svh - var(--head-h) - 8rem); min-height: 420px; border: 0; display: block; border-radius: 16px; background: #111; box-shadow: 0 0 0 1px var(--line); }
-.mapv-note { margin-top: .7rem; font-family: var(--sans); font-size: .82rem; color: var(--mute); }
+.cer { --gut: clamp(.7rem, 4vw, 3rem); max-width: 880px; margin: 0 auto; padding: .8rem var(--gut) 2rem; font-family: var(--sans); }
+.cer-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; margin-bottom: .9rem; }
+.cer-bar h1 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.1; margin-right: auto; }
+.cer-giri { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: .3rem; }
+.cer-giri button { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .5rem .1rem; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.cer-giri b { font-family: var(--serif-display); font-weight: 400; font-size: 1.15rem; line-height: 1.2; }
+.cer-giri small { font-size: .64rem; color: var(--mute); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cer-giri button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.cer-giri button[aria-pressed="true"] small { color: inherit; }
+.cer-tappe { display: flex; flex-wrap: wrap; gap: .35rem; margin: .7rem 0 1rem; }
+.cer-tappe button { padding: .35rem .75rem; border-radius: 99px; border: 1px solid var(--line); background: transparent; color: var(--ink2); font-size: .82rem; cursor: pointer; }
+.cer-tappe button b { color: var(--ink); margin-right: .35rem; }
+.cer-tappe button[aria-current="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--ink); }
+.cer-card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: clamp(.9rem, 3vw, 1.6rem); }
+.cer-card h2 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(1.35rem, 3.4vw, 1.9rem); line-height: 1.15; }
+.cer-card h2 small { display: block; font-family: var(--sans); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.cer-zona { margin-top: 1rem; border-left: 4px solid var(--accent); border-radius: 10px; background: var(--panel2); padding: .8rem .9rem; }
+.cer-zona dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .55rem .8rem; margin: 0; }
+.cer-zona dt { font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent2); padding-top: .2rem; }
+.cer-zona dd { margin: 0; font-size: .95rem; line-height: 1.45; }
+.cer-zona dd strong { font-size: 1.08rem; }
+.cer-zona dd em { display: block; margin-top: .25rem; font-size: .86rem; color: var(--ink2); }
+.cer-card h3 { margin: 1.2rem 0 .4rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.cer-r { font-family: var(--serif); font-size: 1rem; line-height: 1.6; }
+.cer-k { margin: 0; padding-left: 1.1rem; list-style: disc; line-height: 1.6; font-size: .94rem; }
+.cer-nav { position: sticky; bottom: calc(var(--tabs-h) + .5rem); display: flex; justify-content: space-between; align-items: center; gap: .4rem; margin-top: .8rem; padding: .45rem; border-radius: 99px; background: color-mix(in srgb, var(--bg) 97%, transparent); border: 1px solid var(--line); }
+.cer-nav .btn { padding: .5rem .9rem; font-size: .86rem; text-decoration: none; white-space: nowrap; }
+.cer-nav .btn:disabled { opacity: .35; cursor: default; }
+@media (max-width: 640px) {
+  .cer-giri { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .cer-zona dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .cer-tappe { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 2px; margin: .55rem -2px .8rem; } .cer-tappe button { flex: none; }
+  .cer-bar .btn { display: none; }
+  .cer-zona dt { margin-top: .6rem; } .cer-zona dt:first-child { margin-top: 0; }
+}
 @media (max-width: 999px) {
   .apr-shell { grid-template-columns: minmax(0, 1fr); padding-top: 1.4rem; }
   .apr-tocbtn { display: inline-grid; }
   .apr-toc { display: none; position: fixed; top: calc(var(--head-h) + 3rem); left: .6rem; right: .6rem; z-index: 35; max-height: 62vh; padding: .9rem; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0,0,0,.45); }
   .apr.toc-open .apr-toc { display: block; }
 }
-@media (max-width: 560px) { .apr-bar .lbl-long { display: none; } .apr-bar .mn { display: none; } .cq { padding: 1rem; } .mapv { padding-inline: .6rem; } .mapv-frame { border-radius: 12px; } }
+@media (max-width: 560px) { .apr-bar .lbl-long { display: none; } .apr-bar .mn { display: none; } .cq { padding: 1rem; } }
 @media print { .apr-bar, .apr-toc, .cq-tools { display: none !important; } }
 
 /* ---------- Navigazione principale: barra in alto (desktop) e schede in basso ---------- */
@@ -1027,7 +1056,6 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
   .toast { bottom: calc(var(--tabs-h) + .8rem); }
   .hero { min-height: calc(100svh - var(--head-h) - var(--tool-h) - var(--tabs-h)); }
   .h-hero { max-height: calc(100svh - var(--head-h) - var(--tabs-h)); }
-  .mapv-frame { height: calc(100svh - var(--head-h) - var(--tabs-h) - 8rem); }
 }
 @media (max-width: 640px) { html[data-page="home"] .top .brand span { display: none; } }
 @media (max-width: 480px) { .canto-pick { padding: .38rem .6rem; gap: .35rem; min-width: 0; flex: 0 1 auto; } .canto-pick b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
@@ -1256,6 +1284,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 <script>
 /* I file generati in dati/ cambiano a ogni canto pubblicato: il suffisso ?v= impedisce al browser di riusare la copia in cache. */
 window.DATI_V = '?v=' + Date.now();
+document.write('<script src="cerchi-dati.js' + window.DATI_V + '"><\/script>');
 ['elenco', 'approfondimenti', 'dellotto'].forEach(function (n) { document.write('<script src="dati/' + n + '.js' + window.DATI_V + '"><\/script>'); });
 </script>
 <script src="gioco-dati.js"></script>
@@ -2000,12 +2029,12 @@ const apAcc = i => ['var(--accent2)', 'var(--accent)', 'color-mix(in srgb, var(-
 
 function sezMappe() {
   let h = '';
-  h += '<section class="h-sec" aria-labelledby="h-map">' + secHead('h-map', 'Mappa dell\'Inferno', '2 mappe', 'Due modi di vedere la discesa: un racconto a schermo intero e la linea del tempo dei canti.') +
+  h += '<section class="h-sec" aria-labelledby="h-map">' + secHead('h-map', 'Mappa dell\'Inferno', '2 mappe', 'Due modi di vedere la discesa: un racconto a schermo intero e la guida cerchio per cerchio.') +
     '<div class="mp-grid">' +
     '<a class="mq main" href="mappe/cammino-inferno.html" target="_blank" rel="noopener" aria-label="Il cammino dell\'Inferno: si apre in una nuova scheda"><svg class="mq-art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="mpg" cx="80%" cy="90%" r="70%"><stop offset="0" stop-color="#ff7a3a" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a3a" stop-opacity="0"/></radialGradient></defs><rect width="400" height="260" fill="url(#mpg)"/><path d="M-10 40 C80 20 90 100 180 90 S290 40 330 110 S250 200 330 230 S420 200 420 200" fill="none" stroke="#f0b45a" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round" opacity=".35"/><circle cx="180" cy="90" r="5" fill="#f0b45a"/><circle cx="330" cy="110" r="5" fill="#ee5a2e"/><circle cx="330" cy="230" r="5" fill="#ee5a2e" opacity=".7"/></svg>' +
     '<span class="k">In evidenza</span><b>Il cammino dell\'Inferno</b><p>Un racconto a scorrimento, dalla selva fino al fondo: scorri e segui Dante cerchio dopo cerchio.</p><span class="chip">' + ICON.ext + 'Apri in una nuova scheda</span></a>' +
     '<a class="mq" href="#/mappa/cerchi" aria-label="I cerchi dell\'Inferno: si apre qui nel sito"><svg class="mq-art" viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="var(--accent)" stroke-opacity=".4"><ellipse cx="220" cy="90" rx="110" ry="46"/><ellipse cx="220" cy="100" rx="90" ry="38"/><ellipse cx="220" cy="110" rx="70" ry="30"/><ellipse cx="220" cy="120" rx="52" ry="22"/><ellipse cx="220" cy="130" rx="36" ry="15"/><ellipse cx="220" cy="140" rx="22" ry="9"/></svg>' +
-    '<span class="k">Linea del tempo</span><b>I cerchi dell\'Inferno</b><p>Ventisette tappe dalla selva alle bolge dell\'ottavo cerchio: tocca un canto per leggerne il riassunto, qui nella pagina.</p><span class="chip acc">' + ICON.right + 'Apri la mappa</span></a>' +
+    '<span class="k">Cerchio per cerchio</span><b>I cerchi dell\'Inferno</b><p>I 34 canti: dove sei, chi è punito, perché e come, con il riassunto e le cose da ricordare.</p><span class="chip acc">' + ICON.right + 'Apri la mappa</span></a>' +
     '</div></section>';
   return h;
 }
@@ -2062,12 +2091,43 @@ function renderAppr(a, sec) {
     (resume ? '<div class="apr-resume" id="aprResume"><span>Eri arrivato al ' + Math.round(pr.p * 100) + ' per cento.</span><button class="btn pri" data-act="aprresume">Riprendi</button><button class="btn" data-act="aprdismiss">Dall\'inizio</button></div>' : '') +
     body + '</article></div></div>';
 }
+/* I cerchi dell'Inferno: un canto alla volta. In alto i cerchi, sotto le tappe del cerchio scelto. Dati in cerchi-dati.js. */
+let cerG = null;   /* cerchio scelto: resta finche' il canto mostrato vi appartiene */
+const cerN = () => clamp(+(subpage && subpage.id) || 1, 1, 34);
+const cerHas = (c, g) => c.z.some(z => z.c === g);
+function cerchiBody() {
+  const D = window.CERCHI, n = cerN(), c = D.canti[n - 1], live = window.CANTI['inferno-' + n];
+  if (cerG === null || !cerHas(c, cerG)) cerG = c.z[0].c;
+  const giri = D.gironi.map((g, i) => '<button data-act="cergiro" data-arg="' + i + '" aria-pressed="' + (i === cerG) + '" aria-label="' + (i ? 'Cerchio ' + g[0] + ', ' : '') + g[1] + '"><b>' + g[0] + '</b><small>' + (i ? g[1] : 'prologo') + '</small></button>').join('');
+  const tappe = D.canti.filter(x => cerHas(x, cerG)).map(x => '<button data-act="cergo" data-arg="' + x.n + '" aria-current="' + (x.n === n) + '"><b>' + ROMAN(x.n) + '</b>' + esc(x.tappa) + '</button>').join('');
+  const riga = (t, v) => '<dt>' + t + '</dt><dd>' + v + '</dd>';
+  const zone = c.z.map(z => '<section class="cer-zona"><dl>' + riga('Dove', '<strong>' + esc(z.dove) + '</strong>' + (z.parte ? '<br>' + esc(z.parte) : '')) +
+    (z.nota ? riga('Nota', esc(z.nota)) : riga('Dannati', '<strong>' + esc(z.dannati) + '</strong>') + riga('Peccato', esc(z.peccato)) + riga('Pena', esc(z.pena) + '<em>Contrappasso: ' + esc(z.contr) + '</em>')) + '</dl></section>').join('');
+  const btn = (m, lbl, txt) => '<button class="btn" data-act="cergo" data-arg="' + m + '" aria-label="' + lbl + '"' + (m < 1 || m > 34 ? ' disabled' : '') + '>' + txt + '</button>';
+  return '<div class="cer-giri" role="group" aria-label="Scegli il cerchio">' + giri + '</div>' +
+    '<div class="cer-tappe" role="group" aria-label="Canti di questa zona">' + tappe + '</div>' +
+    '<article class="cer-card" aria-live="polite"><h2><small>Canto ' + ROMAN(n) + ' di XXXIV</small>' + esc(live ? live.titolo_canto : 'Inferno, Canto ' + ROMAN(n)) + '</h2>' + zone +
+    '<h3>Riassunto</h3><p class="cer-r">' + esc(c.r) + '</p><h3>Da ricordare</h3><ul class="cer-k">' + c.k.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></article>' +
+    '<nav class="cer-nav" aria-label="Scorri i canti">' + btn(n - 1, 'Canto precedente', '\u2190 ' + (n > 1 ? ROMAN(n - 1) : '')) +
+    (isLiveKey('inferno-' + n) ? '<a class="btn pri" href="#/inferno/' + n + '">' + ICON.book + 'Leggi il canto</a>' : '') +
+    btn(n + 1, 'Canto successivo', (n < 34 ? ROMAN(n + 1) : '') + ' \u2192') + '</nav>';
+}
+/* sul telefono le tappe stanno su una riga che scorre: quella corrente va portata in vista */
+function cerTappa() { const t = $('.cer-tappe'), b = t && $('[aria-current="true"]', t); if (b) t.scrollLeft += b.getBoundingClientRect().left - t.getBoundingClientRect().left - (t.clientWidth - b.offsetWidth) / 2; }
+function cerGo(n) {
+  if (!subpage || subpage.type !== 'cerchi' || n < 1 || n > 34) return;
+  const box = $('#cerBody'), a = document.activeElement, key = a && box.contains(a) ? [a.dataset.act, a.dataset.arg, a.getAttribute('aria-label')] : null;
+  subpage.id = String(n);
+  try { history.replaceState(null, '', '#/mappa/cerchi/' + n); } catch (e) {}
+  box.innerHTML = cerchiBody(); cerTappa();
+  if (key) { const el = $$('button', box).find(b => b.dataset.act === key[0] && (key[2] && /Canto/.test(key[2]) ? b.getAttribute('aria-label') === key[2] : b.dataset.arg === key[1])); el && !el.disabled && el.focus({ preventScroll: true }); }
+  const top = box.getBoundingClientRect().top + scrollY - 70;
+  if (scrollY > top) window.scrollTo({ top, behavior: 'instant' });
+}
 function renderCerchi() {
-  return '<div class="mapv"><div class="mapv-bar"><button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button><h1>I cerchi dell\'Inferno</h1>' +
-    '<a class="btn" href="mappe/cerchi-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Apri a schermo intero</a>' +
-    '<a class="btn" href="mappe/cammino-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Il cammino dell\'Inferno</a></div>' +
-    '<iframe class="mapv-frame" src="mappe/cerchi-inferno.html" title="I cerchi dell\'Inferno, linea del tempo dei canti" loading="lazy"></iframe>' +
-    '<p class="mapv-note">La mappa \u00e8 una pagina a s\u00e9: se il riquadro \u00e8 stretto, aprila a schermo intero.</p></div>';
+  return '<div class="cer"><div class="cer-bar"><button class="ib" data-act="scopri" aria-label="Torna a Scopri" title="Torna a Scopri ( Esc )">' + ICON.left + '<span>Scopri</span></button><h1>I cerchi dell\'Inferno</h1>' +
+    '<a class="btn" href="mappe/cammino-inferno.html" target="_blank" rel="noopener">' + ICON.ext + 'Il cammino</a></div>' +
+    '<div id="cerBody">' + cerchiBody() + '</div></div>';
 }
 const inGal = () => !!subpage && subpage.type === 'gal';
 const inHub = () => !!subpage && (subpage.type === 'hub' || subpage.type === 'studio');
@@ -2085,7 +2145,7 @@ function renderSub() { return inHub() ? (subpage.type === 'studio' ? renderStudi
 function initSub() {
   if (inHub()) { initHome(); const sec = subpage.type === 'studio' ? 'studio' + (subpage.tab ? '/' + (subpage.cit ? 'cit' : subpage.tab) : '') : 'hub'; if (subpage.type === 'studio') initStudio(); window.scrollTo({ top: fromChild && !subpage.cit ? hubY[sec] || 0 : 0, behavior: 'instant' }); return; }
   if (inGal() && subpage.cant !== 'all') document.documentElement.dataset.cantica = subpage.cant;
-  if (!inAppr()) { window.scrollTo({ top: 0, behavior: 'instant' }); return; }
+  if (!inAppr()) { window.scrollTo({ top: 0, behavior: 'instant' }); if (subpage.type === 'cerchi') cerTappa(); return; }
   window.scrollTo({ top: 0, behavior: 'instant' }); aprArmed = false;
   if (subpage.sec) setTimeout(() => aprScrollTo('a-' + subpage.sec), 60);
   aprScroll();
@@ -2113,7 +2173,7 @@ function openPage(p) {
   if (isHome && !subpage) homeY = scrollY;
   closeDrawer(true); sel = null; stack = []; hideModal();
   subpage = p; isHome = true; mount();
-  try { history.pushState(null, '', p.type === 'appr' ? '#/approfondimenti/' + p.id + (p.sec ? '/' + p.sec : '') : p.type === 'gal' ? galHash(p) : p.type === 'dantedi' ? (p.id ? '#/ricorrenze/' + p.id : '#/dantedi') : p.type === 'hub' ? '#/scopri' : p.type === 'studio' ? stuHash(p) : '#/mappa/cerchi'); } catch (e) {}
+  try { history.pushState(null, '', p.type === 'appr' ? '#/approfondimenti/' + p.id + (p.sec ? '/' + p.sec : '') : p.type === 'gal' ? galHash(p) : p.type === 'dantedi' ? (p.id ? '#/ricorrenze/' + p.id : '#/dantedi') : p.type === 'hub' ? '#/scopri' : p.type === 'studio' ? stuHash(p) : '#/mappa/cerchi' + (p.id ? '/' + p.id : '')); } catch (e) {}
 }
 function filterCits() {
   const root = $('#apr'); if (!root) return;
@@ -2254,7 +2314,7 @@ function mount() {
   root.dataset.page = isHome ? 'home' : 'canto';
   if ($('#hub')) hubY[$('#hub').dataset.sec] = scrollY;
   if ($('#hub[data-sec="studio"]')) STU.rows = $$('#hub .track').map(t => t.scrollLeft);
-  fromChild = !!$('#app > .apr, #app > .mapv, #app > .stu-deep');
+  fromChild = !!$('#app > .apr, #app > .cer, #app > .stu-deep');
   setNav();
   if (homeIO) { homeIO.disconnect(); homeIO = null; }
   if (roObs) { roObs.disconnect(); roObs = null; }
@@ -2306,9 +2366,9 @@ function route() {
     }
     return;
   }
-  const ma = location.hash.match(/^#\/approfondimenti\/([\w-]+)(?:\/([\w-]+))?/), mm = /^#\/mappa\/cerchi/.test(location.hash), dd = /^#\/dantedi(\/|$)/.test(location.hash), rm = location.hash.match(/^#\/ricorrenze\/([a-z]+)\/?$/), rid = rm && RIC_OF(rm[1]) ? rm[1] : null, hubm = /^#\/scopri\/?$/.test(location.hash), stm = location.hash.match(/^#\/(?:studio(?:\/(riassunti|letture|citazioni)(?:\/([\w-]+))?)?|approfondimenti)\/?$/);
+  const ma = location.hash.match(/^#\/approfondimenti\/([\w-]+)(?:\/([\w-]+))?/), mm = location.hash.match(/^#\/mappa\/cerchi(?:\/(\d+))?/), dd = /^#\/dantedi(\/|$)/.test(location.hash), rm = location.hash.match(/^#\/ricorrenze\/([a-z]+)\/?$/), rid = rm && RIC_OF(rm[1]) ? rm[1] : null, hubm = /^#\/scopri\/?$/.test(location.hash), stm = location.hash.match(/^#\/(?:studio(?:\/(riassunti|letture|citazioni)(?:\/([\w-]+))?)?|approfondimenti)\/?$/);
   if ((ma && APPR_OF[ma[1]]) || mm || dd || rid || hubm || stm) {
-    const p = stm ? stuPage(stm[1] === 'riassunti' ? '' : stm[1], stm[2]) : hubm ? { type: 'hub' } : rid ? { type: 'dantedi', id: rid } : dd ? { type: 'dantedi' } : mm ? { type: 'cerchi' } : { type: 'appr', id: ma[1], sec: ma[2] || null };
+    const p = stm ? stuPage(stm[1] === 'riassunti' ? '' : stm[1], stm[2]) : hubm ? { type: 'hub' } : rid ? { type: 'dantedi', id: rid } : dd ? { type: 'dantedi' } : mm ? { type: 'cerchi', id: mm[1] } : { type: 'appr', id: ma[1], sec: ma[2] || null };
     if (!isHome || !subpage || subpage.type !== p.type || subpage.id !== p.id || !$('#app').children.length) {
       if (isHome && !subpage) homeY = scrollY;
       closeDrawer(true); sel = null; stack = []; subpage = p; isHome = true; mount();
@@ -2762,7 +2822,7 @@ function buildIndex() {
     if (a.tipo === 'citazioni') a.citazioni.forEach(c => IDX.push({ k: 'Citazioni celebri', l: CANTICHE[c.cantica].nome + ' ' + c.numero, x: c.titolo + ' \u2014 ' + c.terzina.join(' ') + ' ' + c.spiegazione.map(plain).join(' '), act: 'apr', arg: a.id + '/cq-' + c.id, w: 3 }));
     else a.sezioni.forEach(s => IDX.push({ k: 'Approfondimenti da leggere', l: APPR_SHORT[a.id] || 'Lettura', x: (s.titolo ? plain(s.titolo) + ' \u2014 ' : '') + s.blocchi.map(b => plain(b.t === 'p' || b.t === 'h' ? b.x : b.t === 'q' ? b.righe.join(' ') : b.voci.join(' '))).join(' '), act: 'apr', arg: a.id + '/' + s.id, w: 2 }));
   });
-  IDX.push({ k: 'Mappe', l: 'Mappa', x: 'I cerchi dell\'Inferno \u2014 linea del tempo dei canti I\u2013XXVII, qui nel sito', act: 'cerchi', arg: '', w: 3 }, { k: 'Mappe', l: 'Mappa', x: 'Il cammino dell\'Inferno \u2014 racconto a schermo intero, in una nuova scheda', act: 'cammino', arg: '', w: 3 });
+  IDX.push({ k: 'Mappe', l: 'Mappa', x: 'I cerchi dell\'Inferno \u2014 peccati, pene e riassunti dei 34 canti', act: 'cerchi', arg: '', w: 3 }, { k: 'Mappe', l: 'Mappa', x: 'Il cammino dell\'Inferno \u2014 racconto a schermo intero, in una nuova scheda', act: 'cammino', arg: '', w: 3 });
   CRON.forEach(c => IDX.push({ k: 'Viaggio nel tempo', l: SHORT[c.k] + ' ' + c.romano, x: c.luogo + ' \u2014 ' + c.giorno + ', ' + plain(c.momento) + ' \u2014 ' + c.data, act: 'canto', arg: c.key, w: 2 }));
   IDX.forEach(i => { i.n = nrm(i.x); });
 }
@@ -2928,7 +2988,9 @@ function runAct(act, arg, el) {
     case 'ascolta': if (VoceUI.aperta()) VoceUI.chiudi(); else if (isLive()) { markOpened(key()); VoceUI.apri(); } break;
     case 'home': hideModal(); goHome(subpage ? { restore: true } : undefined); break;
     case 'apr': { if (subpage && !inAppr()) STU.da = subpage.type === 'studio' ? subpage.tab : ''; const pa = splitArg(arg === undefined ? '' : String(arg).replace('/', ':')); openPage({ type: 'appr', id: pa[0] || pa[1], sec: pa[0] ? pa[1] : null }); break; }
-    case 'cerchi': openPage({ type: 'cerchi' }); break;
+    case 'cerchi': cerG = null; openPage({ type: 'cerchi' }); break;
+    case 'cergo': cerGo(+arg); break;
+    case 'cergiro': { cerG = +arg; cerGo(window.CERCHI.canti.find(c => cerHas(c, cerG)).n); break; }
     case 'cammino': window.open('mappe/cammino-inferno.html', '_blank', 'noopener'); break;
     case 'gosec': goSec(arg); break;
     case 'asize': { const s2 = clamp(prefs.size + 2 * (+arg), 14, 32); prefs.size = s2; applyPrefs(); toast('Testo ' + prefs.size + ' px'); break; }
@@ -3073,6 +3135,7 @@ document.addEventListener('keydown', e => {
     if (tr && cb) { let its = $$(':scope > li > button', tr); const i0 = its.indexOf(cb); if (tr.classList.contains('two')) { const hf = +tr.dataset.half; its = i0 < hf ? its.slice(0, hf) : its.slice(hf); } const i = its.indexOf(cb); if (i >= 0) { e.preventDefault(); const j = e.key === 'Home' ? 0 : e.key === 'End' ? its.length - 1 : clamp(i + (e.key === 'ArrowRight' ? 1 : -1), 0, its.length - 1); its[j].focus(); return; } }
   }
   if (typing || e.ctrlKey || e.metaKey || e.altKey || openModalId) return;
+  if (subpage && subpage.type === 'cerchi' && /^Arrow(Left|Right)$/.test(e.key)) { e.preventDefault(); cerGo(cerN() + (e.key === 'ArrowRight' ? 1 : -1)); return; }
   const live = isLive();
   switch (e.key) {
     case '/': e.preventDefault(); runAct('search'); break;
