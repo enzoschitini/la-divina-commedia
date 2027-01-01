@@ -1,0 +1,194 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      395,
+      424
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/689162.jpg",
+      "didascalia": "G. Doré, L'aquila del VI Cielo",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        395,
+        399
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-aquila-del-vi-cielo.jpg",
+        "width": 250,
+        "height": 324,
+        "size_bytes": 34379,
+        "sha256": "aa78f4b43f89e916f6df27f386dce3f0dbc3ebd8bf582ca7807c43f9a6b22251",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7722277.jpg?332",
+      "didascalia": "G. Di Paolo, Gli spiriti dell'aquila",
+      "alt": "Picture",
+      "sezione": "L'aquila inizia a parlare (1-21)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        400,
+        404
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "L'aquila inizia a parlare"
+      },
+      "sezione_pagina": "L'aquila inizia a parlare",
+      "aggiunti": {
+        "file": "02_di-paolo-gli-spiriti-dell-aquila.jpg",
+        "width": 330,
+        "height": 178,
+        "size_bytes": 10320,
+        "sha256": "dd251ad339091d1fe4cd1f6dd68a199adee4b3762e1af48fed79417e7bf3e897",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7040010.jpg?230",
+      "didascalia": "L'aquila imperiale (ms. XV sec.)",
+      "alt": "Picture",
+      "sezione": "Dante manifesta un antico dubbio (22-33)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        405,
+        409
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Dante manifesta un antico dubbio"
+      },
+      "sezione_pagina": "Dante manifesta un antico dubbio",
+      "aggiunti": {
+        "file": "03_aquila-imperiale-ms-xv-sec.jpg",
+        "width": 229,
+        "height": 227,
+        "size_bytes": 8294,
+        "sha256": "e58e6a6add4387e8f8f4ca4ab4176bee37b4080357311b8f85a09409a0cce0db",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9524086.jpg?325",
+      "didascalia": "G. Di Paolo, Il valore della Scrittura",
+      "alt": "Picture",
+      "sezione": "Il problema della salvezza (67-99)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        410,
+        414
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Il problema della salvezza"
+      },
+      "sezione_pagina": "Il problema della salvezza",
+      "aggiunti": {
+        "file": "04_di-paolo-il-valore-della-scrittura.jpg",
+        "width": 323,
+        "height": 138,
+        "size_bytes": 35439,
+        "sha256": "bb1b83d8fded30bdf8a6f02b79aeddf33798d4a62e764f323f811fa368220e9d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9645920.jpg?273",
+      "didascalia": "Denaro d'oro di Filippo il Bello (foto: PGHCOM)",
+      "alt": "Picture",
+      "sezione": "Rassegna dei principi cristiani corrotti (112-148)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        415,
+        419
+      ],
+      "riga_didascalia_nel_testo": 49,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Rassegna dei principi cristiani corrotti"
+      },
+      "sezione_pagina": "Rassegna dei principi cristiani corrotti",
+      "aggiunti": {
+        "file": "05_denaro-oro-di-filippo-il-bello-foto-pghcom.jpg",
+        "width": 273,
+        "height": 265,
+        "size_bytes": 29236,
+        "sha256": "6523e5939e07357a2342fb85e39adbad15e9f07e86b1340a544632fed43879a2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 6,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7280791.jpg",
+      "didascalia": "G. Benaglia, Ritratto di L. Pulci (XV sec.)",
+      "alt": "Picture",
+      "sezione": "Il problema della salvezza dei pagani: la posizione di Luigi Pulci",
+      "og_image": {
+        "n": 6,
+        "marcatore": "candidata copertina (og:image n.6)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        420,
+        424
+      ],
+      "riga_didascalia_nel_testo": 66,
+      "episodio": null,
+      "sezione_pagina": "Il problema della salvezza dei pagani: la posizione di Luigi Pulci",
+      "aggiunti": {
+        "file": "06_benaglia-ritratto-di-pulci-xv-sec.jpg",
+        "width": 250,
+        "height": 339,
+        "size_bytes": 43967,
+        "sha256": "9b82c1b8c3da51f8d840ef702f269259396631b97e299e0275e7161ebfbb00c2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

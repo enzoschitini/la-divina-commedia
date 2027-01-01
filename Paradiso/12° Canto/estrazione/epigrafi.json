@@ -1,0 +1,165 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "...e cominciò: \"L'amor che mi fa bella",
+        "mi tragge a ragionar de l'altro duca",
+        "per cui del mio sì ben ci si favella...\""
+      ],
+      "testo": "...e cominciò: \"L'amor che mi fa bella\nmi tragge a ragionar de l'altro duca\nper cui del mio sì ben ci si favella...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 31,
+        "a": 33
+      },
+      "terzina": 11,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "...e",
+          "testo_verso": "e"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 31,
+          "tipo": "replace",
+          "epigrafe": "\"L'amor",
+          "testo_verso": "«L’amor"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 32,
+          "tipo": "replace",
+          "epigrafe": "l'altro",
+          "testo_verso": "l’altro"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 33,
+          "tipo": "replace",
+          "epigrafe": "favella...\"",
+          "testo_verso": "favella."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Domenico fu detto; e io ne parlo",
+        "sì come de l'agricola che Cristo",
+        "elesse a l'orto suo per aiutarlo...\""
+      ],
+      "testo": "\"...Domenico fu detto; e io ne parlo\nsì come de l'agricola che Cristo\nelesse a l'orto suo per aiutarlo...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 70,
+        "a": 72
+      },
+      "terzina": 24,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 70,
+          "tipo": "replace",
+          "epigrafe": "\"...Domenico",
+          "testo_verso": "Domenico"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 71,
+          "tipo": "replace",
+          "epigrafe": "l'agricola",
+          "testo_verso": "l’agricola"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "l'orto",
+          "testo_verso": "l’orto"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 72,
+          "tipo": "replace",
+          "epigrafe": "aiutarlo...\"",
+          "testo_verso": "aiutarlo."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Io son la vita di Bonaventura",
+        "da Bagnoregio, che ne' grandi offici",
+        "sempre pospuosi la sinistra cura...\""
+      ],
+      "testo": "\"...Io son la vita di Bonaventura\nda Bagnoregio, che ne' grandi offici\nsempre pospuosi la sinistra cura...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 127,
+        "a": 129
+      },
+      "terzina": 43,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 127,
+          "tipo": "replace",
+          "epigrafe": "\"...Io",
+          "testo_verso": "Io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 128,
+          "tipo": "replace",
+          "epigrafe": "ne'",
+          "testo_verso": "ne’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 129,
+          "tipo": "replace",
+          "epigrafe": "cura...\"",
+          "testo_verso": "cura."
+        }
+      ]
+    }
+  ]
+}

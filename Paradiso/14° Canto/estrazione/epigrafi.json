@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Diteli se la luce onde s'infiora",
+        "vostra sustanza, rimarrà con voi",
+        "etternalmente sì com'elli è ora...\""
+      ],
+      "testo": "\"...Diteli se la luce onde s'infiora\nvostra sustanza, rimarrà con voi\netternalmente sì com'elli è ora...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 13,
+        "a": 15
+      },
+      "terzina": 5,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 13,
+          "tipo": "replace",
+          "epigrafe": "\"...Diteli",
+          "testo_verso": "Diteli"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 13,
+          "tipo": "replace",
+          "epigrafe": "s'infiora",
+          "testo_verso": "s’infiora"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 15,
+          "tipo": "replace",
+          "epigrafe": "com'elli è ora...\"",
+          "testo_verso": "com’ell’è ora;"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "Ed ecco intorno, di chiarezza pari,",
+        "nascere un lustro sopra quel che v'era,",
+        "per guisa d'orizzonte che rischiari..."
+      ],
+      "testo": "Ed ecco intorno, di chiarezza pari,\nnascere un lustro sopra quel che v'era,\nper guisa d'orizzonte che rischiari...",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 2,
+          "verso": 68,
+          "tipo": "replace",
+          "epigrafe": "v'era,",
+          "testo_verso": "v’era,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "d'orizzonte",
+          "testo_verso": "d’orizzonte"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "rischiari...",
+          "testo_verso": "rischiari."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "Ben m'accors'io ch'io era più levato,",
+        "per l'affocato riso de la stella,",
+        "che mi paera più roggio che l'usato..."
+      ],
+      "testo": "Ben m'accors'io ch'io era più levato,\nper l'affocato riso de la stella,\nche mi paera più roggio che l'usato...",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 85,
+        "a": 87
+      },
+      "terzina": 29,
+      "verifica": {
+        "similarita": 0.988,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 85,
+          "tipo": "replace",
+          "epigrafe": "m'accors'io ch'io",
+          "testo_verso": "m’accors’io ch’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 86,
+          "tipo": "replace",
+          "epigrafe": "l'affocato",
+          "testo_verso": "l’affocato"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 87,
+          "tipo": "replace",
+          "epigrafe": "paera",
+          "testo_verso": "parea"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 87,
+          "tipo": "replace",
+          "epigrafe": "l'usato...",
+          "testo_verso": "l’usato."
+        }
+      ]
+    }
+  ]
+}

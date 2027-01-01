@@ -1,0 +1,194 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      381,
+      410
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1305574974.jpg",
+      "didascalia": "Traiano e la vedova (P. Ducale, Venezia)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        381,
+        385
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_traiano-la-vedova-ducale-venezia.jpg",
+        "width": 244,
+        "height": 328,
+        "size_bytes": 49299,
+        "sha256": "8eae1034b3ccd63472fbd2031e4bca90831ed51919d1d0cda650df252c5f6bd9",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/829900.jpg?158",
+      "didascalia": "G. Doré, Gli spiriti giusti",
+      "alt": "Picture",
+      "sezione": "Canto dei beati. L'aquila riprende a parlare (1-30)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        386,
+        390
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Canto dei beati. L'aquila riprende a parlare"
+      },
+      "sezione_pagina": "Canto dei beati. L'aquila riprende a parlare",
+      "aggiunti": {
+        "file": "02_dore-gli-spiriti-giusti.jpg",
+        "width": 157,
+        "height": 207,
+        "size_bytes": 13984,
+        "sha256": "5038f14f060225a3ace63542f527a38670968ccbf652d83e92ff7f4f786085e6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8222760.jpg?287",
+      "didascalia": "G. Di Paolo, L'aquila",
+      "alt": "Picture",
+      "sezione": "L'aquila indica gli spiriti giusti che formano l'occhio (31-72)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        391,
+        395
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "L'aquila indica gli spiriti giusti che formano l'occhio"
+      },
+      "sezione_pagina": "L'aquila indica gli spiriti giusti che formano l'occhio",
+      "aggiunti": {
+        "file": "03_di-paolo-aquila.jpg",
+        "width": 286,
+        "height": 153,
+        "size_bytes": 29254,
+        "sha256": "8253480788de487a8eb689dfa6277bce2f9a8bf4f8d5751a9cbd39399f2e72a1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1305577027.jpg",
+      "didascalia": "J. Flaxman, Il troiano Rifeo",
+      "alt": "Picture",
+      "sezione": "Meraviglia di Dante per i pagani in Paradiso (73-84)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        396,
+        400
+      ],
+      "riga_didascalia_nel_testo": 36,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Meraviglia di Dante per i pagani in Paradiso"
+      },
+      "sezione_pagina": "Meraviglia di Dante per i pagani in Paradiso",
+      "aggiunti": {
+        "file": "04_flaxman-il-troiano-rifeo.jpg",
+        "width": 250,
+        "height": 174,
+        "size_bytes": 25392,
+        "sha256": "37629f0024c5192a8e5e3171872397c6dbdc39a9face51c37f0c4cb064a63d2e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2133292.jpg?198",
+      "didascalia": "Il Giudizio Universale (ms. XI sec.)",
+      "alt": "Picture",
+      "sezione": "La predestinazione (130-148)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        401,
+        405
+      ],
+      "riga_didascalia_nel_testo": 46,
+      "episodio": {
+        "indice": 5,
+        "titolo": "La predestinazione"
+      },
+      "sezione_pagina": "La predestinazione",
+      "aggiunti": {
+        "file": "05_il-giudizio-universale-ms-xi-sec.jpg",
+        "width": 197,
+        "height": 256,
+        "size_bytes": 24292,
+        "sha256": "f021c3f96b1c7fdb10a1e8453c5286cbbc25d2584b980ec03c40a5c4b9da7e41",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 6,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6901947.png?190",
+      "didascalia": "Ritratto dell'umanista L. Valla",
+      "alt": "Picture",
+      "sezione": "La donazione di Costantino: il più celebre «falso» della storia",
+      "og_image": {
+        "n": 6,
+        "marcatore": "candidata copertina (og:image n.6)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        406,
+        410
+      ],
+      "riga_didascalia_nel_testo": 63,
+      "episodio": null,
+      "sezione_pagina": "La donazione di Costantino: il più celebre «falso» della storia",
+      "aggiunti": {
+        "file": "06_ritratto-dell-umanista-valla.png",
+        "width": 190,
+        "height": 251,
+        "size_bytes": 250501,
+        "sha256": "5037b958c8cef35f72bc6f10acaaf2dab80ccc8f96b264a7f395d1d92251840d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

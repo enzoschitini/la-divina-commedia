@@ -1,0 +1,194 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      381,
+      410
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8606002.jpg?239",
+      "didascalia": "A. Nattini, L'esilio di Dante",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        381,
+        385
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_nattini-esilio-di-dante.jpg",
+        "width": 238,
+        "height": 342,
+        "size_bytes": 17065,
+        "sha256": "6ab90e3eec3b4f095d1d94baa55ccf34aa37acbf3203f8c8e3a2e240c66dbab3",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4543995.jpg?310",
+      "didascalia": "P.P. Rubens, Caduta di Fetonte (1604)",
+      "alt": "Picture",
+      "sezione": "Dante chiede a Cacciaguida notizie sulla sua vita futura (1-30)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        386,
+        390
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Dante chiede a Cacciaguida notizie sulla sua vita futura"
+      },
+      "sezione_pagina": "Dante chiede a Cacciaguida notizie sulla sua vita futura",
+      "aggiunti": {
+        "file": "02_rubens-caduta-di-fetonte-1604.jpg",
+        "width": 310,
+        "height": 229,
+        "size_bytes": 29603,
+        "sha256": "8b2d0bac95d65939bcc321d8e65563f9a909d7fedc811b82d5ee1a3c9a7bafe7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/9015058.jpg",
+      "didascalia": "J. Flaxman, Esilio di Dante",
+      "alt": "Picture",
+      "sezione": "L'esilio di Dante (46-69)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        391,
+        395
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "L'esilio di Dante"
+      },
+      "sezione_pagina": "L'esilio di Dante",
+      "aggiunti": {
+        "file": "03_flaxman-esilio-di-dante.jpg",
+        "width": 215,
+        "height": 150,
+        "size_bytes": 37094,
+        "sha256": "cbc06ad9a7a51f5dbcce65f3255e51ee7916c14d5ce0c5847231976f880ec803",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4842447.jpg?261",
+      "didascalia": "Statua di Cangrande (foto di F. I. Helland)",
+      "alt": "Picture",
+      "sezione": "Profezie su Cangrande Della Scala (70-99)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        396,
+        400
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Profezie su Cangrande Della Scala"
+      },
+      "sezione_pagina": "Profezie su Cangrande Della Scala",
+      "aggiunti": {
+        "file": "04_statua-di-cangrande-foto-di-helland.jpg",
+        "width": 261,
+        "height": 348,
+        "size_bytes": 33119,
+        "sha256": "c754dcfeb54635de418502288244746ceed80f8565ca65fca9ddcf506e2a9e89",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8007468.jpg?339",
+      "didascalia": "G. di Paolo, Le profezie di Cacciaguida",
+      "alt": "Picture",
+      "sezione": "La missione poetica di Dante (121-142)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        401,
+        405
+      ],
+      "riga_didascalia_nel_testo": 49,
+      "episodio": {
+        "indice": 6,
+        "titolo": "La missione poetica di Dante"
+      },
+      "sezione_pagina": "La missione poetica di Dante",
+      "aggiunti": {
+        "file": "05_di-paolo-le-profezie-di-cacciaguida.jpg",
+        "width": 337,
+        "height": 148,
+        "size_bytes": 8752,
+        "sha256": "69c747ab3be5fa5afbe984508c82a35e15f894d7e53dd45857cb39af081ef0db",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 6,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2985747.jpg?273",
+      "didascalia": "Il monumento a Dante davanti a Santa Croce",
+      "alt": "Picture",
+      "sezione": "Dante exul immeritus: il contrastato rapporto con Firenze",
+      "og_image": {
+        "n": 6,
+        "marcatore": "candidata copertina (og:image n.6)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        406,
+        410
+      ],
+      "riga_didascalia_nel_testo": 70,
+      "episodio": null,
+      "sezione_pagina": "Dante exul immeritus: il contrastato rapporto con Firenze",
+      "aggiunti": {
+        "file": "06_il-monumento-dante-davanti-santa-croce.jpg",
+        "width": 272,
+        "height": 378,
+        "size_bytes": 25617,
+        "sha256": "bd29c030e6475ef340b7f4c43fc580b98c488c8e057c466d2db0c74c418fe4f7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

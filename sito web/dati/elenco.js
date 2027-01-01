@@ -384,5 +384,55 @@ window.ELENCO_CANTI = [
   "key": "paradiso-10",
   "file": "dati/paradiso-10.js",
   "titolo": "La corona dei sapienti"
+ },
+ {
+  "key": "paradiso-11",
+  "file": "dati/paradiso-11.js",
+  "titolo": "Francesco e la Povertà"
+ },
+ {
+  "key": "paradiso-12",
+  "file": "dati/paradiso-12.js",
+  "titolo": "La vita di san Domenico"
+ },
+ {
+  "key": "paradiso-13",
+  "file": "dati/paradiso-13.js",
+  "titolo": "La sapienza di Salomone"
+ },
+ {
+  "key": "paradiso-14",
+  "file": "dati/paradiso-14.js",
+  "titolo": "La croce di Marte"
+ },
+ {
+  "key": "paradiso-15",
+  "file": "dati/paradiso-15.js",
+  "titolo": "L'avo Cacciaguida"
+ },
+ {
+  "key": "paradiso-16",
+  "file": "dati/paradiso-16.js",
+  "titolo": "Le famiglie di Firenze"
+ },
+ {
+  "key": "paradiso-17",
+  "file": "dati/paradiso-17.js",
+  "titolo": "La profezia dell'esilio"
+ },
+ {
+  "key": "paradiso-18",
+  "file": "dati/paradiso-18.js",
+  "titolo": "L'aquila di Giove"
+ },
+ {
+  "key": "paradiso-19",
+  "file": "dati/paradiso-19.js",
+  "titolo": "La voce dell'aquila"
+ },
+ {
+  "key": "paradiso-20",
+  "file": "dati/paradiso-20.js",
+  "titolo": "L'occhio dell'aquila"
  }
 ];

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      360,
+      379
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8907630.jpg?255",
+      "didascalia": "Vita di s. Francesco (Giotto, B. Sup. Assisi)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        360,
+        364
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_vita-di-francesco-giotto-sup-assisi.jpg",
+        "width": 254,
+        "height": 345,
+        "size_bytes": 29503,
+        "sha256": "1316a978656b35c2eff9b662efbe3dea7f8229bc9c586edc129a210971c6f9f8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5143488.jpg?294",
+      "didascalia": "B. Angelico, Francesco e Domenico",
+      "alt": "Picture",
+      "sezione": "I due campioni della Chiesa: Francesco e Domenico (28-42)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        365,
+        369
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "I due campioni della Chiesa: Francesco e Domenico"
+      },
+      "sezione_pagina": "I due campioni della Chiesa: Francesco e Domenico",
+      "aggiunti": {
+        "file": "02_angelico-francesco-domenico.jpg",
+        "width": 293,
+        "height": 246,
+        "size_bytes": 17746,
+        "sha256": "ccc1d9e4f74a3df2af12e2030c34d93302920cfb708baa30c850abfcff769d47",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303244977.jpg",
+      "didascalia": "Giotto, Francesco rinuncia ai beni",
+      "alt": "Picture",
+      "sezione": "Vita di Francesco: le mistiche nozze con la Povertà (55-75)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 37,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Vita di Francesco: le mistiche nozze con la Povertà"
+      },
+      "sezione_pagina": "Vita di Francesco: le mistiche nozze con la Povertà",
+      "aggiunti": {
+        "file": "03_giotto-francesco-rinuncia-ai-beni.jpg",
+        "width": 260,
+        "height": 217,
+        "size_bytes": 36690,
+        "sha256": "f439e4251f85beedb49c017966dbda54fd529ae0ca42e9594b7155184cf52048",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/7219710.jpg?270",
+      "didascalia": "G. da Fabriano, Francesco riceve le stimmate",
+      "alt": "Picture",
+      "sezione": "Vita di Francesco: dalla predicazione alla morte (76-117)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 43,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Vita di Francesco: dalla predicazione alla morte"
+      },
+      "sezione_pagina": "Vita di Francesco: dalla predicazione alla morte",
+      "aggiunti": {
+        "file": "04_da-fabriano-francesco-riceve-le-stimmate.jpg",
+        "width": 269,
+        "height": 359,
+        "size_bytes": 24031,
+        "sha256": "62dc94fe68b024b008a957131bbdad573f0abd9f5c2915277558581c99111f1a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
