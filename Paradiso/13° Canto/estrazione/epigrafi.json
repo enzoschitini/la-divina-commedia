@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Or apri li occhi a quel ch'io ti rispondo,",
+        "e vedrai il tuo credere e 'l mio dire",
+        "nel vero farsi come centro in tondo...\""
+      ],
+      "testo": "\"...Or apri li occhi a quel ch'io ti rispondo,\ne vedrai il tuo credere e 'l mio dire\nnel vero farsi come centro in tondo...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 49,
+        "a": 51
+      },
+      "terzina": 17,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "\"...Or",
+          "testo_verso": "Or"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 49,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 50,
+          "tipo": "replace",
+          "epigrafe": "'l",
+          "testo_verso": "‘l"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 51,
+          "tipo": "replace",
+          "epigrafe": "tondo...\"",
+          "testo_verso": "tondo."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Onde, se ciò ch'io dissi e questo note,",
+        "regal prudenza è quel vedere impari",
+        "in che lo stral di mia intenzion percuote...\""
+      ],
+      "testo": "\"...Onde, se ciò ch'io dissi e questo note,\nregal prudenza è quel vedere impari\nin che lo stral di mia intenzion percuote...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 103,
+        "a": 105
+      },
+      "terzina": 35,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "\"...Onde,",
+          "testo_verso": "Onde,"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 103,
+          "tipo": "replace",
+          "epigrafe": "ch'io",
+          "testo_verso": "ch’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 105,
+          "tipo": "replace",
+          "epigrafe": "percuote...\"",
+          "testo_verso": "percuote;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Non sien le genti, ancor, troppo sicure,",
+        "a giudicar, sì come quei che stima",
+        "le biade in campo pria che sien mature...\""
+      ],
+      "testo": "\"...Non sien le genti, ancor, troppo sicure,\na giudicar, sì come quei che stima\nle biade in campo pria che sien mature...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 130,
+        "a": 132
+      },
+      "terzina": 44,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 130,
+          "tipo": "replace",
+          "epigrafe": "\"...Non",
+          "testo_verso": "Non"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 130,
+          "tipo": "replace",
+          "epigrafe": "sicure,",
+          "testo_verso": "sicure"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 132,
+          "tipo": "replace",
+          "epigrafe": "mature...\"",
+          "testo_verso": "mature;"
+        }
+      ]
+    }
+  ]
+}

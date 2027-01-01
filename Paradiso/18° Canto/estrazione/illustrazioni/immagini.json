@@ -1,0 +1,194 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      355,
+      384
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1305307885.jpg",
+      "didascalia": "J. Flaxman, L'aquila del VI Cielo",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        355,
+        359
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_flaxman-aquila-del-vi-cielo.jpg",
+        "width": 233,
+        "height": 334,
+        "size_bytes": 31402,
+        "sha256": "62cb07b9bcaa5bb0bd8f2f400bca886642bb3959302fdb7639fd3ade1a2d81fb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3501058.jpg?135",
+      "didascalia": "S. Dalì, Dante e Beatrice",
+      "alt": "Picture",
+      "sezione": "Conforto di Beatrice (1-21)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        360,
+        364
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Conforto di Beatrice"
+      },
+      "sezione_pagina": "Conforto di Beatrice",
+      "aggiunti": {
+        "file": "02_dali-dante-beatrice.jpg",
+        "width": 135,
+        "height": 185,
+        "size_bytes": 3393,
+        "sha256": "8a5ea812d928716ad07026cde002026174d7d8c3ad70ae2834dd591a29038338",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5126001.jpg?189",
+      "didascalia": "A. Dürer, Carlo Magno",
+      "alt": "Picture",
+      "sezione": "Gli spiriti combattenti della croce (22-51)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        365,
+        369
+      ],
+      "riga_didascalia_nel_testo": 30,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Gli spiriti combattenti della croce"
+      },
+      "sezione_pagina": "Gli spiriti combattenti della croce",
+      "aggiunti": {
+        "file": "03_durer-carlo-magno.jpg",
+        "width": 189,
+        "height": 351,
+        "size_bytes": 37208,
+        "sha256": "ef6190416238c0c2a30e0f611fec3a362999070fb339c5f0acd46baae09990d6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1305309826.jpg",
+      "didascalia": "L'aquila imperiale (© Guillaume Piolle)",
+      "alt": "Picture",
+      "sezione": "Gli spiriti giusti. La scritta simbolica e la figura dell'aquila (70-114)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Gli spiriti giusti. La scritta simbolica e la figura dell'aquila"
+      },
+      "sezione_pagina": "Gli spiriti giusti. La scritta simbolica e la figura dell'aquila",
+      "aggiunti": {
+        "file": "04_aquila-imperiale-guillaume-piolle.jpg",
+        "width": 293,
+        "height": 241,
+        "size_bytes": 34102,
+        "sha256": "2aaeda491cee3e38e8923022c5d276cd31bbc3204d592a99026e74355a517523",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8444844.jpg?155",
+      "didascalia": "Ritratto di Giovanni XXII",
+      "alt": "Picture",
+      "sezione": "Invettiva di Dante contro i papi corrotti e Giovanni XXII",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 46,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Invettiva di Dante contro i papi corrotti e Giovanni XXII"
+      },
+      "sezione_pagina": "Invettiva di Dante contro i papi corrotti e Giovanni XXII",
+      "aggiunti": {
+        "file": "05_ritratto-di-giovanni-xxii.jpg",
+        "width": 155,
+        "height": 203,
+        "size_bytes": 9876,
+        "sha256": "bd7e0ce96ee26b5868ae7d4a18b3131ffbd7a1a16fdbdb7ab23fa12e4d9e929a",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 6,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1305386040.png",
+      "didascalia": "La 'M' maiuscola gotica, il giglio araldico e l'aquila imperiale",
+      "alt": "Picture",
+      "sezione": "Note e passi controversi",
+      "og_image": {
+        "n": 6,
+        "marcatore": "candidata copertina (og:image n.6)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        380,
+        384
+      ],
+      "riga_didascalia_nel_testo": 58,
+      "episodio": null,
+      "sezione_pagina": "Note e passi controversi",
+      "aggiunti": {
+        "file": "06_la-maiuscola-gotica-il-giglio-araldico-aquila-imperiale.png",
+        "width": 424,
+        "height": 140,
+        "size_bytes": 52578,
+        "sha256": "63d1aa791960c26d22dd5f5f4e33312f7ae14d7e267c5fa88c031022de95a1a6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

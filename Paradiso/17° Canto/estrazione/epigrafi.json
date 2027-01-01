@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Qual si partio Ipolito d'Atene",
+        "per la spietata e perfida noverca,",
+        "tal di Fiorenza partir ti convene...\""
+      ],
+      "testo": "\"...Qual si partio Ipolito d'Atene\nper la spietata e perfida noverca,\ntal di Fiorenza partir ti convene...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 46,
+        "a": 48
+      },
+      "terzina": 16,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "\"...Qual",
+          "testo_verso": "Qual"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 46,
+          "tipo": "replace",
+          "epigrafe": "d'Atene",
+          "testo_verso": "d’Atene"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 48,
+          "tipo": "replace",
+          "epigrafe": "convene...\"",
+          "testo_verso": "convene."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Le sue magnificenze conosciute",
+        "saranno ancora, sì che' suoi nemici",
+        "non ne potran tener le lingue mute...\""
+      ],
+      "testo": "\"...Le sue magnificenze conosciute\nsaranno ancora, sì che' suoi nemici\nnon ne potran tener le lingue mute...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 85,
+        "a": 87
+      },
+      "terzina": 29,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 85,
+          "tipo": "replace",
+          "epigrafe": "\"...Le",
+          "testo_verso": "Le"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 86,
+          "tipo": "replace",
+          "epigrafe": "che'",
+          "testo_verso": "che ‘"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 87,
+          "tipo": "replace",
+          "epigrafe": "mute...\"",
+          "testo_verso": "mute."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Ma nondimen, rimossa ogne menzogna,",
+        "tutta tua vision fa manifesta;",
+        "e lascia pur grattar dov'è la rogna...\""
+      ],
+      "testo": "\"...Ma nondimen, rimossa ogne menzogna,\ntutta tua vision fa manifesta;\ne lascia pur grattar dov'è la rogna...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 127,
+        "a": 129
+      },
+      "terzina": 43,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 127,
+          "tipo": "replace",
+          "epigrafe": "\"...Ma",
+          "testo_verso": "Ma"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 129,
+          "tipo": "replace",
+          "epigrafe": "dov'è",
+          "testo_verso": "dov’è"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 129,
+          "tipo": "replace",
+          "epigrafe": "rogna...\"",
+          "testo_verso": "rogna."
+        }
+      ]
+    }
+  ]
+}

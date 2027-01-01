@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Li antichi miei e io nacqui nel loco",
+        "dove si trova pria l'ultimo sesto",
+        "da quei che corre il vostro annual gioco...\""
+      ],
+      "testo": "\"...Li antichi miei e io nacqui nel loco\ndove si trova pria l'ultimo sesto\nda quei che corre il vostro annual gioco...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 40,
+        "a": 42
+      },
+      "terzina": 14,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 40,
+          "tipo": "replace",
+          "epigrafe": "\"...Li",
+          "testo_verso": "Li"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 41,
+          "tipo": "replace",
+          "epigrafe": "trova",
+          "testo_verso": "truova"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 41,
+          "tipo": "replace",
+          "epigrafe": "l'ultimo",
+          "testo_verso": "l’ultimo"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 42,
+          "tipo": "replace",
+          "epigrafe": "gioco...\"",
+          "testo_verso": "gioco."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Sempre la confusion de le persone",
+        "principio fu del mal de la cittade,",
+        "come del vostro il cibo che s'appone...\""
+      ],
+      "testo": "\"...Sempre la confusion de le persone\nprincipio fu del mal de la cittade,\ncome del vostro il cibo che s'appone...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "\"...Sempre",
+          "testo_verso": "Sempre"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "replace",
+          "epigrafe": "s'appone...\"",
+          "testo_verso": "s’appone;"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Con queste genti, e con altre con esse,",
+        "vid'io Fiorenza in sì fatto riposo,",
+        "che non avea cagione onde piangesse...\""
+      ],
+      "testo": "\"...Con queste genti, e con altre con esse,\nvid'io Fiorenza in sì fatto riposo,\nche non avea cagione onde piangesse...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 148,
+        "a": 150
+      },
+      "terzina": 50,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 148,
+          "tipo": "replace",
+          "epigrafe": "\"...Con",
+          "testo_verso": "Con"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 149,
+          "tipo": "replace",
+          "epigrafe": "vid'io",
+          "testo_verso": "vid’io"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 150,
+          "tipo": "replace",
+          "epigrafe": "piangesse...\"",
+          "testo_verso": "piangesse:"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      360,
+      379
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4454556.jpg",
+      "didascalia": "Bibbia carolingia, Salomone (IX sec.)",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        360,
+        364
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_bibbia-carolingia-salomone-ix-sec.jpg",
+        "width": 250,
+        "height": 334,
+        "size_bytes": 53813,
+        "sha256": "07865069804cfaf22a4f39075c9b0e58413dcbaa6d1540bf740156d8719f7b9b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/2801453.jpg?253",
+      "didascalia": "J. Flaxman, Le due corone",
+      "alt": "Picture",
+      "sezione": "Canto e danza delle due corone di spiriti (1-30)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        365,
+        369
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Canto e danza delle due corone di spiriti"
+      },
+      "sezione_pagina": "Canto e danza delle due corone di spiriti",
+      "aggiunti": {
+        "file": "02_flaxman-le-due-corone.jpg",
+        "width": 252,
+        "height": 176,
+        "size_bytes": 13993,
+        "sha256": "41215c7cbd3accbf0b9d3f817da5f32ce60158b4c85af18a479d2e5284f3d361",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/873962.jpg?277",
+      "didascalia": "Salomone e la regina di Saba (min. XV sec.)",
+      "alt": "Picture",
+      "sezione": "Tommaso spiega la sapienza di Salomone (52-111)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        370,
+        374
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Tommaso spiega la sapienza di Salomone"
+      },
+      "sezione_pagina": "Tommaso spiega la sapienza di Salomone",
+      "aggiunti": {
+        "file": "03_salomone-la-regina-di-saba-min-xv-sec.jpg",
+        "width": 277,
+        "height": 293,
+        "size_bytes": 93037,
+        "sha256": "7809ab75296607381c70ba9abf0bb98ce7dde1cc0225f91025bf676773d9ebbe",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/828008.gif?159",
+      "didascalia": "Antico ritratto di Ario",
+      "alt": "Picture",
+      "sezione": "Monito di Tommaso a non dare giudizi precipitosi (112-142)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        375,
+        379
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Monito di Tommaso a non dare giudizi precipitosi"
+      },
+      "sezione_pagina": "Monito di Tommaso a non dare giudizi precipitosi",
+      "aggiunti": {
+        "file": "04_antico-ritratto-di-ario.gif",
+        "width": 159,
+        "height": 212,
+        "size_bytes": 33958,
+        "sha256": "642c812489c625912c9c80743bb49c9286a1329632c0a0c4e8586fbce87065eb",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...Dei cinque che mi fan cerchio per ciglio,",
+        "colui che più al becco mi s'accosta,",
+        "la vedovella consolò del figlio...\""
+      ],
+      "testo": "\"...Dei cinque che mi fan cerchio per ciglio,\ncolui che più al becco mi s'accosta,\nla vedovella consolò del figlio...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 43,
+        "a": 45
+      },
+      "terzina": 15,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 43,
+          "tipo": "replace",
+          "epigrafe": "\"...Dei",
+          "testo_verso": "Dei"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 44,
+          "tipo": "replace",
+          "epigrafe": "s'accosta,",
+          "testo_verso": "s’accosta,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 45,
+          "tipo": "replace",
+          "epigrafe": "figlio...\"",
+          "testo_verso": "figlio:"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Chi crederebbe giù nel mondo errante",
+        "che Rifeo Troiano in questo tondo",
+        "fosse la quinta de le luci sante? ...\""
+      ],
+      "testo": "\"...Chi crederebbe giù nel mondo errante\nche Rifeo Troiano in questo tondo\nfosse la quinta de le luci sante? ...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 67,
+        "a": 69
+      },
+      "terzina": 23,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "\"...Chi",
+          "testo_verso": "Chi"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 67,
+          "tipo": "replace",
+          "epigrafe": "errante",
+          "testo_verso": "errante,"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 69,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...O predestinazion, quanto remota",
+        "è la radice tua da quelli aspetti",
+        "che la prima cagion non veggon tota! ...\""
+      ],
+      "testo": "\"...O predestinazion, quanto remota\nè la radice tua da quelli aspetti\nche la prima cagion non veggon tota! ...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 130,
+        "a": 132
+      },
+      "terzina": 44,
+      "verifica": {
+        "similarita": 0.994,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 130,
+          "tipo": "replace",
+          "epigrafe": "\"...O",
+          "testo_verso": "O"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 132,
+          "tipo": "replace",
+          "epigrafe": "veggon",
+          "testo_verso": "veggion"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 132,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    }
+  ]
+}

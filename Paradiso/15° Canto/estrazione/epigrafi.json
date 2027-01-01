@@ -1,0 +1,144 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "Sì pia l'ombra d'Anchise si porse,",
+        "se fede merta nostra maggior musa,",
+        "quando in Eliso del figlio s'accorse..."
+      ],
+      "testo": "Sì pia l'ombra d'Anchise si porse,\nse fede merta nostra maggior musa,\nquando in Eliso del figlio s'accorse...",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 25,
+        "a": 27
+      },
+      "terzina": 9,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 25,
+          "tipo": "replace",
+          "epigrafe": "l'ombra d'Anchise",
+          "testo_verso": "l’ombra d’Anchise"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 27,
+          "tipo": "replace",
+          "epigrafe": "s'accorse...",
+          "testo_verso": "s’accorse."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Fiorenza dentro da la cerchia antica,",
+        "ond'ella toglie ancora e terza e nona,",
+        "si stava in pace, sobria e pudica...\""
+      ],
+      "testo": "\"...Fiorenza dentro da la cerchia antica,\nond'ella toglie ancora e terza e nona,\nsi stava in pace, sobria e pudica...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 97,
+        "a": 99
+      },
+      "terzina": 33,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 97,
+          "tipo": "replace",
+          "epigrafe": "\"...Fiorenza",
+          "testo_verso": "Fiorenza"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 98,
+          "tipo": "replace",
+          "epigrafe": "ond'ella",
+          "testo_verso": "ond’ella"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 99,
+          "tipo": "replace",
+          "epigrafe": "pudica...\"",
+          "testo_verso": "pudica."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Poi seguitai lo 'mperador Currado;",
+        "ed el mi cinse de la sua milizia,",
+        "tanto per bene ovrar li venni in grado...\""
+      ],
+      "testo": "\"...Poi seguitai lo 'mperador Currado;\ned el mi cinse de la sua milizia,\ntanto per bene ovrar li venni in grado...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 139,
+        "a": 141
+      },
+      "terzina": 47,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "\"...Poi",
+          "testo_verso": "Poi"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 139,
+          "tipo": "replace",
+          "epigrafe": "'mperador",
+          "testo_verso": "‘mperador"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 141,
+          "tipo": "replace",
+          "epigrafe": "grado...\"",
+          "testo_verso": "grado."
+        }
+      ]
+    }
+  ]
+}

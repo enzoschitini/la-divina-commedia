@@ -1,0 +1,302 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 60,
+      "colonna": 1133,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "sospetto_refuso",
+      "originale": "temine",
+      "contesto": " stesso è definito 'mperador, temine carico di significati militar",
+      "correzione_suggerita": "termine",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 2,
+      "riga_fonte": 60,
+      "colonna": 1727,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "sospetto_refuso",
+      "originale": "athleta",
+      "contesto": "to Francesco novus Christi... athleta). La biografia di Domenico si",
+      "correzione_suggerita": "atleta",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 3,
+      "riga_fonte": 61,
+      "colonna": 1424,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "sospetto_refuso",
+      "originale": "franscescani",
+      "contesto": "si diffusero ampiamente tra i franscescani spirituali e furono asprament",
+      "correzione_suggerita": "francescani",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 4,
+      "riga_fonte": 67,
+      "colonna": 33,
+      "sezione": "Note e passi controversi",
+      "categoria": "sospetto_refuso",
+      "originale": "paralleli",
+      "contesto": " v. 10 paralelli al posto di «paralleli» è la forma consueta nel volg",
+      "correzione_suggerita": "paralelli",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 284,
+      "dettaglio": "verso 144 (fine terzina 48) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 28,
+      "dettaglio": "San Bonaventura inizia il panegirico di san Domenico (22-45)"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 43,
+      "dettaglio": "Biasimo dei francescani degeneri (106-126)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 415,
+      "dettaglio": "'XI' -> Paradiso XI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 416,
+      "dettaglio": "'Canto X' -> Paradiso X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 418,
+      "dettaglio": "'IX' -> Paradiso IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 420,
+      "dettaglio": "'X' -> Paradiso X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 428,
+      "dettaglio": "'I' -> Paradiso I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 429,
+      "dettaglio": "'II' -> Paradiso II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 430,
+      "dettaglio": "'III' -> Paradiso III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 431,
+      "dettaglio": "'IV' -> Paradiso IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 432,
+      "dettaglio": "'V' -> Paradiso V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 433,
+      "dettaglio": "'VI' -> Paradiso VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 434,
+      "dettaglio": "'VII' -> Paradiso VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 435,
+      "dettaglio": "'VIII' -> Paradiso VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 436,
+      "dettaglio": "'XIII' -> Paradiso XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 437,
+      "dettaglio": "'XIV' -> Paradiso XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 438,
+      "dettaglio": "'XV' -> Paradiso XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 439,
+      "dettaglio": "'XVI' -> Paradiso XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 440,
+      "dettaglio": "'XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 441,
+      "dettaglio": "'XVIII' -> Paradiso XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 442,
+      "dettaglio": "'XIX' -> Paradiso XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 443,
+      "dettaglio": "'XX' -> Paradiso XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 444,
+      "dettaglio": "'XXI' -> Paradiso XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 445,
+      "dettaglio": "'XXII' -> Paradiso XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 446,
+      "dettaglio": "'XXIII' -> Paradiso XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 447,
+      "dettaglio": "'XXIV' -> Paradiso XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 448,
+      "dettaglio": "'XXV' -> Paradiso XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 449,
+      "dettaglio": "'XXVI' -> Paradiso XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 450,
+      "dettaglio": "'XXVII' -> Paradiso XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 451,
+      "dettaglio": "'XXVIII' -> Paradiso XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 452,
+      "dettaglio": "'XXIX' -> Paradiso XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 453,
+      "dettaglio": "'XXX' -> Paradiso XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 454,
+      "dettaglio": "'XXXI' -> Paradiso XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 455,
+      "dettaglio": "'XXXII' -> Paradiso XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 456,
+      "dettaglio": "'XXXIII' -> Paradiso XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '...e' contro Testo (v. 31) 'e'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '\"L'amor' contro Testo (v. 31) '«L’amor'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe 'l'altro' contro Testo (v. 32) 'l’altro'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'favella...\"' contro Testo (v. 33) 'favella.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"...Domenico' contro Testo (v. 70) 'Domenico'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'l'agricola' contro Testo (v. 71) 'l’agricola'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'l'orto' contro Testo (v. 72) 'l’orto'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'aiutarlo...\"' contro Testo (v. 72) 'aiutarlo.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '\"...Io' contro Testo (v. 127) 'Io'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'ne'' contro Testo (v. 128) 'ne’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'cura...\"' contro Testo (v. 129) 'cura.'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

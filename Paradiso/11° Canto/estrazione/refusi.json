@@ -1,0 +1,303 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 62,
+      "colonna": 932,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "Franscesco",
+      "contesto": "overtà e, quindi, descrivendo Franscesco come una figura esemplare di ",
+      "correzione_suggerita": "Francesco",
+      "nota": "'s' di troppo (interpretazione)",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 2,
+      "riga_fonte": 63,
+      "colonna": 516,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "intepretazione",
+      "contesto": " vendita delle indulgenze e l'intepretazione capziosa del diritto canonico",
+      "correzione_suggerita": "interpretazione",
+      "nota": "manca la 'r' (interpretazione)",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 3,
+      "riga_fonte": 72,
+      "colonna": 72,
+      "sezione": "Note e passi controversi",
+      "categoria": "refuso",
+      "originale": "altre grida",
+      "contesto": ", unita a Cristo (colui ch'ad altre grida / disposò lei col sangue bene",
+      "correzione_suggerita": "alte grida",
+      "nota": "nota al v. 32: il verso citato ha 'alte grida'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 4,
+      "riga_fonte": 291,
+      "colonna": 308,
+      "sezione": "Parafrasi",
+      "categoria": "refuso",
+      "originale": "si se stessa",
+      "contesto": "nedetto (sulla croce), sicura si se stessa e ancora più fedele a Lui, di",
+      "correzione_suggerita": "di se stessa",
+      "nota": "parafrasi dei vv. 28-36",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 273,
+      "dettaglio": "verso 138 (fine terzina 46) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "intestazione_senza_riga_vuota_dopo",
+      "riga_fonte": 32,
+      "dettaglio": "Il luogo della nascita di Francesco (43-54)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 396,
+      "dettaglio": "'XII' -> Paradiso XII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 399,
+      "dettaglio": "'Canto X' -> Paradiso X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 400,
+      "dettaglio": "'Canto VIII' -> Paradiso VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 402,
+      "dettaglio": "'Canto IX' -> Paradiso IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 405,
+      "dettaglio": "'Canto XVIII' -> Paradiso XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 408,
+      "dettaglio": "'XXVII' -> Paradiso XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 409,
+      "dettaglio": "'X' -> Paradiso X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 412,
+      "dettaglio": "'I' -> Paradiso I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 413,
+      "dettaglio": "'II' -> Paradiso II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 414,
+      "dettaglio": "'III' -> Paradiso III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 415,
+      "dettaglio": "'IV' -> Paradiso IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 416,
+      "dettaglio": "'V' -> Paradiso V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 417,
+      "dettaglio": "'VI' -> Paradiso VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 418,
+      "dettaglio": "'VII' -> Paradiso VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 419,
+      "dettaglio": "'VIII' -> Paradiso VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 420,
+      "dettaglio": "'IX' -> Paradiso IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 421,
+      "dettaglio": "'XIII' -> Paradiso XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 422,
+      "dettaglio": "'XIV' -> Paradiso XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 423,
+      "dettaglio": "'XV' -> Paradiso XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 424,
+      "dettaglio": "'XVI' -> Paradiso XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 425,
+      "dettaglio": "'XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 426,
+      "dettaglio": "'XVIII' -> Paradiso XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 427,
+      "dettaglio": "'XIX' -> Paradiso XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 428,
+      "dettaglio": "'XX' -> Paradiso XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 429,
+      "dettaglio": "'XXI' -> Paradiso XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 430,
+      "dettaglio": "'XXII' -> Paradiso XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 431,
+      "dettaglio": "'XXIII' -> Paradiso XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 432,
+      "dettaglio": "'XXIV' -> Paradiso XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 433,
+      "dettaglio": "'XXV' -> Paradiso XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 434,
+      "dettaglio": "'XXVI' -> Paradiso XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 435,
+      "dettaglio": "'XXVIII' -> Paradiso XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 436,
+      "dettaglio": "'XXIX' -> Paradiso XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 437,
+      "dettaglio": "'XXX' -> Paradiso XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 438,
+      "dettaglio": "'XXXI' -> Paradiso XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 439,
+      "dettaglio": "'XXXII' -> Paradiso XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 440,
+      "dettaglio": "'XXXIII' -> Paradiso XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe '\"...Di' contro Testo (v. 49) 'Di'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'dov'ella' contro Testo (v. 49) 'dov’ella'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'talvolta' contro Testo (v. 51) 'tal volta'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'Gange...\"' contro Testo (v. 51) 'Gange.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"...nel' contro Testo (v. 106) 'nel'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'l'ultimo' contro Testo (v. 107) 'l’ultimo'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'portarno...\"' contro Testo (v. 108) 'portarno.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '\"...Ma 'l' contro Testo (v. 124) 'Ma ‘l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'ch'esser' contro Testo (v. 125) 'ch’esser'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'spanda...\"' contro Testo (v. 126) 'spanda;'"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

@@ -1,0 +1,158 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "righe": [
+      5,
+      15
+    ],
+    "posizione": "tra la didascalia della copertina e 'Argomento del Canto'"
+  },
+  "regola": "Il testo delle epigrafi è identico alla fonte. Le epigrafi NON sono copie esatte dei versi del Testo: possono differire per punteggiatura, apostrofi e virgolette. Le differenze sono elencate, nulla è stato uniformato.",
+  "epigrafi": [
+    {
+      "n": 1,
+      "righe": [
+        "\"...solvetemi, spirando, il gran digiuno",
+        "che lungamente m'ha tenuto in fame,",
+        "non trovandoli in terra cibo alcuno...\""
+      ],
+      "testo": "\"...solvetemi, spirando, il gran digiuno\nche lungamente m'ha tenuto in fame,\nnon trovandoli in terra cibo alcuno...\"",
+      "righe_fonte": [
+        5,
+        7
+      ],
+      "versi_riferimento": {
+        "da": 25,
+        "a": 27
+      },
+      "terzina": 9,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 25,
+          "tipo": "replace",
+          "epigrafe": "\"...solvetemi,",
+          "testo_verso": "solvetemi,"
+        },
+        {
+          "riga_epigrafe": 2,
+          "verso": 26,
+          "tipo": "replace",
+          "epigrafe": "m'ha",
+          "testo_verso": "m’ha"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 27,
+          "tipo": "replace",
+          "epigrafe": "alcuno...\"",
+          "testo_verso": "alcuno."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "righe": [
+        "\"...Or tu chi se', che vuo' sedere a scranna,",
+        "per giudicar di lungi mille miglia",
+        "con la veduta corta d'una spanna? ...\""
+      ],
+      "testo": "\"...Or tu chi se', che vuo' sedere a scranna,\nper giudicar di lungi mille miglia\ncon la veduta corta d'una spanna? ...\"",
+      "righe_fonte": [
+        9,
+        11
+      ],
+      "versi_riferimento": {
+        "da": 79,
+        "a": 81
+      },
+      "terzina": 27,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 79,
+          "tipo": "replace",
+          "epigrafe": "\"...Or",
+          "testo_verso": "Or"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 79,
+          "tipo": "replace",
+          "epigrafe": "se',",
+          "testo_verso": "se’,"
+        },
+        {
+          "riga_epigrafe": 1,
+          "verso": 79,
+          "tipo": "replace",
+          "epigrafe": "vuo'",
+          "testo_verso": "vuo’"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 81,
+          "tipo": "replace",
+          "epigrafe": "d'una",
+          "testo_verso": "d’una"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 81,
+          "tipo": "delete",
+          "epigrafe": "...\"",
+          "testo_verso": ""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "righe": [
+        "\"...Lì si vedrà il duol che sovra Senna",
+        "induce, falseggiando la moneta,",
+        "quel che morrà di colpo di cotenna...\""
+      ],
+      "testo": "\"...Lì si vedrà il duol che sovra Senna\ninduce, falseggiando la moneta,\nquel che morrà di colpo di cotenna...\"",
+      "righe_fonte": [
+        13,
+        15
+      ],
+      "versi_riferimento": {
+        "da": 118,
+        "a": 120
+      },
+      "terzina": 40,
+      "verifica": {
+        "similarita": 1.0,
+        "metodo": "confronto (senza punteggiatura/maiuscole) con tutte le finestre di 3 versi consecutivi del Testo"
+      },
+      "identica_al_testo": false,
+      "differenze_con_il_testo": [
+        {
+          "riga_epigrafe": 1,
+          "verso": 118,
+          "tipo": "replace",
+          "epigrafe": "\"...Lì",
+          "testo_verso": "Lì"
+        },
+        {
+          "riga_epigrafe": 3,
+          "verso": 120,
+          "tipo": "replace",
+          "epigrafe": "cotenna...\"",
+          "testo_verso": "cotenna."
+        }
+      ]
+    }
+  ]
+}

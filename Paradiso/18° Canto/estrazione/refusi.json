@@ -1,0 +1,396 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 9,
+      "colonna": 11,
+      "sezione": "testata",
+      "categoria": "refuso",
+      "originale": "IUSTITITIAM",
+      "contesto": "'DILIGITE IUSTITITIAM' primai",
+      "correzione_suggerita": "IUSTITIAM",
+      "nota": "epigrafe: sillaba ripetuta",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 2,
+      "riga_fonte": 26,
+      "colonna": 285,
+      "sezione": "Conforto di Beatrice",
+      "categoria": "sospetto_refuso",
+      "originale": "descriverne",
+      "contesto": "uoi occhi e non è in grado di descriverne la bellezza, non solo perché ",
+      "correzione_suggerita": "descrivere",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 3,
+      "riga_fonte": 42,
+      "colonna": 143,
+      "sezione": "Gli spiriti giusti. La scritta simbolica e la figura dell'aquila",
+      "categoria": "sospetto_refuso",
+      "originale": "essersi",
+      "contesto": "ili a degli uccelli che, dopo essersi levati in volo, si rallegrano",
+      "correzione_suggerita": "esseri",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 4,
+      "riga_fonte": 42,
+      "colonna": 826,
+      "sezione": "Gli spiriti giusti. La scritta simbolica e la figura dell'aquila",
+      "categoria": "refuso",
+      "originale": "dall'altro altre luci",
+      "contesto": "genteo di Giove, poi scendono dall'altro altre luci che si uniscono sulla parte a",
+      "correzione_suggerita": "dall'alto altre luci",
+      "nota": "'altro' per 'alto'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 5,
+      "riga_fonte": 53,
+      "colonna": 3026,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "Filppo",
+      "contesto": "narchia francese che ora, con Filppo il Bello, cerca di opporglisi",
+      "correzione_suggerita": "Filippo",
+      "nota": "manca la 'i'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 6,
+      "riga_fonte": 54,
+      "colonna": 1711,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "particolamente",
+      "contesto": " della Regola). L'invettiva è particolamente aspra e con sottile sarcasmo,",
+      "correzione_suggerita": "particolarmente",
+      "nota": "manca la 'r'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 7,
+      "riga_fonte": 77,
+      "colonna": 184,
+      "sezione": "Note e passi controversi",
+      "categoria": "concordanza",
+      "originale": "perpetrato",
+      "contesto": "a compravendita di cose sacre perpetrato dai papi nella Curia.",
+      "correzione_suggerita": "perpetrata",
+      "nota": "riferito a 'compravendita'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 8,
+      "riga_fonte": 80,
+      "colonna": 87,
+      "sezione": "Note e passi controversi",
+      "categoria": "refuso",
+      "originale": "ecclesiastichi",
+      "contesto": "cusato di abrogare i benefici ecclesiastichi per consentire alla Curia di ",
+      "correzione_suggerita": "ecclesiastici",
+      "nota": "plurale errato",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 9,
+      "riga_fonte": 80,
+      "colonna": 236,
+      "sezione": "Note e passi controversi",
+      "categoria": "sospetto_refuso",
+      "originale": "cancellarle",
+      "contesto": "i scrivere scomuniche per poi cancellarle in cambio di denaro, perché d",
+      "correzione_suggerita": "cancellare",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    },
+    {
+      "id": 10,
+      "riga_fonte": 306,
+      "colonna": 82,
+      "sezione": "Parafrasi",
+      "categoria": "sospetto_refuso",
+      "originale": "formando",
+      "contesto": " ospitate e che sfolgoravano, formando delle lettere visibili ai mie",
+      "correzione_suggerita": "formano",
+      "nota": "parola rara molto simile a una parola frequente della pagina (euristica)",
+      "origine_rilevamento": "euristica",
+      "corretto_nei_file_di_testo": false,
+      "da_verificare": true
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 264,
+      "dettaglio": "verso 135 (fine terzina 45) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 401,
+      "dettaglio": "'XIX' -> Paradiso XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 402,
+      "dettaglio": "'XX' -> Paradiso XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 403,
+      "dettaglio": "'XXVII' -> Inferno XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 408,
+      "dettaglio": "'VI' -> Paradiso VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 416,
+      "dettaglio": "'IX' -> Paradiso IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 418,
+      "dettaglio": "'Canto XXVII' -> Paradiso XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 420,
+      "dettaglio": "'Canto XXI' -> Paradiso XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 422,
+      "dettaglio": "'Canto XXII' -> Paradiso XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 423,
+      "dettaglio": "'XV' -> Paradiso XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 424,
+      "dettaglio": "'VII' -> Inferno VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 425,
+      "dettaglio": "'XII' -> Paradiso XII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 427,
+      "dettaglio": "'I' -> Paradiso I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 428,
+      "dettaglio": "'II' -> Paradiso II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 429,
+      "dettaglio": "'III' -> Paradiso III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 430,
+      "dettaglio": "'IV' -> Paradiso IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 431,
+      "dettaglio": "'V' -> Paradiso V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 432,
+      "dettaglio": "'VII' -> Paradiso VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 433,
+      "dettaglio": "'VIII' -> Paradiso VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 434,
+      "dettaglio": "'X' -> Paradiso X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 435,
+      "dettaglio": "'XI' -> Paradiso XI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 436,
+      "dettaglio": "'XIII' -> Paradiso XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 437,
+      "dettaglio": "'XIV' -> Paradiso XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 438,
+      "dettaglio": "'XVI' -> Paradiso XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 439,
+      "dettaglio": "'XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 440,
+      "dettaglio": "'XXI' -> Paradiso XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 441,
+      "dettaglio": "'XXII' -> Paradiso XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 442,
+      "dettaglio": "'XXIII' -> Paradiso XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 443,
+      "dettaglio": "'XXIV' -> Paradiso XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 444,
+      "dettaglio": "'XXV' -> Paradiso XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 445,
+      "dettaglio": "'XXVI' -> Paradiso XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 446,
+      "dettaglio": "'XXVII' -> Paradiso XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 447,
+      "dettaglio": "'XXVIII' -> Paradiso XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 448,
+      "dettaglio": "'XXIX' -> Paradiso XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 449,
+      "dettaglio": "'XXX' -> Paradiso XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 450,
+      "dettaglio": "'XXXI' -> Paradiso XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 451,
+      "dettaglio": "'XXXII' -> Paradiso XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 452,
+      "dettaglio": "'XXXIII' -> Paradiso XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'd'un' contro Testo (v. 19) 'd’un'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 6,
+      "dettaglio": "epigrafe '\"Volgiti' contro Testo (v. 20) '«Volgiti'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'ne'' contro Testo (v. 21) 'ne’'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 'paradiso\"...' contro Testo (v. 21) 'paradiso».'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe ''DILIGITE IUSTITITIAM'' contro Testo (v. 91) '‘DILIGITE IUSTITIAM’,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe ''l' contro Testo (v. 92) '‘l'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe ''QUI' contro Testo (v. 93) '‘QUI'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'TERRAM'' contro Testo (v. 93) 'TERRAM’,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'sezzai...' contro Testo (v. 93) 'sezzai.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 14,
+      "dettaglio": "epigrafe 'Paolo,' contro Testo (v. 131) 'Paulo,'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'vivi...' contro Testo (v. 132) 'vivi.'"
+    }
+  ],
+  "osservazioni_di_contenuto": [
+    {
+      "riga_fonte": 44,
+      "tipo": "intervallo_di_versi_aggiunto",
+      "dettaglio": "Nella pagina l'intestazione non riporta l'intervallo di versi: '(115-136)' e' stato aggiunto in content.txt per ricostruire l'episodio, perche' l'episodio precedente finisce al v. 114 e il testo narrativo riassume i vv. 115-136."
+    }
+  ]
+}

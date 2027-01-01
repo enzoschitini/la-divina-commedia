@@ -1,0 +1,163 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      385,
+      409
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304244599.jpg",
+      "didascalia": "G. Doré, Cacciaguida",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-cacciaguida.jpg",
+        "width": 254,
+        "height": 328,
+        "size_bytes": 46378,
+        "sha256": "ecd31dc8358a680fa8b286b9bdc06340d5f86b350ef0ff197c68c8e0d0985ef8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/8528276.jpg?245",
+      "didascalia": "J. Flaxman, La costellazione del Leone",
+      "alt": "Picture",
+      "sezione": "Risposte di Cacciaguida: l'anno di nascita, gli antenati, la popolazione di Firenze (28-48)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        394
+      ],
+      "riga_didascalia_nel_testo": 28,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Risposte di Cacciaguida: l'anno di nascita, gli antenati, la popolazione di Firenze"
+      },
+      "sezione_pagina": "Risposte di Cacciaguida: l'anno di nascita, gli antenati, la popolazione di Firenze",
+      "aggiunti": {
+        "file": "02_flaxman-la-costellazione-del-leone.jpg",
+        "width": 245,
+        "height": 170,
+        "size_bytes": 17419,
+        "sha256": "e0db6e93610bd7394c02737494b1eee4f9cdf0325acac6b6fdf9866ead55d4f8",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1537926.jpg?391",
+      "didascalia": "Resti dell'anfiteatro di Luni (foto: Mediatus)",
+      "alt": "Picture",
+      "sezione": "Cause della decadenza di Firenze (49-87)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        395,
+        399
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Cause della decadenza di Firenze"
+      },
+      "sezione_pagina": "Cause della decadenza di Firenze",
+      "aggiunti": {
+        "file": "03_resti-dell-anfiteatro-di-luni-foto-mediatus.jpg",
+        "width": 390,
+        "height": 119,
+        "size_bytes": 24531,
+        "sha256": "f224531bfc6d29b91f8068adbe1c32a38a7cf9077b5a0251d22b7f786b63b142",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6798124.jpg",
+      "didascalia": "Stemma di Ugo il Grande (foto: Sailko)",
+      "alt": "Picture",
+      "sezione": "Le illustri famiglie fiorentine (88-154)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        400,
+        404
+      ],
+      "riga_didascalia_nel_testo": 40,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Le illustri famiglie fiorentine"
+      },
+      "sezione_pagina": "Le illustri famiglie fiorentine",
+      "aggiunti": {
+        "file": "04_stemma-di-ugo-il-grande-foto-sailko.jpg",
+        "width": 250,
+        "height": 333,
+        "size_bytes": 29755,
+        "sha256": "7adb2e5e72071ca32702f10bf0274ce35d46cecbd106d9f7d152c4648aa89fa6",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1661877.jpg",
+      "didascalia": "T. Signorini, Via Calimala (XIX sec.)",
+      "alt": "Picture",
+      "sezione": "La gente nova e i sùbiti guadagni: Dante contro la civiltà mercantile",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        405,
+        409
+      ],
+      "riga_didascalia_nel_testo": 51,
+      "episodio": null,
+      "sezione_pagina": "La gente nova e i sùbiti guadagni: Dante contro la civiltà mercantile",
+      "aggiunti": {
+        "file": "05_signorini-via-calimala-xix-sec.jpg",
+        "width": 250,
+        "height": 364,
+        "size_bytes": 78972,
+        "sha256": "b064ea53912f57baf79418ccfbfc5b77884dbe45b0d666a6a621391d26b2cc12",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

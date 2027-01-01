@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      377,
+      401
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/4652603.jpg?226",
+      "didascalia": "B. Angelico, S. Domenico",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        377,
+        381
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_angelico-domenico.jpg",
+        "width": 225,
+        "height": 333,
+        "size_bytes": 67816,
+        "sha256": "be019e53f8cad8880daf2b1ff729bbad6f55d0102eb37ac95d4dcf79a14e7734",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1309505316.jpg",
+      "didascalia": "G. Doré, La seconda corona",
+      "alt": "Picture",
+      "sezione": "Apparizione della seconda corona di spiriti sapienti (1-21)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        382,
+        386
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Apparizione della seconda corona di spiriti sapienti"
+      },
+      "sezione_pagina": "Apparizione della seconda corona di spiriti sapienti",
+      "aggiunti": {
+        "file": "02_dore-la-seconda-corona.jpg",
+        "width": 245,
+        "height": 312,
+        "size_bytes": 44186,
+        "sha256": "f24d05071c2cb2ac59a6fea6ca728b1696071e1f5125cc3687254833be0de8a4",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303848400.jpg",
+      "didascalia": "Stemma del re di Castiglia",
+      "alt": "Picture",
+      "sezione": "Vita di san Domenico: dalla nascita alle nozze con la Fede (46-72)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        387,
+        391
+      ],
+      "riga_didascalia_nel_testo": 33,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Vita di san Domenico: dalla nascita alle nozze con la Fede"
+      },
+      "sezione_pagina": "Vita di san Domenico: dalla nascita alle nozze con la Fede",
+      "aggiunti": {
+        "file": "03_stemma-del-re-di-castiglia.jpg",
+        "width": 159,
+        "height": 182,
+        "size_bytes": 22043,
+        "sha256": "c39885e6a136340d75ee880d7caeb3be4866e37c4b757aa10849d30d35a3e3cd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3896573.jpg?245",
+      "didascalia": "S. Domenico combatte le eresie (XV sec.)",
+      "alt": "Picture",
+      "sezione": "Vita di san Domenico: la lotta contro le eresie (73-105)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        392,
+        396
+      ],
+      "riga_didascalia_nel_testo": 39,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Vita di san Domenico: la lotta contro le eresie"
+      },
+      "sezione_pagina": "Vita di san Domenico: la lotta contro le eresie",
+      "aggiunti": {
+        "file": "04_domenico-combatte-le-eresie-xv-sec.jpg",
+        "width": 244,
+        "height": 371,
+        "size_bytes": 37548,
+        "sha256": "d0c5222c8ee1080f69966a7088b786c94aef2ed70e8fb7219ac64a1ae7c926a2",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303849867.jpg",
+      "didascalia": "G. Da Fiore (affr. XVI sec.)",
+      "alt": "Picture",
+      "sezione": "Gli spiriti della seconda corona (127-145)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        397,
+        401
+      ],
+      "riga_didascalia_nel_testo": 48,
+      "episodio": {
+        "indice": 6,
+        "titolo": "Gli spiriti della seconda corona"
+      },
+      "sezione_pagina": "Gli spiriti della seconda corona",
+      "aggiunti": {
+        "file": "05_da-fiore-affr-xvi-sec.jpg",
+        "width": 180,
+        "height": 231,
+        "size_bytes": 22932,
+        "sha256": "e1a5bc3b1a4178dd2708513282b89d5f5e0ba99bba8fa901b5b6f87ea1b5baa7",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

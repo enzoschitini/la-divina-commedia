@@ -1,0 +1,386 @@
+{
+  "fonte": {
+    "file": "content.txt"
+  },
+  "regola": "Registro dei refusi della fonte. NON corretti nei file di testo (testo.*, parafrasi.*, note.json, episodi.*, ...): le correzioni sono solo suggerimenti. 'origine_rilevamento': 'refusi_noti.json' (elenco a mano) oppure 'euristica' ('da_verificare': possibili falsi positivi). Le euristiche sono: parola ripetuta, nome proprio in minuscolo (lista configurabile), parola rara molto simile a una parola frequente.",
+  "refusi": [
+    {
+      "id": 1,
+      "riga_fonte": 37,
+      "colonna": 556,
+      "sezione": "Dante chiede allo spirito di manifestarsi. Cacciaguida si presenta",
+      "categoria": "parola_mancante",
+      "originale": "da più cento anni",
+      "contesto": "roprio figlio, Alighiero I, è da più cento anni in Purgatorio, nella I Cornic",
+      "correzione_suggerita": "da più di cento anni",
+      "nota": "manca 'di'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 2,
+      "riga_fonte": 58,
+      "colonna": 494,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "descive",
+      "contesto": "il suo avo. In apertura Dante descive il silenzio dei beati con la ",
+      "correzione_suggerita": "descrive",
+      "nota": "manca la 'r'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 3,
+      "riga_fonte": 58,
+      "colonna": 930,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "nottuno",
+      "contesto": "so attraversa il quieto cielo nottuno, precisando in seguito che la",
+      "correzione_suggerita": "notturno",
+      "nota": "manca la 'r'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 4,
+      "riga_fonte": 59,
+      "colonna": 334,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "antentato",
+      "contesto": "ll'anima di questo suo oscuro antentato, scelto in quanto martire mor",
+      "correzione_suggerita": "antenato",
+      "nota": "'t' in più",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 5,
+      "riga_fonte": 59,
+      "colonna": 699,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "refuso",
+      "originale": "prosopepea",
+      "contesto": " è al centro della successiva prosopepea del beato, il quale, richiest",
+      "correzione_suggerita": "prosopopea",
+      "nota": "vocale errata",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 6,
+      "riga_fonte": 60,
+      "colonna": 1737,
+      "sezione": "Interpretazione complessiva",
+      "categoria": "maiuscola_mancante",
+      "originale": "italia",
+      "contesto": "lupa, quindi l'avarizia, dall'italia: il complessivo episodio di C",
+      "correzione_suggerita": "Italia",
+      "nota": "nome proprio in minuscolo",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 7,
+      "riga_fonte": 68,
+      "colonna": 69,
+      "sezione": "Note e passi controversi",
+      "categoria": "refuso",
+      "originale": "abbondanza grazia divina",
+      "contesto": "ficano: «O mio discendente, o abbondanza grazia divina, a chi come a te fu aperta pe",
+      "correzione_suggerita": "abbondante grazia divina",
+      "nota": "la parafrasi ha 'abbondante grazia divina'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 8,
+      "riga_fonte": 81,
+      "colonna": 118,
+      "sezione": "Note e passi controversi",
+      "categoria": "refuso",
+      "originale": "Cinqucento",
+      "contesto": "rma Batisteo fu usata fino al Cinqucento.",
+      "correzione_suggerita": "Cinquecento",
+      "nota": "manca la 'e'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 9,
+      "riga_fonte": 331,
+      "colonna": 45,
+      "sezione": "Parafrasi",
+      "categoria": "parola_mancante",
+      "originale": "incastonato questo",
+      "contesto": "o, splendente topazio che sei incastonato questo prezioso gioiello (la croce),",
+      "correzione_suggerita": "incastonato in questo",
+      "nota": "manca 'in'",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    },
+    {
+      "id": 10,
+      "riga_fonte": 357,
+      "colonna": 27,
+      "sezione": "Parafrasi",
+      "categoria": "maiuscola_mancante",
+      "originale": "Lapo salterello",
+      "contesto": "Allora una Cianghella, un Lapo salterello avrebbe suscitato meraviglia,",
+      "correzione_suggerita": "Lapo Salterello",
+      "nota": "nome proprio in minuscolo",
+      "origine_rilevamento": "refusi_noti.json",
+      "corretto_nei_file_di_testo": false
+    }
+  ],
+  "anomalie_formali": [
+    {
+      "tipo": "numero_di_verso_mancante",
+      "riga_fonte": 281,
+      "dettaglio": "verso 147 (fine terzina 49) senza numero a fine riga; non aggiunto nel testo"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 425,
+      "dettaglio": "'II' -> Inferno II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 426,
+      "dettaglio": "'Canto XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 428,
+      "dettaglio": "'XXIII' -> Purgatorio XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 431,
+      "dettaglio": "'XV' -> Inferno XV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 434,
+      "dettaglio": "'XIII' -> Paradiso XIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 435,
+      "dettaglio": "'XVI' -> Inferno XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 437,
+      "dettaglio": "'VI' -> Paradiso VI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 440,
+      "dettaglio": "'IV' -> Inferno IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 441,
+      "dettaglio": "'XIX' -> Inferno XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 442,
+      "dettaglio": "'XXV' -> Paradiso XXV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 443,
+      "dettaglio": "'I' -> Paradiso I (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 444,
+      "dettaglio": "'II' -> Paradiso II (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 445,
+      "dettaglio": "'III' -> Paradiso III (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 446,
+      "dettaglio": "'IV' -> Paradiso IV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 447,
+      "dettaglio": "'V' -> Paradiso V (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 448,
+      "dettaglio": "'VII' -> Paradiso VII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 449,
+      "dettaglio": "'VIII' -> Paradiso VIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 450,
+      "dettaglio": "'IX' -> Paradiso IX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 451,
+      "dettaglio": "'X' -> Paradiso X (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 452,
+      "dettaglio": "'XI' -> Paradiso XI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 453,
+      "dettaglio": "'XII' -> Paradiso XII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 454,
+      "dettaglio": "'XIV' -> Paradiso XIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 455,
+      "dettaglio": "'XVI' -> Paradiso XVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 456,
+      "dettaglio": "'XVII' -> Paradiso XVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 457,
+      "dettaglio": "'XVIII' -> Paradiso XVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 458,
+      "dettaglio": "'XIX' -> Paradiso XIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 459,
+      "dettaglio": "'XX' -> Paradiso XX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 460,
+      "dettaglio": "'XXI' -> Paradiso XXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 461,
+      "dettaglio": "'XXII' -> Paradiso XXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 462,
+      "dettaglio": "'XXIII' -> Paradiso XXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 463,
+      "dettaglio": "'XXIV' -> Paradiso XXIV (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 464,
+      "dettaglio": "'XXVI' -> Paradiso XXVI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 465,
+      "dettaglio": "'XXVII' -> Paradiso XXVII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 466,
+      "dettaglio": "'XXVIII' -> Paradiso XXVIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 467,
+      "dettaglio": "'XXIX' -> Paradiso XXIX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 468,
+      "dettaglio": "'XXX' -> Paradiso XXX (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 469,
+      "dettaglio": "'XXXI' -> Paradiso XXXI (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 470,
+      "dettaglio": "'XXXII' -> Paradiso XXXII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "link_con_testo_ambiguo",
+      "riga_fonte": 471,
+      "dettaglio": "'XXXIII' -> Paradiso XXXIII (ricavato dall'URL)"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 5,
+      "dettaglio": "epigrafe 'l'ombra d'Anchise' contro Testo (v. 25) 'l’ombra d’Anchise'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 7,
+      "dettaglio": "epigrafe 's'accorse...' contro Testo (v. 27) 's’accorse.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 9,
+      "dettaglio": "epigrafe '\"...Fiorenza' contro Testo (v. 97) 'Fiorenza'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 10,
+      "dettaglio": "epigrafe 'ond'ella' contro Testo (v. 98) 'ond’ella'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 11,
+      "dettaglio": "epigrafe 'pudica...\"' contro Testo (v. 99) 'pudica.'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe '\"...Poi' contro Testo (v. 139) 'Poi'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 13,
+      "dettaglio": "epigrafe ''mperador' contro Testo (v. 139) '‘mperador'"
+    },
+    {
+      "tipo": "epigrafe_diversa_dal_testo",
+      "riga_fonte": 15,
+      "dettaglio": "epigrafe 'grado...\"' contro Testo (v. 141) 'grado.'"
+    },
+    {
+      "tipo": "spazi_anomali",
+      "riga_fonte": 60,
+      "dettaglio": "spazi doppi o spazio prima della punteggiatura"
+    }
+  ],
+  "osservazioni_di_contenuto": []
+}

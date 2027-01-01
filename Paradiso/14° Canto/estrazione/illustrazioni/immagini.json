@@ -1,0 +1,104 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      345,
+      359
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1303987091.jpg",
+      "didascalia": "G. Doré, Il Canto XIV del 'Paradiso'",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        345,
+        349
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dore-il-canto-xiv-del-paradiso.jpg",
+        "width": 253,
+        "height": 332,
+        "size_bytes": 44600,
+        "sha256": "281229958de67ec8700fb143d4a933a513a482823fe01c2f3d67a8949b1efe2e",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/6917162.jpg?375",
+      "didascalia": "G. di Paolo, La resurrezione dei corpi",
+      "alt": "Picture",
+      "sezione": "Beatrice svela un dubbio di Dante. Canto e danza dei beati (1-33)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        350,
+        354
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Beatrice svela un dubbio di Dante. Canto e danza dei beati"
+      },
+      "sezione_pagina": "Beatrice svela un dubbio di Dante. Canto e danza dei beati",
+      "aggiunti": {
+        "file": "02_di-paolo-la-resurrezione-dei-corpi.jpg",
+        "width": 372,
+        "height": 171,
+        "size_bytes": 11268,
+        "sha256": "447c2d8c561be372a2ab9a1d77efbff010880d12054ba52352b49ec26bee8ccd",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1941720.jpg",
+      "didascalia": "A. Vellutello, La croce del Cielo di Marte",
+      "alt": "Picture",
+      "sezione": "Apparizione di altre anime (61-78)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        355,
+        359
+      ],
+      "riga_didascalia_nel_testo": 34,
+      "episodio": {
+        "indice": 3,
+        "titolo": "Apparizione di altre anime"
+      },
+      "sezione_pagina": "Apparizione di altre anime",
+      "aggiunti": {
+        "file": "03_vellutello-la-croce-del-cielo-di-marte.jpg",
+        "width": 250,
+        "height": 308,
+        "size_bytes": 72971,
+        "sha256": "0a2f9c410a28b5be896211383c4c9d5816f090513f8b00fbeedfb91a380cfaf9",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}

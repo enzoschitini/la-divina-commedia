@@ -1,0 +1,166 @@
+{
+  "fonte": {
+    "file": "content.txt",
+    "sezione": "RISORSE DELLA PAGINA > Immagini",
+    "righe": [
+      380,
+      404
+    ]
+  },
+  "regola": "I campi fuori da 'aggiunti' e da 'sezione_pagina'/'riga_didascalia_nel_testo'/'episodio' (derivati dalla posizione nella fonte) sono quelli della fonte, senza ritocchi (alt compreso). 'aggiunti' contiene solo dati calcolati da noi sui file scaricati (null se le immagini non sono state scaricate: usare --scarica-immagini).",
+  "marcatori_picture_nel_testo": [],
+  "immagini": [
+    {
+      "n": 1,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/5056821.jpg",
+      "didascalia": "S. Dalì, La croce del Cielo di Marte",
+      "alt": "Picture",
+      "sezione": "intestazione",
+      "og_image": {
+        "n": 1,
+        "marcatore": "COPERTINA PRINCIPALE (og:image n.1)",
+        "copertina_candidata": true,
+        "copertina_principale": true
+      },
+      "righe_fonte": [
+        380,
+        384
+      ],
+      "riga_didascalia_nel_testo": 3,
+      "episodio": null,
+      "sezione_pagina": "testata",
+      "aggiunti": {
+        "file": "01_dali-la-croce-del-cielo-di-marte.jpg",
+        "width": 240,
+        "height": 320,
+        "size_bytes": 8733,
+        "sha256": "eb5d774f93d8198a8e500710506a5e5e2ed5206666fbad6125a37c85cdd16719",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 2,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304097341.jpg",
+      "didascalia": "G. Doré, La croce dei beati",
+      "alt": "Picture",
+      "sezione": "Silenzio dei beati. Apparizione dell'avo Cacciaguida (1-30)",
+      "og_image": {
+        "n": 2,
+        "marcatore": "candidata copertina (og:image n.2)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        385,
+        389
+      ],
+      "riga_didascalia_nel_testo": 24,
+      "episodio": {
+        "indice": 1,
+        "titolo": "Silenzio dei beati. Apparizione dell'avo Cacciaguida"
+      },
+      "sezione_pagina": "Silenzio dei beati. Apparizione dell'avo Cacciaguida",
+      "aggiunti": {
+        "file": "02_dore-la-croce-dei-beati.jpg",
+        "width": 200,
+        "height": 256,
+        "size_bytes": 31481,
+        "sha256": "0626981510253afec1148c6edee1392c241a8ce118b7a31dfa39f8bc0c97e9f1",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 3,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304098162.jpg",
+      "didascalia": "G. di Paolo, Dante e Cacciaguida",
+      "alt": "Picture",
+      "sezione": "Cacciaguida invita Dante a parlare (31-69)",
+      "og_image": {
+        "n": 3,
+        "marcatore": "candidata copertina (og:image n.3)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        390,
+        394
+      ],
+      "riga_didascalia_nel_testo": 31,
+      "episodio": {
+        "indice": 2,
+        "titolo": "Cacciaguida invita Dante a parlare"
+      },
+      "sezione_pagina": "Cacciaguida invita Dante a parlare",
+      "aggiunti": {
+        "file": "03_di-paolo-dante-cacciaguida.jpg",
+        "width": 242,
+        "height": 182,
+        "size_bytes": 33764,
+        "sha256": "56b39eb29e0c4b6dab177812441e601f5b52d0dcdcf260bbe7d7108e0af6415d",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 4,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/3841720.jpg",
+      "didascalia": "Il Battistero di S. Giovanni (Firenze)",
+      "alt": "Picture",
+      "sezione": "Cacciaguida rievoca la Firenze antica (97-129)",
+      "og_image": {
+        "n": 4,
+        "marcatore": "candidata copertina (og:image n.4)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        395,
+        399
+      ],
+      "riga_didascalia_nel_testo": 41,
+      "episodio": {
+        "indice": 4,
+        "titolo": "Cacciaguida rievoca la Firenze antica"
+      },
+      "sezione_pagina": "Cacciaguida rievoca la Firenze antica",
+      "aggiunti": {
+        "file": "04_il-battistero-di-giovanni-firenze.jpg",
+        "width": 250,
+        "height": 187,
+        "size_bytes": 23097,
+        "sha256": "d21969a75bd12f5b9eb1e77f95ed1c49bc26f5e908d53e9a44536444780ceb38",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    },
+    {
+      "n": 5,
+      "url": "https://divinacommedia.weebly.com/uploads/5/5/2/3/5523249/1304107147.jpg",
+      "didascalia": "L'imperatore Corrado III",
+      "alt": "Picture",
+      "sezione": "Cacciaguida rivela il proprio nome e la sua storia (127-148)",
+      "og_image": {
+        "n": 5,
+        "marcatore": "candidata copertina (og:image n.5)",
+        "copertina_candidata": true,
+        "copertina_principale": false
+      },
+      "righe_fonte": [
+        400,
+        404
+      ],
+      "riga_didascalia_nel_testo": 47,
+      "episodio": {
+        "indice": 5,
+        "titolo": "Cacciaguida rivela il proprio nome e la sua storia"
+      },
+      "sezione_pagina": "Cacciaguida rivela il proprio nome e la sua storia",
+      "aggiunti": {
+        "file": "05_imperatore-corrado-iii.jpg",
+        "width": 159,
+        "height": 172,
+        "size_bytes": 26040,
+        "sha256": "8cedea18e47ed558cef2de1e42ed5637720fd60d8106da1375a8880152e26c5b",
+        "nota": "campi non presenti in content.txt, calcolati sul file scaricato"
+      }
+    }
+  ]
+}
