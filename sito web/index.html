@@ -8,7 +8,7 @@
 <meta name="description" content="Prototipo di sito di studio della Divina Commedia: testo, parafrasi, episodi, personaggi, immagini e video, canto per canto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Cormorant+Garamond:ital,wght@0,500..700;1,500..700&family=IM+Fell+English:ital@0;1&family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
 <script>
 /* Tema iniziale prima del rendering (niente lampeggio). */
 (function(){try{var s=JSON.parse(localStorage.getItem('dc-prefs')||'{}');if(s.look!==2){s.theme='light';s.look=2;localStorage.setItem('dc-prefs',JSON.stringify(s));}var t=s.theme||'light';document.documentElement.dataset.theme=t;}catch(e){}})();
@@ -18,7 +18,7 @@
 @property --a2 { syntax: '<color>'; inherits: true; initial-value: rgba(0,0,0,0); }
 
 :root {
-  --serif-display: "Bodoni Moda", "Bodoni MT", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --serif-display: "Cormorant Garamond", "EB Garamond", Garamond, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --serif: "Literata", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --fs: 20;
@@ -440,6 +440,7 @@ html:has(.modal.on) { overflow: hidden; scrollbar-gutter: stable; }
 #userBtn[data-s="busy"]::after { animation: ping 1.4s ease-out infinite; }
 .who { position: fixed; inset: 0; z-index: 90; display: grid; grid-template-columns: minmax(20rem, 5fr) 7fr; gap: .6rem; padding: .6rem; background: var(--panel); overflow: hidden; }
 .who[hidden] { display: none; }
+.who { --serif-display: "Cormorant Garamond", "EB Garamond", Garamond, Georgia, serif; }
 .who-l { display: flex; flex-direction: column; min-height: 0; overflow: auto; padding: clamp(1rem, 2.6vw, 2.6rem) clamp(1rem, 3vw, 3rem) .6rem; }
 .who-logo { display: flex; align-items: center; gap: .6rem; font-family: var(--serif-display); font-style: italic; font-size: 1.25rem; }
 .who-logo svg { width: 30px; height: 30px; fill: currentColor; color: var(--accent); }
@@ -469,14 +470,12 @@ html:has(.modal.on) { overflow: hidden; scrollbar-gutter: stable; }
 .who-guest { margin-top: 1.1rem; font-family: var(--sans); font-size: .85rem; color: var(--mute); text-align: left; text-decoration: underline; text-underline-offset: 3px; }
 .who-guest:hover { color: var(--ink); }
 .who-foot { margin-top: 1.6rem; font-family: var(--sans); font-size: .76rem; color: var(--mute); }
-/* il quadro a destra: un mosaico che va a fuoco quando si indica un profilo */
+/* il quadro a destra: tavola nitida, appena sfocata verso i bordi */
 .who-r { position: relative; min-height: 0; overflow: hidden; border-radius: 16px; background: #171011; color: #fff8ee; }
-.who-r canvas, .who-r img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.who-r canvas { image-rendering: pixelated; }
-.who-r img { object-fit: cover; object-position: 50% 30%; opacity: 0; transition: opacity .25s; }
-.who-r.sharp img { opacity: 1; }
-.who-px { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(90deg, rgba(20,10,6,.28) 1px, transparent 1px), linear-gradient(rgba(20,10,6,.28) 1px, transparent 1px); background-size: var(--cell, 14px) var(--cell, 14px); transition: opacity .4s; }
-.who-r.sharp .who-px { opacity: 0; }
+.who-r img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.who-r .who-soft { filter: blur(7px); transform: scale(1.04); -webkit-mask-image: radial-gradient(ellipse 70% 64% at 50% 42%, transparent 48%, #000 96%); mask-image: radial-gradient(ellipse 70% 64% at 50% 42%, transparent 48%, #000 96%); transition: opacity .4s; }
+.who-r.sharp .who-soft { opacity: .2; }
+.who-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .who-tabs { position: absolute; z-index: 1; left: 0; right: 0; top: 0; display: grid; grid-template-columns: repeat(3, 1fr); background: linear-gradient(rgba(16,9,6,.66), rgba(16,9,6,.2)); font-family: var(--sans); font-size: .86rem; }
 .who-tabs button { padding: 1rem; text-align: left; color: #fff8ee; border-right: 1px solid rgba(255,255,255,.18); }
 .who-tabs button[aria-pressed="true"] { background: rgba(255,255,255,.2); font-weight: 600; }
@@ -1178,7 +1177,7 @@ html[data-theme="light"] .ap .ft { color: var(--ink2); }
 
 /* ---------- Carta: grana, intestazione sospesa, frontespizi delle cantiche ---------- */
 :root { --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.6 -.3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
-html[data-theme="light"] #ambient::after { content: ""; position: absolute; inset: 0; background-image: var(--grain); opacity: .22; mix-blend-mode: multiply; }
+html[data-page="home"][data-theme="light"] #ambient::after { content: ""; position: absolute; inset: 0; background-image: var(--grain); opacity: .22; mix-blend-mode: multiply; }
 html[data-page="home"] .top { top: .5rem; margin: .5rem clamp(.5rem, 1.2vw, 1rem) 0; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--panel) 90%, transparent); box-shadow: 0 8px 24px -14px rgba(40,22,8,.4); }
 
 .h-pos { max-width: 60rem; margin-inline: auto; border-radius: 6px; padding: clamp(1.1rem, 2.5vw, 1.8rem); box-shadow: 0 18px 36px -24px rgba(40,22,8,.5); }
@@ -1204,14 +1203,6 @@ html[data-page="home"] .top { top: .5rem; margin: .5rem clamp(.5rem, 1.2vw, 1rem
 .front p { margin-top: .6rem; font-style: italic; color: var(--ink2); }
 .front .ct { margin-top: .8rem; padding: .35rem 1.4rem; border-block: 1px solid var(--line); font-family: var(--sans); font-size: .82rem; color: var(--ink2); }
 .cat .track.two { padding-top: 1.8rem; }
-/* intestazione in home: voci al centro, ricerca dietro la lente */
-@media (min-width: 1024px) {
-  html[data-page="home"] .top { width: min(76rem, calc(100% - 2rem)); margin-inline: auto; }
-  html[data-page="home"] .mainnav { margin-inline: auto; gap: .6rem; }
-  html[data-page="home"] .top .sp { display: none; }
-  html[data-page="home"] .top.has-sb > .ib[data-act="search"] { display: inline-flex; }
-}
-
 /* ---------- La scena delle tavole ---------- */
 .h-stage-sec { margin-inline: clamp(.5rem, 1.2vw, 1rem); border-radius: 16px; overflow: hidden; color: #f4e9dc; background: radial-gradient(60% 55% at 50% 48%, #2a2a33, transparent 70%), #1b0c0d; }
 .h-band { overflow: hidden; border-bottom: 1px solid rgba(255,255,255,.16); white-space: nowrap; font-family: var(--serif-display); font-style: italic; font-size: .95rem; }
@@ -1266,10 +1257,95 @@ html[data-page="home"] .top { top: .5rem; margin: .5rem clamp(.5rem, 1.2vw, 1rem
 @media (prefers-reduced-motion: reduce) {
   .h-band { overflow-x: auto; }
   .h-band-t { animation: none; }
-  .st-ring li, .who-r img, .who-px, .who-grid button { transition: none; }
+  .st-ring li, .who-r img, .who-grid button { transition: none; }
 }
 /* i cerchi decorativi restano dietro il titolo, sfumati */
 html[data-theme="light"] a.mq:not(.main) .mq-art { opacity: .35; }
+
+/* ---------- Pagina del canto: aspetto originale (colori e carattere) ---------- */
+:root { --edge: clamp(.5rem, 1.2vw, 1rem); }
+html[data-page="canto"] { --serif-display: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+html[data-page="canto"][data-cantica="inferno"][data-theme="light"] {
+  --bg: #eee6dd; --panel: #f7f1ea; --panel2: #e9dfd4; --ink: #2a1814; --ink2: #5b463e; --mute: #8b7569;
+  --accent: #b0231a; --accent2: #94650f; --on-accent: #fff6ee; --line: rgba(42,24,20,.16);
+  --a1: rgba(176,35,26,.12); --a2: rgba(148,101,15,.12); --tree: #2c1a14; --glow: #e8803a;
+}
+html[data-page="canto"][data-cantica="purgatorio"][data-theme="light"] {
+  --bg: #e7eee9; --panel: #f3f7f4; --panel2: #dae5de; --ink: #1b2a25; --ink2: #44574e; --mute: #6f8479;
+  --accent: #2b6b55; --accent2: #b0553f; --on-accent: #f1faf5; --line: rgba(27,42,37,.16);
+  --a1: rgba(43,107,85,.12); --a2: rgba(176,85,63,.10); --tree: #1d3128; --glow: #e39a82;
+}
+html[data-page="canto"][data-cantica="paradiso"][data-theme="light"] {
+  --bg: #ecf0f9; --panel: #f7f9fd; --panel2: #dde4f3; --ink: #1a2142; --ink2: #475080; --mute: #7580a8;
+  --accent: #3a4fb0; --accent2: #986c0e; --on-accent: #f4f6ff; --line: rgba(26,33,66,.16);
+  --a1: rgba(58,79,176,.13); --a2: rgba(152,108,14,.10); --tree: #2a3566; --glow: #e8bd54;
+}
+
+/* dove e quando: una riga di fatti, senza riquadro */
+.when { max-width: none; margin: 1.4rem var(--edge) 0; border: 0; border-block: 1px solid var(--line); background: none; }
+.when-in { max-width: none; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); padding: 1.4rem clamp(.4rem, 2.6vw, 2.6rem); align-items: center; }
+.when .when-card h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.when .w-facts { grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); }
+.when .w-facts .wide { grid-column: auto; }
+.when .w-facts dt { font-size: .88rem; }
+.when .w-facts dd { font-size: 1.2rem; }
+/* la striscia mantiene il carattere della veste nuova */
+.when { --serif-display: "Cormorant Garamond", "EB Garamond", Garamond, Georgia, serif; }
+@media (max-width: 1399px) {
+  .when-in { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 899px) {
+  .when .w-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .when .w-facts .wide { grid-column: 1 / -1; }
+}
+@media (min-width: 1100px) { .cer { max-width: 84rem; } }
+@media (min-width: 701px) and (max-width: 1150px) {
+  .h-art .stampa { right: 1.5rem; width: 38%; height: auto; max-width: 38%; max-height: 88%; }
+}
+
+/* ---------- Intestazione sospesa a tutta larghezza ---------- */
+@media (min-width: 641px) {
+  html[data-page="home"] .top { top: .5rem; margin: .5rem var(--edge) 0; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--panel) 92%, transparent); box-shadow: 0 8px 24px -14px rgba(40,22,8,.4); }
+}
+@media (min-width: 1200px) {
+  html[data-page="home"] { --head-h: 70px; }
+  html[data-page="home"] .top { gap: .6rem; }
+  html[data-page="home"] .top .brand { font-size: 1.65rem; margin-right: .8rem; }
+  html[data-page="home"] .top .brand .mark { width: 36px; height: 36px; }
+  html[data-page="home"] .top .mainnav { gap: .35rem; }
+  html[data-page="home"] .top .mainnav .nv { padding: .65rem 1.1rem; font-size: 1.08rem; }
+  html[data-page="home"] .top .canto-pick { padding: .65rem 1.2rem; font-size: 1.05rem; }
+  html[data-page="home"] .top .ib { min-width: 46px; height: 46px; }
+  html[data-page="home"] .top .ib svg { width: 1.4rem; height: 1.4rem; }
+  html[data-page="home"] .top .searchbar { height: 46px; max-width: 44rem; font-size: 1.02rem; }
+}
+
+/* ---------- Il punto nel viaggio e i frontespizi a tutta larghezza ---------- */
+.h-pos-sec { padding-inline: var(--edge); }
+.h-pos-sec .h-sh { max-width: none; padding-inline: clamp(.4rem, 2.6vw, 2.6rem); }
+.h-pos-sec .h-sh h2 { font-size: clamp(2.2rem, 3.6vw, 3.6rem); }
+.h-pos-sec .h-sh p { font-size: 1.12rem; max-width: none; }
+.h-pos-sec .h-pos { max-width: none; margin: 1.2rem 0 0; border-radius: 16px; }
+.h-pos .hp-art { border-radius: 12px; }
+.h-pos .hp-b .btn { min-height: 3.2rem; padding-inline: 1.6rem; font-size: 1.05rem; }
+@media (min-width: 701px) {
+  .hp-art { height: clamp(32rem, 74svh, 44rem); }
+  .hp-card { bottom: 10rem; left: clamp(1rem, calc(var(--x) - 16rem), calc(100% - 33rem)); width: 32rem; padding: 1.5rem 1.7rem 0; }
+  .hp-card .hp-w b { display: block; font-size: 2.2rem; line-height: 1.1; margin: .2rem 0 .5rem; }
+  .hp-card .hp-w small { font-size: 1.05rem; }
+  .hp-card .w-prog .t { font-size: 1rem; }
+  .hp-stem { bottom: 7.2rem; height: 2.8rem; }
+  .hp-art .hp-cal { height: 7.2rem; padding: 0 .4rem .6rem; }
+  .hp-art .hp-cal button { padding: .75rem 0; font-size: 1rem; }
+  .hp-art .hp-cal button b { font-size: 1.7rem; }
+}
+@media (min-width: 900px) {
+  .front { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: clamp(1.5rem, 4vw, 4rem); align-items: center; justify-items: start; text-align: left; margin-inline: var(--edge); padding: 0 clamp(.4rem, 2.6vw, 2.6rem) 1.4rem; border-bottom: 1px solid var(--line); }
+  .front svg { grid-column: 1; grid-row: 1 / span 2; width: clamp(11rem, 16vw, 18rem); }
+  .front h2 { grid-column: 2; grid-row: 1; align-self: end; margin: 0; font-size: clamp(4rem, 8vw, 9rem); }
+  .front p { grid-column: 2; grid-row: 2; align-self: start; font-size: 1.35rem; }
+  .front .ct { grid-column: 3; grid-row: 1 / span 2; font-size: 1rem; }
+}
 </style>
 <link rel="stylesheet" href="voce.css">
 <link rel="stylesheet" href="gioco.css">
@@ -2094,14 +2170,14 @@ function renderHome() {
   /* il cartellino autore non serve all'autore: si legge il profilo dal localStorage (USER e' dichiarato piu' sotto) */
   let autore = false; try { autore = String((JSON.parse(localStorage.getItem('dc-user')) || {}).name || '').trim().toLowerCase() === 'enzo schitini'; } catch (e) {}
   if (!autore) h += '<a class="h-autore" href="https://www.linkedin.com/in/enzoschitini/" target="_blank" rel="noopener" aria-label="Un progetto di Enzo Schitini: apri il profilo LinkedIn in una nuova scheda"><img src="img/autore/enzo-schitini.jpg" alt="Enzo Schitini" width="56" height="56" decoding="async"><p><small>Un progetto di</small><b>Enzo Schitini</b></p></a>';
+  /* continua a leggere: tutti i canti cominciati, dal piu' recente */
+  if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), '') +
+    carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k), v = resumeVerse(e); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: isDone(e) ? 'Rileggi' : v ? 'Riprendi' : 'Leggi', meta: isDone(e) ? 'Letto' : v ? 'v. ' + v + ' \u00b7 ' + pctOf(e) + '%' : 'Iniziato' }); }).join('')) + '</section>';
   h += stageHTML(hk);
   /* il punto nel viaggio: distinto da "continua a leggere" (che e' solo cio' che ho aperto di recente) */
   const pk = posKey(), pcn = CRON_OF[pk], pman = !!posManual();
   h += '<section class="h-sec h-pos-sec" aria-labelledby="h-pos">' + secHead('h-pos', 'Il tuo punto nel viaggio', pman ? 'impostato a mano' : 'segue la tua lettura', 'Dove sei nel cammino di Dante. Non cambia quando apri un canto per dare un\u2019occhiata.') +
     journeyHTML(pk, pcn, pman) + '</section>';
-  /* continua a leggere: tutti i canti cominciati, dal piu' recente */
-  if (cont.length) h += '<section class="h-sec" aria-labelledby="h-cont">' + secHead('h-cont', 'Continua a leggere', cont.length + (cont.length === 1 ? ' canto' : ' canti'), '') +
-    carousel('Continua a leggere', cont.map((k, i) => { const e = pe(k), v = resumeVerse(e); return cantoPoster(CRON_OF[k], i === 0, 0, { act: 'resume', go: isDone(e) ? 'Rileggi' : v ? 'Riprendi' : 'Leggi', meta: isDone(e) ? 'Letto' : v ? 'v. ' + v + ' \u00b7 ' + pctOf(e) + '%' : 'Iniziato' }); }).join('')) + '</section>';
   /* le tre cantiche: due file di locandine che scorrono insieme */
   Object.keys(CANTICHE).forEach(k => {
     const cs = CRON.filter(c => c.k === k), half = Math.ceil(cs.length / 2);
@@ -3454,8 +3530,11 @@ function applyDoc(d) {   /* applica a memoria e interfaccia senza ricaricare */
 }
 function statusText() { return !hasUser() ? 'Solo in questo browser' : syncStatus === 'busy' ? 'Sincronizzo\u2026' : syncStatus === 'offline' ? 'Offline: salvo qui e sincronizzo appena possibile' : SYNC.dirty ? 'Modifiche da sincronizzare' : 'Sincronizzato'; }
 function setStatus(s) { syncStatus = s; const b = $('#userBtn'); if (b) b.dataset.s = s; const t = $('#syncTxt'); if (t) t.textContent = statusText(); }
+let avIcon = '';
 function renderAv() {
   const b = $('#userBtn'); if (!b) return;
+  if (!avIcon) avIcon = b.innerHTML;
+  if (!hasUser()) { b.innerHTML = avIcon; b.title = 'Profilo e sincronizzazione'; return; }
   if (hasUser()) { b.innerHTML = '<span class="av" style="background:' + AV[USER.color % 8] + '">' + esc(USER.name.charAt(0).toUpperCase()) + '</span>'; b.title = 'Profilo: ' + USER.name; }
 }
 function saveSync(at, dirty) { if (stale()) return; SYNC = { at: at === undefined ? SYNC.at : at, dirty: dirty }; lsSet(SKEY, SYNC); }
@@ -3528,7 +3607,7 @@ function importBackup() {
 function lostUser() {
   if (stale()) return;
   toast('Questo profilo non esiste più'); USER = null; localStorage.removeItem(UKEY); localStorage.removeItem(SKEY);
-  const b = $('#userBtn'); if (b) b.dataset.s = ''; openWho(); loadWho();
+  const b = $('#userBtn'); if (b) b.dataset.s = ''; renderAv(); if (!who.hidden) loadWho();
 }
 async function deleteUser() {
   try { await sb('profiles?id=eq.' + encodeURIComponent(USER.id), { method: 'DELETE' }); }
@@ -3554,40 +3633,21 @@ const WHO_ART = {
   purgatorio: { n: 1, v: 'Per correr miglior acque alza le vele', r: 'Purgatorio, canto I' },
   paradiso: { n: 33, v: 'l\u2019amor che move il sole e l\u2019altre stelle', r: 'Paradiso, canto XXXIII' }
 };
-let artK = null, artStep = 0, artGoal = 0, artT = null, artKeys = false;
+let artKeys = false;
 const artBox = () => $('.who-r', who);
-function artPaint() {
-  const box = artBox(); if (!box) return;
-  const img = $('img', box), cv = $('canvas', box), w = box.clientWidth, h = box.clientHeight;
-  if (!w || !h || !img.naturalWidth) return;
-  const cell = [16, 9, 5][Math.min(artStep, 2)], cols = Math.round(w / cell);
-  cv.width = cols; cv.height = Math.max(1, Math.round(cols * h / w));
-  const r = Math.max(w / img.naturalWidth, h / img.naturalHeight), sw = w / r, sh = h / r;
-  cv.getContext('2d').drawImage(img, (img.naturalWidth - sw) * .5, (img.naturalHeight - sh) * .3, sw, sh, 0, 0, cv.width, cv.height);
-  box.style.setProperty('--cell', (w / cols) + 'px');
-  box.classList.toggle('sharp', artStep > 2);
-}
-function artFocus(on) {
-  artGoal = on ? 3 : 0; clearTimeout(artT);
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { artStep = artGoal; artPaint(); return; }
-  const tick = () => { if (artStep === artGoal) return; artStep += artStep < artGoal ? 1 : -1; artPaint(); artT = setTimeout(tick, 110); };
-  artT = setTimeout(tick, on ? 60 : 200);
-}
+function artFocus(on) { const box = artBox(); if (box) box.classList.toggle('sharp', on); }
 function artShow(k) {
   const box = artBox(), a = WHO_ART[k] || WHO_ART.inferno, t = DELL.find(x => x.cantica === k && x.canto === a.n);
-  artK = k;
   $$('.who-tabs button', box).forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
   $('q', box).textContent = a.v; $('small', box).textContent = a.r + (t ? '. Tavola di Gabriele Dell\u2019Otto' : '');
-  const img = $('img', box);
-  if (t && img.getAttribute('src') !== t.file) img.src = t.file; else artPaint();
+  if (t) $$('img', box).forEach(img => { if (img.getAttribute('src') !== t.file) img.src = t.file; });
 }
 function whoShell() {
-  if ($('#whoBody', who)) { requestAnimationFrame(artPaint); return; }
+  if ($('#whoBody', who)) return;
   const mark = $('.brand .mark').outerHTML;
-  who.innerHTML = '<div class="who-l"><div class="who-logo">' + mark + '<span>La Commedia</span></div><div id="whoBody"></div><p class="who-foot">Cento canti in tre regni, 14.233 versi.</p></div>' +
-    '<div class="who-r"><canvas aria-hidden="true"></canvas><img alt=""><i class="who-px" aria-hidden="true"></i><div class="who-tabs" role="group" aria-label="Scegli il quadro">' +
+  who.innerHTML = '<div class="who-l"><div class="who-head"><div class="who-logo">' + mark + '<span>La Commedia</span></div><button type="button" class="btn" data-w="close">Chiudi</button></div><div id="whoBody"></div><p class="who-foot">Cento canti in tre regni, 14.233 versi.</p></div>' +
+    '<div class="who-r"><img class="who-plate" alt=""><img class="who-soft" alt="" aria-hidden="true"><div class="who-tabs" role="group" aria-label="Scegli il quadro">' +
     Object.keys(CANTICHE).map(k => '<button type="button" data-w="art" data-k="' + k + '">' + CANTICHE[k].nome + '</button>').join('') + '</div><div class="who-cap"><q></q><small></small></div></div>';
-  $('.who-r img', who).addEventListener('load', artPaint);
   artShow(document.documentElement.dataset.cantica || 'inferno');
 }
 const artTarget = e => e.target.closest && e.target.closest('[data-w="pick"], [data-w="new"]');
@@ -3597,7 +3657,6 @@ who.addEventListener('pointerout', e => { const b = artTarget(e); if (b && !b.co
 who.addEventListener('keydown', e => { if (e.key === 'Tab') artKeys = true; });
 who.addEventListener('pointerdown', () => { artKeys = false; });
 who.addEventListener('focusin', e => { if (artKeys) artFocus(!!artTarget(e)); });
-window.addEventListener('resize', () => { if (!who.hidden) artPaint(); });
 let whoSt = { list: null, err: false, mk: false, color: 0, name: '', pin: null };
 const localHasData = () => Object.keys(PROG.cantos).length > 0 || Object.keys(APROG).length > 0;
 function openWho() {
@@ -3608,6 +3667,7 @@ function openWho() {
 function closeWho() {
   who.hidden = true;
   ['#chrome', '#app', '#drawer'].forEach(s => { const x = $(s); x && x.removeAttribute('inert'); });
+  const b = $('#userBtn'); if (b) b.focus({ preventScroll: true });
 }
 async function loadWho() {
   whoSt.err = false; whoSt.list = null; renderWho();
@@ -3615,10 +3675,10 @@ async function loadWho() {
   renderWho();
 }
 function renderWho() {
-  const first = USER === null, withData = !hasUser() && localHasData();
+  const withData = !hasUser() && localHasData();
   whoShell();
   const body = $('#whoBody', who);
-  let h = '<div class="who-in"><h2>Chi sei?</h2><p class="who-sub">Scegli il tuo profilo: la lettura ti segue su ogni dispositivo. Nessuna password.</p>';
+  let h = '<div class="who-in"><h2>Chi sei?</h2><p class="who-sub">Scegli un profilo o creane uno: la lettura ti segue su ogni dispositivo. Senza profilo resta solo in questo browser.</p>';
   if (whoSt.err) h += '<p class="who-msg">Non riesco a raggiungere il server. Controlla la connessione.</p><div class="who-act"><button class="btn" data-w="retry">Riprova</button></div>';
   else if (!whoSt.list) h += '<p class="who-msg">Carico i profili\u2026</p>';
   else if (whoSt.pin) {
@@ -3638,10 +3698,9 @@ function renderWho() {
       (withData ? '<label class="who-imp"><input type="checkbox" id="whoImp" checked> Porta qui i progressi già salvati in questo browser</label>' : '') +
       '<div class="who-err" id="whoErr" role="alert"></div><div class="who-act"><button type="submit" class="btn pri">Crea e entra</button><button type="button" class="btn" data-w="cancel">Annulla</button></div></form>';
   }
-  if (!whoSt.mk && !whoSt.pin) h += '<div><button class="who-guest" data-w="guest">' + (hasUser() ? 'Esci dal profilo e usa solo questo browser' : 'Continua senza profilo (solo in questo browser)') + '</button></div>';
-  if (!first && !whoSt.mk && !whoSt.pin) h += '<div class="who-act"><button class="btn" data-w="close">Chiudi</button></div>';
+  if (hasUser() && !whoSt.mk && !whoSt.pin) h += '<div><button class="who-guest" data-w="logout">Esci dal profilo</button></div>';
   body.innerHTML = h + '</div>';
-  const f = who.querySelector('#whoPinIn, #whoName, [data-w="pick"], [data-w="new"], [data-w="retry"]'); if (f) f.focus({ preventScroll: true });
+  const f = who.querySelector('#whoPinIn, #whoName, [data-w="pick"], [data-w="new"], [data-w="retry"]') || who.querySelector('[data-w="close"]'); if (f) f.focus({ preventScroll: true });
 }
 function enterUser(r) {   /* installa il profilo nel browser e ricarica con i suoi dati */
   storeDoc(r.data); lsSet(UKEY, { id: r.id, name: r.name, color: r.color }); lsSet(SKEY, { at: r.updated_at, dirty: false }); location.reload();
@@ -3669,15 +3728,12 @@ async function createUser() {
     enterUser(rows[0]);
   } catch (e) { err(e.status === 409 ? 'Esiste già un utente con questo nome.' : (e.body && /troppi/.test(e.body.message || '')) ? 'Ci sono troppi profili.' : 'Non riesco a creare il profilo.'); }
 }
-async function useGuest() {
-  if (hasUser()) {
-    if (!(await flush())) { toast('Offline: prima sincronizza le modifiche del profilo'); return; }
-    storeDoc(docEmpty()); lsSet(UKEY, { guest: true }); localStorage.removeItem(SKEY); location.reload(); return;
-  }
-  USER = { guest: true }; lsSet(UKEY, USER); closeWho();
+async function logout() {
+  if (!(await flush())) { toast('Offline: prima sincronizza le modifiche del profilo'); return; }
+  storeDoc(docEmpty()); lsSet(UKEY, { guest: true }); localStorage.removeItem(SKEY); location.reload();
 }
 who.addEventListener('click', ev => {
-  if (ev.target.closest('.who-r') && !ev.target.closest('button')) { artFocus(artGoal !== 3); return; }
+  if (ev.target.closest('.who-r') && !ev.target.closest('button')) { artFocus(!artBox().classList.contains('sharp')); return; }
   const b = ev.target.closest('[data-w]'); if (!b) return;
   switch (b.dataset.w) {
     case 'retry': loadWho(); break;
@@ -3685,7 +3741,7 @@ who.addEventListener('click', ev => {
     case 'new': whoSt.mk = true; whoSt.name = ''; renderWho(); break;
     case 'cancel': whoSt.mk = false; whoSt.pin = null; renderWho(); break;
     case 'color': whoSt.color = +b.dataset.i; $$('.who-sw button', who).forEach(x => x.setAttribute('aria-pressed', x === b)); break;
-    case 'guest': useGuest(); break;
+    case 'logout': logout(); break;
     case 'close': closeWho(); break;
     case 'art': artShow(b.dataset.k); break;
   }
@@ -3697,7 +3753,7 @@ who.addEventListener('submit', ev => {
   if (v === lockOf(p.name)) { whoSt.pin = null; chooseUser(p.id); }
   else { $('#whoErr').textContent = 'PIN errato.'; $('#whoPinIn').value = ''; $('#whoPinIn').focus(); }
 });
-who.addEventListener('keydown', ev => { if (ev.key === 'Escape' && USER !== null) { ev.stopPropagation(); closeWho(); } });
+window.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !who.hidden) { ev.preventDefault(); ev.stopPropagation(); closeWho(); } }, true);
 
 /* ============================================================
    Avvio
@@ -3708,8 +3764,7 @@ applyPrefs();
 route();
 if (!$('#app').children.length) mount();
 renderAv();
-if (USER === null) { openWho(); loadWho(); }
-else if (hasUser()) pull();
+if (hasUser()) pull();
 /* mostra la barra se lo spazio libero (lente compresa) basta per almeno 180px di campo */
 function fitSearch() {
   const top = $('.top'), sp = $('.top .sp'), lens = $('.top > .ib[data-act="search"]');
